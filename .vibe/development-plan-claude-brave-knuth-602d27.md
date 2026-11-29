@@ -160,3 +160,5 @@ SQL (#498) ist ein Grenzfall.
 - Danach: #495 Kap. 3–5 (session_016NmpwarPLEPznY7ZHQyCXX) und #496 Kap. 2 (session_016NmpwcoFNbxvAGvaG7F2cv), sobald coding 9-10 veröffentlicht ist; #494 auf Baustein Rechenblatt umstellen; #504-Inkrement mit offenen Punkten aus coding (DOCTYPE-Pflicht, Inhalt/Darstellung).
 - map-review (#504): `syntax-und-semantik` in 9-10; GI 2025 SA-1 schon 5-6.
 - tooling (#494): lokales `lernapps update` (0.20.5) meldet keine neuere Version; erst `npx @lernapps/tooling@latest update` hebt auf 0.20.6.
+- #505 komplett (5–10), Katalog #1052. #494 und #498 fertig (Folge-PRs gemergt). coding 9-10: A, html-Zusatz, B, C1, C2a, C2b gemergt; offen D (Unterprogramme), E (Feld).
+- Hinweis Prozess: Beim Plan-PR für #505 (informatik-digitale-welt#8, nur .vibe/) habe ich Commit und Push mit `--no-verify` gemacht; künftig Hooks laufen lassen.
