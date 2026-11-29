@@ -146,3 +146,7 @@ SQL (#498) ist ein Grenzfall.
 - app-templates (#498): Fehlermeldungen von DuckDB im SQL-Baustein sind englisch, auch auf deutschen Seiten (nur „Die Datenbank meldet:“ davor). Wunsch: häufige Fehlerklassen (Syntax, unbekannte Spalte/Tabelle, Typfehler, Schlüsselverletzung) in de/en erklären, Original als Code daneben.
 - app-templates (#498): CSV-Tabellen kommen als BIGINT/VARCHAR ohne Schlüssel in DuckDB; Wunsch: Schema (Typen, PRIMARY KEY) in dataset.yaml.
 - app-templates (#494): Ergebnis der Selbsteinschätzung listet Seitennamen ohne Link; Recap-Link zeigt Slug „informatik/daten-interpretieren“ statt Namen (auch en); `generated`-Ausdruckssprache kann Wahrheitswert nicht in eine Auswahl übersetzen; `#` in YAML-Rückmeldung schnitt Text ab (Autorenfalle, Hinweis in Doku).
+- tooling (#494): `lernapps update` mit tooling 0.20.5 hebt app-templates nur auf ^0.27.0, nicht auf 0.30.x.
+- app-templates (#494, 0.30.1): `matching` rechte Seite zeigt `\$` roh in der Auswahlliste; Lösungszeile setzt ungeschütztes `$…$` als Formel.
+- #494-Eintrag (wartet auf Ja): strand informatik/daten, grades 9,10; Kompetenzen datentypen, rechnen-und-vergleichen, logische-verknuepfungen, tabellenkalkulation-formeln, relative-und-absolute-bezuege, datenflussdiagramm, funktionen-verketten; Head cd60ec1.
+- #494-Retro: Übungstexte mit `\$`/`\*` von Anfang an; Seitenübergänge (Chat-Ende ↔ Chat-Anfang) als eigener Prüfpunkt; Zahlen der Geschichte als Tabelle im Inhaltsleitfaden; unquotiertes `#` in YAML.
