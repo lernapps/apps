@@ -158,3 +158,4 @@ SQL (#498) ist ein Grenzfall.
 - Veröffentlicht: #494, #498, coding#8 (HTML/CSS); Katalog lernapps/apps#1011. Nachträge 6+7 in #509 (7257766799). Issues: map-review #679 (7257785950), tooling#349, app-templates#245.
 - Laufend: #504 (neue Session session_016NmpwZYMqoRYSjmVPpQVFo); #505 Inkrement 7-8, dann 9-10 (session_016Nmpwa5Nu4oYt7LGkjJ8h4); coding Inkrement 9-10 (Ansichten, Text, Variablen, Unterprogramme, Feld) – Plan-Checkpoint zuerst; app-templates: #244 (SQL-Funde 3/8/9/10), danach Baustein Rechenblatt (Entwurf zuerst); #494 und #498 Folge-PRs (fixes, plan).
 - Danach: #495 Kap. 3–5 (session_016NmpwarPLEPznY7ZHQyCXX) und #496 Kap. 2 (session_016NmpwcoFNbxvAGvaG7F2cv), sobald coding 9-10 veröffentlicht ist; #494 auf Baustein Rechenblatt umstellen; #504-Inkrement mit offenen Punkten aus coding (DOCTYPE-Pflicht, Inhalt/Darstellung).
+- map-review (#504): `syntax-und-semantik` in 9-10; GI 2025 SA-1 schon 5-6.
