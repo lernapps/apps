@@ -128,12 +128,12 @@ Du hast in diesem Kapitel Menschen beschrieben: die Familie mit has got und is, 
 - Antwortformat: die ganze Antwort auf Englisch schreiben
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
 - Einträge (Vorgabe → Lösung):
-1. Teil A der Abbildung → hand
-2. Teil B der Abbildung → stomach
-3. Teil C der Abbildung → tooth
-4. Teil D der Abbildung → back
-5. Teil E der Abbildung → foot
-6. Teil F der Abbildung → neck
+1. Markierung A in der Abbildung → hand
+2. Markierung B in der Abbildung → stomach
+3. Markierung C in der Abbildung → tooth
+4. Markierung D in der Abbildung → back
+5. Markierung E in der Abbildung → foot
+6. Markierung F in der Abbildung → neck
      - throat: throat ist der Hals innen, der Rachen. Hier zeigt die Markierung den Hals von außen.
 - Tipp der App: Schau dir die Markierung genau an.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.

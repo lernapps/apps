@@ -39,7 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Das brauchst du hier“
 
-Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat keine Aufgabe. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/englisch/c/there-is-are/, https://lernapps.net/apps/map/englisch/c/simple-present/, https://lernapps.net/apps/map/englisch/c/praepositionen-zeit/
+Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/englisch/c/there-is-are/, https://lernapps.net/apps/map/englisch/c/simple-present/, https://lernapps.net/apps/map/englisch/c/praepositionen-zeit/
 
 There is und there are mit in, on, under und next to, das simple present mit doesn't und in, on und at noch einmal kurz, bevor Sophie ihr Zuhause bei den Parkers beschreibt.
 

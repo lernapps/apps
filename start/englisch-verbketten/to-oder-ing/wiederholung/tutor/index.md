@@ -39,7 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Das brauchst du hier“
 
-Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat keine Aufgabe. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/englisch/c/will-future/, https://lernapps.net/apps/map/englisch/c/fragewoerter/, https://lernapps.net/apps/map/englisch/c/present-progressive/, https://lernapps.net/apps/map/englisch/c/present-perfect/
+Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/englisch/c/will-future/, https://lernapps.net/apps/map/englisch/c/fragewoerter/, https://lernapps.net/apps/map/englisch/c/present-progressive/, https://lernapps.net/apps/map/englisch/c/present-perfect/
 
 Vier Themen, die du schon kennen solltest, bevor du mit dem Kapitel beginnst.
 

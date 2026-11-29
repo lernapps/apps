@@ -39,7 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Das brauchst du für Bilder und Bildfolgen“
 
-Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat keine Aufgabe. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/englisch/c/there-is-are/, https://lernapps.net/apps/map/englisch/c/present-progressive/, https://lernapps.net/apps/map/englisch/c/praepositionen-ort/
+Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/englisch/c/there-is-are/, https://lernapps.net/apps/map/englisch/c/present-progressive/, https://lernapps.net/apps/map/englisch/c/praepositionen-ort/
 
 Wiederhole, was du für Schilder und Bilder brauchst: there is und there are, das present progressive und Präpositionen des Ortes.
 

@@ -146,12 +146,12 @@ Dein Poster hat jetzt auch Fragen und Bitten für den Unterricht. Mr Hill schrei
 - Antwortformat: die ganze Antwort auf Englisch schreiben
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
 - Einträge (Vorgabe → Lösung):
-1. Teil A der Abbildung → board (auch richtig: blackboard)
-2. Teil B der Abbildung → desk (auch richtig: table)
-3. Teil C der Abbildung → chair
-4. Teil D der Abbildung → book
-5. Teil E der Abbildung → pencil
-6. Teil F der Abbildung → bag (auch richtig: schoolbag)
+1. Markierung A in der Abbildung → board (auch richtig: blackboard)
+2. Markierung B in der Abbildung → desk (auch richtig: table)
+3. Markierung C in der Abbildung → chair
+4. Markierung D in der Abbildung → book
+5. Markierung E in der Abbildung → pencil
+6. Markierung F in der Abbildung → bag (auch richtig: schoolbag)
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#classroom-beschriften](../?via=tutor#classroom-beschriften)
 
