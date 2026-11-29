@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../assets/index-DVOapkED.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/index-CtncCkFd.css">
+    <title>Zählschleife – Algorithmen und Programme</title>
+    <meta name="description" content="Mit „wiederhole … mal“ führt Kiko Blöcke mehrmals aus: kürzere Programme für lange Wege und Muster." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../bloecke/zaehlschleife/" />
+    <link rel="alternate" hreflang="en" href="../../en/bloecke/zaehlschleife/" />
+  </head>
+  <body>
+    <header class="page-header"><nav class="page-languages" aria-label="Sprache"><ul><li><a href="../../bloecke/zaehlschleife/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../../en/bloecke/zaehlschleife/" hreflang="en" lang="en">English</a></li></ul></nav></header>
+<nav class="explainer-breadcrumbs" aria-label="Du bist hier"><ol><li><a href="../../">Start</a></li><li><a href="../../bloecke/">Programmieren mit Blöcken</a></li><li aria-current="page">Zählschleife</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite">
+<div class="explainer-title-row">
+<h1>Zählschleife</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Mit einem KI-Tutor lernen</summary>
+<p>Ein KI-Tutor erklärt dir diese Seite und hilft dir bei den Aufgaben. Wähl deinen Assistenten:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistent"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe lädt keine Webseiten, wenn der Link aus einem Knopf kommt. Darum kopieren wir den Satz mit dem Link für dich. Ein Klick auf „Mit Mistral Vibe lernen“ öffnet Mistral Vibe mit einer kurzen Nachricht. Füg danach den kopierten Satz ein (Strg+V, am Mac ⌘+V) und schick ihn ab.">Mistral Vibe</option><option value="copy">Ein anderer: Text kopieren</option></select> <button type="button" class="explainer-tutor-on">Einschalten</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Mit Claude öffnen</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Mit ChatGPT öffnen</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Mit Mistral Vibe öffnen</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">Du nutzt dein eigenes Konto beim Anbieter. Der Assistent ist kein Angebot von lernapps.net: lernapps liefert nur Inhalte und Aufgaben. Die Wahl gilt für alle Seiten, nur auf diesem Gerät.</p>
+<p><a class="explainer-tutor-guide" href="../../bloecke/zaehlschleife/tutor/">Ansehen, was dein Tutor zu dieser Seite bekommt</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧bloecke/zaehlschleife/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-algorithmen","page":{"id":"zaehlschleife","title":"Zählschleife","exercises":[{"id":"wo-nach-schleife","section":"einstieg","numbered":false},{"id":"befehle-zaehlen","section":"uebung","numbered":true},{"id":"wie-oft-wiederholen","section":"uebung","numbered":true},{"id":"sequenz-zu-schleife","section":"uebung","numbered":false},{"id":"rumpf-reihenfolge","section":"uebung","numbered":false}],"sections":["einstieg","idee","ausprobieren","uebung","weiter"]},"tutor":"bloecke/zaehlschleife/tutor/","markdown":"bloecke/zaehlschleife/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Neunmal derselbe Block</a></li><li><a href="#idee">Wiederholen mit fester Anzahl</a></li><li><a href="#ausprobieren">Selbst ausprobieren</a></li><li><a href="#uebung">Übung</a></li><li><a href="#weiter">Wie es weitergeht</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Neunmal derselbe Block</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="e8055807" data-block-type="text" data-block-order="1">
+<div class="block-text"><p>Im Klassenchat der 7b:</p>
+<p><strong>Jona:</strong> Ich hab angefangen: 9-mal „gehe vorwärts“ für meinen Gang 😩</p>
+<p><strong>Selin:</strong> Nimm „wiederhole … mal“. Dann reicht ein „gehe vorwärts“.</p>
+<p><strong>Jona:</strong> Und wie oft wiederholt Kiko?</p>
+<p>Hier lernst du, wie Kiko Blöcke mit einer Zählschleife mehrmals ausführt.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="9af18f43" data-block-type="single-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="wo-nach-schleife">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-wo-nach-schleife" data-id="wo-nach-schleife" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Kiko schaut im Bild nach rechts und führt das Programm mit der Schleife aus. Auf welchem Feld endet er?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-zaehlschleife-programm-de.svg" alt="Ein Programm: wiederhole 2 mal, darin: gehe vorwärts, gehe vorwärts, drehe dich nach links." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Das Programm. Die drei Blöcke stehen in der Schleife.</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-zaehlschleife-wo.svg" alt="Ein Spielfeld mit Spalten 1 bis 7 und Zeilen 1 bis 7. Kiko steht in Spalte 2, Zeile 6 und schaut im Bild nach rechts. Markiert sind A in Spalte 2, Zeile 4; B in Spalte 4, Zeile 6; C in Spalte 4, Zeile 4; D in Spalte 6, Zeile 6." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Das Spielfeld</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-wo-nach-schleife" value="0"> <span>Feld A</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-nach-schleife" value="1"> <span>Feld B</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-nach-schleife" value="2"> <span>Feld C</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-nach-schleife" value="3"> <span>Feld D</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Feld A</strong></p><p>So wäre es nach drei Durchläufen. Die Schleife läuft aber nur 2-mal.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Feld B</strong></p><p>Das ist das Ende des ersten Durchlaufs. Danach läuft die Schleife noch ein zweites Mal.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Feld C</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Richtig: Erster Durchlauf 2 Felder nach rechts, links drehen. Zweiter Durchlauf 2 Felder hoch, links drehen.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Feld D</strong></p><p>Du hast die Drehungen übersehen. Nach jedem Durchlauf dreht Kiko sich nach links.</p></li>
+</ul>
+<p class="question-explanation">Kiko führt den ganzen Inhalt der Schleife aus, dann noch einmal. Nach 2 Durchläufen steht er in Spalte 4, Zeile 4.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Feld A</strong></p><p>So wäre es nach drei Durchläufen. Die Schleife läuft aber nur 2-mal.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Feld B</strong></p><p>Das ist das Ende des ersten Durchlaufs. Danach läuft die Schleife noch ein zweites Mal.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Feld C</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Richtig: Erster Durchlauf 2 Felder nach rechts, links drehen. Zweiter Durchlauf 2 Felder hoch, links drehen.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Feld D</strong></p><p>Du hast die Drehungen übersehen. Nach jedem Durchlauf dreht Kiko sich nach links.</p></li>
+</ul>
+<p class="question-explanation">Kiko führt den ganzen Inhalt der Schleife aus, dann noch einmal. Nach 2 Durchläufen steht er in Spalte 4, Zeile 4.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"wo-nach-schleife","text":"Kiko schaut im Bild nach rechts und führt das Programm mit der Schleife aus. Auf welchem Feld endet er?","explanation":"Kiko führt den ganzen Inhalt der Schleife aus, dann noch einmal. Nach 2 Durchläufen steht er in Spalte 4, Zeile 4.","links":[],"material":[{"type":"figure","image":"images/kiko-zaehlschleife-programm-de.svg","alt":"Ein Programm: wiederhole 2 mal, darin: gehe vorwärts, gehe vorwärts, drehe dich nach links.","caption":"Das Programm. Die drei Blöcke stehen in der Schleife.","source":"eigene Zeichnung nach lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-zaehlschleife-wo.svg","alt":"Ein Spielfeld mit Spalten 1 bis 7 und Zeilen 1 bis 7. Kiko steht in Spalte 2, Zeile 6 und schaut im Bild nach rechts. Markiert sind A in Spalte 2, Zeile 4; B in Spalte 4, Zeile 6; C in Spalte 4, Zeile 4; D in Spalte 6, Zeile 6.","caption":"Das Spielfeld","source":"eigene Zeichnung, Kiko nach lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"single-choice","options":[{"text":"Feld A","correct":false,"info":"So wäre es nach drei Durchläufen. Die Schleife läuft aber nur 2-mal."},{"text":"Feld B","correct":false,"info":"Das ist das Ende des ersten Durchlaufs. Danach läuft die Schleife noch ein zweites Mal."},{"text":"Feld C","correct":true,"info":"Richtig: Erster Durchlauf 2 Felder nach rechts, links drehen. Zweiter Durchlauf 2 Felder hoch, links drehen."},{"text":"Feld D","correct":false,"info":"Du hast die Drehungen übersehen. Nach jedem Durchlauf dreht Kiko sich nach links."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="idee">Wiederholen mit fester Anzahl</h2>
+<div class="explainer-block" data-block="idee/1" data-block-id="bd182f39" data-block-type="figure" data-block-order="3">
+<figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-zaehlschleife-lang-de.svg" alt="Ein Programm aus neun Blöcken „gehe vorwärts“ untereinander." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Jonas Programm mit 9 Blöcken</p></figcaption></figure>
+</div>
+<div class="explainer-block" data-block="idee/2" data-block-id="1dfd4253" data-block-type="definition" data-block-order="4">
+<dl class="explainer-definition"><dt><dfn id="begriff-schleife"><a href="../../glossar/#schleife">Schleife</a></dfn></dt><dd><p>Eine Schleife (Wiederholung) führt Anweisungen mehrmals aus.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/3" data-block-id="eb664ba0" data-block-type="figure" data-block-order="5">
+<figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-zaehlschleife-kurz-de.svg" alt="Ein Programm aus zwei Blöcken: wiederhole 9 mal, darin gehe vorwärts." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Selins Programm mit 2 Blöcken. Kiko läuft genauso weit.</p></figcaption></figure>
+</div>
+<div class="explainer-block" data-block="idee/4" data-block-id="b4fa4d34" data-block-type="definition" data-block-order="6">
+<dl class="explainer-definition"><dt><dfn id="begriff-zaehlschleife"><a href="../../glossar/#zaehlschleife">Zählschleife</a></dfn></dt><dd><p>Eine Zählschleife (Wiederholung mit fester Anzahl) führt ihren Schleifenrumpf so oft aus, wie die Zahl sagt.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/5" data-block-id="8fe8986d" data-block-type="definition" data-block-order="7">
+<dl class="explainer-definition"><dt><dfn id="begriff-schleifenrumpf"><a href="../../glossar/#schleifenrumpf">Schleifenrumpf</a></dfn></dt><dd><p>Der Schleifenrumpf sind die Blöcke in der Schleife. Er ist eine Sequenz, die mehrmals ausgeführt wird.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/6" data-block-id="3222f107" data-block-type="note" data-block-order="8">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Merke</h3>
+<div class="explainer-block" data-block="idee/6/1" data-block-id="1caccb07" data-block-type="text" data-block-order="9">
+<div class="block-text"><p>„wiederhole … mal“ ist selbst eine Anweisung, aber kein einfacher Befehl: Sie steuert die Anweisungen in ihrem Rumpf. Zähl die Felder, die Kiko gehen soll. Sein eigenes Feld zählt nicht mit. In einem Durchlauf führt Kiko den ganzen Rumpf aus, von oben nach unten, erst dann beginnt der nächste.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="ausprobieren">Selbst ausprobieren</h2>
+<div class="explainer-block" data-block="ausprobieren/1" data-block-id="363fc320" data-block-type="text" data-block-order="10">
+<div class="block-text"><p><strong>Ohne Computer:</strong> Legt die Karte <a href="https://lernapps.net/coding/karten/de/befehlskarten-2.svg" rel="noopener">„wiederhole ___ mal“</a> mit einer Zahl und Karten darin. Kiko sagt bei jedem Durchlauf laut, der wievielte es ist.</p>
+<p><strong>Mit Computer, zwei Challenges:</strong></p>
+<ul>
+<li>9 Felder bis zum Ziel, mit höchstens 3 Blöcken: <a href="https://lernapps.net/coding/app/?c=dVTBbttIDP0Vgr3KCoqcomM22D1sDwWSHtZBDrSG1gw0GrozlLNxYMAfkvRU7Cf0tDf_ib-kmLHlpkCriyAO-R75HkfPuJQ4kGLzvkJnsMHe9TLzFDqOs45ChxWqU8_YPKNhbPCGI5Rz-Ot4zAEbvLMMXkIHrcTojETcVqiU-nPd364XSOI9XMGf7A1H6DiSYRoTdGw51HAzgqWkYPffWpuUQ4JLuPb7b23PNVxzGHUDh92XR8eGoxXPcNj9BwP5w-6lnnopTJYSqEAncAXp80iREySN5DqrQJbJ1PCPZL41AykMkhQuYeGl7VMNn1KGfom8YtJCom7gdNi91nmyR4ne5NH0aZWH87R4ii6oxQrXHJOTUCRtJSxdlxMHWmFzj-_ePFjhu9v69MzL59vThwqX1LrQYYNMSXGbJRXxC_k3Q60lPhJHTVihd6HP78itLYEfCmWcpBQVmzB6n3MHpyn3dBwWm8sMzCkH7x8qbC2X8D1uHPsZx8iutYoVLooDOiuFzc8c1oUCcLL7ajaQz15layH3uv8aNR12L5BcMLAZYe3Y89neyb2ro9JZ_UHWDMs8ZjSH3Su4bKnAQOFpMgq31YnwA3e_pnMBjGO4ba1nt2QYg4Gk7H0Jz8l6YBfO_B9H_SV3SM4waNlzWQFlFNYSCOOw4Piml_n-qz3CnzZ9LQHKWi5cgs04wNyxr-GGUsmogMYlGB6OSUnZagWbjKIQsvgwOD23-IeM4cg8bfYyyqlWpRx0Qr6Gu3PKBEzBJJAARjhBEIU2Y9W4fahw7fgRm7wV3Pac7aa23N8x-vM1vnDh-Mtw_Yx8J9GpHThcnKouNsTWp5PWF1PHv6v6feG2ypeKfxDPx7j_v-1hM0a4Zaf5fn4pQk9Fh93LxHdNbT9JsaKu3OWi2qyVoFG8Z1N8POxecbvdfgc" rel="noopener">Challenge „Der lange Gang“ öffnen</a></li>
+<li>Eine Treppe mit Stufen aus 2 Feldern: <a href="https://lernapps.net/coding/app/?c=dVTNbhw3DH4VQr7OjhEffJhLUNcJivbQAmugqA0fuBJnRYxG2kqcndrBAn6QtKc8Q0657Zv4SQpJ--McspcdUeTHj-JHflJ9iCOK6t41io3q1MBDWEikzYZUo4TFkeo-KUOqU7dMsIrEQnB39CCvOnVnCWY2BEmQo8ZEatcowTScYn_jIUAS4rUAsT8igA3atvArGYKlTD0BJ4Er-EjOUKzZYPIG3hXTwf0GJzCY4I8Y1hHHEfr9t1hhK0iOcJgSUIKZyVC0wZFv4XYCi0nA7r9qm4R8gmu4cfuveqD2WE7hqh2PqwR4rqmFD6htLmIDnOAK0t8TxpLBEGAhWU1geZ1pTuwMiCXYVKLQhwjBU8XIEY4EWCDShlBa-CtkflsCFBhDEriGlQt6SG1-0DlEZ_KLytMmv6nD1VNkL1Y1aksxcfClkTr4ntfZccSN6h7UxfmnmvPp_s2pbdvTKX8fPet3PS0P39-jXFyox0b1qNmvVacIk6hdbn8IbhX-yfm3Ic5IUZJqlGM_5P9I2hbDuT8ZJwlGUZ2fnMu-I0vKhdRXUN11BqaUjQ-PjdKWivlBPTO5BcVIrK2oRq3IT_IsixLYfZ_Dsi8AB2kutY3EK6CYBAwT3FBP1lFVVTZMXvLlUV049S3coi9q0BYngSKZmgV4hJvc-HJfyzxJ6yPnJHPMM2TC7Is6dBhH9CYVeWSDCzMlKSpp4adeKM4YTapZetSUIPLaCoQKsAoYDeAa2WehHOr6cJqHDq4WIzrIfdh_iZIaKG0AE8mSb95eVMKHmxPv3w-i7TLHTAZkZk0NyBQ9OOqlOd4cbIXgGzZ_MsGWyR0oebBYX7sugvewDBB6OY9rbsZ0IvBLmGFE_1RYJDCBUin9NJ1lbt7DXYblBDbMGY48PIXpOF9q99ioLdOsuqwo0kNeYSvUZU9N0Z3W1SX7uhl5WKBbh8hiR_KXh6jLZyTrkraOuKfLI8kfRf04cNfkKaZz4vsp7r_pAZ6nCMuyal9f_rvffzkHvb58Pua7QT2AhLpicJ19P_8cJi8LHbzE4BwZcCFsXl_-Vbvd7n8" rel="noopener">Challenge „Die breite Treppe“ öffnen</a></li>
+<li>Erst lesen, dann voraussagen: <a href="https://lernapps.net/coding/app/?c=nVTBbuQ2DP0VgnvVOChy82WBNttDW6CLzqIBEuSgkWlLsCxNKWrcSTBAPmTbUz5jb_Mn-ZJCtmeSdptD64spiU8kn_j4gG3kQQvW3yh0DdbYuz6udpEtcdIdrZKxnlxLqFCceML6ARvCGq-jdQHa4xfLAo0jWC-e71EhheJhiQmaSAnEEvgYt-BJN-_xoFB06s93_eQoQaMTfOTYsR4GGJxAQ3y-VEG0gYAS3GdIolkoVLDWHewi65wUjOSNpQDX1MGPro8Q3DBIDd-Tb0qaPFkVXOmgjQV_fMqt_D3ofR7gV-LOkzO2OpXxC-lmKmA7-8HoxL5UVFYxC3AOwYUOnFTwkalxRmC0zlgY9X7OqIuUFKTfsmaCzX6xKvhU8n4dgXNIkCLsYwajA5g4bItnIW6M7JvCnOy3hTuvN3t2QSwq3BEnF8P0miaG1nXFcdBbrG_x3fyhwndV-U7WTfX13mKtz9aCvVPYauNChzWSToKH8pQx-k38vcTYRR41sSRU6F3oy5_J2GljdNQQ2-ip3DM94pyeC1jfPmDCGpm2pGVqtoFSOS41hjyU6rTPhPXlQeEmNvszxgwNKgx6KK6vM9DcJaxv7xT6aHpqsBbOdFD_Ajsl-x8g_zPSmY43MF-tD4XKwUlho7BNSRacsWT6tPC-CLZQa12YXBZ1fXABrjIb63Vu6yKY8fjEkhRMVUPDZCmo1wdzkstJBdcRkpCVuY2bSUFnmf8cCLY6pRrawgg3CiRzAE-tqH_sseusVDBPBpfm-3QrxCBWS5kMS9JXrybKSayXq0H7Cn4obfRSEbgkQC4QrCW3dNbtp5NCJzVdwtRRFXwo6i_5lvgxUKlsC7EFXeaKY6NTEdqdwp2jEWvc-EimLwNwo800szL78-i6cGEeoa5fad9FdmIHChcL6uJek_WnIXpxyu0t1NvA0gV6Qy-BbzIfv5ge7jPDmpwQPD_-eXN8egE9P34-xftWmx4kzkNGd8X383cxB1mZGISj99RMZD0__oGHw-Ev" rel="noopener">Challenge „Wohin führt die Schleife?“ öffnen</a></li>
+</ul></div>
+</div>
+<div class="explainer-block" data-block="ausprobieren/2" data-block-id="f2d68e5a" data-block-type="figure" data-block-order="11">
+<figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-challenge-treppe.svg" alt="Das Spielfeld der Challenge „Die breite Treppe“: Kiko steht in Spalte 2, Zeile 6 und schaut im Bild nach rechts. Vier Stufen führen nach oben, jede 2 Felder breit und 1 Feld hoch, bis zum Ziel in Spalte 10, Zeile 2." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Die Treppe. Jede Stufe braucht dieselben Blöcke.</p></figcaption></figure>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Übung</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="e9514552" data-block-type="generated" data-block-order="12">
+<div class="explainer-exercise explainer-generated" id="befehle-zaehlen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="explainer-live" hidden></div>
+<p class="explainer-worked-intro">Drei Beispielaufgaben, jede mit ihrer Lösung:</p>
+<ol class="explainer-worked"><li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 1</p><p class="explainer-task">Im Schleifenrumpf von „wiederhole 7 mal“ stehen 2 Befehle. Wie viele Befehle führt Kiko insgesamt aus?</p><details class="explainer-hint"><summary>Tipp</summary><p>Wie viele Befehle sind es in einem Durchlauf? Und wie viele Durchläufe gibt es?</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Ein Durchlauf: 2 Befehle.</li><li>7 Durchläufe: 7 · 2 = 14 Befehle.</li></ol><p><strong>Richtige Antwort:</strong> 14</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 2</p><p class="explainer-task">Im Schleifenrumpf von „wiederhole 6 mal“ stehen 2 Befehle. Wie viele Befehle führt Kiko insgesamt aus?</p><details class="explainer-hint"><summary>Tipp</summary><p>Wie viele Befehle sind es in einem Durchlauf? Und wie viele Durchläufe gibt es?</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Ein Durchlauf: 2 Befehle.</li><li>6 Durchläufe: 6 · 2 = 12 Befehle.</li></ol><p><strong>Richtige Antwort:</strong> 12</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 3</p><p class="explainer-task">Im Schleifenrumpf von „wiederhole 3 mal“ stehen 2 Befehle. Wie viele Befehle führt Kiko insgesamt aus?</p><details class="explainer-hint"><summary>Tipp</summary><p>Wie viele Befehle sind es in einem Durchlauf? Und wie viele Durchläufe gibt es?</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Ein Durchlauf: 2 Befehle.</li><li>3 Durchläufe: 3 · 2 = 6 Befehle.</li></ol><p><strong>Richtige Antwort:</strong> 6</p></details></li></ol>
+<script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"de","spec":{"type":"generated","id":"befehle-zaehlen","given":{"n":{"int":[2,9]},"k":{"int":[2,4]}},"where":["n * k != n + k"],"task":{"text":{"de":"Im Schleifenrumpf von „wiederhole {{n}} mal“ stehen {{k}} Befehle. Wie viele Befehle führt Kiko insgesamt aus?","en":"The loop body of “repeat {{n}} times” holds {{k}} commands. How many commands does Kiko carry out in total?"}},"answer":{"value":"n * k","compare":{"number":{"format":"integer"}}},"mistakes":[{"value":"n + k","message":{"de":"Du hast addiert. In jedem der {{n}} Durchläufe führt Kiko alle {{k}} Befehle aus, also malnehmen.","en":"You added. In each of the {{n}} passes Kiko carries out all {{k}} commands, so multiply."}},{"value":"k","message":{"de":"Das ist nur ein Durchlauf. Die Schleife läuft {{n}}-mal.","en":"That is only one pass. The loop runs {{n}} times."}}],"hint":{"de":"Wie viele Befehle sind es in einem Durchlauf? Und wie viele Durchläufe gibt es?","en":"How many commands are there in one pass? And how many passes are there?"},"steps":[{"de":"Ein Durchlauf: {{k}} Befehle.","en":"One pass: {{k}} commands."},{"de":"{{n}} Durchläufe: {{n}} · {{k}} = {{answer}} Befehle.","en":"{{n}} passes: {{n}} · {{k}} = {{answer}} commands."}]},"templates":{"de":{"task":"Im Schleifenrumpf von „wiederhole ⟦n⟧ mal“ stehen ⟦k⟧ Befehle. Wie viele Befehle führt Kiko insgesamt aus?","steps":["Ein Durchlauf: ⟦k⟧ Befehle.","⟦n⟧ Durchläufe: ⟦n⟧ · ⟦k⟧ = ⟦answer⟧ Befehle."],"hint":"Wie viele Befehle sind es in einem Durchlauf? Und wie viele Durchläufe gibt es?","messages":["Du hast addiert. In jedem der ⟦n⟧ Durchläufe führt Kiko alle ⟦k⟧ Befehle aus, also malnehmen.","Das ist nur ein Durchlauf. Die Schleife läuft ⟦n⟧-mal."]}},"data":{},"seeds":[1,2,3,4,5,6,7,8,10,11,12,13,17,22,24,27,33,35,38,49,51,52,55],"texts":{"newTask":"Neue Aufgabe","practice":"Übe selbst, mit immer neuen Aufgaben:","hint":"Tipp","solution":"Lösung","taskNumber":"Aufgabe Nr. {n}"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="5509a81b" data-block-type="generated" data-block-order="13">
+<div class="explainer-exercise explainer-generated" id="wie-oft-wiederholen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="explainer-live" hidden></div>
+<p class="explainer-worked-intro">Drei Beispielaufgaben, jede mit ihrer Lösung:</p>
+<ol class="explainer-worked"><li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 1</p><p class="explainer-task">Kiko steht am Anfang eines geraden Gangs und schaut zum Ziel. Zählst du die Felder von Kiko bis zum Ziel, das Ziel mit, aber Kikos Feld nicht, sind es 4. Welche Zahl gehört in „wiederhole … mal: gehe vorwärts“?</p><details class="explainer-hint"><summary>Tipp</summary><p>Jedes „gehe vorwärts“ bringt Kiko genau ein Feld weiter.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Kiko muss 4 Felder gehen, jedes mit einem „gehe vorwärts“.</li><li>Also: wiederhole 4 mal gehe vorwärts.</li></ol><p><strong>Richtige Antwort:</strong> 4</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 2</p><p class="explainer-task">Kiko steht am Anfang eines geraden Gangs und schaut zum Ziel. Zählst du die Felder von Kiko bis zum Ziel, das Ziel mit, aber Kikos Feld nicht, sind es 11. Welche Zahl gehört in „wiederhole … mal: gehe vorwärts“?</p><details class="explainer-hint"><summary>Tipp</summary><p>Jedes „gehe vorwärts“ bringt Kiko genau ein Feld weiter.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Kiko muss 11 Felder gehen, jedes mit einem „gehe vorwärts“.</li><li>Also: wiederhole 11 mal gehe vorwärts.</li></ol><p><strong>Richtige Antwort:</strong> 11</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 3</p><p class="explainer-task">Kiko steht am Anfang eines geraden Gangs und schaut zum Ziel. Zählst du die Felder von Kiko bis zum Ziel, das Ziel mit, aber Kikos Feld nicht, sind es 5. Welche Zahl gehört in „wiederhole … mal: gehe vorwärts“?</p><details class="explainer-hint"><summary>Tipp</summary><p>Jedes „gehe vorwärts“ bringt Kiko genau ein Feld weiter.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Kiko muss 5 Felder gehen, jedes mit einem „gehe vorwärts“.</li><li>Also: wiederhole 5 mal gehe vorwärts.</li></ol><p><strong>Richtige Antwort:</strong> 5</p></details></li></ol>
+<script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"de","spec":{"type":"generated","id":"wie-oft-wiederholen","given":{"d":{"int":[3,11]}},"task":{"text":{"de":"Kiko steht am Anfang eines geraden Gangs und schaut zum Ziel. Zählst du die Felder von Kiko bis zum Ziel, das Ziel mit, aber Kikos Feld nicht, sind es {{d}}. Welche Zahl gehört in „wiederhole … mal: gehe vorwärts“?","en":"Kiko stands at the start of a straight corridor, facing the goal. If you count the squares from Kiko to the goal, including the goal but not Kiko's square, there are {{d}}. Which number goes into “repeat … times: move forward”?"}},"answer":{"value":"d","compare":{"number":{"format":"integer"}}},"mistakes":[{"value":"d + 1","message":{"de":"Du hast Kikos eigenes Feld mitgezählt. Dorthin muss er nicht gehen.","en":"You counted Kiko's own square. It doesn't have to move there."}},{"value":"d - 1","message":{"de":"Das Ziel zählt mit. Kiko muss auch auf das Zielfeld gehen.","en":"The goal counts. Kiko also has to move onto the goal square."}}],"hint":{"de":"Jedes „gehe vorwärts“ bringt Kiko genau ein Feld weiter.","en":"Each “move forward” takes Kiko exactly one square further."},"steps":[{"de":"Kiko muss {{d}} Felder gehen, jedes mit einem „gehe vorwärts“.","en":"Kiko has to move {{d}} squares, each with one “move forward”."},{"de":"Also: wiederhole {{answer}} mal gehe vorwärts.","en":"So: repeat {{answer}} times move forward."}]},"templates":{"de":{"task":"Kiko steht am Anfang eines geraden Gangs und schaut zum Ziel. Zählst du die Felder von Kiko bis zum Ziel, das Ziel mit, aber Kikos Feld nicht, sind es ⟦d⟧. Welche Zahl gehört in „wiederhole … mal: gehe vorwärts“?","steps":["Kiko muss ⟦d⟧ Felder gehen, jedes mit einem „gehe vorwärts“.","Also: wiederhole ⟦answer⟧ mal gehe vorwärts."],"hint":"Jedes „gehe vorwärts“ bringt Kiko genau ein Feld weiter.","messages":["Du hast Kikos eigenes Feld mitgezählt. Dorthin muss er nicht gehen.","Das Ziel zählt mit. Kiko muss auch auf das Zielfeld gehen."]}},"data":{},"seeds":[1,2,3,4,6,7,9,13,18],"texts":{"newTask":"Neue Aufgabe","practice":"Übe selbst, mit immer neuen Aufgaben:","hint":"Tipp","solution":"Lösung","taskNumber":"Aufgabe Nr. {n}"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="cecabcc8" data-block-type="matching" data-block-order="14">
+<div class="explainer-exercise explainer-question" id="sequenz-zu-schleife">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-sequenz-zu-schleife" data-id="sequenz-zu-schleife" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Welche Zählschleife macht dasselbe wie die Befehlsfolge? „3 mal: …“ steht kurz für „wiederhole 3 mal: …“.</legend>
+<p class="question-hint">Wähle zu jedem Eintrag das Passende.</p>
+<ul class="question-pairs">
+<li><label><span>vorwärts, vorwärts, vorwärts</span> <select name="frage-sequenz-zu-schleife-0" data-left="0"><option value="">bitte wählen</option><option value="2">2 mal: vorwärts, links</option><option value="1">2 mal: rechts</option><option value="0">3 mal: vorwärts</option><option value="4">2 mal: vorwärts, rechts</option><option value="3">3 mal: vorwärts, rechts</option></select></label></li>
+<li><label><span>rechts, rechts</span> <select name="frage-sequenz-zu-schleife-1" data-left="1"><option value="">bitte wählen</option><option value="2">2 mal: vorwärts, links</option><option value="1">2 mal: rechts</option><option value="0">3 mal: vorwärts</option><option value="4">2 mal: vorwärts, rechts</option><option value="3">3 mal: vorwärts, rechts</option></select></label></li>
+<li><label><span>vorwärts, links, vorwärts, links</span> <select name="frage-sequenz-zu-schleife-2" data-left="2"><option value="">bitte wählen</option><option value="2">2 mal: vorwärts, links</option><option value="1">2 mal: rechts</option><option value="0">3 mal: vorwärts</option><option value="4">2 mal: vorwärts, rechts</option><option value="3">3 mal: vorwärts, rechts</option></select></label></li>
+<li><label><span>vorwärts, rechts, vorwärts, rechts, vorwärts, rechts</span> <select name="frage-sequenz-zu-schleife-3" data-left="3"><option value="">bitte wählen</option><option value="2">2 mal: vorwärts, links</option><option value="1">2 mal: rechts</option><option value="0">3 mal: vorwärts</option><option value="4">2 mal: vorwärts, rechts</option><option value="3">3 mal: vorwärts, rechts</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> vorwärts, vorwärts, vorwärts – 3 mal: vorwärts; rechts, rechts – 2 mal: rechts; vorwärts, links, vorwärts, links – 2 mal: vorwärts, links; vorwärts, rechts, vorwärts, rechts, vorwärts, rechts – 3 mal: vorwärts, rechts</p>
+<p class="question-explanation">Such das Stück, das sich wiederholt. Das wird der Schleifenrumpf, und die Zahl sagt, wie oft es vorkommt.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> vorwärts, vorwärts, vorwärts – 3 mal: vorwärts; rechts, rechts – 2 mal: rechts; vorwärts, links, vorwärts, links – 2 mal: vorwärts, links; vorwärts, rechts, vorwärts, rechts, vorwärts, rechts – 3 mal: vorwärts, rechts</p>
+<p class="question-explanation">Such das Stück, das sich wiederholt. Das wird der Schleifenrumpf, und die Zahl sagt, wie oft es vorkommt.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"sequenz-zu-schleife","text":"Welche Zählschleife macht dasselbe wie die Befehlsfolge? „3 mal: …“ steht kurz für „wiederhole 3 mal: …“.","explanation":"Such das Stück, das sich wiederholt. Das wird der Schleifenrumpf, und die Zahl sagt, wie oft es vorkommt.","links":[],"type":"matching","pairs":[{"left":"vorwärts, vorwärts, vorwärts","right":"3 mal: vorwärts"},{"left":"rechts, rechts","right":"2 mal: rechts"},{"left":"vorwärts, links, vorwärts, links","right":"2 mal: vorwärts, links"},{"left":"vorwärts, rechts, vorwärts, rechts, vorwärts, rechts","right":"3 mal: vorwärts, rechts"}],"distractors":["2 mal: vorwärts, rechts"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="fe5ecbf5" data-block-type="true-false" data-block-order="15">
+<div class="explainer-exercise explainer-question" id="rumpf-reihenfolge">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-rumpf-reihenfolge" data-id="rumpf-reihenfolge" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Selin sagt: „Bei ‚wiederhole 3 mal: vorwärts, links‘ geht Kiko erst 3-mal vorwärts und dreht sich dann 3-mal.“ Stimmt das?</legend>
+<label class="question-option"><input type="radio" name="frage-rumpf-reihenfolge" value="true"> <span>Stimmt</span></label>
+<label class="question-option"><input type="radio" name="frage-rumpf-reihenfolge" value="false"> <span>Stimmt nicht</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">In jedem Durchlauf führt Kiko den ganzen Rumpf aus: vorwärts, links, vorwärts, links, vorwärts, links.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">In jedem Durchlauf führt Kiko den ganzen Rumpf aus: vorwärts, links, vorwärts, links, vorwärts, links.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"rumpf-reihenfolge","text":"Selin sagt: „Bei ‚wiederhole 3 mal: vorwärts, links‘ geht Kiko erst 3-mal vorwärts und dreht sich dann 3-mal.“ Stimmt das?","explanation":"In jedem Durchlauf führt Kiko den ganzen Rumpf aus: vorwärts, links, vorwärts, links, vorwärts, links.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="weiter">Wie es weitergeht</h2>
+<div class="explainer-block" data-block="weiter/1" data-block-id="722f3c9c" data-block-type="text" data-block-order="16">
+<div class="block-text"><p>Du kannst jetzt mit einer Zählschleife Blöcke mehrmals ausführen lassen. <strong>Selin</strong> schreibt: „Mein Labyrinth hat Gänge, die jedes Mal anders lang sind. Welche Zahl soll ich da eintragen?“ Auf der nächsten Seite wiederholt Kiko, ohne vorher zu zählen.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Fehler gefunden oder eine Idee für diese App?</span> <button type="button" class="explainer-feedback-switch">Feedback zu „Algorithmen und Programme“ geben</button></p>
+</main>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Hilfe</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Leiste einklappen" title="Leiste einklappen"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Feedback-Leiste ausklappen</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">So gibst du Feedback</h3>
+<ol><li>Geh die Seiten durch. Bei jedem Absatz, jeder Abbildung und jeder Aufgabe erscheint „Notiz“.</li><li>Markierst du vorher Text im Block, steht er als Zitat in der Notiz.</li><li>Bist du fertig, wähl „Issue auf GitHub öffnen“. Die App kopiert dabei deine Notizen, und du fügst sie im Issue ein. Dafür brauchst du ein GitHub-Konto.</li></ol>
+<p class="explainer-feedback-privacy">Deine Notizen bleiben nur in diesem Browser, auf diesem Gerät. Die App sendet nichts. Wenn du die Browserdaten löschst, sind die Notizen weg.</p>
+<p><button type="button" class="explainer-feedback-help-done">Verstanden</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">Neue Notiz zu</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Deine Notiz</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Speichern</button> <button type="button" class="explainer-feedback-cancel">Abbrechen</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Kopieren</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Issue auf GitHub öffnen</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text zum Kopieren" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Alle löschen …</button>
+<span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
+<button type="button" class="explainer-feedback-off">Beenden</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithmen und Programme","root":"../../","repository":"lernapps/informatik-algorithmen","revision":"51538a1","page":{"title":"Zählschleife","order":5}}</script>
+</aside>
+</template>
+<nav class="explainer-pager" aria-label="Weiterblättern"><a rel="prev" href="../../bloecke/verzweigung/">Zurück: Verzweigung</a><a rel="next" href="../../bloecke/bedingte-wiederholung/">Weiter: Bedingte Wiederholung</a></nav>
+<footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
+  </body>
+</html>

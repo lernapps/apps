@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../assets/index-D9mjBk7h.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/tasks-C8F2Wlxx-cG9osHbD.js">
+    <link rel="stylesheet" crossorigin href="../../assets/index-CtncCkFd.css">
+    <title>Internetdienste und Protokolle – Wie das Internet funktioniert</title>
+    <meta name="description" content="WWW, E-Mail und Chat unterscheiden; jeder Dienst redet nach festen Regeln, seinem Protokoll." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../webseite/dienste/" />
+    <link rel="alternate" hreflang="en" href="../../en/webseite/dienste/" />
+    <script type="module" crossorigin src="../../assets/islands-CvhaeP6S.js"></script>
+  </head>
+  <body>
+    <header class="page-header"><nav class="page-languages" aria-label="Sprache"><ul><li><a href="../../webseite/dienste/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../../en/webseite/dienste/" hreflang="en" lang="en">English</a></li></ul></nav></header>
+<nav class="explainer-breadcrumbs" aria-label="Du bist hier"><ol><li><a href="../../">Start</a></li><li><a href="../../webseite/">Eine Webseite reist zu mir</a></li><li aria-current="page">Internetdienste und Protokolle</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-task-start="first">
+<div class="explainer-title-row">
+<h1>Internetdienste und Protokolle</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Mit einem KI-Tutor lernen</summary>
+<p>Ein KI-Tutor erklärt dir diese Seite und hilft dir bei den Aufgaben. Wähl deinen Assistenten:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistent"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe lädt keine Webseiten, wenn der Link aus einem Knopf kommt. Darum kopieren wir den Satz mit dem Link für dich. Ein Klick auf „Mit Mistral Vibe lernen“ öffnet Mistral Vibe mit einer kurzen Nachricht. Füg danach den kopierten Satz ein (Strg+V, am Mac ⌘+V) und schick ihn ab.">Mistral Vibe</option><option value="copy">Ein anderer: Text kopieren</option></select> <button type="button" class="explainer-tutor-on">Einschalten</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Mit Claude öffnen</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Mit ChatGPT öffnen</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Mit Mistral Vibe öffnen</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">Du nutzt dein eigenes Konto beim Anbieter. Der Assistent ist kein Angebot von lernapps.net: lernapps liefert nur Inhalte und Aufgaben. Die Wahl gilt für alle Seiten, nur auf diesem Gerät.</p>
+<p><a class="explainer-tutor-guide" href="../../webseite/dienste/tutor/">Ansehen, was dein Tutor zu dieser Seite bekommt</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧webseite/dienste/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-internet","page":{"id":"dienste","title":"Internetdienste und Protokolle","exercises":[{"id":"internet-gleich-www","section":"einstieg","numbered":false},{"id":"welcher-dienst","section":"uebung","numbered":true},{"id":"protokoll-zuordnen","section":"uebung","numbered":false},{"id":"http-gespraech","section":"uebung","numbered":false},{"id":"ben-offline","section":"uebung","numbered":false}],"sections":["einstieg","idee","beispiel","uebung"]},"tutor":"webseite/dienste/tutor/","markdown":"webseite/dienste/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Fotos verschicken, aber wie?</a></li><li><a href="#idee">Ausprobieren: der Weg einer E-Mail</a></li><li><a href="#beispiel">Beispiel: ein Gespräch nach HTTP</a></li><li><a href="#uebung">Üben mit Diensten</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Fotos verschicken, aber wie?</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="3d08eaf1" data-block-type="text" data-block-order="1">
+<div class="block-text"><p><strong>Selin:</strong> Ich schicke meiner Oma die Ausflugsfotos per E-Mail.</p>
+<p><strong>Ben:</strong> Ich stelle sie in den Chat. Ist doch alles Internet, oder?</p>
+<p>Auf der Seite davor hast du eine URL zerlegt, mit dem Protokoll https vorn. Webseiten im Browser nennt man
+das World Wide Web (WWW). Auf dieser Seite lernst du Dienste im Internet und ihre Regeln kennen.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="da6e36ee" data-block-type="true-false" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="internet-gleich-www">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-internet-gleich-www" data-id="internet-gleich-www" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Stimmt das? Das Internet und das World Wide Web sind dasselbe.</legend>
+<label class="question-option"><input type="radio" name="frage-internet-gleich-www" value="true"> <span>Stimmt</span></label>
+<label class="question-option"><input type="radio" name="frage-internet-gleich-www" value="false"> <span>Stimmt nicht</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Die Aussage stimmt nicht. Das Internet ist das Netz aus Netzen. Das World Wide Web ist ein Dienst, der dieses Netz nutzt, so wie E-Mail und Chat.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Die Aussage stimmt nicht. Das Internet ist das Netz aus Netzen. Das World Wide Web ist ein Dienst, der dieses Netz nutzt, so wie E-Mail und Chat.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"internet-gleich-www","text":"Stimmt das? Das Internet und das World Wide Web sind dasselbe.","explanation":"Die Aussage stimmt nicht. Das Internet ist das Netz aus Netzen. Das World Wide Web ist ein Dienst, der dieses Netz nutzt, so wie E-Mail und Chat.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="idee">Ausprobieren: der Weg einer E-Mail</h2>
+<div class="explainer-block" data-block="idee/1" data-block-id="dc600c3a" data-block-type="definition" data-block-order="3">
+<dl class="explainer-definition"><dt><dfn id="begriff-internetdienst"><a href="../../glossar/#internetdienst">Internetdienst</a></dfn></dt><dd><p>Ein Angebot, das das Internet nutzt, zum Beispiel das World Wide Web, E-Mail oder Chat. Jeder Dienst hat eigene Programme und eigene Regeln.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/2" data-block-id="ab64d322" data-block-type="text" data-block-order="4">
+<div class="block-text"><p>Ein <strong>Protokoll</strong> legt fest, wer was wann sagt, wie beim Telefonieren: erst „Hallo“, dann die Frage, dann
+die Antwort. Jeder Dienst hat sein eigenes. Bei E-Mail reisen die Briefe über zwei <strong>Mailserver</strong>. Drück
+<strong>Nächster Schritt</strong>.</p></div>
+</div>
+<div class="explainer-block" data-block="idee/3" data-block-id="6147cdc3" data-block-type="vue-component" data-block-order="5">
+<div class="explainer-component" data-component="NetzSimulator">
+<div class="explainer-island" hidden><div class="netz-simulator" data-v-3809a295><p class="netz-titel" data-v-3809a295>Karte 7: Selin schickt Ben eine E-Mail</p><svg class="netz-karte" viewbox="0 -16 100 76" role="img" aria-label="Karte 7: Selins Tablet an Router 1, daran Selins Mailserver. Router 1 ist mit Router 2 verbunden, daran Bens Mailserver und Bens Handy." data-v-3809a295 data-v-91d279a5><!--[--><!--]--><!--[--><line x1="10" y1="38" x2="34" y2="38" class="netz-kabel" data-v-91d279a5></line><line x1="34" y1="38" x2="34" y2="4" class="netz-kabel" data-v-91d279a5></line><line x1="34" y1="38" x2="66" y2="38" class="netz-kabel" data-v-91d279a5></line><line x1="66" y1="38" x2="66" y2="4" class="netz-kabel" data-v-91d279a5></line><line x1="66" y1="38" x2="90" y2="38" class="netz-kabel" data-v-91d279a5></line><!--]--><!--[--><g transform="translate(10 38)" class="netz-geraet" data-v-91d279a5><!----><!--[--><!--]--><g data-v-91d279a5><rect x="-6" y="-4" width="12" height="8" rx="1.5" class="netz-form" data-v-91d279a5></rect><rect x="-4.5" y="-2.7" width="9" height="5.4" rx="0.6" class="netz-innen" data-v-91d279a5></rect></g><!--[--><text y="10.2" class="netz-name" data-v-91d279a5>Selins</text><text y="14.6" class="netz-name" data-v-91d279a5>Tablet</text><!--]--><!----></g><g transform="translate(34 38)" class="netz-router" data-v-91d279a5><!----><!--[--><!--]--><g data-v-91d279a5><circle r="4.6" class="netz-form" data-v-91d279a5></circle><path d="M-2.8 -1.2h5.2m-1.6 -1.4l1.6 1.4l-1.6 1.4M2.8 1.4h-5.2m1.6 -1.4l-1.6 1.4l1.6 1.4" class="netz-linie" data-v-91d279a5></path></g><!--[--><text y="10.2" class="netz-name" data-v-91d279a5>Router 1</text><!--]--><!----></g><g transform="translate(34 4)" class="netz-server" data-v-91d279a5><!----><!--[--><!--]--><g data-v-91d279a5><rect x="-3.8" y="-5.5" width="7.6" height="11" rx="0.8" class="netz-form" data-v-91d279a5></rect><path d="M-2.4 -2.8h4.8M-2.4 0h4.8M-2.4 2.8h4.8" class="netz-linie" data-v-91d279a5></path></g><!--[--><text y="-11" class="netz-name" data-v-91d279a5>Mailserver</text><text y="-6.6" class="netz-name" data-v-91d279a5>Selin</text><!--]--><!----></g><g transform="translate(66 38)" class="netz-router" data-v-91d279a5><!----><!--[--><!--]--><g data-v-91d279a5><circle r="4.6" class="netz-form" data-v-91d279a5></circle><path d="M-2.8 -1.2h5.2m-1.6 -1.4l1.6 1.4l-1.6 1.4M2.8 1.4h-5.2m1.6 -1.4l-1.6 1.4l1.6 1.4" class="netz-linie" data-v-91d279a5></path></g><!--[--><text y="10.2" class="netz-name" data-v-91d279a5>Router 2</text><!--]--><!----></g><g transform="translate(66 4)" class="netz-server" data-v-91d279a5><!----><!--[--><!--]--><g data-v-91d279a5><rect x="-3.8" y="-5.5" width="7.6" height="11" rx="0.8" class="netz-form" data-v-91d279a5></rect><path d="M-2.4 -2.8h4.8M-2.4 0h4.8M-2.4 2.8h4.8" class="netz-linie" data-v-91d279a5></path></g><!--[--><text y="-11" class="netz-name" data-v-91d279a5>Mailserver</text><text y="-6.6" class="netz-name" data-v-91d279a5>Ben</text><!--]--><!----></g><g transform="translate(90 38)" class="netz-geraet" data-v-91d279a5><!----><!--[--><!--]--><g data-v-91d279a5><rect x="-6" y="-4" width="12" height="8" rx="1.5" class="netz-form" data-v-91d279a5></rect><rect x="-4.5" y="-2.7" width="9" height="5.4" rx="0.6" class="netz-innen" data-v-91d279a5></rect></g><!--[--><text y="10.2" class="netz-name" data-v-91d279a5>Bens</text><text y="14.6" class="netz-name" data-v-91d279a5>Handy</text><!--]--><!----></g><!--]--><g class="netz-paeckchen" style="transform:translate(14.5px, 30.5px);" aria-hidden="true" data-v-91d279a5><rect x="0" y="0" width="7.4" height="5" rx="0.5" data-v-91d279a5></rect><path d="M0.3 0.4l3.4 2.6l3.4 -2.6" data-v-91d279a5></path></g></svg><p class="netz-simulator-paeckchen" data-v-3809a295><span aria-hidden="true" data-v-3809a295>✉</span> Auf dem Päckchen steht: <strong data-v-3809a295>E-Mail an ben@schule.example (SMTP)</strong></p><p class="netz-simulator-knoepfe" data-v-3809a295><button type="button" data-v-3809a295>Nächster Schritt</button><button type="button" disabled data-v-3809a295>Von vorn</button></p><ol class="netz-simulator-liste" aria-live="polite" data-v-3809a295><!--[--><!--]--></ol><p class="netz-simulator-stand" data-v-3809a295>Selin hat die E-Mail geschrieben. Drück auf „Nächster Schritt“.</p></div></div>
+<div class="explainer-nojs"><p>Karte 7: Selins Tablet hängt an Router 1, daran auch Selins Mailserver. Router 1 ist mit Router 2 verbunden,
+daran hängen Bens Mailserver und Bens Handy.</p>
+<ol>
+<li>Selins Mail-App gibt die E-Mail ab, nach den Regeln von SMTP.</li>
+<li>Sie landet bei Selins Mailserver.</li>
+<li>Selins Mailserver schickt sie weiter zu Bens Mailserver, wieder mit SMTP.</li>
+<li>Router reichen sie weiter …</li>
+<li>… bis in Bens Postfach. Dort wartet sie, auch wenn Bens Handy gerade aus ist.</li>
+<li>Später fragt Bens Mail-App nach neuer Post und holt sie ab, nach den Regeln von IMAP.</li>
+<li>Ben liest die E-Mail.</li>
+</ol></div>
+<script type="application/json" class="explainer-component-props">{"title":"Karte 7: Selin schickt Ben eine E-Mail","label":"Karte 7: Selins Tablet an Router 1, daran Selins Mailserver. Router 1 ist mit Router 2 verbunden, daran Bens Mailserver und Bens Handy.","stations":[{"id":"selin","kind":"geraet","name":"Selins Tablet","x":10,"y":34},{"id":"r1","kind":"router","name":"Router 1","x":34,"y":34},{"id":"ms","kind":"server","name":"Mailserver Selin","x":34,"y":0,"above":true},{"id":"r2","kind":"router","name":"Router 2","x":66,"y":34},{"id":"mb","kind":"server","name":"Mailserver Ben","x":66,"y":0,"above":true},{"id":"ben","kind":"geraet","name":"Bens Handy","x":90,"y":34}],"cables":[{"from":"selin","to":"r1"},{"from":"r1","to":"ms"},{"from":"r1","to":"r2"},{"from":"r2","to":"mb"},{"from":"r2","to":"ben"}],"steps":[{"from":"selin","to":"r1","text":"Selins Mail-App gibt die E-Mail ab, nach den Regeln von SMTP.","packet":"E-Mail an ben@schule.example (SMTP)"},{"from":"r1","to":"ms","text":"Sie landet bei Selins Mailserver."},{"from":"ms","to":"r1","text":"Selins Mailserver schickt sie weiter zu Bens Mailserver, wieder mit SMTP."},{"from":"r1","to":"r2","text":"Router reichen sie weiter …"},{"from":"r2","to":"mb","text":"… bis in Bens Postfach. Dort wartet sie, auch wenn Bens Handy gerade aus ist."},{"from":"mb","to":"r2","text":"Später fragt Bens Mail-App nach neuer Post und holt sie ab, nach den Regeln von IMAP.","packet":"E-Mail für Ben (IMAP)"},{"from":"r2","to":"ben","text":"Ben liest die E-Mail."}],"next":"Nächster Schritt","restart":"Von vorn","ready":"Selin hat die E-Mail geschrieben. Drück auf „Nächster Schritt“.","arrived":"Angekommen bei Ben.","packetLabel":"Auf dem Päckchen steht:"}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="idee/4" data-block-id="d50eb57c" data-block-type="table" data-block-order="6">
+<div class="block-table" role="region" aria-label="Drei Dienste und ihre Protokolle" tabindex="0"><table><caption>Drei Dienste und ihre Protokolle</caption><thead><tr><th scope="col">Dienst</th><th scope="col">Protokoll</th></tr></thead><tbody><tr><td>World Wide Web (Webseiten)</td><td>HTTP, oder HTTPS: dasselbe, nur verschlüsselt</td></tr><tr><td>E-Mail</td><td>SMTP zum Senden, IMAP zum Abholen</td></tr><tr><td>Chat</td><td>die Regeln des Messengers; ein offener Standard heißt XMPP</td></tr></tbody></table></div>
+</div>
+<div class="explainer-block" data-block="idee/5" data-block-id="386a1e2f" data-block-type="definition" data-block-order="7">
+<dl class="explainer-definition"><dt><dfn id="begriff-mailserver"><a href="../../glossar/#mailserver">Mailserver</a></dfn></dt><dd><p>Ein Server, der E-Mails annimmt, weiterschickt und in Postfächern aufbewahrt, bis sie abgeholt werden.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/6" data-block-id="1188fde9" data-block-type="definition" data-block-order="8">
+<dl class="explainer-definition"><dt><dfn id="begriff-world-wide-web"><a href="../../glossar/#world-wide-web">World Wide Web</a></dfn></dt><dd><p>Der Dienst für Webseiten. Browser holen die Seiten mit HTTP oder HTTPS von Webservern. Kurz WWW oder Web.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/7" data-block-id="b9975db9" data-block-type="note" data-block-order="9">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Merke</h3>
+<div class="explainer-block" data-block="idee/7/1" data-block-id="0150ab49" data-block-type="text" data-block-order="10">
+<div class="block-text"><p>Das <strong>Internet</strong> ist das Netz. <strong>WWW, E-Mail und Chat</strong> sind Dienste, die es nutzen. Jeder Dienst redet
+nach seinem eigenen <strong>Protokoll</strong>.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="beispiel">Beispiel: ein Gespräch nach HTTP</h2>
+<div class="explainer-block" data-block="beispiel/1" data-block-id="db110355" data-block-type="code" data-block-order="11">
+<figure class="block-code"><pre role="region" aria-label="Code in plaintext" tabindex="0"><code class="hljs language-plaintext">Browser:   GET /klasse-7b/ausflug.html
+Server:    200 OK
+           (dann folgt die Seite)
+</code></pre><figcaption>Vereinfacht: Der Browser fragt mit GET nach einem Pfad, der Server antwortet mit 200 OK und der Seite. Echte Nachrichten sind länger.</figcaption></figure>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Üben mit Diensten</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="82d126a4" data-block-type="generated" data-block-order="12">
+<div class="explainer-exercise explainer-generated" id="welcher-dienst">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="explainer-live" hidden></div>
+<p class="explainer-worked-intro">Drei Beispielaufgaben, jede mit ihrer Lösung:</p>
+<ol class="explainer-worked"><li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 1</p><p class="explainer-task">Frau Berg schickt allen Eltern die Einladung zum Elternabend an ihre Postfächer. Welchen Dienst nutzt die Person: WWW, E-Mail oder Chat?</p><div class="explainer-worked-entries"><ul><li>WWW</li><li>E-Mail</li><li>Chat</li></ul></div><details class="explainer-hint"><summary>Tipp</summary><p>Webseiten im Browser sind WWW, Post mit @-Adresse ist E-Mail, schnelle kurze Nachrichten sind Chat.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Die Einladung landet in Postfächern auf Mailservern. Die Eltern holen sie ab, wann sie wollen. Antwort: E-Mail.</li></ol><p><strong>Richtige Antwort:</strong> E-Mail</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 2</p><p class="explainer-task">Jona schreibt in der Klassengruppe „Bin gleich da!“ und sieht sofort zwei Häkchen. Welchen Dienst nutzt die Person: WWW, E-Mail oder Chat?</p><div class="explainer-worked-entries"><ul><li>WWW</li><li>E-Mail</li><li>Chat</li></ul></div><details class="explainer-hint"><summary>Tipp</summary><p>Webseiten im Browser sind WWW, Post mit @-Adresse ist E-Mail, schnelle kurze Nachrichten sind Chat.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Kurze Nachrichten in einer Gruppe, die sofort ankommen: Das ist ein Chat über einen Messenger. Antwort: Chat.</li></ol><p><strong>Richtige Antwort:</strong> Chat</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 3</p><p class="explainer-task">Ben sieht sich auf der Seite der Schule die Fotos vom Ausflug an. Welchen Dienst nutzt die Person: WWW, E-Mail oder Chat?</p><div class="explainer-worked-entries"><ul><li>WWW</li><li>E-Mail</li><li>Chat</li></ul></div><details class="explainer-hint"><summary>Tipp</summary><p>Webseiten im Browser sind WWW, Post mit @-Adresse ist E-Mail, schnelle kurze Nachrichten sind Chat.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Er ruft eine Webseite mit dem Browser ab: Das ist das World Wide Web. Antwort: WWW.</li></ol><p><strong>Richtige Antwort:</strong> WWW</p></details></li></ol>
+<script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"de","spec":{"type":"generated","id":"welcher-dienst","given":{"e":{"pick":1,"from":{"data":"situationen"}}},"task":{"text":{"de":"{{e.fall}} Welchen Dienst nutzt die Person: WWW, E-Mail oder Chat?","en":"{{e.fall}} Which service does the person use: the web, email or chat?"}},"answer":{"value":"e.antwort","compare":{"choice":[{"de":"WWW","en":"web"},{"de":"E-Mail","en":"email"},{"de":"Chat","en":"chat"}]}},"mistakes":[{"value":"e.falsch","message":{"de":"Frag dich: Wird eine Webseite abgerufen, ein Brief in ein Postfach gelegt oder schnell hin und her geschrieben?","en":"Ask yourself: is a web page loaded, a letter put into a mailbox, or are messages sent quickly back and forth?"}}],"hint":{"de":"Webseiten im Browser sind WWW, Post mit @-Adresse ist E-Mail, schnelle kurze Nachrichten sind Chat.","en":"Web pages in the browser are the web, mail with an @ address is email, quick short messages are chat."},"steps":[{"de":"{{e.grund}} Antwort: {{answer}}.","en":"{{e.grund}} Answer: {{answer}}."}]},"templates":{"de":{"task":"⟦e.fall⟧ Welchen Dienst nutzt die Person: WWW, E-Mail oder Chat?","steps":["⟦e.grund⟧ Antwort: ⟦answer⟧."],"hint":"Webseiten im Browser sind WWW, Post mit @-Adresse ist E-Mail, schnelle kurze Nachrichten sind Chat.","messages":["Frag dich: Wird eine Webseite abgerufen, ein Brief in ein Postfach gelegt oder schnell hin und her geschrieben?"]}},"data":{"situationen":[{"fall":{"de":"Ben sieht sich auf der Seite der Schule die Fotos vom Ausflug an.","en":"Ben looks at the photos from the trip on the school's website."},"antwort":{"de":"WWW","en":"web"},"falsch":{"de":"E-Mail","en":"email"},"grund":{"de":"Er ruft eine Webseite mit dem Browser ab: Das ist das World Wide Web.","en":"He loads a web page with the browser: that is the World Wide Web."}},{"fall":{"de":"Selin schickt ihrer Oma einen Brief mit Anhang an oma@post.example.","en":"Selin sends her grandma a letter with an attachment to oma@post.example."},"antwort":{"de":"E-Mail","en":"email"},"falsch":{"de":"Chat","en":"chat"},"grund":{"de":"Die Adresse mit @ zeigt es: Der Brief geht über Mailserver, auch wenn die Oma gerade nicht online ist.","en":"The address with @ shows it: the letter goes through mail servers, even if grandma is not online right now."}},{"fall":{"de":"Jona schreibt in der Klassengruppe „Bin gleich da!“ und sieht sofort zwei Häkchen.","en":"Jona writes “On my way!” in the class group and sees two ticks at once."},"antwort":{"de":"Chat","en":"chat"},"falsch":{"de":"E-Mail","en":"email"},"grund":{"de":"Kurze Nachrichten in einer Gruppe, die sofort ankommen: Das ist ein Chat über einen Messenger.","en":"Short messages in a group that arrive at once: that is a chat through a messenger."}},{"fall":{"de":"Lea sucht im Browser nach einer Anleitung für ein Origami-Boot und öffnet eine Seite.","en":"Lea searches the browser for instructions for an origami boat and opens a page."},"antwort":{"de":"WWW","en":"web"},"falsch":{"de":"Chat","en":"chat"},"grund":{"de":"Sie öffnet Webseiten im Browser. Das ist das World Wide Web.","en":"She opens web pages in the browser. That is the World Wide Web."}},{"fall":{"de":"Frau Berg schickt allen Eltern die Einladung zum Elternabend an ihre Postfächer.","en":"Ms Berg sends the invitation to the parents' evening to all the parents' mailboxes."},"antwort":{"de":"E-Mail","en":"email"},"falsch":{"de":"WWW","en":"web"},"grund":{"de":"Die Einladung landet in Postfächern auf Mailservern. Die Eltern holen sie ab, wann sie wollen.","en":"The invitation lands in mailboxes on mail servers. The parents fetch it whenever they like."}},{"fall":{"de":"Ali und Tom schreiben sich beim Hausaufgabenmachen schnell hin und her.","en":"Ali and Tom write back and forth quickly while doing homework."},"antwort":{"de":"Chat","en":"chat"},"falsch":{"de":"E-Mail","en":"email"},"grund":{"de":"Schnelles Hin und Her mit kurzen Nachrichten ist ein Chat.","en":"Quick back and forth with short messages is a chat."}}]},"seeds":[1,2,3,4,5,13],"texts":{"newTask":"Neue Aufgabe","practice":"Übe selbst, mit immer neuen Aufgaben:","hint":"Tipp","solution":"Lösung","taskNumber":"Aufgabe Nr. {n}"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="c05f2dd8" data-block-type="matching" data-block-order="13">
+<div class="explainer-exercise explainer-question" id="protokoll-zuordnen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-protokoll-zuordnen" data-id="protokoll-zuordnen" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Welches Protokoll gehört zu welcher Aufgabe?</legend>
+<p class="question-hint">Wähle zu jedem Eintrag das Passende.</p>
+<ul class="question-pairs">
+<li><label><span>eine Webseite verschlüsselt abrufen</span> <select name="frage-protokoll-zuordnen-0" data-left="0"><option value="">bitte wählen</option><option value="1">SMTP</option><option value="2">IMAP</option><option value="0">HTTPS</option><option value="3">Dateipfad</option></select></label></li>
+<li><label><span>eine E-Mail verschicken</span> <select name="frage-protokoll-zuordnen-1" data-left="1"><option value="">bitte wählen</option><option value="1">SMTP</option><option value="2">IMAP</option><option value="0">HTTPS</option><option value="3">Dateipfad</option></select></label></li>
+<li><label><span>neue E-Mails vom Server abholen</span> <select name="frage-protokoll-zuordnen-2" data-left="2"><option value="">bitte wählen</option><option value="1">SMTP</option><option value="2">IMAP</option><option value="0">HTTPS</option><option value="3">Dateipfad</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> eine Webseite verschlüsselt abrufen – HTTPS; eine E-Mail verschicken – SMTP; neue E-Mails vom Server abholen – IMAP</p>
+<p class="question-explanation">HTTPS holt Webseiten verschlüsselt, SMTP verschickt E-Mails, IMAP holt sie ab. Ein Dateipfad ist kein Protokoll, sondern der Ort einer Datei.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> eine Webseite verschlüsselt abrufen – HTTPS; eine E-Mail verschicken – SMTP; neue E-Mails vom Server abholen – IMAP</p>
+<p class="question-explanation">HTTPS holt Webseiten verschlüsselt, SMTP verschickt E-Mails, IMAP holt sie ab. Ein Dateipfad ist kein Protokoll, sondern der Ort einer Datei.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"protokoll-zuordnen","text":"Welches Protokoll gehört zu welcher Aufgabe?","explanation":"HTTPS holt Webseiten verschlüsselt, SMTP verschickt E-Mails, IMAP holt sie ab. Ein Dateipfad ist kein Protokoll, sondern der Ort einer Datei.","links":[],"type":"matching","pairs":[{"left":"eine Webseite verschlüsselt abrufen","right":"HTTPS"},{"left":"eine E-Mail verschicken","right":"SMTP"},{"left":"neue E-Mails vom Server abholen","right":"IMAP"}],"distractors":["Dateipfad"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="65c81e98" data-block-type="ordering" data-block-order="14">
+<div class="explainer-exercise explainer-question" id="http-gespraech">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-http-gespraech" data-id="http-gespraech" data-type="ordering">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ben öffnet die Ausflugsseite. In welcher Reihenfolge reden Browser und Webserver nach HTTP?</legend>
+<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
+<ul class="question-pairs">
+<li><label><span>Der Webserver antwortet: 200 OK, mit der Seite.</span> <select name="frage-http-gespraech-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option></select></label></li>
+<li><label><span>Der Browser zeigt die Seite.</span> <select name="frage-http-gespraech-3" data-item="3"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option></select></label></li>
+<li><label><span>Der Browser schickt: GET /klasse-7b/ausflug.html</span> <select name="frage-http-gespraech-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option></select></label></li>
+<li><label><span>Der Webserver sucht die Datei.</span> <select name="frage-http-gespraech-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> 1. Der Browser schickt: GET /klasse-7b/ausflug.html, 2. Der Webserver sucht die Datei., 3. Der Webserver antwortet: 200 OK, mit der Seite., 4. Der Browser zeigt die Seite.</p>
+<p class="question-explanation">Nach HTTP fragt immer der Browser zuerst, mit GET und einem Pfad. Der Server antwortet mit einer Zahl wie 200 OK und der Seite.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> 1. Der Browser schickt: GET /klasse-7b/ausflug.html, 2. Der Webserver sucht die Datei., 3. Der Webserver antwortet: 200 OK, mit der Seite., 4. Der Browser zeigt die Seite.</p>
+<p class="question-explanation">Nach HTTP fragt immer der Browser zuerst, mit GET und einem Pfad. Der Server antwortet mit einer Zahl wie 200 OK und der Seite.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"http-gespraech","text":"Ben öffnet die Ausflugsseite. In welcher Reihenfolge reden Browser und Webserver nach HTTP?","explanation":"Nach HTTP fragt immer der Browser zuerst, mit GET und einem Pfad. Der Server antwortet mit einer Zahl wie 200 OK und der Seite.","links":[],"type":"ordering","items":["Der Browser schickt: GET /klasse-7b/ausflug.html","Der Webserver sucht die Datei.","Der Webserver antwortet: 200 OK, mit der Seite.","Der Browser zeigt die Seite."]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="5113fc9e" data-block-type="single-choice" data-block-order="15">
+<div class="explainer-exercise explainer-question" id="ben-offline">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-ben-offline" data-id="ben-offline" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Bens Handy ist aus, als Selin ihm eine E-Mail schickt. Was passiert mit der E-Mail?</legend>
+<label class="question-option"><input type="radio" name="frage-ben-offline" value="0"> <span>Sie wartet auf Bens Mailserver.</span></label>
+<label class="question-option"><input type="radio" name="frage-ben-offline" value="1"> <span>Sie geht verloren.</span></label>
+<label class="question-option"><input type="radio" name="frage-ben-offline" value="2"> <span>Sie wird zu einer Webseite.</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Sie wartet auf Bens Mailserver.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Der Mailserver hebt sie im Postfach auf. Bens Mail-App holt sie mit IMAP ab, sobald das Handy an ist.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Sie geht verloren.</strong></p><p>Bei E-Mail muss der Empfänger nicht online sein. Dafür gibt es den Mailserver.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Sie wird zu einer Webseite.</strong></p><p>E-Mail und WWW sind verschiedene Dienste mit verschiedenen Protokollen.</p></li>
+</ul>
+<p class="question-explanation">E-Mail funktioniert über Mailserver. Die Post wartet dort, bis sie abgeholt wird.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Sie wartet auf Bens Mailserver.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Der Mailserver hebt sie im Postfach auf. Bens Mail-App holt sie mit IMAP ab, sobald das Handy an ist.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Sie geht verloren.</strong></p><p>Bei E-Mail muss der Empfänger nicht online sein. Dafür gibt es den Mailserver.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Sie wird zu einer Webseite.</strong></p><p>E-Mail und WWW sind verschiedene Dienste mit verschiedenen Protokollen.</p></li>
+</ul>
+<p class="question-explanation">E-Mail funktioniert über Mailserver. Die Post wartet dort, bis sie abgeholt wird.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"ben-offline","text":"Bens Handy ist aus, als Selin ihm eine E-Mail schickt. Was passiert mit der E-Mail?","explanation":"E-Mail funktioniert über Mailserver. Die Post wartet dort, bis sie abgeholt wird.","links":[],"type":"single-choice","options":[{"text":"Sie wartet auf Bens Mailserver.","correct":true,"info":"Der Mailserver hebt sie im Postfach auf. Bens Mail-App holt sie mit IMAP ab, sobald das Handy an ist."},{"text":"Sie geht verloren.","correct":false,"info":"Bei E-Mail muss der Empfänger nicht online sein. Dafür gibt es den Mailserver."},{"text":"Sie wird zu einer Webseite.","correct":false,"info":"E-Mail und WWW sind verschiedene Dienste mit verschiedenen Protokollen."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="b588dd6f" data-block-type="text" data-block-order="16">
+<div class="block-text"><p><strong>Selin:</strong> E-Mail mit SMTP und IMAP, die Ausflugsseite mit HTTPS. Alles Internet, aber verschiedene Dienste!</p>
+<p><strong>Ben:</strong> Dann will ich jetzt die ganze Reise der Ausflugsseite sehen, von der URL bis auf mein Handy.</p>
+<p>Als Nächstes: der Abruf einer Webseite, Schritt für Schritt.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Fehler gefunden oder eine Idee für diese App?</span> <button type="button" class="explainer-feedback-switch">Feedback zu „Wie das Internet funktioniert“ geben</button></p>
+</main>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Hilfe</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Leiste einklappen" title="Leiste einklappen"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Feedback-Leiste ausklappen</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">So gibst du Feedback</h3>
+<ol><li>Geh die Seiten durch. Bei jedem Absatz, jeder Abbildung und jeder Aufgabe erscheint „Notiz“.</li><li>Markierst du vorher Text im Block, steht er als Zitat in der Notiz.</li><li>Bist du fertig, wähl „Issue auf GitHub öffnen“. Die App kopiert dabei deine Notizen, und du fügst sie im Issue ein. Dafür brauchst du ein GitHub-Konto.</li></ol>
+<p class="explainer-feedback-privacy">Deine Notizen bleiben nur in diesem Browser, auf diesem Gerät. Die App sendet nichts. Wenn du die Browserdaten löschst, sind die Notizen weg.</p>
+<p><button type="button" class="explainer-feedback-help-done">Verstanden</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">Neue Notiz zu</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Deine Notiz</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Speichern</button> <button type="button" class="explainer-feedback-cancel">Abbrechen</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Kopieren</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Issue auf GitHub öffnen</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text zum Kopieren" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Alle löschen …</button>
+<span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
+<button type="button" class="explainer-feedback-off">Beenden</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-internet","app":"Wie das Internet funktioniert","root":"../../","repository":"lernapps/informatik-internet","revision":"5780d2c","page":{"title":"Internetdienste und Protokolle","order":6}}</script>
+</aside>
+</template>
+<nav class="explainer-pager" aria-label="Weiterblättern"><a rel="prev" href="../../webseite/url/">Zurück: Aufbau einer URL</a><a rel="next" href="../../webseite/abruf/">Weiter: Abruf einer Webseite</a></nav>
+<footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
+  </body>
+</html>

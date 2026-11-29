@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../../assets/index-DVOapkED.js"></script>
+    <link rel="stylesheet" crossorigin href="../../../assets/index-CtncCkFd.css">
+    <title>What is an algorithm? – Algorithms and programs</title>
+    <meta name="description" content="A precise set of steps that solves a task: spotting algorithms in everyday life and writing one yourself." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../../algorithmen/algorithmus/" />
+    <link rel="alternate" hreflang="en" href="../../../en/algorithmen/algorithmus/" />
+  </head>
+  <body>
+    <header class="page-header"><nav class="page-languages" aria-label="Language"><ul><li><a href="../../../algorithmen/algorithmus/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../en/algorithmen/algorithmus/" hreflang="en" lang="en" aria-current="page">English</a></li></ul></nav></header>
+<nav class="explainer-breadcrumbs" aria-label="You are here"><ol><li><a href="../../../en/">Start</a></li><li><a href="../../../en/algorithmen/">What is an algorithm?</a></li><li aria-current="page">What is an algorithm?</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite">
+<div class="explainer-title-row">
+<h1>What is an algorithm?</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Learn with an AI tutor</summary>
+<p>An AI tutor explains this page to you and helps you with the exercises. Choose your assistant:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistant"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe does not load web pages when the link comes from a button. So we copy the sentence with the link for you. A click on “Learn with Mistral Vibe” opens Mistral Vibe with a short message. Then paste the copied sentence (Ctrl+V, ⌘+V on a Mac) and send it.">Mistral Vibe</option><option value="copy">Another one: copy the text</option></select> <button type="button" class="explainer-tutor-on">Switch on</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Open with Claude</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Open with ChatGPT</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Open with Mistral Vibe</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">You use your own account with the provider. The assistant is not offered by lernapps.net: lernapps only provides the content and the exercises. The choice holds for all pages, on this device only.</p>
+<p><a class="explainer-tutor-guide" href="../../../en/algorithmen/algorithmus/tutor/">See what your tutor gets for this page</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧algorithmen/algorithmus/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-algorithmen","page":{"id":"algorithmus","title":"What is an algorithm?","exercises":[{"id":"welche-beschreibung","section":"einstieg","numbered":false},{"id":"welche-sind-algorithmen","section":"uebung","numbered":false},{"id":"algorithmus-aufgabe","section":"uebung","numbered":false},{"id":"weg-sekretariat","section":"uebung","numbered":false},{"id":"nur-computer","section":"uebung","numbered":false}],"sections":["einstieg","idee","ausprobieren","uebung","weiter"]},"tutor":"algorithmen/algorithmus/tutor/","markdown":"algorithmen/algorithmus/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">Ali looks for the computer room</a></li><li><a href="#idee">A precise set of steps</a></li><li><a href="#ausprobieren">Try it yourself</a></li><li><a href="#uebung">Practice</a></li><li><a href="#weiter">What comes next</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Ali looks for the computer room</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="55e2faa1" data-block-type="text" data-block-order="1">
+<div class="block-text"><p>Class 7b, all aged 12 or 13, have a group chat. On the first day of school:</p>
+<p><strong>Ali:</strong> Hi, I&#39;m new 👋 Where is computing tomorrow?</p>
+<p><strong>Jona:</strong> Room 112. Just go in, then left somewhere, it&#39;s not far 😅</p>
+<p><strong>Selin:</strong> 1. Go in through the main entrance. 2. Left to the stairs and up to the first floor. 3. Upstairs, go right along the corridor. 4. Third door on the left: room 112.</p>
+<p><strong>Ali:</strong> Thanks, Selin! Even I can manage that.</p>
+<p>Here you learn what makes Selin&#39;s message special: it is an algorithm.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="de5d6f81" data-block-type="single-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="welche-beschreibung">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-welche-beschreibung" data-id="welche-beschreibung" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ali doesn't know the school yet. With which description is he sure to find room 112?</legend>
+<label class="question-option"><input type="radio" name="frage-welche-beschreibung" value="0"> <span>Selin's four steps</span></label>
+<label class="question-option"><input type="radio" name="frage-welche-beschreibung" value="1"> <span>Jona's “Just go in, then left somewhere”</span></label>
+<label class="question-option"><input type="radio" name="frage-welche-beschreibung" value="2"> <span>“Room 112 is on the first floor.”</span></label>
+<label class="question-option"><input type="radio" name="frage-welche-beschreibung" value="3"> <span>“Just ask someone in the corridor.”</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Selin's four steps</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Each step says exactly what Ali has to do, and the order is clear. He doesn't have to guess anything.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Jona's “Just go in, then left somewhere”</strong></p><p>“Left somewhere” can mean many things: Ali has to guess where to turn.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>“Room 112 is on the first floor.”</strong></p><p>That's true, but it doesn't say what Ali should do. He doesn't know where the stairs are.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>“Just ask someone in the corridor.”</strong></p><p>That only passes the task on. It doesn't say how Ali finds the room.</p></li>
+</ul>
+<p class="question-explanation">Selin's message is made of steps that Ali can carry out one after another until he reaches the goal.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Selin's four steps</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Each step says exactly what Ali has to do, and the order is clear. He doesn't have to guess anything.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Jona's “Just go in, then left somewhere”</strong></p><p>“Left somewhere” can mean many things: Ali has to guess where to turn.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>“Room 112 is on the first floor.”</strong></p><p>That's true, but it doesn't say what Ali should do. He doesn't know where the stairs are.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>“Just ask someone in the corridor.”</strong></p><p>That only passes the task on. It doesn't say how Ali finds the room.</p></li>
+</ul>
+<p class="question-explanation">Selin's message is made of steps that Ali can carry out one after another until he reaches the goal.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"welche-beschreibung","text":"Ali doesn't know the school yet. With which description is he sure to find room 112?","explanation":"Selin's message is made of steps that Ali can carry out one after another until he reaches the goal.","links":[],"type":"single-choice","options":[{"text":"Selin's four steps","correct":true,"info":"Each step says exactly what Ali has to do, and the order is clear. He doesn't have to guess anything."},{"text":"Jona's “Just go in, then left somewhere”","correct":false,"info":"“Left somewhere” can mean many things: Ali has to guess where to turn."},{"text":"“Room 112 is on the first floor.”","correct":false,"info":"That's true, but it doesn't say what Ali should do. He doesn't know where the stairs are."},{"text":"“Just ask someone in the corridor.”","correct":false,"info":"That only passes the task on. It doesn't say how Ali finds the room."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="idee">A precise set of steps</h2>
+<div class="explainer-block" data-block="idee/1" data-block-id="96c5e7f7" data-block-type="labelled-figure" data-block-order="3">
+<figure class="block-figure block-labelled"><div class="block-labelled-image"><img src="../../../images/schulhaus-plan.svg" alt="Plan of the school. At the top the ground floor with rooms 101 to 104, at the bottom the first floor with rooms 110 to 114. The main entrance is at the bottom middle of the ground floor, the stairs are bottom left on both floors. On the first floor, rooms 110, 111 and 112 lie above the corridor from left to right." loading="lazy" decoding="async"><span class="block-marker" style="left: 50%; top: 43%" aria-hidden="true">1</span><span class="block-marker" style="left: 12%; top: 33%" aria-hidden="true">2</span><span class="block-marker" style="left: 93%; top: 54%" aria-hidden="true">3</span><span class="block-marker" style="left: 94%; top: 30%" aria-hidden="true">4</span><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing. Licence: CC-BY-4.0." aria-label="Source: own drawing. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><ol class="block-legend"><li>main entrance</li><li>stairs</li><li>room 112, the computer room</li><li>room 104, the school office</li></ol><figcaption><p>At the top the ground floor, at the bottom the first floor. Trace Selin&#39;s route with your finger.</p></figcaption></figure>
+</div>
+<div class="explainer-block" data-block="idee/2" data-block-id="5526fdcc" data-block-type="text" data-block-order="4">
+<div class="block-text"><p>Selin doesn&#39;t write a description of the school but a set of instructions: step by step, in a fixed order. Whoever follows them always gets there, whether it&#39;s Ali, you or a robot.</p></div>
+</div>
+<div class="explainer-block" data-block="idee/3" data-block-id="3eb36b0a" data-block-type="definition" data-block-order="5">
+<dl class="explainer-definition"><dt><dfn id="begriff-algorithmus"><a href="../../../en/glossar/#algorithmus">algorithm</a></dfn></dt><dd><p>An algorithm is a precise set of step-by-step instructions that solves a problem or completes a task. Whoever carries it out doesn&#39;t have to guess anything.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/4" data-block-id="d7ba6201" data-block-type="note" data-block-order="6">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Remember</h3>
+<div class="explainer-block" data-block="idee/4/1" data-block-id="a56b351a" data-block-type="text" data-block-order="7">
+<div class="block-text"><p>Algorithms are everywhere, not only in computers: a recipe, assembly instructions, column addition. A weather report is not one: it says how something is, not what to do.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="ausprobieren">Try it yourself</h2>
+<div class="explainer-block" data-block="ausprobieren/1" data-block-id="5c0a25db" data-block-type="text" data-block-order="8">
+<div class="block-text"><p><strong>Without a computer, in pairs:</strong></p>
+<ol>
+<li>Choose a place in your school, for example the school office.</li>
+<li>One of you writes down the route from your classroom in numbered steps.</li>
+<li>The other one sets off and does only what is on the paper, without asking.</li>
+<li>Wherever you had to guess, improve that step. Then swap.</li>
+</ol></div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Practice</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="b0be2200" data-block-type="multiple-choice" data-block-order="9">
+<div class="explainer-exercise explainer-question" id="welche-sind-algorithmen">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-welche-sind-algorithmen" data-id="welche-sind-algorithmen" data-type="multiple-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Which of these texts are algorithms?</legend>
+<label class="question-option"><input type="checkbox" name="frage-welche-sind-algorithmen" value="0"> <span>a recipe for pancakes</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-sind-algorithmen" value="1"> <span>the assembly instructions for a shelf</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-sind-algorithmen" value="2"> <span>the weather report for tomorrow</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-sind-algorithmen" value="3"> <span>class 7b's timetable</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-sind-algorithmen" value="4"> <span>the instructions for logging in to the school Wi-Fi</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>a recipe for pancakes</strong> <span class="question-badge question-badge-right">right answer</span></p><p>A recipe tells you step by step what to do until the pancakes are ready.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>the assembly instructions for a shelf</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The instructions lead to the finished shelf in numbered steps.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>the weather report for tomorrow</strong></p><p>The weather report describes what the weather will be like. It doesn't say what anyone should do, so it is not a set of instructions.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>class 7b's timetable</strong></p><p>The timetable shows when each subject is. It contains no steps that solve a task.</p></li>
+<li class="question-info question-info-right" data-option="4"><p class="question-info-head"><strong>the instructions for logging in to the school Wi-Fi</strong> <span class="question-badge question-badge-right">right answer</span></p><p>It tells you step by step what to type and click until you are on the Wi-Fi.</p></li>
+</ul>
+<p class="question-explanation">An algorithm says what to do, in steps, until a task is solved. A description or an overview is not enough.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>a recipe for pancakes</strong> <span class="question-badge question-badge-right">right answer</span></p><p>A recipe tells you step by step what to do until the pancakes are ready.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>the assembly instructions for a shelf</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The instructions lead to the finished shelf in numbered steps.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>the weather report for tomorrow</strong></p><p>The weather report describes what the weather will be like. It doesn't say what anyone should do, so it is not a set of instructions.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>class 7b's timetable</strong></p><p>The timetable shows when each subject is. It contains no steps that solve a task.</p></li>
+<li class="question-info question-info-right" data-option="4"><p class="question-info-head"><strong>the instructions for logging in to the school Wi-Fi</strong> <span class="question-badge question-badge-right">right answer</span></p><p>It tells you step by step what to type and click until you are on the Wi-Fi.</p></li>
+</ul>
+<p class="question-explanation">An algorithm says what to do, in steps, until a task is solved. A description or an overview is not enough.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"welche-sind-algorithmen","text":"Which of these texts are algorithms?","explanation":"An algorithm says what to do, in steps, until a task is solved. A description or an overview is not enough.","links":[],"type":"multiple-choice","options":[{"text":"a recipe for pancakes","correct":true,"info":"A recipe tells you step by step what to do until the pancakes are ready."},{"text":"the assembly instructions for a shelf","correct":true,"info":"The instructions lead to the finished shelf in numbered steps."},{"text":"the weather report for tomorrow","correct":false,"info":"The weather report describes what the weather will be like. It doesn't say what anyone should do, so it is not a set of instructions."},{"text":"class 7b's timetable","correct":false,"info":"The timetable shows when each subject is. It contains no steps that solve a task."},{"text":"the instructions for logging in to the school Wi-Fi","correct":true,"info":"It tells you step by step what to type and click until you are on the Wi-Fi."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="559e574a" data-block-type="matching" data-block-order="10">
+<div class="explainer-exercise explainer-question" id="algorithmus-aufgabe">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-algorithmus-aufgabe" data-id="algorithmus-aufgabe" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Which task does each algorithm solve?</legend>
+<p class="question-hint">Choose the match for each entry.</p>
+<ul class="question-pairs">
+<li><label><span>recipe</span> <select name="frage-algorithmus-aufgabe-0" data-left="0"><option value="">please choose</option><option value="0">bake a cake</option><option value="1">build a shelf</option><option value="3">add two big numbers</option><option value="2">find a room</option></select></label></li>
+<li><label><span>assembly instructions</span> <select name="frage-algorithmus-aufgabe-1" data-left="1"><option value="">please choose</option><option value="0">bake a cake</option><option value="1">build a shelf</option><option value="3">add two big numbers</option><option value="2">find a room</option></select></label></li>
+<li><label><span>route description</span> <select name="frage-algorithmus-aufgabe-2" data-left="2"><option value="">please choose</option><option value="0">bake a cake</option><option value="1">build a shelf</option><option value="3">add two big numbers</option><option value="2">find a room</option></select></label></li>
+<li><label><span>column addition</span> <select name="frage-algorithmus-aufgabe-3" data-left="3"><option value="">please choose</option><option value="0">bake a cake</option><option value="1">build a shelf</option><option value="3">add two big numbers</option><option value="2">find a room</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> recipe – bake a cake; assembly instructions – build a shelf; route description – find a room; column addition – add two big numbers</p>
+<p class="question-explanation">Every algorithm belongs to a task. It is finished when the task is solved.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> recipe – bake a cake; assembly instructions – build a shelf; route description – find a room; column addition – add two big numbers</p>
+<p class="question-explanation">Every algorithm belongs to a task. It is finished when the task is solved.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"algorithmus-aufgabe","text":"Which task does each algorithm solve?","explanation":"Every algorithm belongs to a task. It is finished when the task is solved.","links":[],"type":"matching","pairs":[{"left":"recipe","right":"bake a cake"},{"left":"assembly instructions","right":"build a shelf"},{"left":"route description","right":"find a room"},{"left":"column addition","right":"add two big numbers"}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="c8057165" data-block-type="ordering" data-block-order="11">
+<div class="explainer-exercise explainer-question" id="weg-sekretariat">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-weg-sekretariat" data-id="weg-sekretariat" data-type="ordering">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ali has to go to the school office, room 104 on the ground floor. Put the steps in the right order.</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/schulhaus-plan.svg" alt="Plan of the school. At the top the ground floor: the main entrance is at the bottom middle, and a corridor goes left and right from there. Room 104 is at the bottom right, at the end of the corridor. At the bottom the first floor." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing. Licence: CC-BY-4.0." aria-label="Source: own drawing. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>The plan of the school, the ground floor at the top</p></figcaption></figure></div>
+<p class="question-hint">Give each entry its place: 1 for the first.</p>
+<ul class="question-pairs">
+<li><label><span>Go to the last door on the right.</span> <select name="frage-weg-sekretariat-2" data-item="2"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option></select></label></li>
+<li><label><span>Go through the door into room 104.</span> <select name="frage-weg-sekretariat-3" data-item="3"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option></select></label></li>
+<li><label><span>Go in through the main entrance.</span> <select name="frage-weg-sekretariat-0" data-item="0"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option></select></label></li>
+<li><label><span>Go right along the corridor.</span> <select name="frage-weg-sekretariat-1" data-item="1"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> 1. Go in through the main entrance., 2. Go right along the corridor., 3. Go to the last door on the right., 4. Go through the door into room 104.</p>
+<p class="question-explanation">First in, then right, then on to the door. In any other order Ali won't get there.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> 1. Go in through the main entrance., 2. Go right along the corridor., 3. Go to the last door on the right., 4. Go through the door into room 104.</p>
+<p class="question-explanation">First in, then right, then on to the door. In any other order Ali won't get there.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"weg-sekretariat","text":"Ali has to go to the school office, room 104 on the ground floor. Put the steps in the right order.","explanation":"First in, then right, then on to the door. In any other order Ali won't get there.","links":[],"material":[{"type":"figure","image":"images/schulhaus-plan.svg","alt":"Plan of the school. At the top the ground floor: the main entrance is at the bottom middle, and a corridor goes left and right from there. Room 104 is at the bottom right, at the end of the corridor. At the bottom the first floor.","caption":"The plan of the school, the ground floor at the top","source":"own drawing","licence":"CC-BY-4.0"}],"type":"ordering","items":["Go in through the main entrance.","Go right along the corridor.","Go to the last door on the right.","Go through the door into room 104."]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="7ea3065d" data-block-type="true-false" data-block-order="12">
+<div class="explainer-exercise explainer-question" id="nur-computer">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-nur-computer" data-id="nur-computer" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Tom from class 7b says: “Algorithms only exist in computers.” Is that true?</legend>
+<label class="question-option"><input type="radio" name="frage-nur-computer" value="true"> <span>True</span></label>
+<label class="question-option"><input type="radio" name="frage-nur-computer" value="false"> <span>False</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> The statement is false.</p>
+<p class="question-explanation">People carry out algorithms too, for example when cooking from a recipe or doing column addition. A computer just needs them to be especially precise.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> The statement is false.</p>
+<p class="question-explanation">People carry out algorithms too, for example when cooking from a recipe or doing column addition. A computer just needs them to be especially precise.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"nur-computer","text":"Tom from class 7b says: “Algorithms only exist in computers.” Is that true?","explanation":"People carry out algorithms too, for example when cooking from a recipe or doing column addition. A computer just needs them to be especially precise.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="weiter">What comes next</h2>
+<div class="explainer-block" data-block="weiter/1" data-block-id="08962b64" data-block-type="text" data-block-order="13">
+<div class="block-text"><p>You can now explain what an algorithm is and write down a route as steps. <strong>Frau Berg</strong>, class 7b&#39;s computing teacher, writes: “Tomorrow we&#39;ll play with command cards. One of you will be Kiko, our robot, and follow the cards on a board on the floor.” On the next page you check when a set of instructions really is an algorithm.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Found a mistake or have an idea for this app?</span> <button type="button" class="explainer-feedback-switch">Give feedback on “Algorithms and programs”</button></p>
+</main>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Help</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Collapse the bar" title="Collapse the bar"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Expand the feedback bar</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">How to give feedback</h3>
+<ol><li>Go through the pages. Every paragraph, figure and exercise shows “Note”.</li><li>If you mark text in the block first, the note quotes it.</li><li>When you are done, choose “Open an issue on GitHub”. The app copies your notes, and you paste them into the issue. You need a GitHub account for this.</li></ol>
+<p class="explainer-feedback-privacy">Your notes stay in this browser on this device only. The app sends nothing. If you clear the browser's data, the notes are gone.</p>
+<p><button type="button" class="explainer-feedback-help-done">Got it</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">New note on</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Your note</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Save</button> <button type="button" class="explainer-feedback-cancel">Cancel</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Copy</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Open an issue on GitHub</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text to copy" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Delete all …</button>
+<span class="explainer-feedback-local">Kept in this browser only</span>
+<button type="button" class="explainer-feedback-off">End</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithms and programs","root":"../../../en/","repository":"lernapps/informatik-algorithmen","revision":"51538a1","page":{"title":"What is an algorithm?","order":0}}</script>
+</aside>
+</template>
+<nav class="explainer-pager" aria-label="Page through"><a rel="next" href="../../../en/algorithmen/eigenschaften/">Next: Properties of algorithms</a></nav>
+<footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
+  </body>
+</html>

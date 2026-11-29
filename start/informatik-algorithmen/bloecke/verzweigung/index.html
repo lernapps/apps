@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../assets/index-DVOapkED.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/index-CtncCkFd.css">
+    <title>Verzweigung – Algorithmen und Programme</title>
+    <meta name="description" content="Mit „wenn … dann … sonst“ entscheidet Kiko je nach Bedingung, was er tut: ein Programm für verschiedene Spielfelder." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../bloecke/verzweigung/" />
+    <link rel="alternate" hreflang="en" href="../../en/bloecke/verzweigung/" />
+  </head>
+  <body>
+    <header class="page-header"><nav class="page-languages" aria-label="Sprache"><ul><li><a href="../../bloecke/verzweigung/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../../en/bloecke/verzweigung/" hreflang="en" lang="en">English</a></li></ul></nav></header>
+<nav class="explainer-breadcrumbs" aria-label="Du bist hier"><ol><li><a href="../../">Start</a></li><li><a href="../../bloecke/">Programmieren mit Blöcken</a></li><li aria-current="page">Verzweigung</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite">
+<div class="explainer-title-row">
+<h1>Verzweigung</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Mit einem KI-Tutor lernen</summary>
+<p>Ein KI-Tutor erklärt dir diese Seite und hilft dir bei den Aufgaben. Wähl deinen Assistenten:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistent"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe lädt keine Webseiten, wenn der Link aus einem Knopf kommt. Darum kopieren wir den Satz mit dem Link für dich. Ein Klick auf „Mit Mistral Vibe lernen“ öffnet Mistral Vibe mit einer kurzen Nachricht. Füg danach den kopierten Satz ein (Strg+V, am Mac ⌘+V) und schick ihn ab.">Mistral Vibe</option><option value="copy">Ein anderer: Text kopieren</option></select> <button type="button" class="explainer-tutor-on">Einschalten</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Mit Claude öffnen</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Mit ChatGPT öffnen</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Mit Mistral Vibe öffnen</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">Du nutzt dein eigenes Konto beim Anbieter. Der Assistent ist kein Angebot von lernapps.net: lernapps liefert nur Inhalte und Aufgaben. Die Wahl gilt für alle Seiten, nur auf diesem Gerät.</p>
+<p><a class="explainer-tutor-guide" href="../../bloecke/verzweigung/tutor/">Ansehen, was dein Tutor zu dieser Seite bekommt</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧bloecke/verzweigung/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-algorithmen","page":{"id":"verzweigung","title":"Verzweigung","exercises":[{"id":"spielfeld-b","section":"einstieg","numbered":false},{"id":"spielfeld-a-felder","section":"uebung","numbered":false},{"id":"welcher-zweig","section":"uebung","numbered":false},{"id":"was-ist-bedingung","section":"uebung","numbered":false},{"id":"ohne-sonst","section":"uebung","numbered":false}],"sections":["einstieg","idee","ausprobieren","uebung","weiter"]},"tutor":"bloecke/verzweigung/tutor/","markdown":"bloecke/verzweigung/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Wand oder keine Wand?</a></li><li><a href="#idee">Eine Frage, zwei Wege</a></li><li><a href="#ausprobieren">Selbst ausprobieren</a></li><li><a href="#uebung">Übung</a></li><li><a href="#weiter">Wie es weitergeht</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Wand oder keine Wand?</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="6283d9c7" data-block-type="text" data-block-order="1">
+<div class="block-text"><p>Im Klassenchat der 7b:</p>
+<p><strong>Lea:</strong> Woher soll Kiko wissen, ob vor ihm eine Wand ist?</p>
+<p><strong>Frau Berg:</strong> Kiko hat Sensoren. Er kann fragen: „Wand voraus?“ Je nach Antwort macht er etwas anderes.</p>
+<p><strong>Jona:</strong> Dann reicht ein Programm für alle Spielfelder? 😮</p>
+<p>Hier lernst du, wie ein Programm abhängig von einer Bedingung verschiedene Wege nimmt.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="74dc723a" data-block-type="single-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="spielfeld-b">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-spielfeld-b" data-id="spielfeld-b" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Kiko schaut im Bild nach rechts und führt das Programm auf Spielfeld 2 aus. Was passiert?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-verzweigung-programm-de.svg" alt="Ein Programm: wenn Wand voraus? dann drehe dich nach rechts, sonst gehe vorwärts. Danach, außerhalb der Verzweigung: gehe vorwärts." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Das Programm. Der letzte Block steht nach der Verzweigung.</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-verzweigung-b.svg" alt="Spielfeld 2: Kiko steht in Spalte 2, Zeile 2 und schaut im Bild nach rechts. Direkt vor ihm ist eine Wand. Unter ihm ist frei. Markiert sind A in Spalte 2, Zeile 3 und B in Spalte 2, Zeile 4." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Spielfeld 2</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-spielfeld-b" value="0"> <span>Kiko endet auf Feld A.</span></label>
+<label class="question-option"><input type="radio" name="frage-spielfeld-b" value="1"> <span>Kiko endet auf Feld B.</span></label>
+<label class="question-option"><input type="radio" name="frage-spielfeld-b" value="2"> <span>Kiko läuft gegen die Wand.</span></label>
+<label class="question-option"><input type="radio" name="frage-spielfeld-b" value="3"> <span>Kiko dreht sich und bleibt auf seinem Feld.</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Kiko endet auf Feld A.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Wand voraus? Ja: Kiko dreht sich nach rechts und schaut im Bild nach unten. Dann der Block nach der Verzweigung: ein Feld vorwärts.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Kiko endet auf Feld B.</strong></p><p>Du hast beide Zweige ausgeführt. Kiko macht entweder „dann“ oder „sonst“, nie beides.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Kiko läuft gegen die Wand.</strong></p><p>Das wäre der „sonst“-Zweig. Die Bedingung ist aber wahr, also gilt der „dann“-Zweig.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Kiko dreht sich und bleibt auf seinem Feld.</strong></p><p>Du hast den letzten Block vergessen. Er steht nach der Verzweigung und wird immer ausgeführt.</p></li>
+</ul>
+<p class="question-explanation">Die Bedingung „Wand voraus?“ ist wahr, also führt Kiko den „dann“-Zweig aus. Der Block danach gilt in jedem Fall.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Kiko endet auf Feld A.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Wand voraus? Ja: Kiko dreht sich nach rechts und schaut im Bild nach unten. Dann der Block nach der Verzweigung: ein Feld vorwärts.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Kiko endet auf Feld B.</strong></p><p>Du hast beide Zweige ausgeführt. Kiko macht entweder „dann“ oder „sonst“, nie beides.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Kiko läuft gegen die Wand.</strong></p><p>Das wäre der „sonst“-Zweig. Die Bedingung ist aber wahr, also gilt der „dann“-Zweig.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Kiko dreht sich und bleibt auf seinem Feld.</strong></p><p>Du hast den letzten Block vergessen. Er steht nach der Verzweigung und wird immer ausgeführt.</p></li>
+</ul>
+<p class="question-explanation">Die Bedingung „Wand voraus?“ ist wahr, also führt Kiko den „dann“-Zweig aus. Der Block danach gilt in jedem Fall.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"spielfeld-b","text":"Kiko schaut im Bild nach rechts und führt das Programm auf Spielfeld 2 aus. Was passiert?","explanation":"Die Bedingung „Wand voraus?“ ist wahr, also führt Kiko den „dann“-Zweig aus. Der Block danach gilt in jedem Fall.","links":[],"material":[{"type":"figure","image":"images/kiko-verzweigung-programm-de.svg","alt":"Ein Programm: wenn Wand voraus? dann drehe dich nach rechts, sonst gehe vorwärts. Danach, außerhalb der Verzweigung: gehe vorwärts.","caption":"Das Programm. Der letzte Block steht nach der Verzweigung.","source":"eigene Zeichnung nach lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-verzweigung-b.svg","alt":"Spielfeld 2: Kiko steht in Spalte 2, Zeile 2 und schaut im Bild nach rechts. Direkt vor ihm ist eine Wand. Unter ihm ist frei. Markiert sind A in Spalte 2, Zeile 3 und B in Spalte 2, Zeile 4.","caption":"Spielfeld 2","source":"eigene Zeichnung, Kiko nach lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"single-choice","options":[{"text":"Kiko endet auf Feld A.","correct":true,"info":"Wand voraus? Ja: Kiko dreht sich nach rechts und schaut im Bild nach unten. Dann der Block nach der Verzweigung: ein Feld vorwärts."},{"text":"Kiko endet auf Feld B.","correct":false,"info":"Du hast beide Zweige ausgeführt. Kiko macht entweder „dann“ oder „sonst“, nie beides."},{"text":"Kiko läuft gegen die Wand.","correct":false,"info":"Das wäre der „sonst“-Zweig. Die Bedingung ist aber wahr, also gilt der „dann“-Zweig."},{"text":"Kiko dreht sich und bleibt auf seinem Feld.","correct":false,"info":"Du hast den letzten Block vergessen. Er steht nach der Verzweigung und wird immer ausgeführt."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="idee">Eine Frage, zwei Wege</h2>
+<div class="explainer-block" data-block="idee/1" data-block-id="1cb9afcb" data-block-type="text" data-block-order="3">
+<div class="block-text"><p>Der Block „Wand voraus?“ ist eine Bedingung: Kikos Sensor antwortet mit wahr oder falsch. Bei wahr führt Kiko die Blöcke nach „dann“ aus, bei falsch die nach „sonst“. Danach geht es mit dem nächsten Block weiter. Kiko kann auch fragen: „Weg frei?“ (das Gegenteil von „Wand voraus?“), „am Ziel?“, „Wand links?“ und „Wand rechts?“.</p></div>
+</div>
+<div class="explainer-block" data-block="idee/2" data-block-id="fd686da0" data-block-type="definition" data-block-order="4">
+<dl class="explainer-definition"><dt><dfn id="begriff-sensor"><a href="../../glossar/#sensor">Sensor</a></dfn></dt><dd><p>Ein Sensor ist der Teil von Kiko, der etwas prüft, zum Beispiel ob vor ihm eine Wand ist.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/3" data-block-id="679f3741" data-block-type="definition" data-block-order="5">
+<dl class="explainer-definition"><dt><dfn id="begriff-bedingung"><a href="../../glossar/#bedingung">Bedingung</a></dfn></dt><dd><p>Eine Bedingung ist eine Frage, auf die es nur die Antworten wahr oder falsch gibt (ja oder nein).</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/4" data-block-id="7cb8c2e1" data-block-type="definition" data-block-order="6">
+<dl class="explainer-definition"><dt><dfn id="begriff-verzweigung"><a href="../../glossar/#verzweigung">Verzweigung</a></dfn></dt><dd><p>Eine Verzweigung (wenn … dann … sonst) legt fest, dass ein Algorithmus je nach Bedingung verschiedene Anweisungen ausführt.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/5" data-block-id="f9c3a25a" data-block-type="figure" data-block-order="7">
+<figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-verzweigung-a.svg" alt="Spielfeld 1: Kiko steht in Spalte 2, Zeile 2 und schaut im Bild nach rechts. Vor ihm ist ein freier Gang bis Spalte 5." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Spielfeld 1. Dasselbe Programm, aber hier ist keine Wand voraus.</p></figcaption></figure>
+</div>
+<div class="explainer-block" data-block="idee/6" data-block-id="3e5ad02d" data-block-type="note" data-block-order="8">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Merke</h3>
+<div class="explainer-block" data-block="idee/6/1" data-block-id="2691e4f4" data-block-type="text" data-block-order="9">
+<div class="block-text"><p>Kiko führt immer nur einen Zweig aus. Teste ein Programm mit Verzweigung darum auf mehreren Spielfeldern, damit jeder Zweig einmal drankommt. Fehlt „sonst“ (einseitige Verzweigung), überspringt Kiko bei falsch den „dann“-Teil und macht mit dem nächsten Block weiter.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="ausprobieren">Selbst ausprobieren</h2>
+<div class="explainer-block" data-block="ausprobieren/1" data-block-id="2df3cb04" data-block-type="text" data-block-order="10">
+<div class="block-text"><p><strong>Ohne Computer:</strong> Legt mit den <a href="https://lernapps.net/coding/karten/de/befehlskarten-2.svg" rel="noopener">Karten für Entscheidungen</a> „wenn ___ dann“, „sonst“ und „Wand voraus?“ ein Programm. Kiko spielt es zweimal: einmal mit einer Wand vor sich, einmal ohne.</p>
+<p><strong>Mit Computer:</strong> Das Ziel ist mal im Bild oben, mal unten. Bau ein Programm, das auf beiden Spielfeldern klappt; die Werkstatt nennt sie „Rätsel“. Du brauchst dafür „Wand links?“: <a href="https://lernapps.net/coding/app/?c=fVRBbus2EL3KgNnKTttFF9oEDYoCRYu2gNsGSJAFJY4kQtRQHY6s_gQGfBD_LnuKv-tNfJJ2KNtxFr_aSBxxZt7jvMdX00QerJjyy8J4Z0rT-z6uZiRapUhJTGHES0BTvhqHpjQ_V0gQHTJMJEh3pjBIpjS_jRAZXJzpzuwKIzb1l5wffB-hxU4APcF3GBxsoxZwkETDzhLlEHpChgdLbg3f2gSPHgP4JDDYAH6Aex8cxAqpeBfJUNZwb6fc4ReOLdthgMELHPd_KR047v9e-uhH5nbcHwpwNoEnqNA7JNiMHkODwSET9MGOo6zPDDOLIW4xQSSE9MdkGaGJPFt2YMmBdEiQxJLLNRuOJBAbsDDbENbwa4fQRsWdIMUBxQ-YYBo1Eapo2RVXcT3Ltz9ruJ-UqoVxYQezlw6O-4NvMqXcXD8wJDzuP4J0VmCO3CteqOJ_u3OltNYBzZGD0wnJh1FnFGz1gT1JZwqzRU4-UhZFHanxrW4c7GjKJ3OjjynMzc3j8t6sT2uNPxemsbWn1pQGbRKzUzHEGKr4p2Zv9biQJZnCBE-9vhnrLgfeyW625FbnLXlx2vdcmCSWxZQ0haBlBi9JEVYh1n0y5de6A8dkyq--0PaY9P_T6_-QuZB4vCaz2z0Xpu4wV30yLx7DCpnR151CrJAmeZFV7lteoX8uTOfp1DRbYFN3dgLneVHatdDA0hoeVIZJVNEvM3pBUkUhp4vBfoyxByvvBgkPOmOfwPmmQUaV26KZhHUkp0JVO55A_GTrDhwOgJy0w6bu2ItAw7YVUH2Xahe1H-STvzvuD-f-3zSCnGs3npOoc8ciJ4FNfdLMg8r8jCBgI3fH_ce39g9qw1w3-zzbXEkX4FhvgVwr-boDUqDLuIvFq0soJ-vNkFcU6y77_cTj4tTvG0XAqCezeO8a1Am0TEwJ2LedFNkz-Wc2KWWDD5Exs1wblcHW42xK1RjWPer0bZ2vuInD5aa79bRcqL5f2dBG9tINSLenrNstso63nai9PaP9XM7n0naFmhXfmj5O_M-nuoeXiWGj2tEh_v6WcjXEe1v3IDGfxWhb3XnYYMBafKQ8rN3uXw" rel="noopener">Challenge „Oben oder unten?“ öffnen</a></p></div>
+</div>
+<div class="explainer-block" data-block="ausprobieren/2" data-block-id="7a2f95c7" data-block-type="figure" data-block-order="11">
+<figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-challenge-wenn-sonst-1.svg" alt="Spielfeld 1 der Challenge: Kiko steht in Spalte 2, Zeile 3 und schaut im Bild nach rechts. Nach einem Feld ist eine Wand, das Ziel liegt darüber in Spalte 3, Zeile 2." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Spielfeld 1 der Challenge, Ziel oben</p></figcaption></figure>
+</div>
+<div class="explainer-block" data-block="ausprobieren/3" data-block-id="be37bba4" data-block-type="figure" data-block-order="12">
+<figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-challenge-wenn-sonst-2.svg" alt="Spielfeld 2 der Challenge: Kiko steht in Spalte 2, Zeile 2 und schaut im Bild nach rechts. Nach einem Feld ist eine Wand, das Ziel liegt darunter in Spalte 3, Zeile 3." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Spielfeld 2 der Challenge, Ziel unten</p></figcaption></figure>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Übung</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="a76efb08" data-block-type="number" data-block-order="13">
+<div class="explainer-exercise explainer-question" id="spielfeld-a-felder">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-spielfeld-a-felder" data-id="spielfeld-a-felder" data-type="number">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Kiko führt dieses Programm auf einem freien Gang aus, vor ihm ist keine Wand: wenn Wand voraus? dann drehe dich nach rechts, sonst gehe vorwärts. Danach: gehe vorwärts. Wie viele Felder geht Kiko?</legend>
+<label class="question-number">Deine Antwort <input type="text" inputmode="decimal" autocomplete="off" name="frage-spielfeld-a-felder">  </label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> 2</p>
+<p class="question-explanation">Keine Wand voraus: Kiko nimmt den „sonst“-Zweig und geht ein Feld. Der Block nach der Verzweigung bringt ihn ein zweites Feld weiter.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> 2</p>
+<p class="question-explanation">Keine Wand voraus: Kiko nimmt den „sonst“-Zweig und geht ein Feld. Der Block nach der Verzweigung bringt ihn ein zweites Feld weiter.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"spielfeld-a-felder","text":"Kiko führt dieses Programm auf einem freien Gang aus, vor ihm ist keine Wand: wenn Wand voraus? dann drehe dich nach rechts, sonst gehe vorwärts. Danach: gehe vorwärts. Wie viele Felder geht Kiko?","explanation":"Keine Wand voraus: Kiko nimmt den „sonst“-Zweig und geht ein Feld. Der Block nach der Verzweigung bringt ihn ein zweites Feld weiter.","links":[],"type":"number","answer":2,"tolerance":0,"mistakes":[{"answer":1,"message":"Der „sonst“-Zweig bringt ein Feld, der Block nach der Verzweigung noch eins."},{"answer":0,"message":"Ohne Wand ist die Bedingung falsch. Dann dreht Kiko sich nicht, sondern geht vorwärts."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="214a7d7e" data-block-type="matching" data-block-order="14">
+<div class="explainer-exercise explainer-question" id="welcher-zweig">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-welcher-zweig" data-id="welcher-zweig" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Programm: wenn Weg frei? dann gehe vorwärts, sonst drehe dich nach links. Was tut Kiko?</legend>
+<p class="question-hint">Wähle zu jedem Eintrag das Passende.</p>
+<ul class="question-pairs">
+<li><label><span>Vor Kiko ist frei.</span> <select name="frage-welcher-zweig-0" data-left="0"><option value="">bitte wählen</option><option value="0">ein Feld vorwärts</option><option value="3">gar nichts</option><option value="1">nach links drehen</option><option value="2">vorwärts und links</option></select></label></li>
+<li><label><span>Vor Kiko ist eine Wand.</span> <select name="frage-welcher-zweig-1" data-left="1"><option value="">bitte wählen</option><option value="0">ein Feld vorwärts</option><option value="3">gar nichts</option><option value="1">nach links drehen</option><option value="2">vorwärts und links</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Vor Kiko ist frei. – ein Feld vorwärts; Vor Kiko ist eine Wand. – nach links drehen</p>
+<p class="question-explanation">Ist der Weg frei, gilt „dann“, sonst gilt „sonst“. Beide Zweige zusammen kommen nie vor.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Vor Kiko ist frei. – ein Feld vorwärts; Vor Kiko ist eine Wand. – nach links drehen</p>
+<p class="question-explanation">Ist der Weg frei, gilt „dann“, sonst gilt „sonst“. Beide Zweige zusammen kommen nie vor.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"welcher-zweig","text":"Programm: wenn Weg frei? dann gehe vorwärts, sonst drehe dich nach links. Was tut Kiko?","explanation":"Ist der Weg frei, gilt „dann“, sonst gilt „sonst“. Beide Zweige zusammen kommen nie vor.","links":[],"type":"matching","pairs":[{"left":"Vor Kiko ist frei.","right":"ein Feld vorwärts"},{"left":"Vor Kiko ist eine Wand.","right":"nach links drehen"}],"distractors":["vorwärts und links","gar nichts"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="9d540d74" data-block-type="multiple-choice" data-block-order="15">
+<div class="explainer-exercise explainer-question" id="was-ist-bedingung">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-was-ist-bedingung" data-id="was-ist-bedingung" data-type="multiple-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Welche dieser Blöcke sind Bedingungen, auf die es nur wahr oder falsch gibt?</legend>
+<label class="question-option"><input type="checkbox" name="frage-was-ist-bedingung" value="0"> <span>„Wand voraus?“</span></label>
+<label class="question-option"><input type="checkbox" name="frage-was-ist-bedingung" value="1"> <span>„am Ziel?“</span></label>
+<label class="question-option"><input type="checkbox" name="frage-was-ist-bedingung" value="2"> <span>„gehe vorwärts“</span></label>
+<label class="question-option"><input type="checkbox" name="frage-was-ist-bedingung" value="3"> <span>„Weg frei?“</span></label>
+<label class="question-option"><input type="checkbox" name="frage-was-ist-bedingung" value="4"> <span>„Wie weit ist die Wand?“</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>„Wand voraus?“</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Entweder ist eine Wand vor Kiko oder nicht.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>„am Ziel?“</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Kiko steht auf dem Ziel oder nicht. Auch das ist wahr oder falsch.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>„gehe vorwärts“</strong></p><p>Das ist ein Befehl. Kiko tut etwas, er fragt nichts.</p></li>
+<li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>„Weg frei?“</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Der Weg vor Kiko ist frei oder nicht. Es ist das Gegenteil von „Wand voraus?“.</p></li>
+<li class="question-info" data-option="4"><p class="question-info-head"><strong>„Wie weit ist die Wand?“</strong></p><p>Darauf ist die Antwort eine Zahl, nicht wahr oder falsch. So einen Block hat Kiko nicht.</p></li>
+</ul>
+<p class="question-explanation">Eine Bedingung ist eine Frage mit der Antwort wahr oder falsch. Befehle und Fragen nach Zahlen sind keine Bedingungen.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>„Wand voraus?“</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Entweder ist eine Wand vor Kiko oder nicht.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>„am Ziel?“</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Kiko steht auf dem Ziel oder nicht. Auch das ist wahr oder falsch.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>„gehe vorwärts“</strong></p><p>Das ist ein Befehl. Kiko tut etwas, er fragt nichts.</p></li>
+<li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>„Weg frei?“</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Der Weg vor Kiko ist frei oder nicht. Es ist das Gegenteil von „Wand voraus?“.</p></li>
+<li class="question-info" data-option="4"><p class="question-info-head"><strong>„Wie weit ist die Wand?“</strong></p><p>Darauf ist die Antwort eine Zahl, nicht wahr oder falsch. So einen Block hat Kiko nicht.</p></li>
+</ul>
+<p class="question-explanation">Eine Bedingung ist eine Frage mit der Antwort wahr oder falsch. Befehle und Fragen nach Zahlen sind keine Bedingungen.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"was-ist-bedingung","text":"Welche dieser Blöcke sind Bedingungen, auf die es nur wahr oder falsch gibt?","explanation":"Eine Bedingung ist eine Frage mit der Antwort wahr oder falsch. Befehle und Fragen nach Zahlen sind keine Bedingungen.","links":[],"type":"multiple-choice","options":[{"text":"„Wand voraus?“","correct":true,"info":"Entweder ist eine Wand vor Kiko oder nicht."},{"text":"„am Ziel?“","correct":true,"info":"Kiko steht auf dem Ziel oder nicht. Auch das ist wahr oder falsch."},{"text":"„gehe vorwärts“","correct":false,"info":"Das ist ein Befehl. Kiko tut etwas, er fragt nichts."},{"text":"„Weg frei?“","correct":true,"info":"Der Weg vor Kiko ist frei oder nicht. Es ist das Gegenteil von „Wand voraus?“."},{"text":"„Wie weit ist die Wand?“","correct":false,"info":"Darauf ist die Antwort eine Zahl, nicht wahr oder falsch. So einen Block hat Kiko nicht."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="5b4c0af9" data-block-type="true-false" data-block-order="16">
+<div class="explainer-exercise explainer-question" id="ohne-sonst">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-ohne-sonst" data-id="ohne-sonst" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Programm: wenn Wand voraus? dann drehe dich nach rechts. Es gibt kein „sonst“. Vor Kiko ist frei. Stimmt es, dass Kiko dann nichts tut?</legend>
+<label class="question-option"><input type="radio" name="frage-ohne-sonst" value="true"> <span>Stimmt</span></label>
+<label class="question-option"><input type="radio" name="frage-ohne-sonst" value="false"> <span>Stimmt nicht</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt.</p>
+<p class="question-explanation">Die Bedingung ist falsch, und ohne „sonst“ gibt es nichts zu tun. Das ist eine einseitige Verzweigung.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt.</p>
+<p class="question-explanation">Die Bedingung ist falsch, und ohne „sonst“ gibt es nichts zu tun. Das ist eine einseitige Verzweigung.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"ohne-sonst","text":"Programm: wenn Wand voraus? dann drehe dich nach rechts. Es gibt kein „sonst“. Vor Kiko ist frei. Stimmt es, dass Kiko dann nichts tut?","explanation":"Die Bedingung ist falsch, und ohne „sonst“ gibt es nichts zu tun. Das ist eine einseitige Verzweigung.","links":[],"type":"true-false","answer":true},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="weiter">Wie es weitergeht</h2>
+<div class="explainer-block" data-block="weiter/1" data-block-id="031879e4" data-block-type="text" data-block-order="17">
+<div class="block-text"><p>Du kannst jetzt mit „wenn … dann … sonst“ ein Programm bauen, das auf verschiedenen Spielfeldern klappt. <strong>Jona</strong> schreibt: „Mein Gang ist 9 Felder lang. Muss ich wirklich 9 Blöcke ziehen? 😩“ Auf der nächsten Seite lernst du, wie es kürzer geht.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Fehler gefunden oder eine Idee für diese App?</span> <button type="button" class="explainer-feedback-switch">Feedback zu „Algorithmen und Programme“ geben</button></p>
+</main>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Hilfe</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Leiste einklappen" title="Leiste einklappen"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Feedback-Leiste ausklappen</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">So gibst du Feedback</h3>
+<ol><li>Geh die Seiten durch. Bei jedem Absatz, jeder Abbildung und jeder Aufgabe erscheint „Notiz“.</li><li>Markierst du vorher Text im Block, steht er als Zitat in der Notiz.</li><li>Bist du fertig, wähl „Issue auf GitHub öffnen“. Die App kopiert dabei deine Notizen, und du fügst sie im Issue ein. Dafür brauchst du ein GitHub-Konto.</li></ol>
+<p class="explainer-feedback-privacy">Deine Notizen bleiben nur in diesem Browser, auf diesem Gerät. Die App sendet nichts. Wenn du die Browserdaten löschst, sind die Notizen weg.</p>
+<p><button type="button" class="explainer-feedback-help-done">Verstanden</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">Neue Notiz zu</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Deine Notiz</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Speichern</button> <button type="button" class="explainer-feedback-cancel">Abbrechen</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Kopieren</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Issue auf GitHub öffnen</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text zum Kopieren" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Alle löschen …</button>
+<span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
+<button type="button" class="explainer-feedback-off">Beenden</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithmen und Programme","root":"../../","repository":"lernapps/informatik-algorithmen","revision":"51538a1","page":{"title":"Verzweigung","order":4}}</script>
+</aside>
+</template>
+<nav class="explainer-pager" aria-label="Weiterblättern"><a rel="prev" href="../../bloecke/bloecke/">Zurück: Programmieren mit Blöcken</a><a rel="next" href="../../bloecke/zaehlschleife/">Weiter: Zählschleife</a></nav>
+<footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
+  </body>
+</html>

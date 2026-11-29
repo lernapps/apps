@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../../assets/index-DVOapkED.js"></script>
+    <link rel="stylesheet" crossorigin href="../../../assets/index-CtncCkFd.css">
+    <title>Sequence – Algorithms and programs</title>
+    <meta name="description" content="Commands one after another in a fixed order: with three command cards you steer Kiko across the board." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../../algorithmen/sequenz/" />
+    <link rel="alternate" hreflang="en" href="../../../en/algorithmen/sequenz/" />
+  </head>
+  <body>
+    <header class="page-header"><nav class="page-languages" aria-label="Language"><ul><li><a href="../../../algorithmen/sequenz/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../en/algorithmen/sequenz/" hreflang="en" lang="en" aria-current="page">English</a></li></ul></nav></header>
+<nav class="explainer-breadcrumbs" aria-label="You are here"><ol><li><a href="../../../en/">Start</a></li><li><a href="../../../en/algorithmen/">What is an algorithm?</a></li><li aria-current="page">Sequence</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite">
+<div class="explainer-title-row">
+<h1>Sequence</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Learn with an AI tutor</summary>
+<p>An AI tutor explains this page to you and helps you with the exercises. Choose your assistant:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistant"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe does not load web pages when the link comes from a button. So we copy the sentence with the link for you. A click on “Learn with Mistral Vibe” opens Mistral Vibe with a short message. Then paste the copied sentence (Ctrl+V, ⌘+V on a Mac) and send it.">Mistral Vibe</option><option value="copy">Another one: copy the text</option></select> <button type="button" class="explainer-tutor-on">Switch on</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Open with Claude</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Open with ChatGPT</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Open with Mistral Vibe</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">You use your own account with the provider. The assistant is not offered by lernapps.net: lernapps only provides the content and the exercises. The choice holds for all pages, on this device only.</p>
+<p><a class="explainer-tutor-guide" href="../../../en/algorithmen/sequenz/tutor/">See what your tutor gets for this page</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧algorithmen/sequenz/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-algorithmen","page":{"id":"sequenz","title":"Sequence","exercises":[{"id":"wo-steht-kiko","section":"einstieg","numbered":false},{"id":"karten-zaehlen","section":"uebung","numbered":false},{"id":"welche-folge","section":"uebung","numbered":false},{"id":"hin-und-zurueck","section":"uebung","numbered":true},{"id":"drehen-ist-schritt","section":"uebung","numbered":false}],"sections":["einstieg","idee","ausprobieren","uebung","weiter"]},"tutor":"algorithmen/sequenz/tutor/","markdown":"algorithmen/sequenz/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">Mia is Kiko</a></li><li><a href="#idee">Three commands in a fixed order</a></li><li><a href="#ausprobieren">Try it yourself</a></li><li><a href="#uebung">Practice</a></li><li><a href="#weiter">Looking back and what comes next</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Mia is Kiko</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="a391fb81" data-block-type="text" data-block-order="1">
+<div class="block-text"><p>In class 7b&#39;s group chat, the evening before computing:</p>
+<p><strong>Frau Berg:</strong> Tomorrow we&#39;ll play again, this time with just three cards: forward, turn left, turn right. Who&#39;s Kiko?</p>
+<p><strong>Mia:</strong> Me again!</p>
+<p><strong>Jona:</strong> Then I&#39;ll lay out the cards 😄</p>
+<p>Here you learn to bring Kiko to the goal with three commands.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="baab7fe6" data-block-type="single-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="wo-steht-kiko">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-wo-steht-kiko" data-id="wo-steht-kiko" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Kiko faces right on the board; the yellow triangle shows which way it is facing. Jona lays the three cards. Which square is Kiko on afterwards?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-sequenz-einstieg.svg" alt="A board with columns 1 to 7 and rows 1 to 6. Kiko stands in column 2, row 4 and faces right on the board. Marked are A in column 3, row 2; B in column 3, row 3; C in column 2, row 2; D in column 3, row 5." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>The board. Dark squares are walls.</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-sequenz-einstieg-karten-en.svg" alt="Three cards, one below the other: 1 move forward, 2 turn left, 3 move forward." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing. Licence: CC-BY-4.0." aria-label="Source: own drawing. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Jona&#39;s cards, from top to bottom</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-wo-steht-kiko" value="0"> <span>Square A</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-steht-kiko" value="1"> <span>Square B</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-steht-kiko" value="2"> <span>Square C</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-steht-kiko" value="3"> <span>Square D</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Square A</strong></p><p>You counted “turn left” as “turn and move one square”. When Kiko turns, it stays on its square.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Square B</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: forward, turn left, forward.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Square C</strong></p><p>That would happen if Kiko turned first. But the first card is “move forward”.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Square D</strong></p><p>You mixed up left and right. Kiko faces right on the board. If it turns left, it faces up the board.</p></li>
+</ul>
+<p class="question-explanation">Forward to column 3, row 4. Turn left: Kiko faces up the board. Forward to column 3, row 3.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Square A</strong></p><p>You counted “turn left” as “turn and move one square”. When Kiko turns, it stays on its square.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Square B</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: forward, turn left, forward.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Square C</strong></p><p>That would happen if Kiko turned first. But the first card is “move forward”.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Square D</strong></p><p>You mixed up left and right. Kiko faces right on the board. If it turns left, it faces up the board.</p></li>
+</ul>
+<p class="question-explanation">Forward to column 3, row 4. Turn left: Kiko faces up the board. Forward to column 3, row 3.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"wo-steht-kiko","text":"Kiko faces right on the board; the yellow triangle shows which way it is facing. Jona lays the three cards. Which square is Kiko on afterwards?","explanation":"Forward to column 3, row 4. Turn left: Kiko faces up the board. Forward to column 3, row 3.","links":[],"material":[{"type":"figure","image":"images/kiko-sequenz-einstieg.svg","alt":"A board with columns 1 to 7 and rows 1 to 6. Kiko stands in column 2, row 4 and faces right on the board. Marked are A in column 3, row 2; B in column 3, row 3; C in column 2, row 2; D in column 3, row 5.","caption":"The board. Dark squares are walls.","source":"own drawing, Kiko after lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-sequenz-einstieg-karten-en.svg","alt":"Three cards, one below the other: 1 move forward, 2 turn left, 3 move forward.","caption":"Jona's cards, from top to bottom","source":"own drawing","licence":"CC-BY-4.0"}],"type":"single-choice","options":[{"text":"Square A","correct":false,"info":"You counted “turn left” as “turn and move one square”. When Kiko turns, it stays on its square."},{"text":"Square B","correct":true,"info":"Right: forward, turn left, forward."},{"text":"Square C","correct":false,"info":"That would happen if Kiko turned first. But the first card is “move forward”."},{"text":"Square D","correct":false,"info":"You mixed up left and right. Kiko faces right on the board. If it turns left, it faces up the board."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="idee">Three commands in a fixed order</h2>
+<div class="explainer-block" data-block="idee/1" data-block-id="6fb9c2bf" data-block-type="text" data-block-order="3">
+<div class="block-text"><p>Kiko knows three commands: <strong>move forward</strong> (one square forward) and <strong>turn left</strong> and <strong>turn right</strong> (a quarter turn on the spot).</p></div>
+</div>
+<div class="explainer-block" data-block="idee/2" data-block-id="316604b5" data-block-type="definition" data-block-order="4">
+<dl class="explainer-definition"><dt><dfn id="begriff-befehl"><a href="../../../en/glossar/#befehl">command</a></dfn></dt><dd><p>A command is a simple instruction that Kiko knows and can carry out directly.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/3" data-block-id="d06b3a49" data-block-type="figure" data-block-order="5">
+<figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-sequenz-drei-befehle-en.svg" alt="Three cards: 1 move forward, 2 turn left, 3 turn right." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Kiko&#39;s three commands as cards</p></figcaption></figure>
+</div>
+<div class="explainer-block" data-block="idee/4" data-block-id="4c3ddf38" data-block-type="definition" data-block-order="6">
+<dl class="explainer-definition"><dt><dfn id="begriff-sequenz"><a href="../../../en/glossar/#sequenz">sequence</a></dfn></dt><dd><p>A sequence is a series of instructions that are carried out one after another, each exactly once, in the order in which they are written.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/5" data-block-id="cba51166" data-block-type="note" data-block-order="7">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Remember</h3>
+<div class="explainer-block" data-block="idee/5/1" data-block-id="dc4c470f" data-block-type="text" data-block-order="8">
+<div class="block-text"><p>Turning only changes the direction Kiko faces; it stays on its square. Left and right are from Kiko&#39;s point of view. Turning the same way twice is a half turn: Kiko then faces back. And the order matters.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="ausprobieren">Try it yourself</h2>
+<div class="explainer-block" data-block="ausprobieren/1" data-block-id="1fcd8f36" data-block-type="text" data-block-order="9">
+<div class="block-text"><p><strong>Without a computer, in threes or fours</strong> (on your own: a board on squared paper, a game piece is Kiko):</p>
+<ol>
+<li>Print the <a href="https://lernapps.net/coding/karten/en/spielfeld.svg" rel="noopener">board</a> and the <a href="https://lernapps.net/coding/karten/en/befehlskarten-1.svg" rel="noopener">command cards</a>, or tape a board on the floor.</li>
+<li>Cut out Kiko, the goal and the walls.</li>
+<li>One person lays the cards one below the other.</li>
+<li>One person is Kiko and follows the cards exactly, from top to bottom.</li>
+<li>Wrong square? Find the wrong card, then swap.</li>
+</ol>
+<p><strong>With a computer:</strong> in the programming workshop (a website) the cards are blocks. A square is called (column|row) there. Bring Kiko to the flag: <a href="https://lernapps.net/coding/en/app/?c=dVTBctw2DP0VDH3Vyk2PusX17CU9ZOq0nbHHB4qCREQUuQGh3dqZnfGHpD35M3rzn_hLMqC0jn2ILiIl4OEBD8BX0yeerJjmXWWoM40ZaUybjF9mjPeb7PwcfOpNZYQkoGm-mg5NYz7QmCA8Pc69wP3MsLU-oqkMxtPPgw1jBkkgHqEPdjDHyojN4wvGJeHiB_dIg0BnM1wThhp-xwE6QrjAHn1AoFiuTM4LDQh_IHmMfQoDVtDZiQRKzKRgf04HHH6QgjFNk9SLQXbezgJ2gvext3EAmuCCQgfROg-MzkuuT2l8WonDZFlT8QhDsqGGj7OUm0vTZGOXlZ_emQYvkLhDhqyJ25XXgPKmFHAg8UmJQIeSZq7h_QKZxbJUi1dvHeYT6BKhTZa7Wit5SBw6LaXc7bSYwbZ3TFG8qcweOVOKRVOXYk-DGk52Z5obc7Y8pjJnV3W9ns7OXp3q6_VU7G4r01tHcTCNQZvFHFXHlEKb_lG8feKDRZZsKhMojvpeCqmuJR_TxDkE_T2RZOXShuTGbJp3vygYZv16c1sZ57F8vzH3hGGDzKiaK5KnWKzW5tlaz9BhhL9xAOQsoF3Q4QRbigNyUbSG66dHH0rzbDGoLi3l0hvqghE-zLzHF8W3pEDC1mEp986KL1rBXZoZ-oJcw29pjqtcX2bLmGHevchbIFqMRaaV7F-J4TNq-BIPOka_tkYmpXnJ6DFCiwccBMhHiJo37NNUiNdvRktmjhla7BMjoHZuiQefZo4UB-gSZohJYEp7BBJIfQ8keaX7itgl8joJDfy6mWwAlfPpkSXrYMW4zkRhjPHNaBRpG-hVf-5ADuSw0hrEQnBp3NocbyuzJzyYRlVHN-qaaK0re2Dm8LIOzikuu4jGjQ1DYhI_YTx_fV730vmJx898fuZ2rHRQ8EfQ65mf_ndjaYkrJEF4fvjvajF_fvh2inNh3XhSeGcHtfq2WDl8fvjXHI_H7w" rel="noopener">open the challenge “Kiko walks to the flag”</a></p>
+<p><strong>Read first, then run:</strong> just predict the path: <a href="https://lernapps.net/coding/en/app/?c=tVTNThwxDH4Vy1zDol7ngoQQHNpDVSohgThkMt4kmplk6zg7XdBKPAjtqY_BjTfhSarMD4UDPbW5jJPxZzuf8_kO15F7LVh9UOgbrLD1bTzcRnbESVs6TPQtU7hFheKlI6zusCGs8DI6H6B7-pXXAh99G49RIYXyxxETNJHSeA42HuNeoejUvqA_eUrQ6ASfOVrWfa8gukBACW4zJNEsFFZwoS1sI-ucFAzUGUcBLslOcYPve6ngjLoG1k-PPForONVBG7dU9jZHDg00GZInl0RBrMuOyTgBp0UoyWq5xRfSDYgj2ExoGLy4mAU4h-CDBS8r-MzUeCMwOG8cDHq33JiSgvQtayaod7O1gq-l_tcxOYcEOjSwixkSEQyOxBGP-6HQyN46WRX-hshdUwiU3aZQ2Ol6xz6IQ4Vb4uRjGLtoYlh7Wxx7vcHqGg-mhQoPVmX9zbqarIuXsxl7o3CtjQ8WKySdBPelozF2dfxecmwjD5pYEirsfGjLd-Q1FejYz6kiH7C6vsOEFZq-QYVB9-U2rwNotgmr6xuFXTQtNVgJZ9qrfwdbSvz_mWYS_nWqm33hufeSsLorraAks59xZNo0N2VWcWmC82F0mRV4Tu6NOOCkJJiENJlNZuNGydySt9B7gYZ6OPPBEpfti1bOI4jjmK1787rrMUy9m43yzjfRBwHdxWBHQZWHzrAeQ5ZXPhd3ylSkUtNAVha1F5VuYz_JfEn9NfOoxnHchCjQxy1NiLheg5e0qA_3Nwq3ngassO4imZZQYa3NOJUydy_D6ciHaSr69lB3NrIX11M4em3PY_FoqeM9zHuw0j9d05-kV5mfHk0Lt5nhgrwQPN__vJjcn-8fljwn2rQgceJZ2-L1MHkZer7_gfv9_jc" rel="noopener">open the challenge “Where does Kiko go?”</a></p></div>
+</div>
+<div class="explainer-block" data-block="ausprobieren/2" data-block-id="19c2f454" data-block-type="figure" data-block-order="10">
+<figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-challenge-sequenz-schulhof.svg" alt="The board of the challenge: Kiko stands in column 2, row 2 and faces right on the board. A path leads 2 squares right, 2 down and 2 right to the goal in column 6, row 4." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>This is what the challenge looks like in the workshop.</p></figcaption></figure>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Practice</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="622131a2" data-block-type="number" data-block-order="11">
+<div class="explainer-exercise explainer-question" id="karten-zaehlen">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-karten-zaehlen" data-id="karten-zaehlen" data-type="number">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">What is the smallest number of cards Kiko needs on this board to reach the goal?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-sequenz-zaehlen.svg" alt="Kiko stands in column 2, row 5 and faces right on the board. The path leads 1 square right, 3 up and 3 right to the goal in column 6, row 2." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Every square forward and every turn is one card.</p></figcaption></figure></div>
+<label class="question-number">Your answer <input type="text" inputmode="decimal" autocomplete="off" name="frage-karten-zaehlen">  </label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> 9</p>
+<p class="question-explanation">7 “move forward” cards and 2 turns: left, then right.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> 9</p>
+<p class="question-explanation">7 “move forward” cards and 2 turns: left, then right.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"karten-zaehlen","text":"What is the smallest number of cards Kiko needs on this board to reach the goal?","explanation":"7 “move forward” cards and 2 turns: left, then right.","links":[],"material":[{"type":"figure","image":"images/kiko-sequenz-zaehlen.svg","alt":"Kiko stands in column 2, row 5 and faces right on the board. The path leads 1 square right, 3 up and 3 right to the goal in column 6, row 2.","caption":"Every square forward and every turn is one card.","source":"own drawing, Kiko after lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"number","answer":9,"tolerance":0,"mistakes":[{"answer":7,"message":"You only counted the squares. Turns are cards too."},{"answer":8,"message":"Count the turns again: Kiko turns at each of the two bends."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="ac812457" data-block-type="single-choice" data-block-order="12">
+<div class="explainer-exercise explainer-question" id="welche-folge">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-welche-folge" data-id="welche-folge" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Kiko faces up the board. Which sequence takes it to the goal? (For short: forward, left, right.)</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-sequenz-auswahl.svg" alt="Kiko stands in column 2, row 4 and faces up the board. The path leads 2 squares up and then 3 squares right to the goal in column 5, row 2." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>A path with one bend</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-welche-folge" value="0"> <span>forward, forward, right, forward, forward, forward</span></label>
+<label class="question-option"><input type="radio" name="frage-welche-folge" value="1"> <span>forward, forward, left, forward, forward, forward</span></label>
+<label class="question-option"><input type="radio" name="frage-welche-folge" value="2"> <span>forward, forward, forward, right, forward, forward</span></label>
+<label class="question-option"><input type="radio" name="frage-welche-folge" value="3"> <span>right, forward, forward, forward, forward, forward</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>forward, forward, right, forward, forward, forward</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: 2 squares up, turn right, 3 squares to the goal.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>forward, forward, left, forward, forward, forward</strong></p><p>Turning left makes Kiko face the wall. From its point of view the goal is on the right.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>forward, forward, forward, right, forward, forward</strong></p><p>On the third “forward” Kiko walks into the wall. The bend comes after 2 squares.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>right, forward, forward, forward, forward, forward</strong></p><p>The cards are right, the order is not: Kiko walks into the wall.</p></li>
+</ul>
+<p class="question-explanation">First go straight to the bend, then turn, then go on to the goal.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>forward, forward, right, forward, forward, forward</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: 2 squares up, turn right, 3 squares to the goal.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>forward, forward, left, forward, forward, forward</strong></p><p>Turning left makes Kiko face the wall. From its point of view the goal is on the right.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>forward, forward, forward, right, forward, forward</strong></p><p>On the third “forward” Kiko walks into the wall. The bend comes after 2 squares.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>right, forward, forward, forward, forward, forward</strong></p><p>The cards are right, the order is not: Kiko walks into the wall.</p></li>
+</ul>
+<p class="question-explanation">First go straight to the bend, then turn, then go on to the goal.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"welche-folge","text":"Kiko faces up the board. Which sequence takes it to the goal? (For short: forward, left, right.)","explanation":"First go straight to the bend, then turn, then go on to the goal.","links":[],"material":[{"type":"figure","image":"images/kiko-sequenz-auswahl.svg","alt":"Kiko stands in column 2, row 4 and faces up the board. The path leads 2 squares up and then 3 squares right to the goal in column 5, row 2.","caption":"A path with one bend","source":"own drawing, Kiko after lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"single-choice","options":[{"text":"forward, forward, right, forward, forward, forward","correct":true,"info":"Right: 2 squares up, turn right, 3 squares to the goal."},{"text":"forward, forward, left, forward, forward, forward","correct":false,"info":"Turning left makes Kiko face the wall. From its point of view the goal is on the right."},{"text":"forward, forward, forward, right, forward, forward","correct":false,"info":"On the third “forward” Kiko walks into the wall. The bend comes after 2 squares."},{"text":"right, forward, forward, forward, forward, forward","correct":false,"info":"The cards are right, the order is not: Kiko walks into the wall."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="7d57ffd4" data-block-type="generated" data-block-order="13">
+<div class="explainer-exercise explainer-generated" id="hin-und-zurueck">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="explainer-live" hidden></div>
+<p class="explainer-worked-intro">Three worked tasks, each with its solution:</p>
+<ol class="explainer-worked"><li class="explainer-worked-task"><p class="explainer-task-number">Task no. 1</p><p class="explainer-task">Kiko is in a long, straight corridor. It moves forward 3 times, turns right twice and moves forward 2 times. How many squares is Kiko away from its starting square now?</p><details class="explainer-hint"><summary>Hint</summary><p>Which way does Kiko face after two right turns?</p></details><details class="explainer-solution"><summary>Solution</summary><ol class="explainer-steps"><li>After moving forward 3 times, Kiko is 3 squares from the start.</li><li>Two quarter turns to the right make a half turn. Kiko now faces back towards the start.</li><li>It goes 2 squares back. Distance from the start: 3 − 2 = 1.</li></ol><p><strong>Right answer:</strong> 1</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Task no. 2</p><p class="explainer-task">Kiko is in a long, straight corridor. It moves forward 8 times, turns right twice and moves forward 5 times. How many squares is Kiko away from its starting square now?</p><details class="explainer-hint"><summary>Hint</summary><p>Which way does Kiko face after two right turns?</p></details><details class="explainer-solution"><summary>Solution</summary><ol class="explainer-steps"><li>After moving forward 8 times, Kiko is 8 squares from the start.</li><li>Two quarter turns to the right make a half turn. Kiko now faces back towards the start.</li><li>It goes 5 squares back. Distance from the start: 8 − 5 = 3.</li></ol><p><strong>Right answer:</strong> 3</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Task no. 3</p><p class="explainer-task">Kiko is in a long, straight corridor. It moves forward 7 times, turns right twice and moves forward 4 times. How many squares is Kiko away from its starting square now?</p><details class="explainer-hint"><summary>Hint</summary><p>Which way does Kiko face after two right turns?</p></details><details class="explainer-solution"><summary>Solution</summary><ol class="explainer-steps"><li>After moving forward 7 times, Kiko is 7 squares from the start.</li><li>Two quarter turns to the right make a half turn. Kiko now faces back towards the start.</li><li>It goes 4 squares back. Distance from the start: 7 − 4 = 3.</li></ol><p><strong>Right answer:</strong> 3</p></details></li></ol>
+<script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"en","spec":{"type":"generated","id":"hin-und-zurueck","given":{"a":{"int":[3,9]},"b":{"int":[2,8]}},"where":["b \u003c a","a != 2 * b"],"task":{"text":{"de":"Kiko steht in einem langen, geraden Gang. Er geht {{a}}-mal vorwärts, dreht sich zweimal nach rechts und geht {{b}}-mal vorwärts. Wie viele Felder ist Kiko jetzt von seinem Startfeld entfernt?","en":"Kiko is in a long, straight corridor. It moves forward {{a}} times, turns right twice and moves forward {{b}} times. How many squares is Kiko away from its starting square now?"}},"answer":{"value":"a - b","compare":{"number":{"format":"integer"}}},"mistakes":[{"value":"a + b","message":{"de":"Zweimal rechts drehen ist eine halbe Drehung. Die {{b}} Schritte gehen zurück zum Start.","en":"Turning right twice is a half turn. So the {{b}} steps go back towards the start."}},{"value":"a","message":{"de":"Du hast nur bis zum Drehen gezählt. Danach geht Kiko {{b}} Felder zurück.","en":"You only counted up to the turn. After that, Kiko goes {{b}} squares back."}},{"value":"b","message":{"de":"Das sind nur die Schritte nach dem Drehen. Vorher ging Kiko {{a}} Felder.","en":"Those are only the steps after turning. Before that, Kiko went {{a}} squares."}}],"hint":{"de":"Wohin schaut Kiko nach zwei Rechtsdrehungen?","en":"Which way does Kiko face after two right turns?"},"steps":[{"de":"Nach {{a}}-mal vorwärts ist Kiko {{a}} Felder vom Start entfernt.","en":"After moving forward {{a}} times, Kiko is {{a}} squares from the start."},{"de":"Zwei Vierteldrehungen nach rechts sind eine halbe Drehung. Kiko schaut jetzt zum Start zurück.","en":"Two quarter turns to the right make a half turn. Kiko now faces back towards the start."},{"de":"Er geht {{b}} Felder zurück. Abstand zum Start: {{a}} − {{b}} = {{answer}}.","en":"It goes {{b}} squares back. Distance from the start: {{a}} − {{b}} = {{answer}}."}]},"templates":{"en":{"task":"Kiko is in a long, straight corridor. It moves forward ⟦a⟧ times, turns right twice and moves forward ⟦b⟧ times. How many squares is Kiko away from its starting square now?","steps":["After moving forward ⟦a⟧ times, Kiko is ⟦a⟧ squares from the start.","Two quarter turns to the right make a half turn. Kiko now faces back towards the start.","It goes ⟦b⟧ squares back. Distance from the start: ⟦a⟧ − ⟦b⟧ = ⟦answer⟧."],"hint":"Which way does Kiko face after two right turns?","messages":["Turning right twice is a half turn. So the ⟦b⟧ steps go back towards the start.","You only counted up to the turn. After that, Kiko goes ⟦b⟧ squares back.","Those are only the steps after turning. Before that, Kiko went ⟦a⟧ squares."]}},"data":{},"seeds":[1,2,3,4,5,6,7,8,10,11,17,18,22,23,25,26,30,35,48,51,53,60,61,78,82],"texts":{"newTask":"New task","practice":"Practise yourself, with new tasks each time:","hint":"Hint","solution":"Solution","taskNumber":"Task no. {n}"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="e1f5db9d" data-block-type="true-false" data-block-order="14">
+<div class="explainer-exercise explainer-question" id="drehen-ist-schritt">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-drehen-ist-schritt" data-id="drehen-ist-schritt" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Selin says: “The card ‘turn left’ takes Kiko one square to the left.” Is that true?</legend>
+<label class="question-option"><input type="radio" name="frage-drehen-ist-schritt" value="true"> <span>True</span></label>
+<label class="question-option"><input type="radio" name="frage-drehen-ist-schritt" value="false"> <span>False</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> The statement is false.</p>
+<p class="question-explanation">Turning does not move Kiko off its square. Only after that does “move forward” take it to the square that was on its left before.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> The statement is false.</p>
+<p class="question-explanation">Turning does not move Kiko off its square. Only after that does “move forward” take it to the square that was on its left before.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"drehen-ist-schritt","text":"Selin says: “The card ‘turn left’ takes Kiko one square to the left.” Is that true?","explanation":"Turning does not move Kiko off its square. Only after that does “move forward” take it to the square that was on its left before.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="weiter">Looking back and what comes next</h2>
+<div class="explainer-block" data-block="weiter/1" data-block-id="021ce3dd" data-block-type="text" data-block-order="15">
+<div class="block-text"><p>Your first sequence has taken Kiko to the goal. That ends the chapter. <strong>Mia</strong> writes: “Jona had to lay new cards for every wall.” In the next chapter Kiko carries out the commands itself and then learns to notice walls.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Found a mistake or have an idea for this app?</span> <button type="button" class="explainer-feedback-switch">Give feedback on “Algorithms and programs”</button></p>
+</main>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Help</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Collapse the bar" title="Collapse the bar"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Expand the feedback bar</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">How to give feedback</h3>
+<ol><li>Go through the pages. Every paragraph, figure and exercise shows “Note”.</li><li>If you mark text in the block first, the note quotes it.</li><li>When you are done, choose “Open an issue on GitHub”. The app copies your notes, and you paste them into the issue. You need a GitHub account for this.</li></ol>
+<p class="explainer-feedback-privacy">Your notes stay in this browser on this device only. The app sends nothing. If you clear the browser's data, the notes are gone.</p>
+<p><button type="button" class="explainer-feedback-help-done">Got it</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">New note on</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Your note</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Save</button> <button type="button" class="explainer-feedback-cancel">Cancel</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Copy</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Open an issue on GitHub</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text to copy" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Delete all …</button>
+<span class="explainer-feedback-local">Kept in this browser only</span>
+<button type="button" class="explainer-feedback-off">End</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithms and programs","root":"../../../en/","repository":"lernapps/informatik-algorithmen","revision":"51538a1","page":{"title":"Sequence","order":2}}</script>
+</aside>
+</template>
+<nav class="explainer-pager" aria-label="Page through"><a rel="prev" href="../../../en/algorithmen/eigenschaften/">Back: Properties of algorithms</a><a rel="next" href="../../../en/bloecke/bloecke/">Next: Programming with blocks</a></nav>
+<footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
+  </body>
+</html>
