@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../../assets/index-B4RXH8__.js"></script>
+    <link rel="modulepreload" crossorigin href="../../../assets/tasks-y2q-kkuo-Yb6NJRvp.js">
+    <link rel="stylesheet" crossorigin href="../../../assets/index-CfActTfm.css">
+    <title>The data model: entities and attributes – Storing and finding data: databases</title>
+    <meta name="description" content="Describing a part of the real world with entities and attributes, and drawing it as a diagram." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../../ordnen/datenmodell/" />
+    <link rel="alternate" hreflang="en" href="../../../en/ordnen/datenmodell/" />
+    <script type="module" crossorigin src="../../../assets/islands-CrYn6OtJ.js"></script>
+  </head>
+  <body>
+    <div class="explainer-progress" role="progressbar" aria-valuenow="2" aria-valuemin="1" aria-valuemax="12" aria-label="Page 2 of 12"><span class="explainer-progress-fill" style="width: 17%"></span></div>
+<header class="page-header"><nav class="page-languages" aria-label="Language"><ul><li><a href="../../../ordnen/datenmodell/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../en/ordnen/datenmodell/" hreflang="en" lang="en" aria-current="page">English</a></li></ul></nav></header>
+<div class="explainer-layout">
+<aside class="explainer-sidebar">
+<details class="explainer-nav">
+<summary class="explainer-nav-toggle"><span class="explainer-nav-burger" aria-hidden="true">☰</span><span>Contents</span></summary>
+<nav class="explainer-nav-body" aria-label="Learning path">
+<p class="explainer-nav-overview"><a href="../../../en/">← Overview</a></p>
+<ol class="explainer-nav-chapters"><li><details class="explainer-nav-chapter" open><summary>Organising data</summary><ul class="explainer-nav-pages"><li><a href="../../../en/ordnen/datenbanken/" data-page-key="ordnen/datenbanken">What are databases for?</a></li><li><a href="../../../en/ordnen/datenmodell/" data-page-key="ordnen/datenmodell" aria-current="page">The data model: entities and attributes</a></li><li class="explainer-nav-recap"><a href="../../../en/ordnen/datentypen/" data-page-key="ordnen/datentypen">What you need here: data types</a></li><li><a href="../../../en/ordnen/tabellenschema/" data-page-key="ordnen/tabellenschema">From the model to the table schema</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Creating and querying tables</summary><ul class="explainer-nav-pages"><li><a href="../../../en/anlegen/primaerschluessel/" data-page-key="anlegen/primaerschluessel">The primary key</a></li><li><a href="../../../en/anlegen/anlegen/" data-page-key="anlegen/anlegen">Creating a table</a></li><li class="explainer-nav-recap"><a href="../../../en/anlegen/bedingungen/" data-page-key="anlegen/bedingungen">What you need here: comparisons and AND, OR</a></li><li><a href="../../../en/anlegen/abfragen/" data-page-key="anlegen/abfragen">Finding data with SELECT and WHERE</a></li><li><a href="../../../en/anlegen/zaehlen/" data-page-key="anlegen/zaehlen">Sorting and counting</a></li><li><a href="../../../en/anlegen/aendern/" data-page-key="anlegen/aendern">Changing and deleting records</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Linking tables</summary><ul class="explainer-nav-pages"><li><a href="../../../en/verknuepfen/redundanz/" data-page-key="verknuepfen/redundanz">Stored twice, soon contradictory</a></li><li><a href="../../../en/verknuepfen/beziehungen/" data-page-key="verknuepfen/beziehungen">Linking tables with foreign keys</a></li></ul></details></li></ol>
+<p class="explainer-nav-footer"><a href="../../../en/glossar/">Glossary</a></p>
+</nav>
+</details>
+</aside>
+<div class="explainer-content">
+<nav class="explainer-breadcrumbs" aria-label="You are here"><ol><li><a href="../../../en/">Start</a></li><li><a href="../../../en/ordnen/">Organising data</a></li><li aria-current="page">The data model: entities and attributes</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-task-start="first" data-storage="informatik-datenbanken" data-page-key="ordnen/datenmodell">
+<div class="explainer-title-row">
+<h1>The data model: entities and attributes</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Learn with an AI tutor</summary>
+<p>An AI tutor explains this page to you and helps you with the exercises. Choose your assistant:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistant"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe does not load web pages when the link comes from a button. So we copy the sentence with the link for you. A click on “Learn with Mistral Vibe” opens Mistral Vibe with a short message. Then paste the copied sentence (Ctrl+V, ⌘+V on a Mac) and send it.">Mistral Vibe</option><option value="copy">Another one: copy the text</option></select> <button type="button" class="explainer-tutor-on">Switch on</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Open with Claude</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Open with ChatGPT</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Open with Mistral Vibe</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">You use your own account with the provider. The assistant is not offered by lernapps.net: lernapps only provides the content and the exercises. The choice holds for all pages, on this device only.</p>
+<p><a class="explainer-tutor-guide" href="../../../en/ordnen/datenmodell/tutor/">See what your tutor gets for this page</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧ordnen/datenmodell/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-datenbanken","page":{"id":"datenmodell","title":"The data model: entities and attributes","exercises":[{"id":"was-ist-gleich","section":"einstieg","numbered":false},{"id":"begriffe-zuordnen","section":"uebung","numbered":false},{"id":"wert-und-attribut","section":"uebung","numbered":false},{"id":"attribute-von-buch","section":"uebung","numbered":false},{"id":"fehler-im-modell","section":"uebung","numbered":false}],"sections":["einstieg","erklaerung","beispiel","uebung"]},"tutor":"ordnen/datenmodell/tutor/","markdown":"ordnen/datenmodell/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">What is on every card?</a></li><li><a href="#erklaerung">Object, entity, attribute</a></li><li><a href="#beispiel">The library's model</a></li><li><a href="#uebung">Exercise</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">What is on every card?</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="1fe0264d" data-block-type="text" data-block-order="1">
+<div class="block-text"><p><strong>Mia:</strong> I&#39;ve looked at the cards. They all show the same things: title, author, genre, year and pages.</p>
+<p><strong>Ben:</strong> And who borrows a book? That isn&#39;t written anywhere.</p>
+<p><strong>Selin:</strong> Then we need two things: books and readers.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="759d2324" data-block-type="single-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="was-ist-gleich">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-was-ist-gleich" data-id="was-ist-gleich" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">One card says: “Die Spur im Nebel, Mira Falkner, Krimi, 2019, 212 pages”. Another says: “Torjäger, Kemal Sander, Sport, 2020, 180 pages”. What do both cards have in common?</legend>
+<label class="question-option"><input type="radio" name="frage-was-ist-gleich" value="0"> <span>The kind of information, but not the contents</span></label>
+<label class="question-option"><input type="radio" name="frage-was-ist-gleich" value="1"> <span>The contents, but not the kind of information</span></label>
+<label class="question-option"><input type="radio" name="frage-was-ist-gleich" value="2"> <span>Nothing, they are different books</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The kind of information, but not the contents</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: both have a title, an author, a genre, a year and a number of pages. What they say is different.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>The contents, but not the kind of information</strong></p><p>The contents are different: another title, another year. What is the same is which information there is.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Nothing, they are different books</strong></p><p>They are different books, but both cards have the same pieces of information.</p></li>
+</ul>
+<p class="question-explanation">All books are described with the same information. That is the idea behind a data model.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The kind of information, but not the contents</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: both have a title, an author, a genre, a year and a number of pages. What they say is different.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>The contents, but not the kind of information</strong></p><p>The contents are different: another title, another year. What is the same is which information there is.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Nothing, they are different books</strong></p><p>They are different books, but both cards have the same pieces of information.</p></li>
+</ul>
+<p class="question-explanation">All books are described with the same information. That is the idea behind a data model.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"was-ist-gleich","text":"One card says: “Die Spur im Nebel, Mira Falkner, Krimi, 2019, 212 pages”. Another says: “Torjäger, Kemal Sander, Sport, 2020, 180 pages”. What do both cards have in common?","explanation":"All books are described with the same information. That is the idea behind a data model.","links":[],"type":"single-choice","options":[{"text":"The kind of information, but not the contents","correct":true,"info":"Exactly: both have a title, an author, a genre, a year and a number of pages. What they say is different."},{"text":"The contents, but not the kind of information","correct":false,"info":"The contents are different: another title, another year. What is the same is which information there is."},{"text":"Nothing, they are different books","correct":false,"info":"They are different books, but both cards have the same pieces of information."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="erklaerung">Object, entity, attribute</h2>
+<div class="explainer-block" data-block="erklaerung/1" data-block-id="640413a9" data-block-type="text" data-block-order="3">
+<div class="block-text"><p>On this page you learn to describe a part of the real world so that a database can store it: with a
+<strong>data model</strong>.</p></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/2" data-block-id="49117127" data-block-type="definition" data-block-order="4">
+<dl class="explainer-definition"><dt><dfn id="begriff-objekt"><a href="../../../en/glossar/#objekt">object</a></dfn></dt><dd><p>One single real thing, for example the book “Die Spur im Nebel” on the shelf.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/3" data-block-id="ebe50e48" data-block-type="definition" data-block-order="5">
+<dl class="explainer-definition"><dt><dfn id="begriff-objekttyp"><a href="../../../en/glossar/#objekttyp">entity</a></dfn></dt><dd><p>The category of objects of the same kind, for example Book. In German schools it is also called Entitätstyp or Klasse.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/4" data-block-id="3d417c47" data-block-type="definition" data-block-order="6">
+<dl class="explainer-definition"><dt><dfn id="begriff-attribut"><a href="../../../en/glossar/#attribut">attribute</a></dfn></dt><dd><p>A property that every object of an entity has, for example titel (title).</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/5" data-block-id="6a779152" data-block-type="table" data-block-order="7">
+<div class="block-table" role="region" aria-label="The object “Die Spur im Nebel”: each attribute with its value" tabindex="0"><table><caption>The object “Die Spur im Nebel”: each attribute with its value</caption><thead><tr><th scope="col">Attribute</th><th scope="col">Value</th></tr></thead><tbody><tr><td>titel</td><td>Die Spur im Nebel</td></tr><tr><td>genre</td><td>Krimi</td></tr><tr><td>seiten</td><td>212</td></tr></tbody></table></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/6" data-block-id="81e0ac4a" data-block-type="definition" data-block-order="8">
+<dl class="explainer-definition"><dt><dfn id="begriff-attributwert"><a href="../../../en/glossar/#attributwert">value</a></dfn></dt><dd><p>What one object has in an attribute, for example “Die Spur im Nebel”.</p></dd></dl>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="beispiel">The library's model</h2>
+<div class="explainer-block" data-block="beispiel/1" data-block-id="5294617b" data-block-type="text" data-block-order="9">
+<div class="block-text"><p>In the diagram, each entity is a box. Its name is at the top, in the singular. Its attributes are listed
+below. The values are not in the diagram: they go into the tables later. The attribute names are German:
+titel = title, autor = author, jahr = year, seiten = pages, vorname = first name, klasse = class.</p></div>
+</div>
+<div class="explainer-block" data-block="beispiel/2" data-block-id="96f595a3" data-block-type="vue-component" data-block-order="10">
+<div class="explainer-component" data-component="DatenModell">
+<div class="explainer-island" hidden><div class="datenmodell" data-v-ae403990><div class="datenmodell-reihe" data-v-ae403990><!--[--><!--[--><div class="datenmodell-kasten" data-v-ae403990><p class="datenmodell-name" data-v-ae403990>Book</p><ul class="datenmodell-attribute" data-v-ae403990><!--[--><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>titel</span><span class="" aria-hidden="true" data-v-ae403990>titel</span><!----><!----></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>autor</span><span class="" aria-hidden="true" data-v-ae403990>autor</span><!----><!----></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>genre</span><span class="" aria-hidden="true" data-v-ae403990>genre</span><!----><!----></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>jahr</span><span class="" aria-hidden="true" data-v-ae403990>jahr</span><!----><!----></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>seiten</span><span class="" aria-hidden="true" data-v-ae403990>seiten</span><!----><!----></li><!--]--></ul></div><div class="datenmodell-luecke" aria-hidden="true" data-v-ae403990></div><!--]--><!--[--><div class="datenmodell-kasten" data-v-ae403990><p class="datenmodell-name" data-v-ae403990>Reader</p><ul class="datenmodell-attribute" data-v-ae403990><!--[--><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>vorname</span><span class="" aria-hidden="true" data-v-ae403990>vorname</span><!----><!----></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>klasse</span><span class="" aria-hidden="true" data-v-ae403990>klasse</span><!----><!----></li><!--]--></ul></div><!----><!--]--><!--]--></div><!----></div></div>
+<div class="explainer-nojs"><p>The library&#39;s data model with two entities. Book has the attributes titel, autor, genre, jahr and seiten. Reader has the attributes vorname and klasse.</p></div>
+<script type="application/json" class="explainer-component-props">{"boxes":[{"name":"Book","attributes":[{"name":"titel"},{"name":"autor"},{"name":"genre"},{"name":"jahr"},{"name":"seiten"}]},{"name":"Reader","attributes":[{"name":"vorname"},{"name":"klasse"}]}],"words":{"key":"primary key","foreign":"foreign key","zahl":"integer","kommazahl":"decimal number","text":"text","wahrheitswert":"Boolean"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="beispiel/3" data-block-id="8a0815d9" data-block-type="note" data-block-order="11">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Remember</h3>
+<div class="explainer-block" data-block="beispiel/3/1" data-block-id="60f3c3e2" data-block-type="text" data-block-order="12">
+<div class="block-text"><p>One box stands for all books, not for one particular book. An attribute has exactly one value for
+each object. So “Krimi” is not an attribute but a value of the attribute genre.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Exercise</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="8a50285b" data-block-type="matching" data-block-order="13">
+<div class="explainer-exercise explainer-question" id="begriffe-zuordnen">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-begriffe-zuordnen" data-id="begriffe-zuordnen" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Match each example from the library with the right term.</legend>
+<p class="question-hint">Choose the match for each entry.</p>
+<ul class="question-pairs">
+<li><label><span>Book</span> <select name="frage-begriffe-zuordnen-0" data-left="0"><option value="">please choose</option><option value="3">value</option><option value="2">attribute</option><option value="0">entity</option><option value="1">object</option></select></label></li>
+<li><label><span>the book “Torjäger” on the shelf</span> <select name="frage-begriffe-zuordnen-1" data-left="1"><option value="">please choose</option><option value="3">value</option><option value="2">attribute</option><option value="0">entity</option><option value="1">object</option></select></label></li>
+<li><label><span>seiten (pages)</span> <select name="frage-begriffe-zuordnen-2" data-left="2"><option value="">please choose</option><option value="3">value</option><option value="2">attribute</option><option value="0">entity</option><option value="1">object</option></select></label></li>
+<li><label><span>180</span> <select name="frage-begriffe-zuordnen-3" data-left="3"><option value="">please choose</option><option value="3">value</option><option value="2">attribute</option><option value="0">entity</option><option value="1">object</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> Book – entity; the book “Torjäger” on the shelf – object; seiten (pages) – attribute; 180 – value</p>
+<p class="question-explanation">Book is the entity, “Torjäger” one single book. seiten is a property of every book, 180 its value for “Torjäger”.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> Book – entity; the book “Torjäger” on the shelf – object; seiten (pages) – attribute; 180 – value</p>
+<p class="question-explanation">Book is the entity, “Torjäger” one single book. seiten is a property of every book, 180 its value for “Torjäger”.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"begriffe-zuordnen","text":"Match each example from the library with the right term.","explanation":"Book is the entity, “Torjäger” one single book. seiten is a property of every book, 180 its value for “Torjäger”.","links":[],"hint":"An object is one single thing, an entity the kind, an attribute a property, a value its content.","type":"matching","pairs":[{"left":"Book","right":"entity"},{"left":"the book “Torjäger” on the shelf","right":"object"},{"left":"seiten (pages)","right":"attribute"},{"left":"180","right":"value"}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="72b9e962" data-block-type="matching" data-block-order="14">
+<div class="explainer-exercise explainer-question" id="wert-und-attribut">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-wert-und-attribut" data-id="wert-und-attribut" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Which attribute does each value belong to?</legend>
+<p class="question-hint">Choose the match for each entry.</p>
+<ul class="question-pairs">
+<li><label><span>“Die Insel aus Glas”</span> <select name="frage-wert-und-attribut-0" data-left="0"><option value="">please choose</option><option value="1">genre</option><option value="3">klasse (class)</option><option value="0">titel (title)</option><option value="2">jahr (year)</option></select></label></li>
+<li><label><span>Abenteuer (adventure)</span> <select name="frage-wert-und-attribut-1" data-left="1"><option value="">please choose</option><option value="1">genre</option><option value="3">klasse (class)</option><option value="0">titel (title)</option><option value="2">jahr (year)</option></select></label></li>
+<li><label><span>2010</span> <select name="frage-wert-und-attribut-2" data-left="2"><option value="">please choose</option><option value="1">genre</option><option value="3">klasse (class)</option><option value="0">titel (title)</option><option value="2">jahr (year)</option></select></label></li>
+<li><label><span>9b</span> <select name="frage-wert-und-attribut-3" data-left="3"><option value="">please choose</option><option value="1">genre</option><option value="3">klasse (class)</option><option value="0">titel (title)</option><option value="2">jahr (year)</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> “Die Insel aus Glas” – titel (title); Abenteuer (adventure) – genre; 2010 – jahr (year); 9b – klasse (class)</p>
+<p class="question-explanation">Each value belongs to exactly one attribute. 9b is a value of klasse in the entity Reader.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> “Die Insel aus Glas” – titel (title); Abenteuer (adventure) – genre; 2010 – jahr (year); 9b – klasse (class)</p>
+<p class="question-explanation">Each value belongs to exactly one attribute. 9b is a value of klasse in the entity Reader.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"wert-und-attribut","text":"Which attribute does each value belong to?","explanation":"Each value belongs to exactly one attribute. 9b is a value of klasse in the entity Reader.","links":[],"hint":"For each value ask: is it a title, a kind of book, a year or a class?","type":"matching","pairs":[{"left":"“Die Insel aus Glas”","right":"titel (title)"},{"left":"Abenteuer (adventure)","right":"genre"},{"left":"2010","right":"jahr (year)"},{"left":"9b","right":"klasse (class)"}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="ecb9e9b3" data-block-type="multiple-choice" data-block-order="15">
+<div class="explainer-exercise explainer-question" id="attribute-von-buch">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-attribute-von-buch" data-id="attribute-von-buch" data-type="multiple-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Which of these are attributes of the entity Book? Choose all that fit.</legend>
+<label class="question-option"><input type="checkbox" name="frage-attribute-von-buch" value="0"> <span>autor (author)</span></label>
+<label class="question-option"><input type="checkbox" name="frage-attribute-von-buch" value="1"> <span>seiten (pages)</span></label>
+<label class="question-option"><input type="checkbox" name="frage-attribute-von-buch" value="2"> <span>Fantasy</span></label>
+<label class="question-option"><input type="checkbox" name="frage-attribute-von-buch" value="3"> <span>Lea</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>autor (author)</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Yes: every book has an author.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>seiten (pages)</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Yes: every book has a number of pages.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Fantasy</strong></p><p>Fantasy is a value of the attribute genre, not an attribute.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Lea</strong></p><p>Lea is an object, of the entity Reader, not Book.</p></li>
+</ul>
+<p class="question-explanation">Attributes are properties that every book has. Values and single objects are not attributes.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>autor (author)</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Yes: every book has an author.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>seiten (pages)</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Yes: every book has a number of pages.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Fantasy</strong></p><p>Fantasy is a value of the attribute genre, not an attribute.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Lea</strong></p><p>Lea is an object, of the entity Reader, not Book.</p></li>
+</ul>
+<p class="question-explanation">Attributes are properties that every book has. Values and single objects are not attributes.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"attribute-von-buch","text":"Which of these are attributes of the entity Book? Choose all that fit.","explanation":"Attributes are properties that every book has. Values and single objects are not attributes.","links":[],"type":"multiple-choice","options":[{"text":"autor (author)","correct":true,"info":"Yes: every book has an author."},{"text":"seiten (pages)","correct":true,"info":"Yes: every book has a number of pages."},{"text":"Fantasy","correct":false,"info":"Fantasy is a value of the attribute genre, not an attribute."},{"text":"Lea","correct":false,"info":"Lea is an object, of the entity Reader, not Book."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="505bb74e" data-block-type="single-choice" data-block-order="16">
+<div class="explainer-exercise explainer-question" id="fehler-im-modell">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-fehler-im-modell" data-id="fehler-im-modell" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Tom has drawn a box for the data model. What is wrong with it?</legend>
+<div class="question-material"><div class="block-table" role="region" aria-label="Tom's box for the entity Book" tabindex="0"><table><caption>Tom's box for the entity Book</caption><thead><tr><th scope="col">Book</th></tr></thead><tbody><tr><td>titel</td></tr><tr><td>Krimi</td></tr><tr><td>seiten</td></tr></tbody></table></div></div>
+<label class="question-option"><input type="radio" name="frage-fehler-im-modell" value="0"> <span>Krimi is a value, not an attribute.</span></label>
+<label class="question-option"><input type="radio" name="frage-fehler-im-modell" value="1"> <span>The name must be Books.</span></label>
+<label class="question-option"><input type="radio" name="frage-fehler-im-modell" value="2"> <span>seiten is a value, not an attribute.</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Krimi is a value, not an attribute.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: Krimi is a value of the attribute genre. The attribute genre would be right.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>The name must be Books.</strong></p><p>An entity has a singular name: Book. The box stands for all books.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>seiten is a value, not an attribute.</strong></p><p>seiten is a property of every book, so it is an attribute. A value would be, for example, 212.</p></li>
+</ul>
+<p class="question-explanation">Only attributes go into a box. Values like Krimi go into the table later.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Krimi is a value, not an attribute.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: Krimi is a value of the attribute genre. The attribute genre would be right.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>The name must be Books.</strong></p><p>An entity has a singular name: Book. The box stands for all books.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>seiten is a value, not an attribute.</strong></p><p>seiten is a property of every book, so it is an attribute. A value would be, for example, 212.</p></li>
+</ul>
+<p class="question-explanation">Only attributes go into a box. Values like Krimi go into the table later.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"fehler-im-modell","text":"Tom has drawn a box for the data model. What is wrong with it?","explanation":"Only attributes go into a box. Values like Krimi go into the table later.","links":[],"material":[{"type":"table","caption":"Tom's box for the entity Book","header":["Book"],"rows":[["titel"],["Krimi"],["seiten"]]}],"type":"single-choice","options":[{"text":"Krimi is a value, not an attribute.","correct":true,"info":"Exactly: Krimi is a value of the attribute genre. The attribute genre would be right."},{"text":"The name must be Books.","correct":false,"info":"An entity has a singular name: Book. The box stands for all books."},{"text":"seiten is a value, not an attribute.","correct":false,"info":"seiten is a property of every book, so it is an attribute. A value would be, for example, 212."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="e99854ac" data-block-type="text" data-block-order="17">
+<div class="block-text"><p><strong>Frau Berg:</strong> Your model is ready. Soon we turn it into tables. For that, each attribute first needs a data type.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Found a mistake or have an idea for this app?</span> <button type="button" class="explainer-feedback-switch">Give feedback on “Storing and finding data: databases”</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Page through"><a rel="prev" href="../../../en/ordnen/datenbanken/">Back: What are databases for?</a><a rel="next" href="../../../en/ordnen/datentypen/">Next: What you need here: data types</a></nav>
+</div>
+</div>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Help</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Collapse the bar" title="Collapse the bar"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Expand the feedback bar</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">How to give feedback</h3>
+<ol><li>Go through the pages. Every paragraph, figure and exercise shows “Note”.</li><li>If you mark text in the block first, the note quotes it.</li><li>When you are done, choose “Open an issue on GitHub”. The app copies your notes, and you paste them into the issue. You need a GitHub account for this.</li></ol>
+<p class="explainer-feedback-privacy">Your notes stay in this browser on this device only. The app sends nothing. If you clear the browser's data, the notes are gone.</p>
+<p><button type="button" class="explainer-feedback-help-done">Got it</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">New note on</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Your note</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Save</button> <button type="button" class="explainer-feedback-cancel">Cancel</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Copy</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Open an issue on GitHub</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text to copy" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Delete all …</button>
+<span class="explainer-feedback-local">Kept in this browser only</span>
+<button type="button" class="explainer-feedback-off">End</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"a436967","page":{"title":"The data model: entities and attributes","order":1}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
+  </body>
+</html>

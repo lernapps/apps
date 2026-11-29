@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../assets/index-B4RXH8__.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/tasks-y2q-kkuo-Yb6NJRvp.js">
+    <link rel="stylesheet" crossorigin href="../../assets/index-CfActTfm.css">
+    <title>Tabellen verknüpfen mit Fremdschlüsseln – Daten speichern und finden: Datenbanken</title>
+    <meta name="description" content="Beziehungen zwischen Objekttypen modellieren und mit Fremdschlüsseln in verknüpften Tabellen umsetzen; für Profis: JOIN." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../verknuepfen/beziehungen/" />
+    <link rel="alternate" hreflang="en" href="../../en/verknuepfen/beziehungen/" />
+    <script type="module" crossorigin src="../../assets/islands-CrYn6OtJ.js"></script>
+  </head>
+  <body>
+    <div class="explainer-progress" role="progressbar" aria-valuenow="12" aria-valuemin="1" aria-valuemax="12" aria-label="Seite 12 von 12"><span class="explainer-progress-fill" style="width: 100%"></span></div>
+<header class="page-header"><nav class="page-languages" aria-label="Sprache"><ul><li><a href="../../verknuepfen/beziehungen/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../../en/verknuepfen/beziehungen/" hreflang="en" lang="en">English</a></li></ul></nav></header>
+<div class="explainer-layout">
+<aside class="explainer-sidebar">
+<details class="explainer-nav">
+<summary class="explainer-nav-toggle"><span class="explainer-nav-burger" aria-hidden="true">☰</span><span>Inhalt</span></summary>
+<nav class="explainer-nav-body" aria-label="Lernweg">
+<p class="explainer-nav-overview"><a href="../../">← Übersicht</a></p>
+<ol class="explainer-nav-chapters"><li><details class="explainer-nav-chapter"><summary>Daten ordnen</summary><ul class="explainer-nav-pages"><li><a href="../../ordnen/datenbanken/" data-page-key="ordnen/datenbanken">Wozu Datenbanken?</a></li><li><a href="../../ordnen/datenmodell/" data-page-key="ordnen/datenmodell">Das Datenmodell: Objekte und Attribute</a></li><li class="explainer-nav-recap"><a href="../../ordnen/datentypen/" data-page-key="ordnen/datentypen">Das brauchst du hier: Datentypen</a></li><li><a href="../../ordnen/tabellenschema/" data-page-key="ordnen/tabellenschema">Vom Modell zum Tabellenschema</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Tabellen anlegen und abfragen</summary><ul class="explainer-nav-pages"><li><a href="../../anlegen/primaerschluessel/" data-page-key="anlegen/primaerschluessel">Der Primärschlüssel</a></li><li><a href="../../anlegen/anlegen/" data-page-key="anlegen/anlegen">Eine Tabelle anlegen</a></li><li class="explainer-nav-recap"><a href="../../anlegen/bedingungen/" data-page-key="anlegen/bedingungen">Das brauchst du hier: Vergleiche und UND, ODER</a></li><li><a href="../../anlegen/abfragen/" data-page-key="anlegen/abfragen">Daten finden mit SELECT und WHERE</a></li><li><a href="../../anlegen/zaehlen/" data-page-key="anlegen/zaehlen">Sortieren und zählen</a></li><li><a href="../../anlegen/aendern/" data-page-key="anlegen/aendern">Datensätze ändern und löschen</a></li></ul></details></li><li><details class="explainer-nav-chapter" open><summary>Tabellen verknüpfen</summary><ul class="explainer-nav-pages"><li><a href="../../verknuepfen/redundanz/" data-page-key="verknuepfen/redundanz">Doppelt gespeichert, schnell widersprüchlich</a></li><li><a href="../../verknuepfen/beziehungen/" data-page-key="verknuepfen/beziehungen" aria-current="page">Tabellen verknüpfen mit Fremdschlüsseln</a></li></ul></details></li></ol>
+<p class="explainer-nav-footer"><a href="../../glossar/">Glossar</a></p>
+</nav>
+</details>
+</aside>
+<div class="explainer-content">
+<nav class="explainer-breadcrumbs" aria-label="Du bist hier"><ol><li><a href="../../">Start</a></li><li><a href="../../verknuepfen/">Tabellen verknüpfen</a></li><li aria-current="page">Tabellen verknüpfen mit Fremdschlüsseln</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-task-start="first" data-storage="informatik-datenbanken" data-page-key="verknuepfen/beziehungen">
+<div class="explainer-title-row">
+<h1>Tabellen verknüpfen mit Fremdschlüsseln</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Mit einem KI-Tutor lernen</summary>
+<p>Ein KI-Tutor erklärt dir diese Seite und hilft dir bei den Aufgaben. Wähl deinen Assistenten:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistent"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe lädt keine Webseiten, wenn der Link aus einem Knopf kommt. Darum kopieren wir den Satz mit dem Link für dich. Ein Klick auf „Mit Mistral Vibe lernen“ öffnet Mistral Vibe mit einer kurzen Nachricht. Füg danach den kopierten Satz ein (Strg+V, am Mac ⌘+V) und schick ihn ab.">Mistral Vibe</option><option value="copy">Ein anderer: Text kopieren</option></select> <button type="button" class="explainer-tutor-on">Einschalten</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Mit Claude öffnen</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Mit ChatGPT öffnen</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Mit Mistral Vibe öffnen</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">Du nutzt dein eigenes Konto beim Anbieter. Der Assistent ist kein Angebot von lernapps.net: lernapps liefert nur Inhalte und Aufgaben. Die Wahl gilt für alle Seiten, nur auf diesem Gerät.</p>
+<p><a class="explainer-tutor-guide" href="../../verknuepfen/beziehungen/tutor/">Ansehen, was dein Tutor zu dieser Seite bekommt</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧verknuepfen/beziehungen/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-datenbanken","page":{"id":"beziehungen","title":"Tabellen verknüpfen mit Fremdschlüsseln","exercises":[{"id":"ausleihen-selin","section":"einstieg","numbered":false},{"id":"wo-fremdschluessel","section":"uebung","numbered":false},{"id":"welche-fremdschluessel","section":"uebung","numbered":false},{"id":"begriffe-beziehung","section":"uebung","numbered":false},{"id":"sql-uebung","section":"uebung","numbered":true}],"sections":["einstieg","erklaerung","beispiel","uebung"]},"tutor":"verknuepfen/beziehungen/tutor/","markdown":"verknuepfen/beziehungen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Wer hat welches Buch?</a></li><li><a href="#erklaerung">Beziehung und Fremdschlüssel</a></li><li><a href="#beispiel">Für Profis: Tabellen in einer Abfrage verbinden</a></li><li><a href="#uebung">Übung</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Wer hat welches Buch?</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="e11498dc" data-block-type="text" data-block-order="1">
+<div class="block-text"><p><strong>Jona:</strong> In der Tabelle ausleihe steht nur: Ausleihe 12, leser_id 7, buch_id 9. Wer ist 7?</p>
+<p><strong>Lea:</strong> Das bin ich! Schau in der Tabelle leser nach.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="fc40d993" data-block-type="text" data-block-order="2">
+<div class="block-text"><p>Jede Tabelle hat einen <strong>Primärschlüssel</strong>: ein Datenfeld, dessen Wert jeden Datensatz eindeutig macht,
+zum Beispiel leser_id in leser. Auf dieser Seite verbindest du Tabellen über diese Schlüssel. So bleibt
+jede Angabe nur einmal gespeichert, wie auf der Seite davor.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/3" data-block-id="a2037d6a" data-block-type="number" data-block-order="3">
+<div class="explainer-exercise explainer-question" id="ausleihen-selin">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-ausleihen-selin" data-id="ausleihen-selin" data-type="number">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Selin hat die leser_id 2. Wie viele Ausleihen gehören zu Selin?</legend>
+<div class="question-material"><div class="block-table" role="region" aria-label="Die Tabelle ausleihe, Ausleihe 1 bis 8 und 15" tabindex="0"><table><caption>Die Tabelle ausleihe, Ausleihe 1 bis 8 und 15</caption><thead><tr><th scope="col">ausleihe_id</th><th scope="col">leser_id</th><th scope="col">buch_id</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>1</td></tr><tr><td>2</td><td>1</td><td>7</td></tr><tr><td>3</td><td>2</td><td>2</td></tr><tr><td>4</td><td>2</td><td>12</td></tr><tr><td>5</td><td>3</td><td>3</td></tr><tr><td>6</td><td>3</td><td>10</td></tr><tr><td>7</td><td>4</td><td>8</td></tr><tr><td>8</td><td>5</td><td>6</td></tr><tr><td>15</td><td>2</td><td>7</td></tr></tbody></table></div></div>
+<label class="question-number">Deine Antwort <input type="text" inputmode="decimal" autocomplete="off" name="frage-ausleihen-selin">  </label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> 3</p>
+<p class="question-explanation">Die Ausleihen 3, 4 und 15 haben die leser_id 2. Ein Leser kann viele Ausleihen haben.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> 3</p>
+<p class="question-explanation">Die Ausleihen 3, 4 und 15 haben die leser_id 2. Ein Leser kann viele Ausleihen haben.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"ausleihen-selin","text":"Selin hat die leser_id 2. Wie viele Ausleihen gehören zu Selin?","explanation":"Die Ausleihen 3, 4 und 15 haben die leser_id 2. Ein Leser kann viele Ausleihen haben.","links":[],"hint":"Zähle die Zeilen, in denen in der Spalte leser_id eine 2 steht.","material":[{"type":"table","caption":"Die Tabelle ausleihe, Ausleihe 1 bis 8 und 15","header":["ausleihe_id","leser_id","buch_id"],"rows":[["1","1","1"],["2","1","7"],["3","2","2"],["4","2","12"],["5","3","3"],["6","3","10"],["7","4","8"],["8","5","6"],["15","2","7"]]}],"type":"number","answer":3,"tolerance":0,"mistakes":[{"answer":1,"message":"Selin steht in der Tabelle leser einmal. In der Tabelle ausleihe kann ihre Nummer aber öfter stehen."},{"answer":2,"message":"Sieh dir auch die letzte Zeile an: Ausleihe 15 hat ebenfalls die leser_id 2."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="erklaerung">Beziehung und Fremdschlüssel</h2>
+<div class="explainer-block" data-block="erklaerung/1" data-block-id="1783be4e" data-block-type="vue-component" data-block-order="4">
+<div class="explainer-component" data-component="DatenModell">
+<div class="explainer-island" hidden><div class="datenmodell" data-v-ae403990><div class="datenmodell-reihe" data-v-ae403990><!--[--><!--[--><div class="datenmodell-kasten" data-v-ae403990><p class="datenmodell-name" data-v-ae403990>leser</p><ul class="datenmodell-attribute" data-v-ae403990><!--[--><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>leser_id, Primärschlüssel, ganze Zahl</span><span class="datenmodell-schluessel" aria-hidden="true" data-v-ae403990>leser_id</span><!----><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>vorname, Text</span><span class="" aria-hidden="true" data-v-ae403990>vorname</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>klasse, Text</span><span class="" aria-hidden="true" data-v-ae403990>klasse</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><!--]--></ul></div><div class="datenmodell-linie" data-v-ae403990><span class="datenmodell-zahl" data-v-ae403990>1</span><span class="datenmodell-strich" aria-hidden="true" data-v-ae403990></span><span class="datenmodell-verb" data-v-ae403990>hat</span><span class="datenmodell-strich" aria-hidden="true" data-v-ae403990></span><span class="datenmodell-zahl" data-v-ae403990>n</span></div><!--]--><!--[--><div class="datenmodell-kasten" data-v-ae403990><p class="datenmodell-name" data-v-ae403990>ausleihe</p><ul class="datenmodell-attribute" data-v-ae403990><!--[--><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>ausleihe_id, Primärschlüssel, ganze Zahl</span><span class="datenmodell-schluessel" aria-hidden="true" data-v-ae403990>ausleihe_id</span><!----><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>leser_id, Fremdschlüssel, ganze Zahl</span><span class="" aria-hidden="true" data-v-ae403990>leser_id</span><span class="datenmodell-fremd" aria-hidden="true" data-v-ae403990> →</span><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>buch_id, Fremdschlüssel, ganze Zahl</span><span class="" aria-hidden="true" data-v-ae403990>buch_id</span><span class="datenmodell-fremd" aria-hidden="true" data-v-ae403990> →</span><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>zurueckgegeben, Wahrheitswert</span><span class="" aria-hidden="true" data-v-ae403990>zurueckgegeben</span><!----><span class="datenmodell-marke typ-wahrheitswert" aria-hidden="true" data-v-ae403990>✓/✗</span></li><!--]--></ul></div><div class="datenmodell-linie" data-v-ae403990><span class="datenmodell-zahl" data-v-ae403990>n</span><span class="datenmodell-strich" aria-hidden="true" data-v-ae403990></span><span class="datenmodell-verb" data-v-ae403990>betrifft</span><span class="datenmodell-strich" aria-hidden="true" data-v-ae403990></span><span class="datenmodell-zahl" data-v-ae403990>1</span></div><!--]--><!--[--><div class="datenmodell-kasten" data-v-ae403990><p class="datenmodell-name" data-v-ae403990>buch</p><ul class="datenmodell-attribute" data-v-ae403990><!--[--><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>buch_id, Primärschlüssel, ganze Zahl</span><span class="datenmodell-schluessel" aria-hidden="true" data-v-ae403990>buch_id</span><!----><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>titel, Text</span><span class="" aria-hidden="true" data-v-ae403990>titel</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>autor, Text</span><span class="" aria-hidden="true" data-v-ae403990>autor</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>genre, Text</span><span class="" aria-hidden="true" data-v-ae403990>genre</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>jahr, ganze Zahl</span><span class="" aria-hidden="true" data-v-ae403990>jahr</span><!----><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>seiten, ganze Zahl</span><span class="" aria-hidden="true" data-v-ae403990>seiten</span><!----><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><!--]--></ul></div><!----><!--]--><!--]--></div><ul class="datenmodell-legende" data-v-ae403990><li data-v-ae403990><span class="datenmodell-schluessel" data-v-ae403990>abc</span> Primärschlüssel</li><li data-v-ae403990><span class="datenmodell-fremd" data-v-ae403990>→</span> Fremdschlüssel</li><!--[--><li data-v-ae403990><span class="datenmodell-marke typ-zahl" data-v-ae403990>#</span> ganze Zahl</li><li data-v-ae403990><span class="datenmodell-marke typ-text" data-v-ae403990>Abc</span> Text</li><li data-v-ae403990><span class="datenmodell-marke typ-wahrheitswert" data-v-ae403990>✓/✗</span> Wahrheitswert</li><!--]--></ul></div></div>
+<div class="explainer-nojs"><p>Das Datenbankschema der Bibliothek mit drei Tabellen. leser: leser_id (Primärschlüssel), vorname, klasse.
+ausleihe: ausleihe_id (Primärschlüssel), leser_id (Fremdschlüssel), buch_id (Fremdschlüssel),
+zurueckgegeben. buch: buch_id (Primärschlüssel), titel, autor, genre, jahr, seiten. Ein Leser hat viele Ausleihen (1:n),
+viele Ausleihen betreffen ein Buch (n:1).</p></div>
+<script type="application/json" class="explainer-component-props">{"boxes":[{"name":"leser","attributes":[{"name":"leser_id","type":"zahl","key":true},{"name":"vorname","type":"text"},{"name":"klasse","type":"text"}]},{"name":"ausleihe","attributes":[{"name":"ausleihe_id","type":"zahl","key":true},{"name":"leser_id","type":"zahl","foreign":true},{"name":"buch_id","type":"zahl","foreign":true},{"name":"zurueckgegeben","type":"wahrheitswert"}]},{"name":"buch","attributes":[{"name":"buch_id","type":"zahl","key":true},{"name":"titel","type":"text"},{"name":"autor","type":"text"},{"name":"genre","type":"text"},{"name":"jahr","type":"zahl"},{"name":"seiten","type":"zahl"}]}],"links":[{"verb":"hat","left":"1","right":"n"},{"verb":"betrifft","left":"n","right":"1"}],"words":{"key":"Primärschlüssel","foreign":"Fremdschlüssel","zahl":"ganze Zahl","kommazahl":"Kommazahl","text":"Text","wahrheitswert":"Wahrheitswert"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="erklaerung/2" data-block-id="4e6a9880" data-block-type="text" data-block-order="5">
+<div class="block-text"><p>Das Bild zeigt das <strong>Datenbankschema</strong>: alle Tabellen mit ihren Datenfeldern. Unterstrichen ist der
+Primärschlüssel, ein Pfeil → markiert einen Fremdschlüssel. Jede Linie ist eine <strong>Beziehung</strong>. Die 1 und das
+n sagen: Ein Leser kann viele Ausleihen haben, jede Ausleihe gehört zu genau einem Leser.</p></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/3" data-block-id="313f7a08" data-block-type="definition" data-block-order="6">
+<dl class="explainer-definition"><dt><dfn id="begriff-fremdschluessel"><a href="../../glossar/#fremdschluessel">Fremdschlüssel</a></dfn></dt><dd><p>Ein Datenfeld, das auf den Primärschlüssel einer anderen Tabelle zeigt, zum Beispiel leser_id in ausleihe.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/4" data-block-id="d3370946" data-block-type="definition" data-block-order="7">
+<dl class="explainer-definition"><dt><dfn id="begriff-1-n-beziehung"><a href="../../glossar/#1-n-beziehung">1:n-Beziehung</a></dfn></dt><dd><p>Zu einem Datensatz der einen Tabelle gehören viele Datensätze der anderen, aber nicht umgekehrt.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/5" data-block-id="c5277448" data-block-type="note" data-block-order="8">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Merke</h3>
+<div class="explainer-block" data-block="erklaerung/5/1" data-block-id="76eebe77" data-block-type="text" data-block-order="9">
+<div class="block-text"><p>Der Fremdschlüssel steht auf der n-Seite: in ausleihe, nicht in leser. Er enthält die Nummer, nicht den
+Namen, denn nur die Nummer ist eindeutig.</p></div>
+</div>
+</div>
+</div>
+<div class="explainer-block" data-block="erklaerung/6" data-block-id="73c07399" data-block-type="code" data-block-order="10">
+<figure class="block-code"><pre role="region" aria-label="Code in sql" tabindex="0"><code class="hljs language-sql"><span class="hljs-keyword">CREATE TABLE</span> leser2 (leser_id <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">PRIMARY KEY</span>, vorname <span class="hljs-type">VARCHAR</span>);
+<span class="hljs-keyword">CREATE TABLE</span> ausleihe2 (
+  ausleihe_id <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">PRIMARY KEY</span>,
+  leser_id <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">REFERENCES</span> leser2 (leser_id)
+);
+<span class="hljs-keyword">INSERT INTO</span> leser2 <span class="hljs-keyword">VALUES</span> (<span class="hljs-number">7</span>, <span class="hljs-string">&#x27;Lea&#x27;</span>);
+<span class="hljs-keyword">INSERT INTO</span> ausleihe2 <span class="hljs-keyword">VALUES</span> (<span class="hljs-number">1</span>, <span class="hljs-number">99</span>);
+</code></pre><figcaption>REFERENCES macht leser_id in ausleihe2 zum Fremdschlüssel. Die Ausleihe ist für Leser 99, den es nicht gibt.</figcaption></figure>
+</div>
+<div class="explainer-block" data-block="erklaerung/7" data-block-id="cee80c6d" data-block-type="code" data-block-order="11">
+<figure class="block-code"><pre role="region" aria-label="Code in plaintext" tabindex="0"><code class="hljs language-plaintext">Constraint Error: Violates foreign key constraint because key "leser_id: 99"
+does not exist in the referenced table
+</code></pre><figcaption>Das meldet das Datenbanksystem: Es nimmt die Ausleihe nicht an. Mit der 7 statt der 99 klappt sie.</figcaption></figure>
+</div>
+<div class="explainer-block" data-block="erklaerung/8" data-block-id="3fce295e" data-block-type="definition" data-block-order="12">
+<dl class="explainer-definition"><dt><dfn id="begriff-beziehung"><a href="../../glossar/#beziehung">Beziehung</a></dfn></dt><dd><p>Eine Verbindung zwischen zwei Objekttypen, zum Beispiel zwischen Leser und Ausleihe.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/9" data-block-id="1271613c" data-block-type="definition" data-block-order="13">
+<dl class="explainer-definition"><dt><dfn id="begriff-datenbankschema"><a href="../../glossar/#datenbankschema">Datenbankschema</a></dfn></dt><dd><p>Alle Tabellenschemas einer Datenbank mit ihren Beziehungen.</p></dd></dl>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="beispiel">Für Profis: Tabellen in einer Abfrage verbinden</h2>
+<div class="explainer-block" data-block="beispiel/1" data-block-id="b7631494" data-block-type="text" data-block-order="14">
+<div class="block-text"><p>Mit <strong>JOIN</strong> verbindest du zwei Tabellen in einer Abfrage. Hinter <strong>ON</strong> steht, welche Datenfelder
+zusammenpassen müssen: der Fremdschlüssel und der Primärschlüssel. Vor jedem Datenfeld steht seine
+Tabelle, mit Punkt. Das ist ein Zusatz: Nicht jeder Lehrplan verlangt es.</p></div>
+</div>
+<div class="explainer-block" data-block="beispiel/2" data-block-id="606263a4" data-block-type="code" data-block-order="15">
+<figure class="block-code"><pre role="region" aria-label="Code in sql" tabindex="0"><code class="hljs language-sql"><span class="hljs-keyword">SELECT</span> ausleihe.ausleihe_id,
+       leser.vorname
+<span class="hljs-keyword">FROM</span> ausleihe
+<span class="hljs-keyword">JOIN</span> leser
+  <span class="hljs-keyword">ON</span> ausleihe.leser_id <span class="hljs-operator">=</span> leser.leser_id;
+</code></pre><figcaption>Zu jeder Ausleihe der Vorname der Leserin oder des Lesers</figcaption></figure>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Übung</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="b20cb5ef" data-block-type="single-choice" data-block-order="16">
+<div class="explainer-exercise explainer-question" id="wo-fremdschluessel">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-wo-fremdschluessel" data-id="wo-fremdschluessel" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ein Leser hat viele Ausleihen. In welche Tabelle gehört das Datenfeld, das beide verbindet?</legend>
+<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="0"> <span>In ausleihe, als leser_id</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="1"> <span>In leser, als ausleihe_id</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="2"> <span>In ausleihe, als vorname</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="3"> <span>In beide Tabellen, als zweiter Primärschlüssel</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>In ausleihe, als leser_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Richtig: Jede Ausleihe hat genau einen Leser, also passt eine Nummer in jede Zeile von ausleihe.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>In leser, als ausleihe_id</strong></p><p>Ein Leser hat viele Ausleihen. In eine Zeile von leser passt aber nur eine Nummer.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>In ausleihe, als vorname</strong></p><p>Ein Vorname ist nicht eindeutig: Es kann zwei Leas geben. Der Fremdschlüssel enthält die Nummer.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>In beide Tabellen, als zweiter Primärschlüssel</strong></p><p>Ein Fremdschlüssel ist kein Primärschlüssel: In ausleihe darf dieselbe leser_id oft vorkommen.</p></li>
+</ul>
+<p class="question-explanation">Bei einer 1:n-Beziehung steht der Fremdschlüssel auf der n-Seite und zeigt auf den Primärschlüssel der 1-Seite.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>In ausleihe, als leser_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Richtig: Jede Ausleihe hat genau einen Leser, also passt eine Nummer in jede Zeile von ausleihe.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>In leser, als ausleihe_id</strong></p><p>Ein Leser hat viele Ausleihen. In eine Zeile von leser passt aber nur eine Nummer.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>In ausleihe, als vorname</strong></p><p>Ein Vorname ist nicht eindeutig: Es kann zwei Leas geben. Der Fremdschlüssel enthält die Nummer.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>In beide Tabellen, als zweiter Primärschlüssel</strong></p><p>Ein Fremdschlüssel ist kein Primärschlüssel: In ausleihe darf dieselbe leser_id oft vorkommen.</p></li>
+</ul>
+<p class="question-explanation">Bei einer 1:n-Beziehung steht der Fremdschlüssel auf der n-Seite und zeigt auf den Primärschlüssel der 1-Seite.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"wo-fremdschluessel","text":"Ein Leser hat viele Ausleihen. In welche Tabelle gehört das Datenfeld, das beide verbindet?","explanation":"Bei einer 1:n-Beziehung steht der Fremdschlüssel auf der n-Seite und zeigt auf den Primärschlüssel der 1-Seite.","links":[],"type":"single-choice","options":[{"text":"In ausleihe, als leser_id","correct":true,"info":"Richtig: Jede Ausleihe hat genau einen Leser, also passt eine Nummer in jede Zeile von ausleihe."},{"text":"In leser, als ausleihe_id","correct":false,"info":"Ein Leser hat viele Ausleihen. In eine Zeile von leser passt aber nur eine Nummer."},{"text":"In ausleihe, als vorname","correct":false,"info":"Ein Vorname ist nicht eindeutig: Es kann zwei Leas geben. Der Fremdschlüssel enthält die Nummer."},{"text":"In beide Tabellen, als zweiter Primärschlüssel","correct":false,"info":"Ein Fremdschlüssel ist kein Primärschlüssel: In ausleihe darf dieselbe leser_id oft vorkommen."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="28fa4df4" data-block-type="multiple-choice" data-block-order="17">
+<div class="explainer-exercise explainer-question" id="welche-fremdschluessel">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-welche-fremdschluessel" data-id="welche-fremdschluessel" data-type="multiple-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Welche Datenfelder der Tabelle ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben) sind Fremdschlüssel?</legend>
+<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="0"> <span>leser_id</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="1"> <span>buch_id</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="2"> <span>ausleihe_id</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="3"> <span>zurueckgegeben</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>leser_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>leser_id zeigt auf den Primärschlüssel der Tabelle leser.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>buch_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>buch_id zeigt auf den Primärschlüssel der Tabelle buch.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>ausleihe_id</strong></p><p>ausleihe_id ist der Primärschlüssel von ausleihe selbst. Er zeigt auf keine andere Tabelle.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>zurueckgegeben</strong></p><p>zurueckgegeben ist ein Wahrheitswert über die Ausleihe. Er zeigt auf keine Tabelle.</p></li>
+</ul>
+<p class="question-explanation">Ein Fremdschlüssel trägt die Nummer eines Datensatzes aus einer anderen Tabelle.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>leser_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>leser_id zeigt auf den Primärschlüssel der Tabelle leser.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>buch_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>buch_id zeigt auf den Primärschlüssel der Tabelle buch.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>ausleihe_id</strong></p><p>ausleihe_id ist der Primärschlüssel von ausleihe selbst. Er zeigt auf keine andere Tabelle.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>zurueckgegeben</strong></p><p>zurueckgegeben ist ein Wahrheitswert über die Ausleihe. Er zeigt auf keine Tabelle.</p></li>
+</ul>
+<p class="question-explanation">Ein Fremdschlüssel trägt die Nummer eines Datensatzes aus einer anderen Tabelle.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"welche-fremdschluessel","text":"Welche Datenfelder der Tabelle ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben) sind Fremdschlüssel?","explanation":"Ein Fremdschlüssel trägt die Nummer eines Datensatzes aus einer anderen Tabelle.","links":[],"type":"multiple-choice","options":[{"text":"leser_id","correct":true,"info":"leser_id zeigt auf den Primärschlüssel der Tabelle leser."},{"text":"buch_id","correct":true,"info":"buch_id zeigt auf den Primärschlüssel der Tabelle buch."},{"text":"ausleihe_id","correct":false,"info":"ausleihe_id ist der Primärschlüssel von ausleihe selbst. Er zeigt auf keine andere Tabelle."},{"text":"zurueckgegeben","correct":false,"info":"zurueckgegeben ist ein Wahrheitswert über die Ausleihe. Er zeigt auf keine Tabelle."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="496dc354" data-block-type="matching" data-block-order="18">
+<div class="explainer-exercise explainer-question" id="begriffe-beziehung">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-begriffe-beziehung" data-id="begriffe-beziehung" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ordne jedem Begriff zu, was er bedeutet.</legend>
+<p class="question-hint">Wähle zu jedem Eintrag das Passende.</p>
+<ul class="question-pairs">
+<li><label><span>Primärschlüssel</span> <select name="frage-begriffe-beziehung-0" data-left="0"><option value="">bitte wählen</option><option value="2">einer zu vielen</option><option value="1">zeigt auf andere Tabelle</option><option value="0">macht Datensatz eindeutig</option></select></label></li>
+<li><label><span>Fremdschlüssel</span> <select name="frage-begriffe-beziehung-1" data-left="1"><option value="">bitte wählen</option><option value="2">einer zu vielen</option><option value="1">zeigt auf andere Tabelle</option><option value="0">macht Datensatz eindeutig</option></select></label></li>
+<li><label><span>1:n-Beziehung</span> <select name="frage-begriffe-beziehung-2" data-left="2"><option value="">bitte wählen</option><option value="2">einer zu vielen</option><option value="1">zeigt auf andere Tabelle</option><option value="0">macht Datensatz eindeutig</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Primärschlüssel – macht Datensatz eindeutig; Fremdschlüssel – zeigt auf andere Tabelle; 1:n-Beziehung – einer zu vielen</p>
+<p class="question-explanation">Der Primärschlüssel macht jeden Datensatz eindeutig; der Fremdschlüssel nutzt ihn, um Tabellen zu verbinden.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Primärschlüssel – macht Datensatz eindeutig; Fremdschlüssel – zeigt auf andere Tabelle; 1:n-Beziehung – einer zu vielen</p>
+<p class="question-explanation">Der Primärschlüssel macht jeden Datensatz eindeutig; der Fremdschlüssel nutzt ihn, um Tabellen zu verbinden.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"begriffe-beziehung","text":"Ordne jedem Begriff zu, was er bedeutet.","explanation":"Der Primärschlüssel macht jeden Datensatz eindeutig; der Fremdschlüssel nutzt ihn, um Tabellen zu verbinden.","links":[],"hint":"Welcher Schlüssel gehört zur eigenen Tabelle, welcher zeigt auf eine andere? Und was heißt 1 zu n?","type":"matching","pairs":[{"left":"Primärschlüssel","right":"macht Datensatz eindeutig"},{"left":"Fremdschlüssel","right":"zeigt auf andere Tabelle"},{"left":"1:n-Beziehung","right":"einer zu vielen"}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="8c29434f" data-block-type="vue-component" data-block-order="19">
+<div class="explainer-component" id="sql-uebung" data-component="SqlUebung" data-exercise data-seeds="[1,2,3]" data-checked data-lang>
+<p class="explainer-exercise-label">Aufgabe</p>
+<p class="explainer-task-controls" hidden><span class="explainer-task-number" tabindex="-1" data-template="Aufgabe Nr. {n}">Aufgabe Nr. 1</span> <button type="button" class="explainer-new-task" title="Neue Aufgabe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="explainer-new-task-text">Neue Aufgabe</span></button></p>
+<form class="explainer-component-form" novalidate><div class="explainer-island" hidden><div class="sql-uebung"><p>Für Profis: Gib zu jeder Ausleihe die ausleihe_id und den Vornamen der Leserin oder des Lesers aus. Verbinde ausleihe und leser mit JOIN.</p><div class="explainer-sql" data-runs="0"><details class="explainer-sql-tables"><summary>Tabellen</summary><ul><li><code>ausleihe</code> (ausleihe_id, leser_id, buch_id, zurueckgegeben)</li><li><code>ausleihliste</code> (nr, vorname, klasse, titel, autor)</li><li><code>buch</code> (buch_id, titel, autor, genre, jahr, seiten)</li><li><code>leser</code> (leser_id, vorname, klasse)</li></ul></details><label for="sql-1qk3aby-0-sql">Deine SQL-Abfrage</label><textarea id="sql-1qk3aby-0-sql" class="explainer-sql-input" rows="4" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="sql-1qk3aby-0-note"></textarea><p id="sql-1qk3aby-0-note" class="explainer-sql-note">Strg+Enter führt die Abfrage auch aus. Beim ersten Ausführen lädt die Seite die Datenbank, etwa 8 MB.</p><button type="button" class="explainer-sql-run">Ausführen</button><p class="explainer-sql-status" role="status"></p></div></div></div><p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button> <button type="button" class="question-solve" hidden>Lösung</button></p></form>
+<div class="explainer-nojs"><div class="explainer-described"><p class="explainer-task-number">Aufgabe Nr. 1</p><div class="explainer-task"><p>Für Profis: Gib zu jeder Ausleihe die ausleihe_id und den Vornamen der Leserin oder des Lesers aus. Verbinde ausleihe und leser mit JOIN. Die Tabellen: ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch_id, titel, autor, genre, jahr, seiten); leser (leser_id, vorname, klasse).</p></div><details class="explainer-solution"><summary>Lösung</summary><p>SELECT ausleihe.ausleihe_id, leser.vorname FROM ausleihe JOIN leser ON ausleihe.leser_id = leser.leser_id;</p></details></div></div>
+<p class="question-feedback" data-right="Richtig!" data-wrong="Leider nicht richtig." data-incomplete="Schreibe zuerst eine Abfrage und führe sie mit „Ausführen“ aus."></p>
+<div class="explainer-component-solution" hidden tabindex="-1"><p class="explainer-component-solution-label">Lösung</p><div class="explainer-component-solution-text"></div></div>
+<template class="explainer-component-solutions"><div data-number="1"><p>SELECT ausleihe.ausleihe_id, leser.vorname FROM ausleihe JOIN leser ON ausleihe.leser_id = leser.leser_id;</p></div><div data-number="2"><p>SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id WHERE ausleihe.zurueckgegeben = false;</p></div><div data-number="3"><p>SELECT ausleihe.buch_id FROM ausleihe JOIN leser ON ausleihe.leser_id = leser.leser_id WHERE leser.vorname = &#39;Lea&#39;;</p></div></template>
+<script type="application/json" class="explainer-component-props">{"database":"bibliothek","hidden":"bibliothek-verdeckt","tasks":[{"task":"Für Profis: Gib zu jeder Ausleihe die ausleihe_id und den Vornamen der Leserin oder des Lesers aus. Verbinde ausleihe und leser mit JOIN.","solution":"SELECT ausleihe.ausleihe_id, leser.vorname FROM ausleihe JOIN leser ON ausleihe.leser_id = leser.leser_id;","mistakes":[{"sql":"SELECT ausleihe.ausleihe_id, leser.vorname FROM ausleihe, leser;","message":"Ohne Bedingung verbindet die Datenbank jede Ausleihe mit jedem Leser. Sag mit JOIN … ON, welche Nummern zusammenpassen."},{"sql":"SELECT ausleihe.ausleihe_id, leser.vorname FROM ausleihe JOIN leser ON ausleihe.ausleihe_id = leser.leser_id;","message":"Du verbindest die falschen Datenfelder. Der Fremdschlüssel in ausleihe, der auf leser zeigt, ist leser_id."}]},{"task":"Für Profis: Welche Bücher sind noch nicht zurückgegeben? Gib die Titel aus. Verbinde ausleihe und buch mit JOIN und prüfe zurueckgegeben.","solution":"SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id WHERE ausleihe.zurueckgegeben = false;","mistakes":[{"sql":"SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id WHERE ausleihe.zurueckgegeben = true;","message":"Das sind die Bücher, die schon zurück sind. Gesucht sind die anderen: zurueckgegeben = false."},{"sql":"SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.ausleihe_id = buch.buch_id WHERE ausleihe.zurueckgegeben = false;","message":"Du verbindest die falschen Datenfelder. Der Fremdschlüssel in ausleihe, der auf buch zeigt, ist buch_id."}]},{"task":"Für Profis: Gib die buch_id aller Bücher aus, die Lea ausgeliehen hat. Lea findest du über ihren Vornamen in der Tabelle leser.","solution":"SELECT ausleihe.buch_id FROM ausleihe JOIN leser ON ausleihe.leser_id = leser.leser_id WHERE leser.vorname = 'Lea';","mistakes":[{"sql":"SELECT ausleihe.buch_id FROM ausleihe WHERE ausleihe.leser_id = 7;","message":"Hier stimmt Leas Nummer 7, in anderen Daten hat Lea eine andere. Suche sie über den Vornamen: mit JOIN auf leser."},{"sql":"SELECT ausleihe.buch_id FROM ausleihe JOIN leser ON ausleihe.buch_id = leser.leser_id WHERE leser.vorname = 'Lea';","message":"Du verbindest buch_id mit leser_id. Zu leser passt der Fremdschlüssel leser_id."}]}]}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="d489b963" data-block-type="text" data-block-order="20">
+<div class="block-text"><p><strong>Frau Berg:</strong> Ihr habt die Bibliothek umgezogen: vom Karteikasten zum Datenmodell, dann Tabellen mit
+Schlüsseln, Abfragen über 3000 Bücher und zum Schluss verknüpfte Tabellen ohne Widersprüche. Danke, 9b!</p>
+<p><strong>Tom:</strong> Und ich sehe jetzt mit einem JOIN, wer welches Buch noch nicht zurückgebracht hat.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Fehler gefunden oder eine Idee für diese App?</span> <button type="button" class="explainer-feedback-switch">Feedback zu „Daten speichern und finden: Datenbanken“ geben</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Weiterblättern"><a rel="prev" href="../../verknuepfen/redundanz/">Zurück: Doppelt gespeichert, schnell widersprüchlich</a></nav>
+</div>
+</div>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Hilfe</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Leiste einklappen" title="Leiste einklappen"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Feedback-Leiste ausklappen</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">So gibst du Feedback</h3>
+<ol><li>Geh die Seiten durch. Bei jedem Absatz, jeder Abbildung und jeder Aufgabe erscheint „Notiz“.</li><li>Markierst du vorher Text im Block, steht er als Zitat in der Notiz.</li><li>Bist du fertig, wähl „Issue auf GitHub öffnen“. Die App kopiert dabei deine Notizen, und du fügst sie im Issue ein. Dafür brauchst du ein GitHub-Konto.</li></ol>
+<p class="explainer-feedback-privacy">Deine Notizen bleiben nur in diesem Browser, auf diesem Gerät. Die App sendet nichts. Wenn du die Browserdaten löschst, sind die Notizen weg.</p>
+<p><button type="button" class="explainer-feedback-help-done">Verstanden</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">Neue Notiz zu</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Deine Notiz</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Speichern</button> <button type="button" class="explainer-feedback-cancel">Abbrechen</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Kopieren</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Issue auf GitHub öffnen</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text zum Kopieren" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Alle löschen …</button>
+<span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
+<button type="button" class="explainer-feedback-off">Beenden</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Daten speichern und finden: Datenbanken","root":"../../","repository":"lernapps/informatik-datenbanken","revision":"a436967","page":{"title":"Tabellen verknüpfen mit Fremdschlüsseln","order":11}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
+  </body>
+</html>

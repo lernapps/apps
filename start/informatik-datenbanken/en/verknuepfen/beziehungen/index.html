@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../../assets/index-B4RXH8__.js"></script>
+    <link rel="modulepreload" crossorigin href="../../../assets/tasks-y2q-kkuo-Yb6NJRvp.js">
+    <link rel="stylesheet" crossorigin href="../../../assets/index-CfActTfm.css">
+    <title>Linking tables with foreign keys – Storing and finding data: databases</title>
+    <meta name="description" content="Modelling relationships between entities and putting them into linked tables with foreign keys; going further: JOIN." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../../verknuepfen/beziehungen/" />
+    <link rel="alternate" hreflang="en" href="../../../en/verknuepfen/beziehungen/" />
+    <script type="module" crossorigin src="../../../assets/islands-CrYn6OtJ.js"></script>
+  </head>
+  <body>
+    <div class="explainer-progress" role="progressbar" aria-valuenow="12" aria-valuemin="1" aria-valuemax="12" aria-label="Page 12 of 12"><span class="explainer-progress-fill" style="width: 100%"></span></div>
+<header class="page-header"><nav class="page-languages" aria-label="Language"><ul><li><a href="../../../verknuepfen/beziehungen/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../en/verknuepfen/beziehungen/" hreflang="en" lang="en" aria-current="page">English</a></li></ul></nav></header>
+<div class="explainer-layout">
+<aside class="explainer-sidebar">
+<details class="explainer-nav">
+<summary class="explainer-nav-toggle"><span class="explainer-nav-burger" aria-hidden="true">☰</span><span>Contents</span></summary>
+<nav class="explainer-nav-body" aria-label="Learning path">
+<p class="explainer-nav-overview"><a href="../../../en/">← Overview</a></p>
+<ol class="explainer-nav-chapters"><li><details class="explainer-nav-chapter"><summary>Organising data</summary><ul class="explainer-nav-pages"><li><a href="../../../en/ordnen/datenbanken/" data-page-key="ordnen/datenbanken">What are databases for?</a></li><li><a href="../../../en/ordnen/datenmodell/" data-page-key="ordnen/datenmodell">The data model: entities and attributes</a></li><li class="explainer-nav-recap"><a href="../../../en/ordnen/datentypen/" data-page-key="ordnen/datentypen">What you need here: data types</a></li><li><a href="../../../en/ordnen/tabellenschema/" data-page-key="ordnen/tabellenschema">From the model to the table schema</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Creating and querying tables</summary><ul class="explainer-nav-pages"><li><a href="../../../en/anlegen/primaerschluessel/" data-page-key="anlegen/primaerschluessel">The primary key</a></li><li><a href="../../../en/anlegen/anlegen/" data-page-key="anlegen/anlegen">Creating a table</a></li><li class="explainer-nav-recap"><a href="../../../en/anlegen/bedingungen/" data-page-key="anlegen/bedingungen">What you need here: comparisons and AND, OR</a></li><li><a href="../../../en/anlegen/abfragen/" data-page-key="anlegen/abfragen">Finding data with SELECT and WHERE</a></li><li><a href="../../../en/anlegen/zaehlen/" data-page-key="anlegen/zaehlen">Sorting and counting</a></li><li><a href="../../../en/anlegen/aendern/" data-page-key="anlegen/aendern">Changing and deleting records</a></li></ul></details></li><li><details class="explainer-nav-chapter" open><summary>Linking tables</summary><ul class="explainer-nav-pages"><li><a href="../../../en/verknuepfen/redundanz/" data-page-key="verknuepfen/redundanz">Stored twice, soon contradictory</a></li><li><a href="../../../en/verknuepfen/beziehungen/" data-page-key="verknuepfen/beziehungen" aria-current="page">Linking tables with foreign keys</a></li></ul></details></li></ol>
+<p class="explainer-nav-footer"><a href="../../../en/glossar/">Glossary</a></p>
+</nav>
+</details>
+</aside>
+<div class="explainer-content">
+<nav class="explainer-breadcrumbs" aria-label="You are here"><ol><li><a href="../../../en/">Start</a></li><li><a href="../../../en/verknuepfen/">Linking tables</a></li><li aria-current="page">Linking tables with foreign keys</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-task-start="first" data-storage="informatik-datenbanken" data-page-key="verknuepfen/beziehungen">
+<div class="explainer-title-row">
+<h1>Linking tables with foreign keys</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Learn with an AI tutor</summary>
+<p>An AI tutor explains this page to you and helps you with the exercises. Choose your assistant:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistant"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe does not load web pages when the link comes from a button. So we copy the sentence with the link for you. A click on “Learn with Mistral Vibe” opens Mistral Vibe with a short message. Then paste the copied sentence (Ctrl+V, ⌘+V on a Mac) and send it.">Mistral Vibe</option><option value="copy">Another one: copy the text</option></select> <button type="button" class="explainer-tutor-on">Switch on</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Open with Claude</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Open with ChatGPT</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Open with Mistral Vibe</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">You use your own account with the provider. The assistant is not offered by lernapps.net: lernapps only provides the content and the exercises. The choice holds for all pages, on this device only.</p>
+<p><a class="explainer-tutor-guide" href="../../../en/verknuepfen/beziehungen/tutor/">See what your tutor gets for this page</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧verknuepfen/beziehungen/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-datenbanken","page":{"id":"beziehungen","title":"Linking tables with foreign keys","exercises":[{"id":"ausleihen-selin","section":"einstieg","numbered":false},{"id":"wo-fremdschluessel","section":"uebung","numbered":false},{"id":"welche-fremdschluessel","section":"uebung","numbered":false},{"id":"begriffe-beziehung","section":"uebung","numbered":false},{"id":"sql-uebung","section":"uebung","numbered":true}],"sections":["einstieg","erklaerung","beispiel","uebung"]},"tutor":"verknuepfen/beziehungen/tutor/","markdown":"verknuepfen/beziehungen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">Who has which book?</a></li><li><a href="#erklaerung">Relationship and foreign key</a></li><li><a href="#beispiel">Going further: linking tables in one query</a></li><li><a href="#uebung">Exercise</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Who has which book?</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="e11498dc" data-block-type="text" data-block-order="1">
+<div class="block-text"><p><strong>Jona:</strong> The table ausleihe only says: loan 12, leser_id 7, buch_id 9. Who is 7?</p>
+<p><strong>Lea:</strong> That&#39;s me! Look it up in the table leser.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="fc40d993" data-block-type="text" data-block-order="2">
+<div class="block-text"><p>Each table has a <strong>primary key</strong>: a field whose value makes each record unique, for example leser_id in
+leser. On this page you link tables through these keys. That way each fact is still stored only once, as
+on the page before.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/3" data-block-id="a2037d6a" data-block-type="number" data-block-order="3">
+<div class="explainer-exercise explainer-question" id="ausleihen-selin">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-ausleihen-selin" data-id="ausleihen-selin" data-type="number">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Selin has the leser_id 2. How many loans belong to Selin?</legend>
+<div class="question-material"><div class="block-table" role="region" aria-label="The table ausleihe, loans 1 to 8 and 15" tabindex="0"><table><caption>The table ausleihe, loans 1 to 8 and 15</caption><thead><tr><th scope="col">ausleihe_id</th><th scope="col">leser_id</th><th scope="col">buch_id</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>1</td></tr><tr><td>2</td><td>1</td><td>7</td></tr><tr><td>3</td><td>2</td><td>2</td></tr><tr><td>4</td><td>2</td><td>12</td></tr><tr><td>5</td><td>3</td><td>3</td></tr><tr><td>6</td><td>3</td><td>10</td></tr><tr><td>7</td><td>4</td><td>8</td></tr><tr><td>8</td><td>5</td><td>6</td></tr><tr><td>15</td><td>2</td><td>7</td></tr></tbody></table></div></div>
+<label class="question-number">Your answer <input type="text" inputmode="decimal" autocomplete="off" name="frage-ausleihen-selin">  </label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> 3</p>
+<p class="question-explanation">Loans 3, 4 and 15 have the leser_id 2. One reader can have many loans.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> 3</p>
+<p class="question-explanation">Loans 3, 4 and 15 have the leser_id 2. One reader can have many loans.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"ausleihen-selin","text":"Selin has the leser_id 2. How many loans belong to Selin?","explanation":"Loans 3, 4 and 15 have the leser_id 2. One reader can have many loans.","links":[],"hint":"Count the rows with a 2 in the column leser_id.","material":[{"type":"table","caption":"The table ausleihe, loans 1 to 8 and 15","header":["ausleihe_id","leser_id","buch_id"],"rows":[["1","1","1"],["2","1","7"],["3","2","2"],["4","2","12"],["5","3","3"],["6","3","10"],["7","4","8"],["8","5","6"],["15","2","7"]]}],"type":"number","answer":3,"tolerance":0,"mistakes":[{"answer":1,"message":"Selin is in the table leser once. But her number can be in the table ausleihe more than once."},{"answer":2,"message":"Look at the last row too: loan 15 also has the leser_id 2."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="erklaerung">Relationship and foreign key</h2>
+<div class="explainer-block" data-block="erklaerung/1" data-block-id="1783be4e" data-block-type="vue-component" data-block-order="4">
+<div class="explainer-component" data-component="DatenModell">
+<div class="explainer-island" hidden><div class="datenmodell" data-v-ae403990><div class="datenmodell-reihe" data-v-ae403990><!--[--><!--[--><div class="datenmodell-kasten" data-v-ae403990><p class="datenmodell-name" data-v-ae403990>leser</p><ul class="datenmodell-attribute" data-v-ae403990><!--[--><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>leser_id, primary key, integer</span><span class="datenmodell-schluessel" aria-hidden="true" data-v-ae403990>leser_id</span><!----><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>vorname, text</span><span class="" aria-hidden="true" data-v-ae403990>vorname</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>klasse, text</span><span class="" aria-hidden="true" data-v-ae403990>klasse</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><!--]--></ul></div><div class="datenmodell-linie" data-v-ae403990><span class="datenmodell-zahl" data-v-ae403990>1</span><span class="datenmodell-strich" aria-hidden="true" data-v-ae403990></span><span class="datenmodell-verb" data-v-ae403990>has</span><span class="datenmodell-strich" aria-hidden="true" data-v-ae403990></span><span class="datenmodell-zahl" data-v-ae403990>n</span></div><!--]--><!--[--><div class="datenmodell-kasten" data-v-ae403990><p class="datenmodell-name" data-v-ae403990>ausleihe</p><ul class="datenmodell-attribute" data-v-ae403990><!--[--><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>ausleihe_id, primary key, integer</span><span class="datenmodell-schluessel" aria-hidden="true" data-v-ae403990>ausleihe_id</span><!----><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>leser_id, foreign key, integer</span><span class="" aria-hidden="true" data-v-ae403990>leser_id</span><span class="datenmodell-fremd" aria-hidden="true" data-v-ae403990> →</span><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>buch_id, foreign key, integer</span><span class="" aria-hidden="true" data-v-ae403990>buch_id</span><span class="datenmodell-fremd" aria-hidden="true" data-v-ae403990> →</span><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>zurueckgegeben, Boolean</span><span class="" aria-hidden="true" data-v-ae403990>zurueckgegeben</span><!----><span class="datenmodell-marke typ-wahrheitswert" aria-hidden="true" data-v-ae403990>✓/✗</span></li><!--]--></ul></div><div class="datenmodell-linie" data-v-ae403990><span class="datenmodell-zahl" data-v-ae403990>n</span><span class="datenmodell-strich" aria-hidden="true" data-v-ae403990></span><span class="datenmodell-verb" data-v-ae403990>is for</span><span class="datenmodell-strich" aria-hidden="true" data-v-ae403990></span><span class="datenmodell-zahl" data-v-ae403990>1</span></div><!--]--><!--[--><div class="datenmodell-kasten" data-v-ae403990><p class="datenmodell-name" data-v-ae403990>buch</p><ul class="datenmodell-attribute" data-v-ae403990><!--[--><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>buch_id, primary key, integer</span><span class="datenmodell-schluessel" aria-hidden="true" data-v-ae403990>buch_id</span><!----><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>titel, text</span><span class="" aria-hidden="true" data-v-ae403990>titel</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>autor, text</span><span class="" aria-hidden="true" data-v-ae403990>autor</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>genre, text</span><span class="" aria-hidden="true" data-v-ae403990>genre</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>jahr, integer</span><span class="" aria-hidden="true" data-v-ae403990>jahr</span><!----><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>seiten, integer</span><span class="" aria-hidden="true" data-v-ae403990>seiten</span><!----><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><!--]--></ul></div><!----><!--]--><!--]--></div><ul class="datenmodell-legende" data-v-ae403990><li data-v-ae403990><span class="datenmodell-schluessel" data-v-ae403990>abc</span> primary key</li><li data-v-ae403990><span class="datenmodell-fremd" data-v-ae403990>→</span> foreign key</li><!--[--><li data-v-ae403990><span class="datenmodell-marke typ-zahl" data-v-ae403990>#</span> integer</li><li data-v-ae403990><span class="datenmodell-marke typ-text" data-v-ae403990>Abc</span> text</li><li data-v-ae403990><span class="datenmodell-marke typ-wahrheitswert" data-v-ae403990>✓/✗</span> Boolean</li><!--]--></ul></div></div>
+<div class="explainer-nojs"><p>The database schema of the library with three tables. leser: leser_id (primary key), vorname, klasse.
+ausleihe: ausleihe_id (primary key), leser_id (foreign key), buch_id (foreign key), zurueckgegeben. buch:
+buch_id (primary key), titel, autor, genre, jahr, seiten. One reader has many loans (1:n), many loans are for one book (n:1).</p></div>
+<script type="application/json" class="explainer-component-props">{"boxes":[{"name":"leser","attributes":[{"name":"leser_id","type":"zahl","key":true},{"name":"vorname","type":"text"},{"name":"klasse","type":"text"}]},{"name":"ausleihe","attributes":[{"name":"ausleihe_id","type":"zahl","key":true},{"name":"leser_id","type":"zahl","foreign":true},{"name":"buch_id","type":"zahl","foreign":true},{"name":"zurueckgegeben","type":"wahrheitswert"}]},{"name":"buch","attributes":[{"name":"buch_id","type":"zahl","key":true},{"name":"titel","type":"text"},{"name":"autor","type":"text"},{"name":"genre","type":"text"},{"name":"jahr","type":"zahl"},{"name":"seiten","type":"zahl"}]}],"links":[{"verb":"has","left":"1","right":"n"},{"verb":"is for","left":"n","right":"1"}],"words":{"key":"primary key","foreign":"foreign key","zahl":"integer","kommazahl":"decimal number","text":"text","wahrheitswert":"Boolean"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="erklaerung/2" data-block-id="4e6a9880" data-block-type="text" data-block-order="5">
+<div class="block-text"><p>The picture shows the <strong>database schema</strong>: all tables with their fields. The primary key is underlined, an
+arrow → marks a foreign key. Each line is a <strong>relationship</strong>. The 1 and the n say: one reader can have many
+loans, each loan belongs to exactly one reader.</p></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/3" data-block-id="313f7a08" data-block-type="definition" data-block-order="6">
+<dl class="explainer-definition"><dt><dfn id="begriff-fremdschluessel"><a href="../../../en/glossar/#fremdschluessel">foreign key</a></dfn></dt><dd><p>A field that refers to the primary key of another table, for example leser_id in ausleihe.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/4" data-block-id="d3370946" data-block-type="definition" data-block-order="7">
+<dl class="explainer-definition"><dt><dfn id="begriff-1-n-beziehung"><a href="../../../en/glossar/#1-n-beziehung">one-to-many relationship</a></dfn></dt><dd><p>One record of one table belongs to many records of the other, but not the other way round.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/5" data-block-id="c5277448" data-block-type="note" data-block-order="8">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Remember</h3>
+<div class="explainer-block" data-block="erklaerung/5/1" data-block-id="76eebe77" data-block-type="text" data-block-order="9">
+<div class="block-text"><p>The foreign key is on the many side: in ausleihe, not in leser. It holds the number, not the name,
+because only the number is unique.</p></div>
+</div>
+</div>
+</div>
+<div class="explainer-block" data-block="erklaerung/6" data-block-id="73c07399" data-block-type="code" data-block-order="10">
+<figure class="block-code"><pre role="region" aria-label="Code in sql" tabindex="0"><code class="hljs language-sql"><span class="hljs-keyword">CREATE TABLE</span> leser2 (leser_id <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">PRIMARY KEY</span>, vorname <span class="hljs-type">VARCHAR</span>);
+<span class="hljs-keyword">CREATE TABLE</span> ausleihe2 (
+  ausleihe_id <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">PRIMARY KEY</span>,
+  leser_id <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">REFERENCES</span> leser2 (leser_id)
+);
+<span class="hljs-keyword">INSERT INTO</span> leser2 <span class="hljs-keyword">VALUES</span> (<span class="hljs-number">7</span>, <span class="hljs-string">&#x27;Lea&#x27;</span>);
+<span class="hljs-keyword">INSERT INTO</span> ausleihe2 <span class="hljs-keyword">VALUES</span> (<span class="hljs-number">1</span>, <span class="hljs-number">99</span>);
+</code></pre><figcaption>REFERENCES makes leser_id in ausleihe2 a foreign key. The loan is for reader 99, who does not exist.</figcaption></figure>
+</div>
+<div class="explainer-block" data-block="erklaerung/7" data-block-id="cee80c6d" data-block-type="code" data-block-order="11">
+<figure class="block-code"><pre role="region" aria-label="Code in plaintext" tabindex="0"><code class="hljs language-plaintext">Constraint Error: Violates foreign key constraint because key "leser_id: 99"
+does not exist in the referenced table
+</code></pre><figcaption>This is what the database management system reports: it does not accept the loan. With 7 instead of 99 it works.</figcaption></figure>
+</div>
+<div class="explainer-block" data-block="erklaerung/8" data-block-id="3fce295e" data-block-type="definition" data-block-order="12">
+<dl class="explainer-definition"><dt><dfn id="begriff-beziehung"><a href="../../../en/glossar/#beziehung">relationship</a></dfn></dt><dd><p>A link between two entities, for example between reader and loan.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/9" data-block-id="1271613c" data-block-type="definition" data-block-order="13">
+<dl class="explainer-definition"><dt><dfn id="begriff-datenbankschema"><a href="../../../en/glossar/#datenbankschema">database schema</a></dfn></dt><dd><p>All table schemas of a database with their relationships.</p></dd></dl>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="beispiel">Going further: linking tables in one query</h2>
+<div class="explainer-block" data-block="beispiel/1" data-block-id="b7631494" data-block-type="text" data-block-order="14">
+<div class="block-text"><p>With <strong>JOIN</strong> you link two tables in one query. After <strong>ON</strong> you say which fields must match: the foreign
+key and the primary key. Each field has its table in front, with a dot. This is extra: not every curriculum asks for it.</p></div>
+</div>
+<div class="explainer-block" data-block="beispiel/2" data-block-id="606263a4" data-block-type="code" data-block-order="15">
+<figure class="block-code"><pre role="region" aria-label="Code in sql" tabindex="0"><code class="hljs language-sql"><span class="hljs-keyword">SELECT</span> ausleihe.ausleihe_id,
+       leser.vorname
+<span class="hljs-keyword">FROM</span> ausleihe
+<span class="hljs-keyword">JOIN</span> leser
+  <span class="hljs-keyword">ON</span> ausleihe.leser_id <span class="hljs-operator">=</span> leser.leser_id;
+</code></pre><figcaption>For each loan, the first name of the reader</figcaption></figure>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Exercise</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="b20cb5ef" data-block-type="single-choice" data-block-order="16">
+<div class="explainer-exercise explainer-question" id="wo-fremdschluessel">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-wo-fremdschluessel" data-id="wo-fremdschluessel" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">One reader has many loans. Which table gets the field that links the two?</legend>
+<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="0"> <span>In ausleihe, as leser_id</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="1"> <span>In leser, as ausleihe_id</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="2"> <span>In ausleihe, as vorname</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="3"> <span>In both tables, as a second primary key</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>In ausleihe, as leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: each loan has exactly one reader, so one number fits in each row of ausleihe.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>In leser, as ausleihe_id</strong></p><p>A reader has many loans. But only one number fits in one row of leser.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>In ausleihe, as vorname</strong></p><p>A first name is not unique: there can be two Leas. The foreign key holds the number.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>In both tables, as a second primary key</strong></p><p>A foreign key is not a primary key: the same leser_id may appear many times in ausleihe.</p></li>
+</ul>
+<p class="question-explanation">In a one-to-many relationship the foreign key is on the many side and refers to the primary key of the one side.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>In ausleihe, as leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: each loan has exactly one reader, so one number fits in each row of ausleihe.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>In leser, as ausleihe_id</strong></p><p>A reader has many loans. But only one number fits in one row of leser.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>In ausleihe, as vorname</strong></p><p>A first name is not unique: there can be two Leas. The foreign key holds the number.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>In both tables, as a second primary key</strong></p><p>A foreign key is not a primary key: the same leser_id may appear many times in ausleihe.</p></li>
+</ul>
+<p class="question-explanation">In a one-to-many relationship the foreign key is on the many side and refers to the primary key of the one side.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"wo-fremdschluessel","text":"One reader has many loans. Which table gets the field that links the two?","explanation":"In a one-to-many relationship the foreign key is on the many side and refers to the primary key of the one side.","links":[],"type":"single-choice","options":[{"text":"In ausleihe, as leser_id","correct":true,"info":"Right: each loan has exactly one reader, so one number fits in each row of ausleihe."},{"text":"In leser, as ausleihe_id","correct":false,"info":"A reader has many loans. But only one number fits in one row of leser."},{"text":"In ausleihe, as vorname","correct":false,"info":"A first name is not unique: there can be two Leas. The foreign key holds the number."},{"text":"In both tables, as a second primary key","correct":false,"info":"A foreign key is not a primary key: the same leser_id may appear many times in ausleihe."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="28fa4df4" data-block-type="multiple-choice" data-block-order="17">
+<div class="explainer-exercise explainer-question" id="welche-fremdschluessel">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-welche-fremdschluessel" data-id="welche-fremdschluessel" data-type="multiple-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Which fields of the table ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben) are foreign keys?</legend>
+<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="0"> <span>leser_id</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="1"> <span>buch_id</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="2"> <span>ausleihe_id</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="3"> <span>zurueckgegeben</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>leser_id refers to the primary key of the table leser.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>buch_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>buch_id refers to the primary key of the table buch.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>ausleihe_id</strong></p><p>ausleihe_id is the primary key of ausleihe itself. It refers to no other table.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>zurueckgegeben</strong></p><p>zurueckgegeben is a Boolean about the loan. It refers to no table.</p></li>
+</ul>
+<p class="question-explanation">A foreign key holds the number of a record from another table.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>leser_id refers to the primary key of the table leser.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>buch_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>buch_id refers to the primary key of the table buch.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>ausleihe_id</strong></p><p>ausleihe_id is the primary key of ausleihe itself. It refers to no other table.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>zurueckgegeben</strong></p><p>zurueckgegeben is a Boolean about the loan. It refers to no table.</p></li>
+</ul>
+<p class="question-explanation">A foreign key holds the number of a record from another table.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"welche-fremdschluessel","text":"Which fields of the table ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben) are foreign keys?","explanation":"A foreign key holds the number of a record from another table.","links":[],"type":"multiple-choice","options":[{"text":"leser_id","correct":true,"info":"leser_id refers to the primary key of the table leser."},{"text":"buch_id","correct":true,"info":"buch_id refers to the primary key of the table buch."},{"text":"ausleihe_id","correct":false,"info":"ausleihe_id is the primary key of ausleihe itself. It refers to no other table."},{"text":"zurueckgegeben","correct":false,"info":"zurueckgegeben is a Boolean about the loan. It refers to no table."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="496dc354" data-block-type="matching" data-block-order="18">
+<div class="explainer-exercise explainer-question" id="begriffe-beziehung">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-begriffe-beziehung" data-id="begriffe-beziehung" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Match each term to what it means.</legend>
+<p class="question-hint">Choose the match for each entry.</p>
+<ul class="question-pairs">
+<li><label><span>primary key</span> <select name="frage-begriffe-beziehung-0" data-left="0"><option value="">please choose</option><option value="2">one to many</option><option value="1">refers to another table</option><option value="0">makes a record unique</option></select></label></li>
+<li><label><span>foreign key</span> <select name="frage-begriffe-beziehung-1" data-left="1"><option value="">please choose</option><option value="2">one to many</option><option value="1">refers to another table</option><option value="0">makes a record unique</option></select></label></li>
+<li><label><span>one-to-many</span> <select name="frage-begriffe-beziehung-2" data-left="2"><option value="">please choose</option><option value="2">one to many</option><option value="1">refers to another table</option><option value="0">makes a record unique</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> primary key – makes a record unique; foreign key – refers to another table; one-to-many – one to many</p>
+<p class="question-explanation">The primary key makes each record unique; the foreign key uses it to link tables.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> primary key – makes a record unique; foreign key – refers to another table; one-to-many – one to many</p>
+<p class="question-explanation">The primary key makes each record unique; the foreign key uses it to link tables.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"begriffe-beziehung","text":"Match each term to what it means.","explanation":"The primary key makes each record unique; the foreign key uses it to link tables.","links":[],"hint":"Which key belongs to its own table, which one points to another? And what does 1 to n mean?","type":"matching","pairs":[{"left":"primary key","right":"makes a record unique"},{"left":"foreign key","right":"refers to another table"},{"left":"one-to-many","right":"one to many"}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="8c29434f" data-block-type="vue-component" data-block-order="19">
+<div class="explainer-component" id="sql-uebung" data-component="SqlUebung" data-exercise data-seeds="[1,2,3]" data-checked data-lang>
+<p class="explainer-exercise-label">Exercise</p>
+<p class="explainer-task-controls" hidden><span class="explainer-task-number" tabindex="-1" data-template="Task no. {n}">Task no. 1</span> <button type="button" class="explainer-new-task" title="New task"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="explainer-new-task-text">New task</span></button></p>
+<form class="explainer-component-form" novalidate><div class="explainer-island" hidden><div class="sql-uebung"><p>Going further: give, for each loan, the ausleihe_id and the first name (vorname) of the reader. Link ausleihe and leser with JOIN.</p><div class="explainer-sql" data-runs="0"><details class="explainer-sql-tables"><summary>Tables</summary><ul><li><code>ausleihe</code> (ausleihe_id, leser_id, buch_id, zurueckgegeben)</li><li><code>ausleihliste</code> (nr, vorname, klasse, titel, autor)</li><li><code>buch</code> (buch_id, titel, autor, genre, jahr, seiten)</li><li><code>leser</code> (leser_id, vorname, klasse)</li></ul></details><label for="sql-1qk3aby-0-sql">Your SQL query</label><textarea id="sql-1qk3aby-0-sql" class="explainer-sql-input" rows="4" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="sql-1qk3aby-0-note"></textarea><p id="sql-1qk3aby-0-note" class="explainer-sql-note">Ctrl+Enter runs the query too. The first run loads the database, about 8 MB.</p><button type="button" class="explainer-sql-run">Run</button><p class="explainer-sql-status" role="status"></p></div></div></div><p class="question-actions" hidden><button type="submit" class="question-check">Check</button> <button type="button" class="question-solve" hidden>Solution</button></p></form>
+<div class="explainer-nojs"><div class="explainer-described"><p class="explainer-task-number">Task no. 1</p><div class="explainer-task"><p>Going further: give, for each loan, the ausleihe_id and the first name (vorname) of the reader. Link ausleihe and leser with JOIN. The tables: ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch_id, titel, autor, genre, jahr, seiten); leser (leser_id, vorname, klasse).</p></div><details class="explainer-solution"><summary>Solution</summary><p>SELECT ausleihe.ausleihe_id, leser.vorname FROM ausleihe JOIN leser ON ausleihe.leser_id = leser.leser_id;</p></details></div></div>
+<p class="question-feedback" data-right="Right!" data-wrong="That's not right." data-incomplete="First write a query and run it with “Run”."></p>
+<div class="explainer-component-solution" hidden tabindex="-1"><p class="explainer-component-solution-label">Solution</p><div class="explainer-component-solution-text"></div></div>
+<template class="explainer-component-solutions"><div data-number="1"><p>SELECT ausleihe.ausleihe_id, leser.vorname FROM ausleihe JOIN leser ON ausleihe.leser_id = leser.leser_id;</p></div><div data-number="2"><p>SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id WHERE ausleihe.zurueckgegeben = false;</p></div><div data-number="3"><p>SELECT ausleihe.buch_id FROM ausleihe JOIN leser ON ausleihe.leser_id = leser.leser_id WHERE leser.vorname = &#39;Lea&#39;;</p></div></template>
+<script type="application/json" class="explainer-component-props">{"database":"bibliothek","hidden":"bibliothek-verdeckt","tasks":[{"task":"Going further: give, for each loan, the ausleihe_id and the first name (vorname) of the reader. Link ausleihe and leser with JOIN.","solution":"SELECT ausleihe.ausleihe_id, leser.vorname FROM ausleihe JOIN leser ON ausleihe.leser_id = leser.leser_id;","mistakes":[{"sql":"SELECT ausleihe.ausleihe_id, leser.vorname FROM ausleihe, leser;","message":"Without a condition the database pairs every loan with every reader. Say with JOIN … ON which numbers must match."},{"sql":"SELECT ausleihe.ausleihe_id, leser.vorname FROM ausleihe JOIN leser ON ausleihe.ausleihe_id = leser.leser_id;","message":"You link the wrong fields. The foreign key in ausleihe that refers to leser is leser_id."}]},{"task":"Going further: which books have not been returned yet? Give the titles. Link ausleihe and buch with JOIN and check zurueckgegeben.","solution":"SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id WHERE ausleihe.zurueckgegeben = false;","mistakes":[{"sql":"SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch_id = buch.buch_id WHERE ausleihe.zurueckgegeben = true;","message":"Those are the books that are already back. The others are asked for: zurueckgegeben = false."},{"sql":"SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.ausleihe_id = buch.buch_id WHERE ausleihe.zurueckgegeben = false;","message":"You link the wrong fields. The foreign key in ausleihe that refers to buch is buch_id."}]},{"task":"Going further: give the buch_id of all books Lea has borrowed. You find Lea by her first name (vorname) in the table leser.","solution":"SELECT ausleihe.buch_id FROM ausleihe JOIN leser ON ausleihe.leser_id = leser.leser_id WHERE leser.vorname = 'Lea';","mistakes":[{"sql":"SELECT ausleihe.buch_id FROM ausleihe WHERE ausleihe.leser_id = 7;","message":"Here Lea's number 7 is right, but in other data Lea has another one. Find her by her first name: with JOIN on leser."},{"sql":"SELECT ausleihe.buch_id FROM ausleihe JOIN leser ON ausleihe.buch_id = leser.leser_id WHERE leser.vorname = 'Lea';","message":"You link buch_id with leser_id. The foreign key that matches leser is leser_id."}]}]}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="d489b963" data-block-type="text" data-block-order="20">
+<div class="block-text"><p><strong>Frau Berg:</strong> You have moved the library: from the card index to the data model, then tables with keys,
+queries over 3000 books and finally linked tables without contradictions. Thank you, 9b!</p>
+<p><strong>Tom:</strong> And now, with a JOIN, I can see who has not brought which book back yet.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Found a mistake or have an idea for this app?</span> <button type="button" class="explainer-feedback-switch">Give feedback on “Storing and finding data: databases”</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Page through"><a rel="prev" href="../../../en/verknuepfen/redundanz/">Back: Stored twice, soon contradictory</a></nav>
+</div>
+</div>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Help</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Collapse the bar" title="Collapse the bar"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Expand the feedback bar</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">How to give feedback</h3>
+<ol><li>Go through the pages. Every paragraph, figure and exercise shows “Note”.</li><li>If you mark text in the block first, the note quotes it.</li><li>When you are done, choose “Open an issue on GitHub”. The app copies your notes, and you paste them into the issue. You need a GitHub account for this.</li></ol>
+<p class="explainer-feedback-privacy">Your notes stay in this browser on this device only. The app sends nothing. If you clear the browser's data, the notes are gone.</p>
+<p><button type="button" class="explainer-feedback-help-done">Got it</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">New note on</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Your note</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Save</button> <button type="button" class="explainer-feedback-cancel">Cancel</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Copy</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Open an issue on GitHub</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text to copy" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Delete all …</button>
+<span class="explainer-feedback-local">Kept in this browser only</span>
+<button type="button" class="explainer-feedback-off">End</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"a436967","page":{"title":"Linking tables with foreign keys","order":11}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
+  </body>
+</html>

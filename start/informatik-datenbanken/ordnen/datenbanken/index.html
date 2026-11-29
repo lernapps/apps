@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../assets/index-B4RXH8__.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/tasks-y2q-kkuo-Yb6NJRvp.js">
+    <link rel="stylesheet" crossorigin href="../../assets/index-CfActTfm.css">
+    <title>Wozu Datenbanken? – Daten speichern und finden: Datenbanken</title>
+    <meta name="description" content="Wo im Alltag Datenbanken große Datenbestände verwalten, und warum ein Karteikasten bei 3000 Büchern nicht mehr reicht." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../ordnen/datenbanken/" />
+    <link rel="alternate" hreflang="en" href="../../en/ordnen/datenbanken/" />
+    <script type="module" crossorigin src="../../assets/islands-CrYn6OtJ.js"></script>
+  </head>
+  <body>
+    <div class="explainer-progress" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="12" aria-label="Seite 1 von 12"><span class="explainer-progress-fill" style="width: 8%"></span></div>
+<header class="page-header"><nav class="page-languages" aria-label="Sprache"><ul><li><a href="../../ordnen/datenbanken/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../../en/ordnen/datenbanken/" hreflang="en" lang="en">English</a></li></ul></nav></header>
+<div class="explainer-layout">
+<aside class="explainer-sidebar">
+<details class="explainer-nav">
+<summary class="explainer-nav-toggle"><span class="explainer-nav-burger" aria-hidden="true">☰</span><span>Inhalt</span></summary>
+<nav class="explainer-nav-body" aria-label="Lernweg">
+<p class="explainer-nav-overview"><a href="../../">← Übersicht</a></p>
+<ol class="explainer-nav-chapters"><li><details class="explainer-nav-chapter" open><summary>Daten ordnen</summary><ul class="explainer-nav-pages"><li><a href="../../ordnen/datenbanken/" data-page-key="ordnen/datenbanken" aria-current="page">Wozu Datenbanken?</a></li><li><a href="../../ordnen/datenmodell/" data-page-key="ordnen/datenmodell">Das Datenmodell: Objekte und Attribute</a></li><li class="explainer-nav-recap"><a href="../../ordnen/datentypen/" data-page-key="ordnen/datentypen">Das brauchst du hier: Datentypen</a></li><li><a href="../../ordnen/tabellenschema/" data-page-key="ordnen/tabellenschema">Vom Modell zum Tabellenschema</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Tabellen anlegen und abfragen</summary><ul class="explainer-nav-pages"><li><a href="../../anlegen/primaerschluessel/" data-page-key="anlegen/primaerschluessel">Der Primärschlüssel</a></li><li><a href="../../anlegen/anlegen/" data-page-key="anlegen/anlegen">Eine Tabelle anlegen</a></li><li class="explainer-nav-recap"><a href="../../anlegen/bedingungen/" data-page-key="anlegen/bedingungen">Das brauchst du hier: Vergleiche und UND, ODER</a></li><li><a href="../../anlegen/abfragen/" data-page-key="anlegen/abfragen">Daten finden mit SELECT und WHERE</a></li><li><a href="../../anlegen/zaehlen/" data-page-key="anlegen/zaehlen">Sortieren und zählen</a></li><li><a href="../../anlegen/aendern/" data-page-key="anlegen/aendern">Datensätze ändern und löschen</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Tabellen verknüpfen</summary><ul class="explainer-nav-pages"><li><a href="../../verknuepfen/redundanz/" data-page-key="verknuepfen/redundanz">Doppelt gespeichert, schnell widersprüchlich</a></li><li><a href="../../verknuepfen/beziehungen/" data-page-key="verknuepfen/beziehungen">Tabellen verknüpfen mit Fremdschlüsseln</a></li></ul></details></li></ol>
+<p class="explainer-nav-footer"><a href="../../glossar/">Glossar</a></p>
+</nav>
+</details>
+</aside>
+<div class="explainer-content">
+<nav class="explainer-breadcrumbs" aria-label="Du bist hier"><ol><li><a href="../../">Start</a></li><li><a href="../../ordnen/">Daten ordnen</a></li><li aria-current="page">Wozu Datenbanken?</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-task-start="first" data-storage="informatik-datenbanken" data-page-key="ordnen/datenbanken">
+<div class="explainer-title-row">
+<h1>Wozu Datenbanken?</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Mit einem KI-Tutor lernen</summary>
+<p>Ein KI-Tutor erklärt dir diese Seite und hilft dir bei den Aufgaben. Wähl deinen Assistenten:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistent"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe lädt keine Webseiten, wenn der Link aus einem Knopf kommt. Darum kopieren wir den Satz mit dem Link für dich. Ein Klick auf „Mit Mistral Vibe lernen“ öffnet Mistral Vibe mit einer kurzen Nachricht. Füg danach den kopierten Satz ein (Strg+V, am Mac ⌘+V) und schick ihn ab.">Mistral Vibe</option><option value="copy">Ein anderer: Text kopieren</option></select> <button type="button" class="explainer-tutor-on">Einschalten</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Mit Claude öffnen</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Mit ChatGPT öffnen</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Mit Mistral Vibe öffnen</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">Du nutzt dein eigenes Konto beim Anbieter. Der Assistent ist kein Angebot von lernapps.net: lernapps liefert nur Inhalte und Aufgaben. Die Wahl gilt für alle Seiten, nur auf diesem Gerät.</p>
+<p><a class="explainer-tutor-guide" href="../../ordnen/datenbanken/tutor/">Ansehen, was dein Tutor zu dieser Seite bekommt</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧ordnen/datenbanken/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-datenbanken","page":{"id":"datenbanken","title":"Wozu Datenbanken?","exercises":[{"id":"krimis-suchen","section":"einstieg","numbered":false},{"id":"datenbanken-alltag","section":"uebung","numbered":false},{"id":"wozu-datenbank","section":"uebung","numbered":false},{"id":"datenbank-oder-system","section":"uebung","numbered":false},{"id":"nur-firmen","section":"uebung","numbered":false}],"sections":["einstieg","erklaerung","beispiel","uebung"]},"tutor":"ordnen/datenbanken/tutor/","markdown":"ordnen/datenbanken/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Die 9b in der Schulbibliothek</a></li><li><a href="#erklaerung">Was eine Datenbank kann</a></li><li><a href="#beispiel">Karten von Hand suchen</a></li><li><a href="#uebung">Übung</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Die 9b in der Schulbibliothek</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="119d42f9" data-block-type="labelled-figure" data-block-order="1">
+<figure class="block-figure block-labelled"><div class="block-labelled-image block-labelled-fill"><img src="../../images/klasse-9b.svg" alt="Acht Personen vor Bücherregalen in einer Bibliothek: eine Lehrerin und sieben Jugendliche. Rechts steht ein Holzkasten voller Karteikarten auf dem Tisch." loading="lazy" decoding="async"><span class="block-marker" style="left: 8%; top: 22%" aria-hidden="true">1</span><span class="block-marker" style="left: 19%; top: 27%" aria-hidden="true">2</span><span class="block-marker" style="left: 29%; top: 27%" aria-hidden="true">3</span><span class="block-marker" style="left: 39%; top: 27%" aria-hidden="true">4</span><span class="block-marker" style="left: 50%; top: 27%" aria-hidden="true">5</span><span class="block-marker" style="left: 60%; top: 27%" aria-hidden="true">6</span><span class="block-marker" style="left: 67%; top: 33%" aria-hidden="true">7</span><span class="block-marker" style="left: 88%; top: 27%" aria-hidden="true">8</span><span class="block-marker" style="left: 79%; top: 64%" aria-hidden="true">9</span><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><ol class="block-legend block-legend-named"><li><b>1</b> Frau Berg</li><li><b>2</b> Jona</li><li><b>3</b> Selin</li><li><b>4</b> Mia</li><li><b>5</b> Tom</li><li><b>6</b> Ben</li><li><b>7</b> Ali</li><li><b>8</b> Lea</li><li><b>9</b> der Karteikasten</li></ol><figcaption><p>Die Klasse 9b mit Frau Berg in der Schulbibliothek. Die Zahlen gehören zu den Namen darunter.</p></figcaption></figure>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="17e5f688" data-block-type="text" data-block-order="2">
+<div class="block-text"><p>Das ist die Klasse 9b: Jona, Selin, Mia, Tom, Ben, Ali und Lea sind 14 Jahre alt. Frau Berg ist ihre
+Klassenlehrerin. Sie unterrichtet Informatik und betreut die Schulbibliothek. Die Bibliothek hat rund
+3000 Bücher. Zu jedem Buch gibt es eine Karte im Karteikasten.</p>
+<p><strong>Frau Berg:</strong> Die Kartei ist voll, und keiner findet mehr etwas. Wer hilft mir, die Bibliothek in eine
+Datenbank zu bringen?</p>
+<p><strong>Ben:</strong> Wozu? Die Karten sind doch nach Titeln sortiert.</p>
+<p><strong>Lea:</strong> Dann such mal alle Krimis!</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/3" data-block-id="bbb1f8e9" data-block-type="single-choice" data-block-order="3">
+<div class="explainer-exercise explainer-question" id="krimis-suchen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-krimis-suchen" data-id="krimis-suchen" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ein Karteikasten hat 3000 Karten, nach Titel sortiert. Auf jeder Karte stehen Titel, Autor, Genre, Jahr und Seiten. Wie findest du alle Krimis?</legend>
+<label class="question-option"><input type="radio" name="frage-krimis-suchen" value="0"> <span>Ich muss jede der 3000 Karten ansehen.</span></label>
+<label class="question-option"><input type="radio" name="frage-krimis-suchen" value="1"> <span>Ich schaue nur unter dem Buchstaben K nach.</span></label>
+<label class="question-option"><input type="radio" name="frage-krimis-suchen" value="2"> <span>Ich nehme die ersten 100 Karten, dort stehen die Krimis.</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Ich muss jede der 3000 Karten ansehen.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Genau. Die Karten sind nach Titel sortiert, nicht nach Genre. Ein Krimi kann überall stehen.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ich schaue nur unter dem Buchstaben K nach.</strong></p><p>Unter K stehen Titel, die mit K anfangen. Ein Krimi kann aber jeden Titel haben.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Ich nehme die ersten 100 Karten, dort stehen die Krimis.</strong></p><p>Vorne stehen die Titel mit A. Die Sortierung nach Titel sagt nichts über das Genre.</p></li>
+</ul>
+<p class="question-explanation">Ein Karteikasten hat nur eine Sortierung. Wer nach etwas anderem sucht, muss alle Karten durchgehen.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Ich muss jede der 3000 Karten ansehen.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Genau. Die Karten sind nach Titel sortiert, nicht nach Genre. Ein Krimi kann überall stehen.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ich schaue nur unter dem Buchstaben K nach.</strong></p><p>Unter K stehen Titel, die mit K anfangen. Ein Krimi kann aber jeden Titel haben.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Ich nehme die ersten 100 Karten, dort stehen die Krimis.</strong></p><p>Vorne stehen die Titel mit A. Die Sortierung nach Titel sagt nichts über das Genre.</p></li>
+</ul>
+<p class="question-explanation">Ein Karteikasten hat nur eine Sortierung. Wer nach etwas anderem sucht, muss alle Karten durchgehen.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"krimis-suchen","text":"Ein Karteikasten hat 3000 Karten, nach Titel sortiert. Auf jeder Karte stehen Titel, Autor, Genre, Jahr und Seiten. Wie findest du alle Krimis?","explanation":"Ein Karteikasten hat nur eine Sortierung. Wer nach etwas anderem sucht, muss alle Karten durchgehen.","links":[],"type":"single-choice","options":[{"text":"Ich muss jede der 3000 Karten ansehen.","correct":true,"info":"Genau. Die Karten sind nach Titel sortiert, nicht nach Genre. Ein Krimi kann überall stehen."},{"text":"Ich schaue nur unter dem Buchstaben K nach.","correct":false,"info":"Unter K stehen Titel, die mit K anfangen. Ein Krimi kann aber jeden Titel haben."},{"text":"Ich nehme die ersten 100 Karten, dort stehen die Krimis.","correct":false,"info":"Vorne stehen die Titel mit A. Die Sortierung nach Titel sagt nichts über das Genre."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="erklaerung">Was eine Datenbank kann</h2>
+<div class="explainer-block" data-block="erklaerung/1" data-block-id="6523772a" data-block-type="text" data-block-order="4">
+<div class="block-text"><p>Auf dieser Seite lernst du, wo Datenbanken im Alltag große Datenbestände verwalten und wozu man sie
+braucht. Du kennst schon Tabellen als eine Form, Information darzustellen
+(<a href="https://lernapps.net/apps/map/informatik/c/darstellungsformen-von-information/" rel="noopener">Darstellungsformen von Information</a>).</p></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/2" data-block-id="468729b4" data-block-type="definition" data-block-order="5">
+<dl class="explainer-definition"><dt><dfn id="begriff-datenbank"><a href="../../glossar/#datenbank">Datenbank</a></dfn></dt><dd><p>Eine geordnete Sammlung von Daten, die zusammengehören, gespeichert in Tabellen.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/3" data-block-id="1b57092c" data-block-type="definition" data-block-order="6">
+<dl class="explainer-definition"><dt><dfn id="begriff-datenbanksystem"><a href="../../glossar/#datenbanksystem">Datenbanksystem</a></dfn></dt><dd><p>Das Programm, das Datenbanken speichert, prüft und darin sucht. Die Datenbank sind die Daten, das Datenbanksystem ist das Programm.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/4" data-block-id="8e8a0f3b" data-block-type="text" data-block-order="7">
+<div class="block-text"><p>Ein Datenbanksystem findet in Sekunden, was du suchst: nach jedem Merkmal, nicht nur nach einem. Viele
+Menschen können gleichzeitig damit arbeiten, und es prüft, ob die Daten zusammenpassen. Probiere es aus:
+Der Befehl im Feld unten zählt alle Krimis im ganzen Bestand. Wie sie funktioniert, lernst du später.</p></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/5" data-block-id="27964995" data-block-type="vue-component" data-block-order="8">
+<div class="explainer-component" data-component="SqlFeld" data-lang>
+<div class="explainer-island" hidden><div class="sql-feld" data-v-978f13e4><p class="sql-feld-hinweis" data-v-978f13e4>Drück auf „Ausführen“. Zähle die Sekunden, bis die Zahl da ist.</p><div class="explainer-sql" data-runs="0" data-v-978f13e4><details class="explainer-sql-tables"><summary>Tabellen</summary><ul><li><code>ausleihe</code> (ausleihe_id, leser_id, buch_id, zurueckgegeben)</li><li><code>ausleihliste</code> (nr, vorname, klasse, titel, autor)</li><li><code>buch</code> (buch_id, titel, autor, genre, jahr, seiten)</li><li><code>leser</code> (leser_id, vorname, klasse)</li></ul></details><label for="sql-1l4lqab-0-sql">Deine SQL-Abfrage</label><textarea id="sql-1l4lqab-0-sql" class="explainer-sql-input" rows="4" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="sql-1l4lqab-0-note">SELECT COUNT(*) AS anzahl FROM buch WHERE genre = &#39;Krimi&#39;;</textarea><p id="sql-1l4lqab-0-note" class="explainer-sql-note">Strg+Enter führt die Abfrage auch aus. Beim ersten Ausführen lädt die Seite die Datenbank, etwa 8 MB.</p><button type="button" class="explainer-sql-run">Ausführen</button><p class="explainer-sql-status" role="status"></p></div></div></div>
+<div class="explainer-nojs"><p>Ein Feld für SQL-Abfragen auf dem ganzen Bestand der Bibliothek, mit einer Abfrage, die alle Krimis zählt. Das Ergebnis ist 355: So viele Krimis hat die Bibliothek.</p></div>
+<script type="application/json" class="explainer-component-props">{"database":"bibliothek-gross","query":"SELECT COUNT(*) AS anzahl FROM buch WHERE genre = 'Krimi';","hint":"Drück auf „Ausführen“. Zähle die Sekunden, bis die Zahl da ist."}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="beispiel">Karten von Hand suchen</h2>
+<div class="explainer-block" data-block="beispiel/1" data-block-id="b348c979" data-block-type="example" data-block-order="9">
+<div class="explainer-box explainer-example">
+<h3 class="explainer-box-title">Ohne Computer ausprobieren</h3>
+<div class="explainer-block" data-block="beispiel/1/1" data-block-id="36018a37" data-block-type="text" data-block-order="10">
+<div class="block-text"><p>Ihr braucht 30 Karteikarten oder Zettel, zu zweit oder zu dritt.</p>
+<ol>
+<li>Schreibt auf jede Karte einen erfundenen Buchtitel, ein Genre (Krimi, Fantasy, Sachbuch oder Comic)
+und eine Seitenzahl.</li>
+<li>Sortiert die Karten nach dem Titel, von A bis Z.</li>
+<li>Eine Person stoppt die Zeit. Die andere sucht alle Krimis mit mehr als 200 Seiten.</li>
+<li>Sortiert dann nach Genre und sucht noch einmal. Was ist schneller? Was passiert, wenn ihr danach
+wieder nach Titeln suchen wollt?</li>
+</ol></div>
+</div>
+</div>
+</div>
+<div class="explainer-block" data-block="beispiel/2" data-block-id="03d10f11" data-block-type="text" data-block-order="11">
+<div class="block-text"><p><strong>Ali:</strong> 30 Karten gehen ja noch. Aber 3000? Das dauert hundertmal so lange.</p>
+<p><strong>Selin:</strong> Und Schulverwaltung, Fahrplan-App und Online-Shop haben noch viel mehr Daten. Die nutzen alle
+Datenbanken.</p></div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Übung</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="6e68da1b" data-block-type="matching" data-block-order="12">
+<div class="explainer-exercise explainer-question" id="datenbanken-alltag">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-datenbanken-alltag" data-id="datenbanken-alltag" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Wo steckt eine Datenbank dahinter? Ordne zu, was dort gespeichert wird.</legend>
+<p class="question-hint">Wähle zu jedem Eintrag das Passende.</p>
+<ul class="question-pairs">
+<li><label><span>Schulverwaltung</span> <select name="frage-datenbanken-alltag-0" data-left="0"><option value="">bitte wählen</option><option value="3">Bücher und Ausleihen</option><option value="2">Artikel und Preise</option><option value="1">Haltestellen und Zeiten</option><option value="0">Schüler und Klassen</option></select></label></li>
+<li><label><span>Fahrplan-App</span> <select name="frage-datenbanken-alltag-1" data-left="1"><option value="">bitte wählen</option><option value="3">Bücher und Ausleihen</option><option value="2">Artikel und Preise</option><option value="1">Haltestellen und Zeiten</option><option value="0">Schüler und Klassen</option></select></label></li>
+<li><label><span>Online-Shop</span> <select name="frage-datenbanken-alltag-2" data-left="2"><option value="">bitte wählen</option><option value="3">Bücher und Ausleihen</option><option value="2">Artikel und Preise</option><option value="1">Haltestellen und Zeiten</option><option value="0">Schüler und Klassen</option></select></label></li>
+<li><label><span>Bibliothek</span> <select name="frage-datenbanken-alltag-3" data-left="3"><option value="">bitte wählen</option><option value="3">Bücher und Ausleihen</option><option value="2">Artikel und Preise</option><option value="1">Haltestellen und Zeiten</option><option value="0">Schüler und Klassen</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Schulverwaltung – Schüler und Klassen; Fahrplan-App – Haltestellen und Zeiten; Online-Shop – Artikel und Preise; Bibliothek – Bücher und Ausleihen</p>
+<p class="question-explanation">Überall gibt es sehr viele Angaben derselben Art, die viele Menschen schnell finden wollen.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Schulverwaltung – Schüler und Klassen; Fahrplan-App – Haltestellen und Zeiten; Online-Shop – Artikel und Preise; Bibliothek – Bücher und Ausleihen</p>
+<p class="question-explanation">Überall gibt es sehr viele Angaben derselben Art, die viele Menschen schnell finden wollen.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"datenbanken-alltag","text":"Wo steckt eine Datenbank dahinter? Ordne zu, was dort gespeichert wird.","explanation":"Überall gibt es sehr viele Angaben derselben Art, die viele Menschen schnell finden wollen.","links":[],"hint":"Frag dich bei jedem Ort: Was wird dort tausendfach gespeichert und gesucht?","type":"matching","pairs":[{"left":"Schulverwaltung","right":"Schüler und Klassen"},{"left":"Fahrplan-App","right":"Haltestellen und Zeiten"},{"left":"Online-Shop","right":"Artikel und Preise"},{"left":"Bibliothek","right":"Bücher und Ausleihen"}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="463a888a" data-block-type="multiple-choice" data-block-order="13">
+<div class="explainer-exercise explainer-question" id="wozu-datenbank">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-wozu-datenbank" data-id="wozu-datenbank" data-type="multiple-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Was kann ein Datenbanksystem besser als ein Karteikasten? Wähle alle passenden Antworten.</legend>
+<label class="question-option"><input type="checkbox" name="frage-wozu-datenbank" value="0"> <span>nach jedem Merkmal schnell suchen</span></label>
+<label class="question-option"><input type="checkbox" name="frage-wozu-datenbank" value="1"> <span>vielen Menschen gleichzeitig Zugriff geben</span></label>
+<label class="question-option"><input type="checkbox" name="frage-wozu-datenbank" value="2"> <span>Daten zählen und vergleichen</span></label>
+<label class="question-option"><input type="checkbox" name="frage-wozu-datenbank" value="3"> <span>ohne Strom und Gerät funktionieren</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>nach jedem Merkmal schnell suchen</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ja: Es ist egal, ob du nach Titel, Genre oder Seitenzahl suchst.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>vielen Menschen gleichzeitig Zugriff geben</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ja: Den Karteikasten kann immer nur eine Person durchsuchen.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Daten zählen und vergleichen</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ja: Die Krimi-Abfrage hat in einem Augenblick alle Krimis gezählt.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>ohne Strom und Gerät funktionieren</strong></p><p>Das kann der Karteikasten. Ein Datenbanksystem ist ein Programm und braucht einen Computer.</p></li>
+</ul>
+<p class="question-explanation">Ein Datenbanksystem sucht, zählt und prüft große Datenbestände schnell, für viele Menschen zugleich.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>nach jedem Merkmal schnell suchen</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ja: Es ist egal, ob du nach Titel, Genre oder Seitenzahl suchst.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>vielen Menschen gleichzeitig Zugriff geben</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ja: Den Karteikasten kann immer nur eine Person durchsuchen.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Daten zählen und vergleichen</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ja: Die Krimi-Abfrage hat in einem Augenblick alle Krimis gezählt.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>ohne Strom und Gerät funktionieren</strong></p><p>Das kann der Karteikasten. Ein Datenbanksystem ist ein Programm und braucht einen Computer.</p></li>
+</ul>
+<p class="question-explanation">Ein Datenbanksystem sucht, zählt und prüft große Datenbestände schnell, für viele Menschen zugleich.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"wozu-datenbank","text":"Was kann ein Datenbanksystem besser als ein Karteikasten? Wähle alle passenden Antworten.","explanation":"Ein Datenbanksystem sucht, zählt und prüft große Datenbestände schnell, für viele Menschen zugleich.","links":[],"type":"multiple-choice","options":[{"text":"nach jedem Merkmal schnell suchen","correct":true,"info":"Ja: Es ist egal, ob du nach Titel, Genre oder Seitenzahl suchst."},{"text":"vielen Menschen gleichzeitig Zugriff geben","correct":true,"info":"Ja: Den Karteikasten kann immer nur eine Person durchsuchen."},{"text":"Daten zählen und vergleichen","correct":true,"info":"Ja: Die Krimi-Abfrage hat in einem Augenblick alle Krimis gezählt."},{"text":"ohne Strom und Gerät funktionieren","correct":false,"info":"Das kann der Karteikasten. Ein Datenbanksystem ist ein Programm und braucht einen Computer."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="ab98c6e7" data-block-type="single-choice" data-block-order="14">
+<div class="explainer-exercise explainer-question" id="datenbank-oder-system">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-datenbank-oder-system" data-id="datenbank-oder-system" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ben sagt: „Die Datenbank ist das Programm auf dem Computer.“ Was stimmt?</legend>
+<label class="question-option"><input type="radio" name="frage-datenbank-oder-system" value="0"> <span>Die Datenbank sind die Daten, das Programm ist das Datenbanksystem.</span></label>
+<label class="question-option"><input type="radio" name="frage-datenbank-oder-system" value="1"> <span>Ben hat recht, Datenbank und Programm sind dasselbe.</span></label>
+<label class="question-option"><input type="radio" name="frage-datenbank-oder-system" value="2"> <span>Eine Datenbank ist eine einzelne Tabellendatei auf dem Computer.</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Die Datenbank sind die Daten, das Programm ist das Datenbanksystem.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Genau: Das Datenbanksystem verwaltet die Datenbank, also die gespeicherten Tabellen.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ben hat recht, Datenbank und Programm sind dasselbe.</strong></p><p>Das verwechseln viele. Die Daten können bleiben, auch wenn man das Programm wechselt.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Eine Datenbank ist eine einzelne Tabellendatei auf dem Computer.</strong></p><p>Eine Tabellendatei ist keine Datenbank: Eine Datenbank hat oft viele Tabellen, die zusammengehören, und ein Datenbanksystem prüft sie.</p></li>
+</ul>
+<p class="question-explanation">Datenbank = die geordneten Daten in Tabellen. Datenbanksystem = das Programm, das mit ihnen arbeitet.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Die Datenbank sind die Daten, das Programm ist das Datenbanksystem.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Genau: Das Datenbanksystem verwaltet die Datenbank, also die gespeicherten Tabellen.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ben hat recht, Datenbank und Programm sind dasselbe.</strong></p><p>Das verwechseln viele. Die Daten können bleiben, auch wenn man das Programm wechselt.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Eine Datenbank ist eine einzelne Tabellendatei auf dem Computer.</strong></p><p>Eine Tabellendatei ist keine Datenbank: Eine Datenbank hat oft viele Tabellen, die zusammengehören, und ein Datenbanksystem prüft sie.</p></li>
+</ul>
+<p class="question-explanation">Datenbank = die geordneten Daten in Tabellen. Datenbanksystem = das Programm, das mit ihnen arbeitet.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"datenbank-oder-system","text":"Ben sagt: „Die Datenbank ist das Programm auf dem Computer.“ Was stimmt?","explanation":"Datenbank = die geordneten Daten in Tabellen. Datenbanksystem = das Programm, das mit ihnen arbeitet.","links":[],"type":"single-choice","options":[{"text":"Die Datenbank sind die Daten, das Programm ist das Datenbanksystem.","correct":true,"info":"Genau: Das Datenbanksystem verwaltet die Datenbank, also die gespeicherten Tabellen."},{"text":"Ben hat recht, Datenbank und Programm sind dasselbe.","correct":false,"info":"Das verwechseln viele. Die Daten können bleiben, auch wenn man das Programm wechselt."},{"text":"Eine Datenbank ist eine einzelne Tabellendatei auf dem Computer.","correct":false,"info":"Eine Tabellendatei ist keine Datenbank: Eine Datenbank hat oft viele Tabellen, die zusammengehören, und ein Datenbanksystem prüft sie."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="c98482b0" data-block-type="true-false" data-block-order="15">
+<div class="explainer-exercise explainer-question" id="nur-firmen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-nur-firmen" data-id="nur-firmen" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Nur große Firmen nutzen Datenbanken.</legend>
+<label class="question-option"><input type="radio" name="frage-nur-firmen" value="true"> <span>Stimmt</span></label>
+<label class="question-option"><input type="radio" name="frage-nur-firmen" value="false"> <span>Stimmt nicht</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Auch Schulen, Vereine, Bibliotheken und die Apps auf deinem Handy speichern ihre Daten in Datenbanken.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Auch Schulen, Vereine, Bibliotheken und die Apps auf deinem Handy speichern ihre Daten in Datenbanken.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"nur-firmen","text":"Nur große Firmen nutzen Datenbanken.","explanation":"Auch Schulen, Vereine, Bibliotheken und die Apps auf deinem Handy speichern ihre Daten in Datenbanken.","links":[],"hint":"Denk an deine Schule, deine Bibliothek und die Apps auf deinem Handy.","type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="0725b62f" data-block-type="text" data-block-order="16">
+<div class="block-text"><p><strong>Frau Berg:</strong> Also, wir bauen eine Datenbank. Aber zuerst müssen wir planen: Was wollen wir über jedes
+Buch speichern?</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Fehler gefunden oder eine Idee für diese App?</span> <button type="button" class="explainer-feedback-switch">Feedback zu „Daten speichern und finden: Datenbanken“ geben</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Weiterblättern"><a rel="next" href="../../ordnen/datenmodell/">Weiter: Das Datenmodell: Objekte und Attribute</a></nav>
+</div>
+</div>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Hilfe</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Leiste einklappen" title="Leiste einklappen"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Feedback-Leiste ausklappen</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">So gibst du Feedback</h3>
+<ol><li>Geh die Seiten durch. Bei jedem Absatz, jeder Abbildung und jeder Aufgabe erscheint „Notiz“.</li><li>Markierst du vorher Text im Block, steht er als Zitat in der Notiz.</li><li>Bist du fertig, wähl „Issue auf GitHub öffnen“. Die App kopiert dabei deine Notizen, und du fügst sie im Issue ein. Dafür brauchst du ein GitHub-Konto.</li></ol>
+<p class="explainer-feedback-privacy">Deine Notizen bleiben nur in diesem Browser, auf diesem Gerät. Die App sendet nichts. Wenn du die Browserdaten löschst, sind die Notizen weg.</p>
+<p><button type="button" class="explainer-feedback-help-done">Verstanden</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">Neue Notiz zu</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Deine Notiz</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Speichern</button> <button type="button" class="explainer-feedback-cancel">Abbrechen</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Kopieren</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Issue auf GitHub öffnen</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text zum Kopieren" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Alle löschen …</button>
+<span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
+<button type="button" class="explainer-feedback-off">Beenden</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Daten speichern und finden: Datenbanken","root":"../../","repository":"lernapps/informatik-datenbanken","revision":"a436967","page":{"title":"Wozu Datenbanken?","order":0}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
+  </body>
+</html>

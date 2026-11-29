@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../assets/index-B4RXH8__.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/tasks-y2q-kkuo-Yb6NJRvp.js">
+    <link rel="stylesheet" crossorigin href="../../assets/index-CfActTfm.css">
+    <title>Vom Modell zum Tabellenschema – Daten speichern und finden: Datenbanken</title>
+    <meta name="description" content="Ein Datenmodell in ein Tabellenschema mit Datenfeldern und Datentypen überführen und Datensatz und Datenfeld unterscheiden." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../ordnen/tabellenschema/" />
+    <link rel="alternate" hreflang="en" href="../../en/ordnen/tabellenschema/" />
+    <script type="module" crossorigin src="../../assets/islands-CrYn6OtJ.js"></script>
+  </head>
+  <body>
+    <div class="explainer-progress" role="progressbar" aria-valuenow="4" aria-valuemin="1" aria-valuemax="12" aria-label="Seite 4 von 12"><span class="explainer-progress-fill" style="width: 33%"></span></div>
+<header class="page-header"><nav class="page-languages" aria-label="Sprache"><ul><li><a href="../../ordnen/tabellenschema/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../../en/ordnen/tabellenschema/" hreflang="en" lang="en">English</a></li></ul></nav></header>
+<div class="explainer-layout">
+<aside class="explainer-sidebar">
+<details class="explainer-nav">
+<summary class="explainer-nav-toggle"><span class="explainer-nav-burger" aria-hidden="true">☰</span><span>Inhalt</span></summary>
+<nav class="explainer-nav-body" aria-label="Lernweg">
+<p class="explainer-nav-overview"><a href="../../">← Übersicht</a></p>
+<ol class="explainer-nav-chapters"><li><details class="explainer-nav-chapter" open><summary>Daten ordnen</summary><ul class="explainer-nav-pages"><li><a href="../../ordnen/datenbanken/" data-page-key="ordnen/datenbanken">Wozu Datenbanken?</a></li><li><a href="../../ordnen/datenmodell/" data-page-key="ordnen/datenmodell">Das Datenmodell: Objekte und Attribute</a></li><li class="explainer-nav-recap"><a href="../../ordnen/datentypen/" data-page-key="ordnen/datentypen">Das brauchst du hier: Datentypen</a></li><li><a href="../../ordnen/tabellenschema/" data-page-key="ordnen/tabellenschema" aria-current="page">Vom Modell zum Tabellenschema</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Tabellen anlegen und abfragen</summary><ul class="explainer-nav-pages"><li><a href="../../anlegen/primaerschluessel/" data-page-key="anlegen/primaerschluessel">Der Primärschlüssel</a></li><li><a href="../../anlegen/anlegen/" data-page-key="anlegen/anlegen">Eine Tabelle anlegen</a></li><li class="explainer-nav-recap"><a href="../../anlegen/bedingungen/" data-page-key="anlegen/bedingungen">Das brauchst du hier: Vergleiche und UND, ODER</a></li><li><a href="../../anlegen/abfragen/" data-page-key="anlegen/abfragen">Daten finden mit SELECT und WHERE</a></li><li><a href="../../anlegen/zaehlen/" data-page-key="anlegen/zaehlen">Sortieren und zählen</a></li><li><a href="../../anlegen/aendern/" data-page-key="anlegen/aendern">Datensätze ändern und löschen</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Tabellen verknüpfen</summary><ul class="explainer-nav-pages"><li><a href="../../verknuepfen/redundanz/" data-page-key="verknuepfen/redundanz">Doppelt gespeichert, schnell widersprüchlich</a></li><li><a href="../../verknuepfen/beziehungen/" data-page-key="verknuepfen/beziehungen">Tabellen verknüpfen mit Fremdschlüsseln</a></li></ul></details></li></ol>
+<p class="explainer-nav-footer"><a href="../../glossar/">Glossar</a></p>
+</nav>
+</details>
+</aside>
+<div class="explainer-content">
+<nav class="explainer-breadcrumbs" aria-label="Du bist hier"><ol><li><a href="../../">Start</a></li><li><a href="../../ordnen/">Daten ordnen</a></li><li aria-current="page">Vom Modell zum Tabellenschema</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-task-start="first" data-storage="informatik-datenbanken" data-page-key="ordnen/tabellenschema">
+<div class="explainer-title-row">
+<h1>Vom Modell zum Tabellenschema</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Mit einem KI-Tutor lernen</summary>
+<p>Ein KI-Tutor erklärt dir diese Seite und hilft dir bei den Aufgaben. Wähl deinen Assistenten:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistent"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe lädt keine Webseiten, wenn der Link aus einem Knopf kommt. Darum kopieren wir den Satz mit dem Link für dich. Ein Klick auf „Mit Mistral Vibe lernen“ öffnet Mistral Vibe mit einer kurzen Nachricht. Füg danach den kopierten Satz ein (Strg+V, am Mac ⌘+V) und schick ihn ab.">Mistral Vibe</option><option value="copy">Ein anderer: Text kopieren</option></select> <button type="button" class="explainer-tutor-on">Einschalten</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Mit Claude öffnen</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Mit ChatGPT öffnen</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Mit Mistral Vibe öffnen</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">Du nutzt dein eigenes Konto beim Anbieter. Der Assistent ist kein Angebot von lernapps.net: lernapps liefert nur Inhalte und Aufgaben. Die Wahl gilt für alle Seiten, nur auf diesem Gerät.</p>
+<p><a class="explainer-tutor-guide" href="../../ordnen/tabellenschema/tutor/">Ansehen, was dein Tutor zu dieser Seite bekommt</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧ordnen/tabellenschema/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-datenbanken","page":{"id":"tabellenschema","title":"Vom Modell zum Tabellenschema","exercises":[{"id":"attribut-wird","section":"einstieg","numbered":false},{"id":"datensaetze-zaehlen","section":"uebung","numbered":true},{"id":"typ-in-sql","section":"uebung","numbered":false},{"id":"datensatz-spalte","section":"uebung","numbered":false},{"id":"preis-schreiben","section":"uebung","numbered":false}],"sections":["einstieg","erklaerung","beispiel","uebung"]},"tutor":"ordnen/tabellenschema/tutor/","markdown":"ordnen/tabellenschema/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Aus dem Kasten wird eine Tabelle</a></li><li><a href="#erklaerung">Datensatz, Datenfeld, Tabellenschema</a></li><li><a href="#beispiel">Datentypen in SQL</a></li><li><a href="#uebung">Übung</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Aus dem Kasten wird eine Tabelle</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="059fb659" data-block-type="text" data-block-order="1">
+<div class="block-text"><p><strong>Jona:</strong> Das Modell ist fertig. Aber wie kommt es in die Datenbank?</p>
+<p><strong>Frau Berg:</strong> Aus jedem Kasten wird eine Tabelle.</p>
+<p><strong>Ali:</strong> Und jedes Attribut braucht einen Datentyp, sonst weiß die Datenbank nicht, ob sie damit rechnen
+kann.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="bbdc4abf" data-block-type="single-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="attribut-wird">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-attribut-wird" data-id="attribut-wird" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Aus dem Kasten Buch mit den Attributen titel, autor, genre, jahr und seiten wird die Tabelle buch. Was wird aus jedem Attribut?</legend>
+<label class="question-option"><input type="radio" name="frage-attribut-wird" value="0"> <span>eine Spalte der Tabelle</span></label>
+<label class="question-option"><input type="radio" name="frage-attribut-wird" value="1"> <span>eine Zeile der Tabelle</span></label>
+<label class="question-option"><input type="radio" name="frage-attribut-wird" value="2"> <span>eine eigene Tabelle</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>eine Spalte der Tabelle</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Genau: Jedes Attribut wird eine Spalte, und jedes Buch füllt eine Zeile.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>eine Zeile der Tabelle</strong></p><p>Eine Zeile ist ein einzelnes Buch mit all seinen Werten. Die Attribute stehen oben als Spalten.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>eine eigene Tabelle</strong></p><p>Eine eigene Tabelle bekommt ein Objekttyp, nicht ein Attribut.</p></li>
+</ul>
+<p class="question-explanation">Objekttyp → Tabelle, Attribut → Spalte, Objekt → Zeile.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>eine Spalte der Tabelle</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Genau: Jedes Attribut wird eine Spalte, und jedes Buch füllt eine Zeile.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>eine Zeile der Tabelle</strong></p><p>Eine Zeile ist ein einzelnes Buch mit all seinen Werten. Die Attribute stehen oben als Spalten.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>eine eigene Tabelle</strong></p><p>Eine eigene Tabelle bekommt ein Objekttyp, nicht ein Attribut.</p></li>
+</ul>
+<p class="question-explanation">Objekttyp → Tabelle, Attribut → Spalte, Objekt → Zeile.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"attribut-wird","text":"Aus dem Kasten Buch mit den Attributen titel, autor, genre, jahr und seiten wird die Tabelle buch. Was wird aus jedem Attribut?","explanation":"Objekttyp → Tabelle, Attribut → Spalte, Objekt → Zeile.","links":[],"type":"single-choice","options":[{"text":"eine Spalte der Tabelle","correct":true,"info":"Genau: Jedes Attribut wird eine Spalte, und jedes Buch füllt eine Zeile."},{"text":"eine Zeile der Tabelle","correct":false,"info":"Eine Zeile ist ein einzelnes Buch mit all seinen Werten. Die Attribute stehen oben als Spalten."},{"text":"eine eigene Tabelle","correct":false,"info":"Eine eigene Tabelle bekommt ein Objekttyp, nicht ein Attribut."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="erklaerung">Datensatz, Datenfeld, Tabellenschema</h2>
+<div class="explainer-block" data-block="erklaerung/1" data-block-id="cf85ddd2" data-block-type="text" data-block-order="3">
+<div class="block-text"><p>Auf dieser Seite machst du aus einem Datenmodell ein Tabellenschema. In der Tabelle buch ist jede Zeile ein
+<strong>Datensatz</strong> und jede Spalte ein <strong>Datenfeld</strong>.</p></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/2" data-block-id="364a7d34" data-block-type="table" data-block-order="4">
+<div class="block-table" role="region" aria-label="Die Tabelle buch mit 3 Datensätzen. Jede Spalte ist ein Datenfeld." tabindex="0"><table><caption>Die Tabelle buch mit 3 Datensätzen. Jede Spalte ist ein Datenfeld.</caption><thead><tr><th scope="col">titel</th><th scope="col">genre</th><th scope="col">jahr</th><th scope="col">seiten</th></tr></thead><tbody><tr><td>Die Spur im Nebel</td><td>Krimi</td><td>2019</td><td>212</td></tr><tr><td>Robo und Rita</td><td>Comic</td><td>2023</td><td>64</td></tr><tr><td>Torjäger</td><td>Sport</td><td>2020</td><td>180</td></tr></tbody></table></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/3" data-block-id="4d4ffcd8" data-block-type="definition" data-block-order="5">
+<dl class="explainer-definition"><dt><dfn id="begriff-datensatz"><a href="../../glossar/#datensatz">Datensatz</a></dfn></dt><dd><p>Alle Werte zu einem Objekt, in einer Zeile der Tabelle.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/4" data-block-id="c39432d2" data-block-type="definition" data-block-order="6">
+<dl class="explainer-definition"><dt><dfn id="begriff-datenfeld"><a href="../../glossar/#datenfeld">Datenfeld</a></dfn></dt><dd><p>Eine Spalte der Tabelle für ein Attribut, mit Name und Datentyp.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/5" data-block-id="4a17eecd" data-block-type="definition" data-block-order="7">
+<dl class="explainer-definition"><dt><dfn id="begriff-datentyp"><a href="../../glossar/#datentyp">Datentyp</a></dfn></dt><dd><p>Legt fest, welche Art von Wert in einem Datenfeld stehen darf.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/6" data-block-id="1b8df985" data-block-type="definition" data-block-order="8">
+<dl class="explainer-definition"><dt><dfn id="begriff-tabellenschema"><a href="../../glossar/#tabellenschema">Tabellenschema</a></dfn></dt><dd><p>Der Bauplan einer Tabelle, ohne die Werte. Er nennt den Namen der Tabelle und ihre Datenfelder mit Datentyp. Später kommt der Schlüssel dazu.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="erklaerung/7" data-block-id="9a561c22" data-block-type="vue-component" data-block-order="9">
+<div class="explainer-component" data-component="DatenModell">
+<div class="explainer-island" hidden><div class="datenmodell" data-v-ae403990><div class="datenmodell-reihe" data-v-ae403990><!--[--><!--[--><div class="datenmodell-kasten" data-v-ae403990><p class="datenmodell-name" data-v-ae403990>buch</p><ul class="datenmodell-attribute" data-v-ae403990><!--[--><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>titel, Text</span><span class="" aria-hidden="true" data-v-ae403990>titel</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>autor, Text</span><span class="" aria-hidden="true" data-v-ae403990>autor</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>genre, Text</span><span class="" aria-hidden="true" data-v-ae403990>genre</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>jahr, ganze Zahl</span><span class="" aria-hidden="true" data-v-ae403990>jahr</span><!----><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>seiten, ganze Zahl</span><span class="" aria-hidden="true" data-v-ae403990>seiten</span><!----><span class="datenmodell-marke typ-zahl" aria-hidden="true" data-v-ae403990>#</span></li><!--]--></ul></div><div class="datenmodell-luecke" aria-hidden="true" data-v-ae403990></div><!--]--><!--[--><div class="datenmodell-kasten" data-v-ae403990><p class="datenmodell-name" data-v-ae403990>leser</p><ul class="datenmodell-attribute" data-v-ae403990><!--[--><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>vorname, Text</span><span class="" aria-hidden="true" data-v-ae403990>vorname</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><li data-v-ae403990><span class="datenmodell-sr" data-v-ae403990>klasse, Text</span><span class="" aria-hidden="true" data-v-ae403990>klasse</span><!----><span class="datenmodell-marke typ-text" aria-hidden="true" data-v-ae403990>Abc</span></li><!--]--></ul></div><!----><!--]--><!--]--></div><ul class="datenmodell-legende" data-v-ae403990><!----><!----><!--[--><li data-v-ae403990><span class="datenmodell-marke typ-zahl" data-v-ae403990>#</span> ganze Zahl</li><li data-v-ae403990><span class="datenmodell-marke typ-text" data-v-ae403990>Abc</span> Text</li><!--]--></ul></div></div>
+<div class="explainer-nojs"><p>Das Tabellenschema der Bibliothek. Tabelle buch: titel, autor und genre sind Text, jahr und seiten ganze Zahlen. Tabelle leser: vorname und klasse sind Text.</p></div>
+<script type="application/json" class="explainer-component-props">{"boxes":[{"name":"buch","attributes":[{"name":"titel","type":"text"},{"name":"autor","type":"text"},{"name":"genre","type":"text"},{"name":"jahr","type":"zahl"},{"name":"seiten","type":"zahl"}]},{"name":"leser","attributes":[{"name":"vorname","type":"text"},{"name":"klasse","type":"text"}]}],"words":{"key":"Primärschlüssel","foreign":"Fremdschlüssel","zahl":"ganze Zahl","kommazahl":"Kommazahl","text":"Text","wahrheitswert":"Wahrheitswert"}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="beispiel">Datentypen in SQL</h2>
+<div class="explainer-block" data-block="beispiel/1" data-block-id="90bfceb9" data-block-type="text" data-block-order="10">
+<div class="block-text"><p>Die Sprache der Datenbanken heißt <strong>SQL</strong>. Dort haben die Datentypen englische Namen:</p></div>
+</div>
+<div class="explainer-block" data-block="beispiel/2" data-block-id="c93a1a2c" data-block-type="table" data-block-order="11">
+<div class="block-table" role="region" aria-label="Die vier Datentypen und ihre Namen in SQL" tabindex="0"><table><caption>Die vier Datentypen und ihre Namen in SQL</caption><thead><tr><th scope="col">Datentyp</th><th scope="col">in SQL</th></tr></thead><tbody><tr><td>ganze Zahl</td><td>INTEGER</td></tr><tr><td>Kommazahl</td><td>DECIMAL(5,2)</td></tr><tr><td>Text</td><td>VARCHAR</td></tr><tr><td>Wahrheitswert</td><td>BOOLEAN</td></tr></tbody></table></div>
+</div>
+<div class="explainer-block" data-block="beispiel/3" data-block-id="d0223ed4" data-block-type="note" data-block-order="12">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Merke</h3>
+<div class="explainer-block" data-block="beispiel/3/1" data-block-id="5ed4b7a7" data-block-type="text" data-block-order="13">
+<div class="block-text"><p>DECIMAL(5,2) heißt: 5 Ziffern, davon 2 nach dem Punkt, also bis 999.99. Eine Postleitzahl wie 01067
+oder eine Telefonnummer ist Text, keine Zahl: Als Zahl ginge die 0 am Anfang verloren, und rechnen will
+man damit nie.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Übung</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="f63bcc13" data-block-type="generated" data-block-order="14">
+<div class="explainer-exercise explainer-generated" id="datensaetze-zaehlen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="explainer-live" hidden></div>
+<p class="explainer-worked-intro">Drei Beispielaufgaben, jede mit ihrer Lösung:</p>
+<ol class="explainer-worked"><li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 1</p><p class="explainer-task">Die Schulmensa speichert für jedes ihrer 35 Gerichte Name, Preis, ob es vegetarisch ist, Preis für Gäste und Kalorien. Jede dieser Angaben wird ein Datenfeld. Wie viele Datensätze hat die Tabelle?</p><details class="explainer-hint"><summary>Tipp</summary><p>Jedes Objekt, das gespeichert wird, ist eine Zeile.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Jedes Objekt wird ein Datensatz, also eine Zeile: 35 Datensätze.</li><li>Die 5 Angaben sind die Datenfelder, also die Spalten. Sie zählen hier nicht.</li></ol><p><strong>Richtige Antwort:</strong> 35</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 2</p><p class="explainer-task">Ein Tierheim speichert für jedes seiner 19 Tiere Name, Tierart, Alter, Farbe, Gewicht und Zimmer. Jede dieser Angaben wird ein Datenfeld. Wie viele Datensätze hat die Tabelle?</p><details class="explainer-hint"><summary>Tipp</summary><p>Jedes Objekt, das gespeichert wird, ist eine Zeile.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Jedes Objekt wird ein Datensatz, also eine Zeile: 19 Datensätze.</li><li>Die 6 Angaben sind die Datenfelder, also die Spalten. Sie zählen hier nicht.</li></ol><p><strong>Richtige Antwort:</strong> 19</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 3</p><p class="explainer-task">Die Fahrplan-App speichert für jede der 1260 Haltestellen Name, Ort, Gleis, Breite und Länge. Jede dieser Angaben wird ein Datenfeld. Wie viele Datensätze hat die Tabelle?</p><details class="explainer-hint"><summary>Tipp</summary><p>Jedes Objekt, das gespeichert wird, ist eine Zeile.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Jedes Objekt wird ein Datensatz, also eine Zeile: 1260 Datensätze.</li><li>Die 5 Angaben sind die Datenfelder, also die Spalten. Sie zählen hier nicht.</li></ol><p><strong>Richtige Antwort:</strong> 1260</p></details></li></ol>
+<script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"de","spec":{"type":"generated","id":"datensaetze-zaehlen","given":{"t":{"pick":1,"from":{"data":"tabellen"}}},"task":{"text":{"de":"{{t.text}} Jede dieser Angaben wird ein Datenfeld. Wie viele Datensätze hat die Tabelle?","en":"{{t.text}} Each of these pieces of information becomes a field. How many records does the table have?"}},"answer":{"value":"t.anzahl","compare":{"number":{"format":"integer"}}},"mistakes":[{"value":"t.felder","message":{"de":"Das ist die Zahl der Datenfelder, also der Spalten. Ein Datensatz ist eine Zeile: ein Objekt.","en":"That is the number of fields, so of columns. A record is a row: one object."}},{"value":"t.anzahl + 1","message":{"de":"Die Kopfzeile mit den Namen der Datenfelder ist kein Datensatz. Zähle nur die Zeilen mit Werten.","en":"The header row with the names of the fields is not a record. Count only the rows with values."}}],"hint":{"de":"Jedes Objekt, das gespeichert wird, ist eine Zeile.","en":"Each object that is stored is one row."},"steps":[{"de":"Jedes Objekt wird ein Datensatz, also eine Zeile: {{t.anzahl}} Datensätze.","en":"Each object becomes a record, that is one row: {{t.anzahl}} records."},{"de":"Die {{t.felder}} Angaben sind die Datenfelder, also die Spalten. Sie zählen hier nicht.","en":"The {{t.felder}} pieces of information are the fields, that is the columns. They do not count here."}]},"templates":{"de":{"task":"⟦t.text⟧ Jede dieser Angaben wird ein Datenfeld. Wie viele Datensätze hat die Tabelle?","steps":["Jedes Objekt wird ein Datensatz, also eine Zeile: ⟦t.anzahl⟧ Datensätze.","Die ⟦t.felder⟧ Angaben sind die Datenfelder, also die Spalten. Sie zählen hier nicht."],"hint":"Jedes Objekt, das gespeichert wird, ist eine Zeile.","messages":["Das ist die Zahl der Datenfelder, also der Spalten. Ein Datensatz ist eine Zeile: ein Objekt.","Die Kopfzeile mit den Namen der Datenfelder ist kein Datensatz. Zähle nur die Zeilen mit Werten."]}},"data":{"tabellen":[{"text":{"de":"Die Schulverwaltung speichert für jede der 412 Schülerinnen und Schüler Vorname, Nachname, Klasse und Geburtsjahr.","en":"The school office stores first name, last name, class and year of birth for each of its 412 students."},"anzahl":412,"felder":4},{"text":{"de":"Ein Sportverein speichert für jedes seiner 87 Mitglieder Name, Sportart und Beitrag.","en":"A sports club stores name, sport and fee for each of its 87 members."},"anzahl":87,"felder":3},{"text":{"de":"Die Fahrplan-App speichert für jede der 1260 Haltestellen Name, Ort, Gleis, Breite und Länge.","en":"The timetable app stores name, town, platform, latitude and longitude for each of its 1260 stops."},"anzahl":1260,"felder":5},{"text":{"de":"Ein Online-Shop speichert für jeden seiner 530 Artikel Name, Preis, Farbe, Größe, Gewicht und ob er lieferbar ist.","en":"An online shop stores name, price, colour, size, weight and whether it is in stock for each of its 530 items."},"anzahl":530,"felder":6},{"text":{"de":"Die Bibliothek speichert für jedes ihrer 48 Hörbücher Titel, Sprecherin und Länge in Minuten.","en":"The library stores title, narrator and length in minutes for each of its 48 audiobooks."},"anzahl":48,"felder":3},{"text":{"de":"Ein Kino speichert für jeden seiner 26 Filme Titel, Länge, Altersfreigabe und Saal.","en":"A cinema stores title, length, age rating and screen for each of its 26 films."},"anzahl":26,"felder":4},{"text":{"de":"Die Schulmensa speichert für jedes ihrer 35 Gerichte Name, Preis, ob es vegetarisch ist, Preis für Gäste und Kalorien.","en":"The school canteen stores name, price, whether it is vegetarian, price for guests and calories for each of its 35 dishes."},"anzahl":35,"felder":5},{"text":{"de":"Ein Tierheim speichert für jedes seiner 19 Tiere Name, Tierart, Alter, Farbe, Gewicht und Zimmer.","en":"An animal shelter stores name, kind of animal, age, colour, weight and room for each of its 19 animals."},"anzahl":19,"felder":6}]},"seeds":[1,2,3,4,5,7,10,11],"texts":{"newTask":"Neue Aufgabe","practice":"Übe selbst, mit immer neuen Aufgaben:","hint":"Tipp","solution":"Lösung","taskNumber":"Aufgabe Nr. {n}"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="063c691e" data-block-type="matching" data-block-order="15">
+<div class="explainer-exercise explainer-question" id="typ-in-sql">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-typ-in-sql" data-id="typ-in-sql" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Welcher SQL-Datentyp passt zu jedem Datenfeld?</legend>
+<p class="question-hint">Wähle zu jedem Eintrag das Passende.</p>
+<ul class="question-pairs">
+<li><label><span>plz (Postleitzahl), z. B. 01067</span> <select name="frage-typ-in-sql-0" data-left="0"><option value="">bitte wählen</option><option value="0">VARCHAR</option><option value="3">BOOLEAN</option><option value="1">INTEGER</option><option value="2">DECIMAL(5,2)</option></select></label></li>
+<li><label><span>seiten, z. B. 212</span> <select name="frage-typ-in-sql-1" data-left="1"><option value="">bitte wählen</option><option value="0">VARCHAR</option><option value="3">BOOLEAN</option><option value="1">INTEGER</option><option value="2">DECIMAL(5,2)</option></select></label></li>
+<li><label><span>preis, z. B. 12.95</span> <select name="frage-typ-in-sql-2" data-left="2"><option value="">bitte wählen</option><option value="0">VARCHAR</option><option value="3">BOOLEAN</option><option value="1">INTEGER</option><option value="2">DECIMAL(5,2)</option></select></label></li>
+<li><label><span>zurueckgegeben, z. B. wahr</span> <select name="frage-typ-in-sql-3" data-left="3"><option value="">bitte wählen</option><option value="0">VARCHAR</option><option value="3">BOOLEAN</option><option value="1">INTEGER</option><option value="2">DECIMAL(5,2)</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> plz (Postleitzahl), z. B. 01067 – VARCHAR; seiten, z. B. 212 – INTEGER; preis, z. B. 12.95 – DECIMAL(5,2); zurueckgegeben, z. B. wahr – BOOLEAN</p>
+<p class="question-explanation">Die Postleitzahl ist Text, weil sie mit 0 anfangen kann und man nicht mit ihr rechnet.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> plz (Postleitzahl), z. B. 01067 – VARCHAR; seiten, z. B. 212 – INTEGER; preis, z. B. 12.95 – DECIMAL(5,2); zurueckgegeben, z. B. wahr – BOOLEAN</p>
+<p class="question-explanation">Die Postleitzahl ist Text, weil sie mit 0 anfangen kann und man nicht mit ihr rechnet.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"typ-in-sql","text":"Welcher SQL-Datentyp passt zu jedem Datenfeld?","explanation":"Die Postleitzahl ist Text, weil sie mit 0 anfangen kann und man nicht mit ihr rechnet.","links":[],"hint":"INTEGER ganze Zahl, DECIMAL Kommazahl, VARCHAR Text, BOOLEAN Wahrheitswert. Mit einer Postleitzahl rechnet man nicht.","type":"matching","pairs":[{"left":"plz (Postleitzahl), z. B. 01067","right":"VARCHAR"},{"left":"seiten, z. B. 212","right":"INTEGER"},{"left":"preis, z. B. 12.95","right":"DECIMAL(5,2)"},{"left":"zurueckgegeben, z. B. wahr","right":"BOOLEAN"}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="2ab17a3e" data-block-type="true-false" data-block-order="16">
+<div class="explainer-exercise explainer-question" id="datensatz-spalte">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-datensatz-spalte" data-id="datensatz-spalte" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">In der Tabelle buch ist ein Datensatz eine Spalte, zum Beispiel alle Titel.</legend>
+<label class="question-option"><input type="radio" name="frage-datensatz-spalte" value="true"> <span>Stimmt</span></label>
+<label class="question-option"><input type="radio" name="frage-datensatz-spalte" value="false"> <span>Stimmt nicht</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Ein Datensatz ist eine Zeile: alle Werte zu einem Buch. Die Spalte titel ist ein Datenfeld.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Ein Datensatz ist eine Zeile: alle Werte zu einem Buch. Die Spalte titel ist ein Datenfeld.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"datensatz-spalte","text":"In der Tabelle buch ist ein Datensatz eine Spalte, zum Beispiel alle Titel.","explanation":"Ein Datensatz ist eine Zeile: alle Werte zu einem Buch. Die Spalte titel ist ein Datenfeld.","links":[],"hint":"Ein Datensatz gehört zu einem Buch. Steht ein Buch in einer Zeile oder in einer Spalte?","type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="cedf089c" data-block-type="single-choice" data-block-order="17">
+<div class="explainer-exercise explainer-question" id="preis-schreiben">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-preis-schreiben" data-id="preis-schreiben" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ein Buch kostet 12,95 €. Wie steht der Preis in einem Datenfeld vom Typ DECIMAL(5,2)?</legend>
+<label class="question-option"><input type="radio" name="frage-preis-schreiben" value="0"> <span>12.95</span></label>
+<label class="question-option"><input type="radio" name="frage-preis-schreiben" value="1"> <span>12,95</span></label>
+<label class="question-option"><input type="radio" name="frage-preis-schreiben" value="2"> <span>'12,95 €'</span></label>
+<label class="question-option"><input type="radio" name="frage-preis-schreiben" value="3"> <span>1295</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>12.95</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Richtig: in SQL mit Punkt, ohne Währung.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>12,95</strong></p><p>In SQL trennt das Komma zwei Werte. Die Kommazahl schreibt man mit Punkt.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>'12,95 €'</strong></p><p>Das wäre ein Text. Mit einem Text kann die Datenbank nicht rechnen.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>1295</strong></p><p>Das wären 1295 Euro, und DECIMAL(5,2) erlaubt höchstens 999.99.</p></li>
+</ul>
+<p class="question-explanation">Kommazahlen schreibt man in SQL mit Punkt: 12.95.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>12.95</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Richtig: in SQL mit Punkt, ohne Währung.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>12,95</strong></p><p>In SQL trennt das Komma zwei Werte. Die Kommazahl schreibt man mit Punkt.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>'12,95 €'</strong></p><p>Das wäre ein Text. Mit einem Text kann die Datenbank nicht rechnen.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>1295</strong></p><p>Das wären 1295 Euro, und DECIMAL(5,2) erlaubt höchstens 999.99.</p></li>
+</ul>
+<p class="question-explanation">Kommazahlen schreibt man in SQL mit Punkt: 12.95.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"preis-schreiben","text":"Ein Buch kostet 12,95 €. Wie steht der Preis in einem Datenfeld vom Typ DECIMAL(5,2)?","explanation":"Kommazahlen schreibt man in SQL mit Punkt: 12.95.","links":[],"type":"single-choice","options":[{"text":"12.95","correct":true,"info":"Richtig: in SQL mit Punkt, ohne Währung."},{"text":"12,95","correct":false,"info":"In SQL trennt das Komma zwei Werte. Die Kommazahl schreibt man mit Punkt."},{"text":"'12,95 €'","correct":false,"info":"Das wäre ein Text. Mit einem Text kann die Datenbank nicht rechnen."},{"text":"1295","correct":false,"info":"Das wären 1295 Euro, und DECIMAL(5,2) erlaubt höchstens 999.99."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="c0a4650b" data-block-type="text" data-block-order="18">
+<div class="block-text"><p><strong>Ben:</strong> Und wenn zwei Bücher genau gleich heißen? Woran erkennt die Datenbank, welches gemeint ist?</p>
+<p><strong>Frau Berg:</strong> Gute Frage. Jede Tabelle braucht einen Schlüssel. Das ist der nächste Schritt.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Fehler gefunden oder eine Idee für diese App?</span> <button type="button" class="explainer-feedback-switch">Feedback zu „Daten speichern und finden: Datenbanken“ geben</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Weiterblättern"><a rel="prev" href="../../ordnen/datentypen/">Zurück: Das brauchst du hier: Datentypen</a><a rel="next" href="../../anlegen/primaerschluessel/">Weiter: Der Primärschlüssel</a></nav>
+</div>
+</div>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Hilfe</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Leiste einklappen" title="Leiste einklappen"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Feedback-Leiste ausklappen</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">So gibst du Feedback</h3>
+<ol><li>Geh die Seiten durch. Bei jedem Absatz, jeder Abbildung und jeder Aufgabe erscheint „Notiz“.</li><li>Markierst du vorher Text im Block, steht er als Zitat in der Notiz.</li><li>Bist du fertig, wähl „Issue auf GitHub öffnen“. Die App kopiert dabei deine Notizen, und du fügst sie im Issue ein. Dafür brauchst du ein GitHub-Konto.</li></ol>
+<p class="explainer-feedback-privacy">Deine Notizen bleiben nur in diesem Browser, auf diesem Gerät. Die App sendet nichts. Wenn du die Browserdaten löschst, sind die Notizen weg.</p>
+<p><button type="button" class="explainer-feedback-help-done">Verstanden</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">Neue Notiz zu</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Deine Notiz</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Speichern</button> <button type="button" class="explainer-feedback-cancel">Abbrechen</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Kopieren</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Issue auf GitHub öffnen</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text zum Kopieren" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Alle löschen …</button>
+<span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
+<button type="button" class="explainer-feedback-off">Beenden</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Daten speichern und finden: Datenbanken","root":"../../","repository":"lernapps/informatik-datenbanken","revision":"a436967","page":{"title":"Vom Modell zum Tabellenschema","order":3}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
+  </body>
+</html>

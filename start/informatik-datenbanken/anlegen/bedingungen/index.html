@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../assets/index-B4RXH8__.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/tasks-y2q-kkuo-Yb6NJRvp.js">
+    <link rel="stylesheet" crossorigin href="../../assets/index-CfActTfm.css">
+    <title>Das brauchst du hier: Vergleiche und UND, ODER – Daten speichern und finden: Datenbanken</title>
+    <meta name="description" content="Vergleichen und Bedingungen verknüpfen, kurz wiederholt, bevor du Abfragen schreibst." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../anlegen/bedingungen/" />
+    <link rel="alternate" hreflang="en" href="../../en/anlegen/bedingungen/" />
+  </head>
+  <body>
+    <div class="explainer-progress" role="progressbar" aria-valuenow="7" aria-valuemin="1" aria-valuemax="12" aria-label="Seite 7 von 12"><span class="explainer-progress-fill" style="width: 58%"></span></div>
+<header class="page-header"><nav class="page-languages" aria-label="Sprache"><ul><li><a href="../../anlegen/bedingungen/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../../en/anlegen/bedingungen/" hreflang="en" lang="en">English</a></li></ul></nav></header>
+<div class="explainer-layout">
+<aside class="explainer-sidebar">
+<details class="explainer-nav">
+<summary class="explainer-nav-toggle"><span class="explainer-nav-burger" aria-hidden="true">☰</span><span>Inhalt</span></summary>
+<nav class="explainer-nav-body" aria-label="Lernweg">
+<p class="explainer-nav-overview"><a href="../../">← Übersicht</a></p>
+<ol class="explainer-nav-chapters"><li><details class="explainer-nav-chapter"><summary>Daten ordnen</summary><ul class="explainer-nav-pages"><li><a href="../../ordnen/datenbanken/" data-page-key="ordnen/datenbanken">Wozu Datenbanken?</a></li><li><a href="../../ordnen/datenmodell/" data-page-key="ordnen/datenmodell">Das Datenmodell: Objekte und Attribute</a></li><li class="explainer-nav-recap"><a href="../../ordnen/datentypen/" data-page-key="ordnen/datentypen">Das brauchst du hier: Datentypen</a></li><li><a href="../../ordnen/tabellenschema/" data-page-key="ordnen/tabellenschema">Vom Modell zum Tabellenschema</a></li></ul></details></li><li><details class="explainer-nav-chapter" open><summary>Tabellen anlegen und abfragen</summary><ul class="explainer-nav-pages"><li><a href="../../anlegen/primaerschluessel/" data-page-key="anlegen/primaerschluessel">Der Primärschlüssel</a></li><li><a href="../../anlegen/anlegen/" data-page-key="anlegen/anlegen">Eine Tabelle anlegen</a></li><li class="explainer-nav-recap"><a href="../../anlegen/bedingungen/" data-page-key="anlegen/bedingungen" aria-current="page">Das brauchst du hier: Vergleiche und UND, ODER</a></li><li><a href="../../anlegen/abfragen/" data-page-key="anlegen/abfragen">Daten finden mit SELECT und WHERE</a></li><li><a href="../../anlegen/zaehlen/" data-page-key="anlegen/zaehlen">Sortieren und zählen</a></li><li><a href="../../anlegen/aendern/" data-page-key="anlegen/aendern">Datensätze ändern und löschen</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Tabellen verknüpfen</summary><ul class="explainer-nav-pages"><li><a href="../../verknuepfen/redundanz/" data-page-key="verknuepfen/redundanz">Doppelt gespeichert, schnell widersprüchlich</a></li><li><a href="../../verknuepfen/beziehungen/" data-page-key="verknuepfen/beziehungen">Tabellen verknüpfen mit Fremdschlüsseln</a></li></ul></details></li></ol>
+<p class="explainer-nav-footer"><a href="../../glossar/">Glossar</a></p>
+</nav>
+</details>
+</aside>
+<div class="explainer-content">
+<nav class="explainer-breadcrumbs" aria-label="Du bist hier"><ol><li><a href="../../">Start</a></li><li><a href="../../anlegen/">Tabellen anlegen und abfragen</a></li><li aria-current="page">Das brauchst du hier: Vergleiche und UND, ODER</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-task-start="first" data-storage="informatik-datenbanken" data-page-key="anlegen/bedingungen">
+<div class="explainer-title-row explainer-title-row-recap">
+<h1>Das brauchst du hier: Vergleiche und UND, ODER</h1>
+</div>
+<aside class="explainer-recap" aria-label="Wiederholung">
+<p class="explainer-recap-label">Wiederholung</p>
+<p>Das brauchst du für dieses Kapitel:</p>
+<ul><li><a href="https://lernapps.net/apps/map/informatik/c/rechnen-und-vergleichen/" rel="noopener">informatik/rechnen-und-vergleichen</a> <span class="explainer-recap-hint">(externe Seite, die Lernlandkarte auf lernapps.net)</span></li><li><a href="https://lernapps.net/apps/map/informatik/c/logische-verknuepfungen/" rel="noopener">informatik/logische-verknuepfungen</a> <span class="explainer-recap-hint">(externe Seite, die Lernlandkarte auf lernapps.net)</span></li></ul>
+</aside>
+<div class="explainer-title-row explainer-title-row-recap">
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Mit einem KI-Tutor lernen</summary>
+<p>Ein KI-Tutor erklärt dir diese Seite und hilft dir bei den Aufgaben. Wähl deinen Assistenten:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistent"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe lädt keine Webseiten, wenn der Link aus einem Knopf kommt. Darum kopieren wir den Satz mit dem Link für dich. Ein Klick auf „Mit Mistral Vibe lernen“ öffnet Mistral Vibe mit einer kurzen Nachricht. Füg danach den kopierten Satz ein (Strg+V, am Mac ⌘+V) und schick ihn ab.">Mistral Vibe</option><option value="copy">Ein anderer: Text kopieren</option></select> <button type="button" class="explainer-tutor-on">Einschalten</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Mit Claude öffnen</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Mit ChatGPT öffnen</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Mit Mistral Vibe öffnen</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">Du nutzt dein eigenes Konto beim Anbieter. Der Assistent ist kein Angebot von lernapps.net: lernapps liefert nur Inhalte und Aufgaben. Die Wahl gilt für alle Seiten, nur auf diesem Gerät.</p>
+<p><a class="explainer-tutor-guide" href="../../anlegen/bedingungen/tutor/">Ansehen, was dein Tutor zu dieser Seite bekommt</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧anlegen/bedingungen/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-datenbanken","page":{"id":"bedingungen","title":"Das brauchst du hier: Vergleiche und UND, ODER","exercises":[{"id":"und-oder-wahr","section":"uebung","numbered":false}],"sections":["erklaerung","uebung"]},"tutor":"anlegen/bedingungen/tutor/","markdown":"anlegen/bedingungen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+</div>
+</div>
+<section class="explainer-section">
+<h2 id="erklaerung">Kannst du das schon?</h2>
+<div class="explainer-block" data-block="erklaerung/1" data-block-id="f3558f8e" data-block-type="text" data-block-order="1">
+<div class="block-text"><p>Auf den nächsten Seiten suchst du Bücher mit Bedingungen. Dafür brauchst du zwei Dinge, die du kennst:</p>
+<ul>
+<li><strong>Rechen- und Vergleichsoperatoren</strong>: Ich kann Werte vergleichen, zum Beispiel mit &lt; und =.</li>
+<li><strong>Logische Verknüpfungen</strong>: Ich kann Bedingungen mit und, oder und nicht verknüpfen und den
+Wahrheitswert des Ergebnisses bestimmen.</li>
+</ul></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/2" data-block-id="c14e11d1" data-block-type="table" data-block-order="2">
+<div class="block-table" role="region" aria-label="Die Vergleiche in SQL. Jeder Vergleich ist für eine Zeile wahr oder falsch." tabindex="0"><table><caption>Die Vergleiche in SQL. Jeder Vergleich ist für eine Zeile wahr oder falsch.</caption><thead><tr><th scope="col">Zeichen</th><th scope="col">Bedeutung</th><th scope="col">wahr für 300 Seiten?</th></tr></thead><tbody><tr><td>seiten = 300</td><td>gleich</td><td>ja</td></tr><tr><td>seiten &lt;&gt; 300</td><td>ungleich</td><td>nein</td></tr><tr><td>seiten &gt; 300</td><td>größer als</td><td>nein</td></tr><tr><td>seiten &gt;= 300</td><td>größer oder gleich</td><td>ja</td></tr><tr><td>seiten &lt;= 300</td><td>kleiner oder gleich</td><td>ja</td></tr><tr><td>seiten &lt; 300</td><td>kleiner als</td><td>nein</td></tr></tbody></table></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/3" data-block-id="76f902fc" data-block-type="text" data-block-order="3">
+<div class="block-text"><p>In SQL heißen die Verknüpfungen <strong>AND</strong> (und), <strong>OR</strong> (oder) und <strong>NOT</strong> (nicht). <strong>AND</strong> ist wahr, wenn
+beide Bedingungen wahr sind. <strong>OR</strong> ist wahr, wenn mindestens eine wahr ist. <strong>NOT</strong> dreht wahr und falsch
+um.</p></div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Kurz prüfen</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="3d4166ac" data-block-type="single-choice" data-block-order="4">
+<div class="explainer-exercise explainer-question" id="und-oder-wahr">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-und-oder-wahr" data-id="und-oder-wahr" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ein Buch hat 250 Seiten und ist ein Krimi. Welche Bedingung ist für dieses Buch falsch?</legend>
+<label class="question-option"><input type="radio" name="frage-und-oder-wahr" value="0"> <span>seiten &gt; 300 AND genre = 'Krimi'</span></label>
+<label class="question-option"><input type="radio" name="frage-und-oder-wahr" value="1"> <span>seiten &gt; 300 OR genre = 'Krimi'</span></label>
+<label class="question-option"><input type="radio" name="frage-und-oder-wahr" value="2"> <span>NOT seiten &gt; 300</span></label>
+<label class="question-option"><input type="radio" name="frage-und-oder-wahr" value="3"> <span>seiten &lt; 300 AND genre = 'Krimi'</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>seiten &gt; 300 AND genre = 'Krimi'</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>250 ist nicht größer als 300. Bei AND müssen beide Teile wahr sein, also ist das Ganze falsch.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>seiten &gt; 300 OR genre = 'Krimi'</strong></p><p>Der zweite Teil ist wahr. Bei OR reicht ein wahrer Teil, also ist das Ganze wahr.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>NOT seiten &gt; 300</strong></p><p>seiten &gt; 300 ist falsch. NOT dreht das um, also ist das Ganze wahr.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>seiten &lt; 300 AND genre = 'Krimi'</strong></p><p>250 ist kleiner als 300, und es ist ein Krimi. Beide Teile sind wahr, also auch das Ganze.</p></li>
+</ul>
+<p class="question-explanation">Bei AND entscheidet der falsche Teil: Ein einziger falscher Teil macht die ganze Bedingung falsch.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>seiten &gt; 300 AND genre = 'Krimi'</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>250 ist nicht größer als 300. Bei AND müssen beide Teile wahr sein, also ist das Ganze falsch.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>seiten &gt; 300 OR genre = 'Krimi'</strong></p><p>Der zweite Teil ist wahr. Bei OR reicht ein wahrer Teil, also ist das Ganze wahr.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>NOT seiten &gt; 300</strong></p><p>seiten &gt; 300 ist falsch. NOT dreht das um, also ist das Ganze wahr.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>seiten &lt; 300 AND genre = 'Krimi'</strong></p><p>250 ist kleiner als 300, und es ist ein Krimi. Beide Teile sind wahr, also auch das Ganze.</p></li>
+</ul>
+<p class="question-explanation">Bei AND entscheidet der falsche Teil: Ein einziger falscher Teil macht die ganze Bedingung falsch.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"und-oder-wahr","text":"Ein Buch hat 250 Seiten und ist ein Krimi. Welche Bedingung ist für dieses Buch falsch?","explanation":"Bei AND entscheidet der falsche Teil: Ein einziger falscher Teil macht die ganze Bedingung falsch.","links":[],"type":"single-choice","options":[{"text":"seiten > 300 AND genre = 'Krimi'","correct":true,"info":"250 ist nicht größer als 300. Bei AND müssen beide Teile wahr sein, also ist das Ganze falsch."},{"text":"seiten > 300 OR genre = 'Krimi'","correct":false,"info":"Der zweite Teil ist wahr. Bei OR reicht ein wahrer Teil, also ist das Ganze wahr."},{"text":"NOT seiten > 300","correct":false,"info":"seiten > 300 ist falsch. NOT dreht das um, also ist das Ganze wahr."},{"text":"seiten \u003c 300 AND genre = 'Krimi'","correct":false,"info":"250 ist kleiner als 300, und es ist ein Krimi. Beide Teile sind wahr, also auch das Ganze."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Fehler gefunden oder eine Idee für diese App?</span> <button type="button" class="explainer-feedback-switch">Feedback zu „Daten speichern und finden: Datenbanken“ geben</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Weiterblättern"><a rel="prev" href="../../anlegen/anlegen/">Zurück: Eine Tabelle anlegen</a><a rel="next" href="../../anlegen/abfragen/">Weiter: Daten finden mit SELECT und WHERE</a></nav>
+</div>
+</div>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Hilfe</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Leiste einklappen" title="Leiste einklappen"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Feedback-Leiste ausklappen</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">So gibst du Feedback</h3>
+<ol><li>Geh die Seiten durch. Bei jedem Absatz, jeder Abbildung und jeder Aufgabe erscheint „Notiz“.</li><li>Markierst du vorher Text im Block, steht er als Zitat in der Notiz.</li><li>Bist du fertig, wähl „Issue auf GitHub öffnen“. Die App kopiert dabei deine Notizen, und du fügst sie im Issue ein. Dafür brauchst du ein GitHub-Konto.</li></ol>
+<p class="explainer-feedback-privacy">Deine Notizen bleiben nur in diesem Browser, auf diesem Gerät. Die App sendet nichts. Wenn du die Browserdaten löschst, sind die Notizen weg.</p>
+<p><button type="button" class="explainer-feedback-help-done">Verstanden</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">Neue Notiz zu</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Deine Notiz</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Speichern</button> <button type="button" class="explainer-feedback-cancel">Abbrechen</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Kopieren</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Issue auf GitHub öffnen</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text zum Kopieren" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Alle löschen …</button>
+<span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
+<button type="button" class="explainer-feedback-off">Beenden</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Daten speichern und finden: Datenbanken","root":"../../","repository":"lernapps/informatik-datenbanken","revision":"a436967","page":{"title":"Das brauchst du hier: Vergleiche und UND, ODER","order":6}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
+  </body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../../assets/index-B4RXH8__.js"></script>
+    <link rel="modulepreload" crossorigin href="../../../assets/tasks-y2q-kkuo-Yb6NJRvp.js">
+    <link rel="stylesheet" crossorigin href="../../../assets/index-CfActTfm.css">
+    <title>What you need here: data types – Storing and finding data: databases</title>
+    <meta name="description" content="The four data types integer, decimal number, text and Boolean, repeated in short." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../../ordnen/datentypen/" />
+    <link rel="alternate" hreflang="en" href="../../../en/ordnen/datentypen/" />
+  </head>
+  <body>
+    <div class="explainer-progress" role="progressbar" aria-valuenow="3" aria-valuemin="1" aria-valuemax="12" aria-label="Page 3 of 12"><span class="explainer-progress-fill" style="width: 25%"></span></div>
+<header class="page-header"><nav class="page-languages" aria-label="Language"><ul><li><a href="../../../ordnen/datentypen/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../en/ordnen/datentypen/" hreflang="en" lang="en" aria-current="page">English</a></li></ul></nav></header>
+<div class="explainer-layout">
+<aside class="explainer-sidebar">
+<details class="explainer-nav">
+<summary class="explainer-nav-toggle"><span class="explainer-nav-burger" aria-hidden="true">☰</span><span>Contents</span></summary>
+<nav class="explainer-nav-body" aria-label="Learning path">
+<p class="explainer-nav-overview"><a href="../../../en/">← Overview</a></p>
+<ol class="explainer-nav-chapters"><li><details class="explainer-nav-chapter" open><summary>Organising data</summary><ul class="explainer-nav-pages"><li><a href="../../../en/ordnen/datenbanken/" data-page-key="ordnen/datenbanken">What are databases for?</a></li><li><a href="../../../en/ordnen/datenmodell/" data-page-key="ordnen/datenmodell">The data model: entities and attributes</a></li><li class="explainer-nav-recap"><a href="../../../en/ordnen/datentypen/" data-page-key="ordnen/datentypen" aria-current="page">What you need here: data types</a></li><li><a href="../../../en/ordnen/tabellenschema/" data-page-key="ordnen/tabellenschema">From the model to the table schema</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Creating and querying tables</summary><ul class="explainer-nav-pages"><li><a href="../../../en/anlegen/primaerschluessel/" data-page-key="anlegen/primaerschluessel">The primary key</a></li><li><a href="../../../en/anlegen/anlegen/" data-page-key="anlegen/anlegen">Creating a table</a></li><li class="explainer-nav-recap"><a href="../../../en/anlegen/bedingungen/" data-page-key="anlegen/bedingungen">What you need here: comparisons and AND, OR</a></li><li><a href="../../../en/anlegen/abfragen/" data-page-key="anlegen/abfragen">Finding data with SELECT and WHERE</a></li><li><a href="../../../en/anlegen/zaehlen/" data-page-key="anlegen/zaehlen">Sorting and counting</a></li><li><a href="../../../en/anlegen/aendern/" data-page-key="anlegen/aendern">Changing and deleting records</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Linking tables</summary><ul class="explainer-nav-pages"><li><a href="../../../en/verknuepfen/redundanz/" data-page-key="verknuepfen/redundanz">Stored twice, soon contradictory</a></li><li><a href="../../../en/verknuepfen/beziehungen/" data-page-key="verknuepfen/beziehungen">Linking tables with foreign keys</a></li></ul></details></li></ol>
+<p class="explainer-nav-footer"><a href="../../../en/glossar/">Glossary</a></p>
+</nav>
+</details>
+</aside>
+<div class="explainer-content">
+<nav class="explainer-breadcrumbs" aria-label="You are here"><ol><li><a href="../../../en/">Start</a></li><li><a href="../../../en/ordnen/">Organising data</a></li><li aria-current="page">What you need here: data types</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-task-start="first" data-storage="informatik-datenbanken" data-page-key="ordnen/datentypen">
+<div class="explainer-title-row explainer-title-row-recap">
+<h1>What you need here: data types</h1>
+</div>
+<aside class="explainer-recap" aria-label="Recap">
+<p class="explainer-recap-label">Recap</p>
+<p>You need this for this chapter: <a href="https://lernapps.net/apps/map/informatik/c/datentypen/" rel="noopener">informatik/datentypen</a> <span class="explainer-recap-hint">(external page, the learning map on lernapps.net)</span>.</p>
+</aside>
+<div class="explainer-title-row explainer-title-row-recap">
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Learn with an AI tutor</summary>
+<p>An AI tutor explains this page to you and helps you with the exercises. Choose your assistant:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistant"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe does not load web pages when the link comes from a button. So we copy the sentence with the link for you. A click on “Learn with Mistral Vibe” opens Mistral Vibe with a short message. Then paste the copied sentence (Ctrl+V, ⌘+V on a Mac) and send it.">Mistral Vibe</option><option value="copy">Another one: copy the text</option></select> <button type="button" class="explainer-tutor-on">Switch on</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Open with Claude</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Open with ChatGPT</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Open with Mistral Vibe</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">You use your own account with the provider. The assistant is not offered by lernapps.net: lernapps only provides the content and the exercises. The choice holds for all pages, on this device only.</p>
+<p><a class="explainer-tutor-guide" href="../../../en/ordnen/datentypen/tutor/">See what your tutor gets for this page</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧ordnen/datentypen/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-datenbanken","page":{"id":"datentypen","title":"What you need here: data types","exercises":[{"id":"typ-zuordnen","section":"uebung","numbered":false}],"sections":["erklaerung","uebung"]},"tutor":"ordnen/datentypen/tutor/","markdown":"ordnen/datentypen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
+</div>
+</div>
+<section class="explainer-section">
+<h2 id="erklaerung">Can you do this already?</h2>
+<div class="explainer-block" data-block="erklaerung/1" data-block-id="7a20d60a" data-block-type="text" data-block-order="1">
+<div class="block-text"><p>On the next page every attribute gets a data type. For that you need <strong>data types</strong>: I can tell apart the
+data types integer, decimal number, text and Boolean, and choose the right data type for a piece of
+information.</p>
+<p>A <strong>data type</strong> fixes what kind of value a piece of information may have. In this app each type has a sign and a colour:</p></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/2" data-block-id="6b210699" data-block-type="table" data-block-order="2">
+<div class="block-table" role="region" aria-label="Four pieces of information about a book with their data type, its sign and its colour" tabindex="0"><table><caption>Four pieces of information about a book with their data type, its sign and its colour</caption><thead><tr><th scope="col">Information</th><th scope="col">Data type</th><th scope="col">Sign</th></tr></thead><tbody><tr><td>seiten (pages): 212</td><td>integer</td><td>sign #, blue</td></tr><tr><td>preis (price): 12.95</td><td>decimal number</td><td>sign #.#, blue</td></tr><tr><td>titel (title): Torjäger</td><td>text</td><td>sign Abc, violet</td></tr><tr><td>ausgeliehen (on loan): true</td><td>Boolean</td><td>sign ✓/✗, green</td></tr></tbody></table></div>
+</div>
+<div class="explainer-block" data-block="erklaerung/3" data-block-id="dbee82a1" data-block-type="text" data-block-order="3">
+<div class="block-text"><p>You can calculate with numbers and compare them by size. In computing you write a decimal number with a
+point: 12.95. A Boolean is only true or false.</p></div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Quick check</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="ec822cc1" data-block-type="matching" data-block-order="4">
+<div class="explainer-exercise explainer-question" id="typ-zuordnen">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-typ-zuordnen" data-id="typ-zuordnen" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Which data type fits each piece of information about a book?</legend>
+<p class="question-hint">Choose the match for each entry.</p>
+<ul class="question-pairs">
+<li><label><span>Year it came out, e.g. 2019</span> <select name="frage-typ-zuordnen-0" data-left="0"><option value="">please choose</option><option value="2">text</option><option value="0">integer</option><option value="3">Boolean</option><option value="1">decimal number</option></select></label></li>
+<li><label><span>Price, e.g. 8.50</span> <select name="frage-typ-zuordnen-1" data-left="1"><option value="">please choose</option><option value="2">text</option><option value="0">integer</option><option value="3">Boolean</option><option value="1">decimal number</option></select></label></li>
+<li><label><span>Name of the author</span> <select name="frage-typ-zuordnen-2" data-left="2"><option value="">please choose</option><option value="2">text</option><option value="0">integer</option><option value="3">Boolean</option><option value="1">decimal number</option></select></label></li>
+<li><label><span>is on loan right now</span> <select name="frage-typ-zuordnen-3" data-left="3"><option value="">please choose</option><option value="2">text</option><option value="0">integer</option><option value="3">Boolean</option><option value="1">decimal number</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> Year it came out, e.g. 2019 – integer; Price, e.g. 8.50 – decimal number; Name of the author – text; is on loan right now – Boolean</p>
+<p class="question-explanation">Years are integers, prices decimal numbers, names text. “On loan” is only true or false.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> Year it came out, e.g. 2019 – integer; Price, e.g. 8.50 – decimal number; Name of the author – text; is on loan right now – Boolean</p>
+<p class="question-explanation">Years are integers, prices decimal numbers, names text. “On loan” is only true or false.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"typ-zuordnen","text":"Which data type fits each piece of information about a book?","explanation":"Years are integers, prices decimal numbers, names text. “On loan” is only true or false.","links":[],"hint":"Can you calculate with it? Does it have a point? Is it only yes or no? Otherwise it is text.","type":"matching","pairs":[{"left":"Year it came out, e.g. 2019","right":"integer"},{"left":"Price, e.g. 8.50","right":"decimal number"},{"left":"Name of the author","right":"text"},{"left":"is on loan right now","right":"Boolean"}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Found a mistake or have an idea for this app?</span> <button type="button" class="explainer-feedback-switch">Give feedback on “Storing and finding data: databases”</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Page through"><a rel="prev" href="../../../en/ordnen/datenmodell/">Back: The data model: entities and attributes</a><a rel="next" href="../../../en/ordnen/tabellenschema/">Next: From the model to the table schema</a></nav>
+</div>
+</div>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Help</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Collapse the bar" title="Collapse the bar"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Expand the feedback bar</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">How to give feedback</h3>
+<ol><li>Go through the pages. Every paragraph, figure and exercise shows “Note”.</li><li>If you mark text in the block first, the note quotes it.</li><li>When you are done, choose “Open an issue on GitHub”. The app copies your notes, and you paste them into the issue. You need a GitHub account for this.</li></ol>
+<p class="explainer-feedback-privacy">Your notes stay in this browser on this device only. The app sends nothing. If you clear the browser's data, the notes are gone.</p>
+<p><button type="button" class="explainer-feedback-help-done">Got it</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">New note on</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Your note</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Save</button> <button type="button" class="explainer-feedback-cancel">Cancel</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Copy</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Open an issue on GitHub</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text to copy" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Delete all …</button>
+<span class="explainer-feedback-local">Kept in this browser only</span>
+<button type="button" class="explainer-feedback-off">End</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"a436967","page":{"title":"What you need here: data types","order":2}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
+  </body>
+</html>
