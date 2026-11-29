@@ -65,6 +65,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Die Kettenmeldung“ · Aufgaben A21, A22
 - „Ein neues Handy?“ · Aufgaben A23, A24
 
+### Kapitel „Recht, Lizenzen und große Datenmengen“
+
+- Selbsteinschätzung des Kapitels
+- „Das brauchst du für Recht und Daten“
+- „Programme für die Schülerzeitung“ · Aufgaben A25, A26
+- „Der Förderverein will Daten“ · Aufgaben A27, A28
+- „Was die Ausleihdatenbank verrät“ · Aufgaben A29, A30
+- „Fahrten mit dem Stadtrad“ · Aufgaben A31, A32
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe was-ist-ein-werk der Seite „Wem gehört das Bild?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
@@ -91,3 +100,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A22: Aufgabe gute-treffer der Seite „Die Kettenmeldung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A23: Aufgabe recyclingpapier der Seite „Ein neues Handy?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A24: Aufgabe altes-handy der Seite „Ein neues Handy?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A25: Aufgabe modell-erlaubt der Seite „Programme für die Schülerzeitung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A26: Aufgabe cc-by-sa der Seite „Programme für die Schülerzeitung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A27: Aufgabe fall-grundsatz der Seite „Der Förderverein will Daten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A28: Aufgabe mit-vierzehn der Seite „Der Förderverein will Daten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A29: Aufgabe sql-uebung der Seite „Was die Ausleihdatenbank verrät“
+- A30: Aufgabe nutzen-risiko der Seite „Was die Ausleihdatenbank verrät“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A31: Aufgabe sql-uebung-2 der Seite „Fahrten mit dem Stadtrad“
+- A32: Aufgabe schutz-wirkung der Seite „Fahrten mit dem Stadtrad“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

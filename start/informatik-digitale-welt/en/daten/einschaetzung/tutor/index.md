@@ -65,6 +65,15 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “The chain message”
 - “A new phone?”
 
+### Chapter “Law, licences and big data”
+
+- self-assessment of the chapter
+- “What you need for law and data”
+- “Programs for the school newspaper”
+- “The school support association wants data”
+- “What the loan database gives away”
+- “Trips with the Stadtrad bike share”
+
 ## The tasks of this self-assessment
 
 - A1: exercise welche-personenbezogen of the page “Selin's data trail” (always the same task, on its page too: right may be remembered)

@@ -65,6 +65,15 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “The chain message” · Tasks A5, A6
 - “A new phone?” · Tasks A7, A8
 
+### Chapter “Law, licences and big data”
+
+- self-assessment of the chapter
+- “What you need for law and data”
+- “Programs for the school newspaper”
+- “The school support association wants data”
+- “What the loan database gives away”
+- “Trips with the Stadtrad bike share”
+
 ## The tasks of this self-assessment
 
 - A1: exercise wer-sieht-es of the page “Ali's invitation” (always the same task, on its page too: right may be remembered)

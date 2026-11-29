@@ -58,7 +58,7 @@ your data and choose settings that protect you.
 
 - **app permission**: The permission that lets an app use something on your phone, for example your location, the camera or your contacts.
 
-- **data minimisation**: Giving or allowing only as much data as is really needed.
+- **being sparing with your data**: Giving or allowing only as much data as is really needed.
 
 For every request ask: **what does the app need this for?** A map app needs your location, a quiz app does
 not. What you don't allow does not end up in your data trail.

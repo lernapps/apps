@@ -65,6 +65,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Die Kettenmeldung“
 - „Ein neues Handy?“
 
+### Kapitel „Recht, Lizenzen und große Datenmengen“
+
+- Selbsteinschätzung des Kapitels
+- „Das brauchst du für Recht und Daten“
+- „Programme für die Schülerzeitung“
+- „Der Förderverein will Daten“
+- „Was die Ausleihdatenbank verrät“
+- „Fahrten mit dem Stadtrad“
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe was-ist-ein-werk der Seite „Wem gehört das Bild?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
