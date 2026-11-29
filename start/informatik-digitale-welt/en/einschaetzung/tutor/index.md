@@ -47,6 +47,24 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “Visitors from the world of work” · Tasks A5, A6
 - “AI for homework” · Tasks A7, A8
 
+### Chapter “My data belongs to me”
+
+- self-assessment of the chapter
+- “What you need for your data”
+- “Selin's data trail” · Tasks A9, A10
+- “Jona's new quiz app” · Tasks A11, A12
+- “Lost or passed on” · Tasks A13, A14
+- “The photo from the school fair” · Tasks A15, A16
+
+### Chapter “Communicating and judging online”
+
+- self-assessment of the chapter
+- “What you need for going online”
+- “Ali's invitation” · Tasks A17, A18
+- “Four messages to Lea” · Tasks A19, A20
+- “The chain message” · Tasks A21, A22
+- “A new phone?” · Tasks A23, A24
+
 ## The tasks of this self-assessment
 
 - A1: exercise was-ist-ein-werk of the page “Who does the picture belong to?” (always the same task, on its page too: right may be remembered)
@@ -57,3 +75,19 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A6: exercise bestellung-per-app of the page “Visitors from the world of work” (always the same task, on its page too: right may be remembered)
 - A7: exercise was-jona-tun-soll of the page “AI for homework” (always the same task, on its page too: right may be remembered)
 - A8: exercise ki-immer-richtig of the page “AI for homework” (always the same task, on its page too: right may be remembered)
+- A9: exercise welche-personenbezogen of the page “Selin's data trail” (always the same task, on its page too: right may be remembered)
+- A10: exercise ohne-standort of the page “Selin's data trail” (always the same task, on its page too: right may be remembered)
+- A11: exercise was-braucht-quiz of the page “Jona's new quiz app” (always the same task, on its page too: right may be remembered)
+- A12: exercise einstellung-wirkung of the page “Jona's new quiz app” (always the same task, on its page too: right may be remembered)
+- A13: exercise begriffe of the page “Lost or passed on” (always the same task, on its page too: right may be remembered)
+- A14: exercise fall-zuordnen of the page “Lost or passed on” (always the same task, on its page too: right may be remembered)
+- A15: exercise fotografieren-verboten of the page “The photo from the school fair” (always the same task, on its page too: right may be remembered)
+- A16: exercise einwilligung-oder-ausnahme of the page “The photo from the school fair” (always the same task, on its page too: right may be remembered)
+- A17: exercise wer-sieht-es of the page “Ali's invitation” (always the same task, on its page too: right may be remembered)
+- A18: exercise weg-eigenschaft of the page “Ali's invitation” (always the same task, on its page too: right may be remembered)
+- A19: exercise nachricht-gefahr of the page “Four messages to Lea” (always the same task, on its page too: right may be remembered)
+- A20: exercise was-hilft-ben of the page “Four messages to Lea” (always the same task, on its page too: right may be remembered)
+- A21: exercise frage-pruefschritt of the page “The chain message” (always the same task, on its page too: right may be remembered)
+- A22: exercise gute-treffer of the page “The chain message” (always the same task, on its page too: right may be remembered)
+- A23: exercise recyclingpapier of the page “A new phone?” (always the same task, on its page too: right may be remembered)
+- A24: exercise altes-handy of the page “A new phone?” (always the same task, on its page too: right may be remembered)

@@ -70,24 +70,9 @@ n sagen: Ein Leser kann viele Ausleihen haben, jede Ausleihe gehört zu genau ei
 Der Fremdschlüssel steht auf der n-Seite: in ausleihe, nicht in leser. Er enthält die Nummer, nicht den
 Namen, denn nur die Nummer ist eindeutig.
 
-REFERENCES macht leser_id in ausleihe2 zum Fremdschlüssel. Die Ausleihe ist für Leser 99, den es nicht gibt.:
+Interaktiv: Ein Feld mit INSERT INTO ausleihe VALUES (16, 7, 1, false);. Die Ausleihe für Leser 7 nimmt die Datenbank an. Mit Leser 99 meldet sie einen Fehler („Violates foreign key constraint“), weil es diesen Leser nicht gibt.
 
-```sql
-CREATE TABLE leser2 (leser_id INTEGER PRIMARY KEY, vorname VARCHAR);
-CREATE TABLE ausleihe2 (
-  ausleihe_id INTEGER PRIMARY KEY,
-  leser_id INTEGER REFERENCES leser2 (leser_id)
-);
-INSERT INTO leser2 VALUES (7, 'Lea');
-INSERT INTO ausleihe2 VALUES (1, 99);
-```
-
-Das meldet das Datenbanksystem: Es nimmt die Ausleihe nicht an. Mit der 7 statt der 99 klappt sie.:
-
-```plaintext
-Constraint Error: Violates foreign key constraint because key "leser_id: 99"
-does not exist in the referenced table
-```
+Interaktiv: Ein Feld mit DELETE FROM buch WHERE buch_id = 9;. Die Datenbank meldet einen Fehler („is still referenced by a foreign key“): Auf Buch 9 zeigt noch eine Ausleihe.
 
 - **Beziehung**: Eine Verbindung zwischen zwei Objekttypen, zum Beispiel zwischen Leser und Ausleihe.
 
@@ -182,6 +167,6 @@ Schlüsseln, Abfragen über 3000 Bücher und zum Schluss verknüpfte Tabellen oh
   - F3: Das Ergebnis hat zu viele oder zu wenige Spalten oder Zeilen.
 - Link zu Nummer n: `../?sql-uebung=n&via=tutor#sql-uebung`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Für Profis: Gib zu jeder Ausleihe die ausleihe\_id und den Vornamen der Leserin oder des Lesers aus. Verbinde ausleihe und leser mit JOIN. Die Tabellen: ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch\_id, titel, autor, genre, jahr, seiten); leser (leser\_id, vorname, klasse). → Lösung: SELECT ausleihe.ausleihe\_id, leser.vorname FROM ausleihe JOIN leser ON ausleihe.leser\_id = leser.leser\_id;
-  - Nr. 2: Für Profis: Welche Bücher sind noch nicht zurückgegeben? Gib die Titel aus. Verbinde ausleihe und buch mit JOIN und prüfe zurueckgegeben. Die Tabellen: ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch\_id, titel, autor, genre, jahr, seiten); leser (leser\_id, vorname, klasse). → Lösung: SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch\_id = buch.buch\_id WHERE ausleihe.zurueckgegeben = false;
-  - Nr. 3: Für Profis: Gib die buch\_id aller Bücher aus, die Lea ausgeliehen hat. Lea findest du über ihren Vornamen in der Tabelle leser. Die Tabellen: ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch\_id, titel, autor, genre, jahr, seiten); leser (leser\_id, vorname, klasse). → Lösung: SELECT ausleihe.buch\_id FROM ausleihe JOIN leser ON ausleihe.leser\_id = leser.leser\_id WHERE leser.vorname = 'Lea';
+  - Nr. 1: Für Profis: Gib zu jeder Ausleihe die ausleihe\_id und den Vornamen der Leserin oder des Lesers aus. Verbinde ausleihe und leser mit JOIN. Die Tabellen: leser (leser\_id, vorname, klasse); buch (buch\_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Lösung: SELECT ausleihe.ausleihe\_id, leser.vorname FROM ausleihe JOIN leser ON ausleihe.leser\_id = leser.leser\_id;
+  - Nr. 2: Für Profis: Welche Bücher sind noch nicht zurückgegeben? Gib die Titel aus. Verbinde ausleihe und buch mit JOIN und prüfe zurueckgegeben. Die Tabellen: leser (leser\_id, vorname, klasse); buch (buch\_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Lösung: SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch\_id = buch.buch\_id WHERE ausleihe.zurueckgegeben = false;
+  - Nr. 3: Für Profis: Gib die buch\_id aller Bücher aus, die Lea ausgeliehen hat. Lea findest du über ihren Vornamen in der Tabelle leser. Die Tabellen: leser (leser\_id, vorname, klasse); buch (buch\_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Lösung: SELECT ausleihe.buch\_id FROM ausleihe JOIN leser ON ausleihe.leser\_id = leser.leser\_id WHERE leser.vorname = 'Lea';

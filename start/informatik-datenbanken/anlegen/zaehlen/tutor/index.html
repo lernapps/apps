@@ -135,8 +135,8 @@ die Klasse wechselt?</p>
 </li>
 <li>Link zu Nummer n: <code>../?sql-uebung=n&amp;via=tutor#sql-uebung</code></li>
 <li>Aufgaben nach Nummer, mit Lösung:<ul>
-<li>Nr. 1: Frau Berg will die Liste der Krimis. Gib Titel und Seiten aller Krimis aus, das dickste Buch zuerst. Die Tabellen: ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch_id, titel, autor, genre, jahr, seiten); leser (leser_id, vorname, klasse). → Lösung: SELECT titel, seiten FROM buch WHERE genre = &#39;Krimi&#39; ORDER BY seiten DESC;</li>
-<li>Nr. 2: Mia liest alle Fantasy-Bücher der Reihe nach. Gib Titel und Jahr aller Fantasy-Bücher aus, das älteste zuerst. Die Tabellen: ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch_id, titel, autor, genre, jahr, seiten); leser (leser_id, vorname, klasse). → Lösung: SELECT titel, jahr FROM buch WHERE genre = &#39;Fantasy&#39; ORDER BY jahr;</li>
+<li>Nr. 1: Frau Berg will die Liste der Krimis. Gib Titel und Seiten aller Krimis aus, das dickste Buch zuerst. Die Tabellen: leser (leser_id, vorname, klasse); buch (buch_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Lösung: SELECT titel, seiten FROM buch WHERE genre = &#39;Krimi&#39; ORDER BY seiten DESC;</li>
+<li>Nr. 2: Mia liest alle Fantasy-Bücher der Reihe nach. Gib Titel und Jahr aller Fantasy-Bücher aus, das älteste zuerst. Die Tabellen: leser (leser_id, vorname, klasse); buch (buch_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Lösung: SELECT titel, jahr FROM buch WHERE genre = &#39;Fantasy&#39; ORDER BY jahr;</li>
 </ul>
 </li>
 </ul>
@@ -153,9 +153,9 @@ die Klasse wechselt?</p>
 </li>
 <li>Link zu Nummer n: <code>../?sql-uebung-2=n&amp;via=tutor#sql-uebung-2</code></li>
 <li>Aufgaben nach Nummer, mit Lösung:<ul>
-<li>Nr. 1: Wie viele Krimis hat die Bibliothek? Gib die Anzahl der Bücher mit dem genre Krimi aus. Die Tabellen: ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch_id, titel, autor, genre, jahr, seiten); leser (leser_id, vorname, klasse). → Lösung: SELECT COUNT(*) FROM buch WHERE genre = &#39;Krimi&#39;;</li>
-<li>Nr. 2: Wie viele Ausleihen sind noch offen? Zähle in der Tabelle ausleihe (Datenfelder ausleihe_id, leser_id, buch_id, zurueckgegeben) alle Ausleihen, die noch nicht zurückgegeben sind. Die Tabellen: ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch_id, titel, autor, genre, jahr, seiten); leser (leser_id, vorname, klasse). → Lösung: SELECT COUNT(*) FROM ausleihe WHERE zurueckgegeben = false;</li>
-<li>Nr. 3: Tom sucht kurze Comics für die Pause. Wie viele Comics haben weniger als 50 Seiten? Die Tabellen: ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch_id, titel, autor, genre, jahr, seiten); leser (leser_id, vorname, klasse). → Lösung: SELECT COUNT(*) FROM buch WHERE genre = &#39;Comic&#39; AND seiten &amp;lt; 50;</li>
+<li>Nr. 1: Wie viele Krimis hat die Bibliothek? Gib die Anzahl der Bücher mit dem genre Krimi aus. Die Tabellen: leser (leser_id, vorname, klasse); buch (buch_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Lösung: SELECT COUNT(*) FROM buch WHERE genre = &#39;Krimi&#39;;</li>
+<li>Nr. 2: Wie viele Ausleihen sind noch offen? Zähle in der Tabelle ausleihe (Datenfelder ausleihe_id, leser_id, buch_id, zurueckgegeben) alle Ausleihen, die noch nicht zurückgegeben sind. Die Tabellen: leser (leser_id, vorname, klasse); buch (buch_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Lösung: SELECT COUNT(*) FROM ausleihe WHERE zurueckgegeben = false;</li>
+<li>Nr. 3: Tom sucht kurze Comics für die Pause. Wie viele Comics haben weniger als 50 Seiten? Die Tabellen: leser (leser_id, vorname, klasse); buch (buch_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Lösung: SELECT COUNT(*) FROM buch WHERE genre = &#39;Comic&#39; AND seiten &amp;lt; 50;</li>
 </ul>
 </li>
 </ul>

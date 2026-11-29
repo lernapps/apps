@@ -56,15 +56,15 @@ delete records. For that you need WHERE, as in queries.
 
 ### UPDATE and DELETE
 
-Changing Lea's class (her leser_id is 7) and deleting book 8:
+Changing Lea's class (her leser_id is 7) and deleting loan 8:
 
 ```sql
 UPDATE leser
 SET klasse = '9c'
 WHERE leser_id = 7;
 
-DELETE FROM buch
-WHERE buch_id = 8;
+DELETE FROM ausleihe
+WHERE ausleihe_id = 8;
 ```
 
 - **UPDATE … SET** changes a field. **WHERE** says in which records.
@@ -75,7 +75,7 @@ WHERE buch_id = 8;
 then stored. Here every run starts again from the library as it was at the beginning, so you cannot break
 anything.
 
-Interactive: A field with DELETE FROM buch; and SELECT COUNT(*) FROM buch;. The result table shows 0: without WHERE all 12 books are deleted. On the next run they are back.
+Interactive: A field with DELETE FROM ausleihe; and SELECT COUNT(*) AS anzahl FROM ausleihe;. The result table shows 0: without WHERE all 15 loans are deleted. On the next run they are back.
 
 ### What does the statement hit?
 
@@ -119,7 +119,7 @@ now?
 
 ### Exercise delete-ganzer-datensatz
 
-- Task: DELETE FROM buch WHERE buch_id = 3; deletes only the value in the field buch_id. Title and author stay.
+- Task: DELETE FROM ausleihe WHERE ausleihe_id = 3; deletes only the value in the field ausleihe_id. The reader and book of the loan stay.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
 - Explanation: DELETE always deletes the whole record, that is the whole row with all its fields.
@@ -137,6 +137,6 @@ now?
   - F3: The result has too many or too few columns or rows.
 - Link to number n: `../?sql-uebung=n&via=tutor#sql-uebung`
 - Tasks by number, with solution:
-  - No. 1: Suppose Lea (leser\_id 7) moves to 9c. Change her class (klasse). Then show vorname and klasse of all readers. The tables: ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch\_id, titel, autor, genre, jahr, seiten); leser (leser\_id, vorname, klasse). → Solution: UPDATE leser SET klasse = '9c' WHERE leser\_id = 7; SELECT vorname, klasse FROM leser;
-  - No. 2: From now on the library calls the genre Science-Fiction SciFi. Change it for all books. Then show the title and genre of all books with the genre SciFi. The tables: ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch\_id, titel, autor, genre, jahr, seiten); leser (leser\_id, vorname, klasse). → Solution: UPDATE buch SET genre = 'SciFi' WHERE genre = 'Science-Fiction'; SELECT titel, genre FROM buch WHERE genre = 'SciFi';
-  - No. 3: All comics (Comic) are taken out. Delete all books with the genre Comic. Then show how many books are left. The tables: ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch\_id, titel, autor, genre, jahr, seiten); leser (leser\_id, vorname, klasse). → Solution: DELETE FROM buch WHERE genre = 'Comic'; SELECT COUNT(\*) FROM buch;
+  - No. 1: Suppose Lea (leser\_id 7) moves to 9c. Change her class (klasse). Then show vorname and klasse of all readers. The tables: leser (leser\_id, vorname, klasse); buch (buch\_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Solution: UPDATE leser SET klasse = '9c' WHERE leser\_id = 7; SELECT vorname, klasse FROM leser;
+  - No. 2: From now on the library calls the genre Science-Fiction SciFi. Change it for all books. Then show the title and genre of all books with the genre SciFi. The tables: leser (leser\_id, vorname, klasse); buch (buch\_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Solution: UPDATE buch SET genre = 'SciFi' WHERE genre = 'Science-Fiction'; SELECT titel, genre FROM buch WHERE genre = 'SciFi';
+  - No. 3: The library tidies up: delete all loans that have already been returned (table ausleihe, field zurueckgegeben). Then show how many loans are left. The tables: leser (leser\_id, vorname, klasse); buch (buch\_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Solution: DELETE FROM ausleihe WHERE zurueckgegeben = true; SELECT COUNT(\*) FROM ausleihe;

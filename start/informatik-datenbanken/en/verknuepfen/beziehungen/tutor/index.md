@@ -70,24 +70,9 @@ loans, each loan belongs to exactly one reader.
 The foreign key is on the many side: in ausleihe, not in leser. It holds the number, not the name,
 because only the number is unique.
 
-REFERENCES makes leser_id in ausleihe2 a foreign key. The loan is for reader 99, who does not exist.:
+Interactive: A field with INSERT INTO ausleihe VALUES (16, 7, 1, false);. The database accepts the loan for reader 7. With reader 99 it reports an error (“Violates foreign key constraint”), because that reader does not exist.
 
-```sql
-CREATE TABLE leser2 (leser_id INTEGER PRIMARY KEY, vorname VARCHAR);
-CREATE TABLE ausleihe2 (
-  ausleihe_id INTEGER PRIMARY KEY,
-  leser_id INTEGER REFERENCES leser2 (leser_id)
-);
-INSERT INTO leser2 VALUES (7, 'Lea');
-INSERT INTO ausleihe2 VALUES (1, 99);
-```
-
-This is what the database management system reports: it does not accept the loan. With 7 instead of 99 it works.:
-
-```plaintext
-Constraint Error: Violates foreign key constraint because key "leser_id: 99"
-does not exist in the referenced table
-```
+Interactive: A field with DELETE FROM buch WHERE buch_id = 9;. The database reports an error (“is still referenced by a foreign key”): a loan still points to book 9.
 
 - **relationship**: A link between two entities, for example between reader and loan.
 
@@ -181,6 +166,6 @@ queries over 3000 books and finally linked tables without contradictions. Thank 
   - F3: The result has too many or too few columns or rows.
 - Link to number n: `../?sql-uebung=n&via=tutor#sql-uebung`
 - Tasks by number, with solution:
-  - No. 1: Going further: give, for each loan, the ausleihe\_id and the first name (vorname) of the reader. Link ausleihe and leser with JOIN. The tables: ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch\_id, titel, autor, genre, jahr, seiten); leser (leser\_id, vorname, klasse). → Solution: SELECT ausleihe.ausleihe\_id, leser.vorname FROM ausleihe JOIN leser ON ausleihe.leser\_id = leser.leser\_id;
-  - No. 2: Going further: which books have not been returned yet? Give the titles. Link ausleihe and buch with JOIN and check zurueckgegeben. The tables: ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch\_id, titel, autor, genre, jahr, seiten); leser (leser\_id, vorname, klasse). → Solution: SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch\_id = buch.buch\_id WHERE ausleihe.zurueckgegeben = false;
-  - No. 3: Going further: give the buch\_id of all books Lea has borrowed. You find Lea by her first name (vorname) in the table leser. The tables: ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch\_id, titel, autor, genre, jahr, seiten); leser (leser\_id, vorname, klasse). → Solution: SELECT ausleihe.buch\_id FROM ausleihe JOIN leser ON ausleihe.leser\_id = leser.leser\_id WHERE leser.vorname = 'Lea';
+  - No. 1: Going further: give, for each loan, the ausleihe\_id and the first name (vorname) of the reader. Link ausleihe and leser with JOIN. The tables: leser (leser\_id, vorname, klasse); buch (buch\_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Solution: SELECT ausleihe.ausleihe\_id, leser.vorname FROM ausleihe JOIN leser ON ausleihe.leser\_id = leser.leser\_id;
+  - No. 2: Going further: which books have not been returned yet? Give the titles. Link ausleihe and buch with JOIN and check zurueckgegeben. The tables: leser (leser\_id, vorname, klasse); buch (buch\_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Solution: SELECT buch.titel FROM ausleihe JOIN buch ON ausleihe.buch\_id = buch.buch\_id WHERE ausleihe.zurueckgegeben = false;
+  - No. 3: Going further: give the buch\_id of all books Lea has borrowed. You find Lea by her first name (vorname) in the table leser. The tables: leser (leser\_id, vorname, klasse); buch (buch\_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Solution: SELECT ausleihe.buch\_id FROM ausleihe JOIN leser ON ausleihe.leser\_id = leser.leser\_id WHERE leser.vorname = 'Lea';

@@ -56,15 +56,15 @@ und löschst du Datensätze. Dafür brauchst du WHERE wie bei Abfragen.
 
 ### UPDATE und DELETE
 
-Leas Klasse ändern (sie hat die leser_id 7) und das Buch 8 löschen:
+Leas Klasse ändern (sie hat die leser_id 7) und die Ausleihe 8 löschen:
 
 ```sql
 UPDATE leser
 SET klasse = '9c'
 WHERE leser_id = 7;
 
-DELETE FROM buch
-WHERE buch_id = 8;
+DELETE FROM ausleihe
+WHERE ausleihe_id = 8;
 ```
 
 - **UPDATE … SET** ändert ein Datenfeld. **WHERE** sagt, in welchen Datensätzen.
@@ -75,7 +75,7 @@ WHERE buch_id = 8;
 gespeichert. Hier beginnt jede Ausführung wieder mit der Bibliothek vom Anfang, damit du nichts kaputt
 machen kannst.
 
-Interaktiv: Ein Feld mit DELETE FROM buch; und SELECT COUNT(*) FROM buch;. Die Ergebnistabelle zeigt 0: Ohne WHERE sind alle 12 Bücher gelöscht. Bei der nächsten Ausführung sind sie wieder da.
+Interaktiv: Ein Feld mit DELETE FROM ausleihe; und SELECT COUNT(*) AS anzahl FROM ausleihe;. Die Ergebnistabelle zeigt 0: Ohne WHERE sind alle 15 Ausleihen gelöscht. Bei der nächsten Ausführung sind sie wieder da.
 
 ### Was trifft die Anweisung?
 
@@ -119,7 +119,7 @@ denn jetzt?
 
 ### Aufgabe delete-ganzer-datensatz
 
-- Aufgabe: DELETE FROM buch WHERE buch_id = 3; löscht nur den Wert im Datenfeld buch_id. Titel und Autor bleiben stehen.
+- Aufgabe: DELETE FROM ausleihe WHERE ausleihe_id = 3; löscht nur den Wert im Datenfeld ausleihe_id. Leser und Buch der Ausleihe bleiben stehen.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: DELETE löscht immer den ganzen Datensatz, also die ganze Zeile mit allen Datenfeldern.
@@ -137,6 +137,6 @@ denn jetzt?
   - F3: Das Ergebnis hat zu viele oder zu wenige Spalten oder Zeilen.
 - Link zu Nummer n: `../?sql-uebung=n&via=tutor#sql-uebung`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Angenommen, Lea (leser\_id 7) wechselt in die 9c. Ändere ihre Klasse. Zeige danach vorname und klasse aller Leserinnen und Leser. Die Tabellen: ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch\_id, titel, autor, genre, jahr, seiten); leser (leser\_id, vorname, klasse). → Lösung: UPDATE leser SET klasse = '9c' WHERE leser\_id = 7; SELECT vorname, klasse FROM leser;
-  - Nr. 2: Die Bibliothek nennt das genre Science-Fiction ab jetzt SciFi. Ändere das bei allen Büchern. Zeige danach Titel und genre aller Bücher mit dem genre SciFi. Die Tabellen: ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch\_id, titel, autor, genre, jahr, seiten); leser (leser\_id, vorname, klasse). → Lösung: UPDATE buch SET genre = 'SciFi' WHERE genre = 'Science-Fiction'; SELECT titel, genre FROM buch WHERE genre = 'SciFi';
-  - Nr. 3: Alle Comics werden aussortiert. Lösche alle Bücher mit dem genre Comic. Zeige danach, wie viele Bücher übrig sind. Die Tabellen: ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor); buch (buch\_id, titel, autor, genre, jahr, seiten); leser (leser\_id, vorname, klasse). → Lösung: DELETE FROM buch WHERE genre = 'Comic'; SELECT COUNT(\*) FROM buch;
+  - Nr. 1: Angenommen, Lea (leser\_id 7) wechselt in die 9c. Ändere ihre Klasse. Zeige danach vorname und klasse aller Leserinnen und Leser. Die Tabellen: leser (leser\_id, vorname, klasse); buch (buch\_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Lösung: UPDATE leser SET klasse = '9c' WHERE leser\_id = 7; SELECT vorname, klasse FROM leser;
+  - Nr. 2: Die Bibliothek nennt das genre Science-Fiction ab jetzt SciFi. Ändere das bei allen Büchern. Zeige danach Titel und genre aller Bücher mit dem genre SciFi. Die Tabellen: leser (leser\_id, vorname, klasse); buch (buch\_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Lösung: UPDATE buch SET genre = 'SciFi' WHERE genre = 'Science-Fiction'; SELECT titel, genre FROM buch WHERE genre = 'SciFi';
+  - Nr. 3: Die Bibliothek räumt auf: Lösche alle Ausleihen, die schon zurückgegeben sind (Tabelle ausleihe, Datenfeld zurueckgegeben). Zeige danach, wie viele Ausleihen übrig sind. Die Tabellen: leser (leser\_id, vorname, klasse); buch (buch\_id, titel, autor, genre, jahr, seiten); ausleihe (ausleihe\_id, leser\_id, buch\_id, zurueckgegeben); ausleihliste (nr, vorname, klasse, titel, autor). → Lösung: DELETE FROM ausleihe WHERE zurueckgegeben = true; SELECT COUNT(\*) FROM ausleihe;

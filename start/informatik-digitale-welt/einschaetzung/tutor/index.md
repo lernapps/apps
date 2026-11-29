@@ -47,6 +47,24 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Besuch aus der Arbeitswelt“ · Aufgaben A5, A6
 - „KI bei den Hausaufgaben“ · Aufgaben A7, A8
 
+### Kapitel „Meine Daten gehören mir“
+
+- Selbsteinschätzung des Kapitels
+- „Das brauchst du für deine Daten“
+- „Selins Datenspur“ · Aufgaben A9, A10
+- „Jonas neue Quiz-App“ · Aufgaben A11, A12
+- „Weg oder weitergegeben“ · Aufgaben A13, A14
+- „Das Foto vom Schulfest“ · Aufgaben A15, A16
+
+### Kapitel „Kommunizieren und urteilen im Netz“
+
+- Selbsteinschätzung des Kapitels
+- „Das brauchst du fürs Netz“
+- „Alis Einladung“ · Aufgaben A17, A18
+- „Vier Nachrichten an Lea“ · Aufgaben A19, A20
+- „Die Kettenmeldung“ · Aufgaben A21, A22
+- „Ein neues Handy?“ · Aufgaben A23, A24
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe was-ist-ein-werk der Seite „Wem gehört das Bild?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
@@ -57,3 +75,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A6: Aufgabe bestellung-per-app der Seite „Besuch aus der Arbeitswelt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe was-jona-tun-soll der Seite „KI bei den Hausaufgaben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A8: Aufgabe ki-immer-richtig der Seite „KI bei den Hausaufgaben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A9: Aufgabe welche-personenbezogen der Seite „Selins Datenspur“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A10: Aufgabe ohne-standort der Seite „Selins Datenspur“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A11: Aufgabe was-braucht-quiz der Seite „Jonas neue Quiz-App“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A12: Aufgabe einstellung-wirkung der Seite „Jonas neue Quiz-App“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A13: Aufgabe begriffe der Seite „Weg oder weitergegeben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A14: Aufgabe fall-zuordnen der Seite „Weg oder weitergegeben“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A15: Aufgabe fotografieren-verboten der Seite „Das Foto vom Schulfest“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A16: Aufgabe einwilligung-oder-ausnahme der Seite „Das Foto vom Schulfest“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe wer-sieht-es der Seite „Alis Einladung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A18: Aufgabe weg-eigenschaft der Seite „Alis Einladung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A19: Aufgabe nachricht-gefahr der Seite „Vier Nachrichten an Lea“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A20: Aufgabe was-hilft-ben der Seite „Vier Nachrichten an Lea“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A21: Aufgabe frage-pruefschritt der Seite „Die Kettenmeldung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A22: Aufgabe gute-treffer der Seite „Die Kettenmeldung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A23: Aufgabe recyclingpapier der Seite „Ein neues Handy?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A24: Aufgabe altes-handy der Seite „Ein neues Handy?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
