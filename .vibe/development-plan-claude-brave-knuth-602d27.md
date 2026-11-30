@@ -168,3 +168,7 @@ SQL (#498) ist ein Grenzfall.
 - coding (#504): challenge-check.v1.mjs prüft html-Lösungen nicht; Syntaxprüfung meldet Attribut im End-Tag nicht.
 - Regeländerung (für Nachtrag 8): Pseudocode-Schlüsselwörter wie in `coding` groß (WIEDERHOLE … MAL, SOLANGE … TUE, WENN … DANN … SONST); klein ist auch richtig. Englisch: structogram (Nassi-Shneiderman diagram), flowchart.
 - #496-Retro: Bausteinsätze mit zwei Verben beide üben; Lernenden-Prüfer löst Werkstatt-Aufgaben selbst (Chromium mit proxy HTTPS_PROXY); nach jedem Erklärblock die folgende Übung gegenlesen; Beispielwerte ohne Zufallstreffer; app-templates von Hand heben.
+
+### Abschluss 2026-11-30
+- Alle 12 Explainer + coding veröffentlicht und im Katalog; Issues #492–#505, #869 geschlossen (#490, #491, #493, #500 waren schon zu). Stand im Epic: #509 Kommentar 7270700023.
+- Offen für später: Nachtrag 8 (Pseudocode groß, nummerierte Schritte, Retro-Punkte #494/#496/#498/#505) nicht mehr nötig für laufende Sessions; Sammel-Issues #679, app-templates#245/#237, tooling#349, coding#26.
