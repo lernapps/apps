@@ -128,10 +128,10 @@ Kiko ist mit deiner ersten Sequenz am Ziel. Damit endet das Kapitel. **Mia** sch
 - Aufgabe: Kiko schaut im Bild nach oben. Welche Folge bringt ihn ins Ziel? (Kurz: vorwärts, links, rechts.)
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ vorwärts, vorwärts, rechts, vorwärts, vorwärts, vorwärts – Richtig: 2 Felder hoch, rechts drehen, 3 Felder bis zum Ziel.
   - ✗ vorwärts, vorwärts, links, vorwärts, vorwärts, vorwärts – Nach links schaut Kiko gegen die Wand. Aus seiner Sicht liegt das Ziel rechts.
   - ✗ vorwärts, vorwärts, vorwärts, rechts, vorwärts, vorwärts – Beim dritten „vorwärts“ läuft Kiko gegen die Wand. Die Kurve kommt schon nach 2 Feldern.
   - ✗ rechts, vorwärts, vorwärts, vorwärts, vorwärts, vorwärts – Die Karten stimmen, die Reihenfolge nicht: Kiko läuft gegen die Wand.
+  - ✓ vorwärts, vorwärts, rechts, vorwärts, vorwärts, vorwärts – Richtig: 2 Felder hoch, rechts drehen, 3 Felder bis zum Ziel.
 - Lösung: vorwärts, vorwärts, rechts, vorwärts, vorwärts, vorwärts
 - Erklärung: Erst geradeaus bis zur Kurve, dann drehen, dann weiter.
 - Link: [../?via=tutor#welche-folge](../?via=tutor#welche-folge)

@@ -111,10 +111,10 @@ You can now build a program from blocks, run it and debug it. **Lea** writes: �
 - Task: Tom's program should take Kiko to the goal, but Kiko walks into a wall. Which block is wrong?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Block 3 – After two steps Kiko has to go down the board. For that it turns right, not left.
   - ✗ Block 6 – This block is right. Kiko is facing down the board then, and after turning left it faces the goal.
   - ✗ Block 2 – Two steps straight on are right; the bend comes after the second square.
   - ✗ Block 7 – Kiko never gets to block 7. It walks into the wall before that.
+  - ✓ Block 3 – After two steps Kiko has to go down the board. For that it turns right, not left.
 - Solution: Block 3
 - Explanation: Go through the program block by block. At block 3, after turning left, Kiko faces up the board, and at block 4 it walks into the wall.
 - Link: [../?via=tutor#welcher-block-falsch](../?via=tutor#welcher-block-falsch)

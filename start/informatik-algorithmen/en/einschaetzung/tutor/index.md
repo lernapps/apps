@@ -53,6 +53,30 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “Count-controlled loop” · Tasks A12, A13
 - “Condition-controlled loop” · Tasks A14, A15
 
+### Chapter “Writing down algorithms”
+
+- self-assessment of the chapter
+- “Structogram” · Tasks A16, A17
+- “Flowchart” · Tasks A18, A19
+- “Pseudocode” · Tasks A20, A21
+- “Converting representations” · Tasks A22, A23
+
+### Chapter “From blocks to text”
+
+- self-assessment of the chapter
+- “Text-based programming” · Tasks A24, A25
+- “Running an algorithm” · Tasks A26, A27
+- “Changing source code” · Tasks A28, A29
+- “Testing a program” · Tasks A30, A31
+
+### Chapter “Variables and subroutines”
+
+- self-assessment of the chapter
+- “What you need here”
+- “Variable” · Tasks A32, A33
+- “Subroutines” · Tasks A34, A35
+- “Parameters” · Tasks A36, A37
+
 ## The tasks of this self-assessment
 
 - A1: exercise welche-sind-algorithmen of the page “What is an algorithm?” (always the same task, on its page too: right may be remembered)
@@ -70,3 +94,25 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A13: exercise wie-oft-wiederholen of the page “Count-controlled loop”
 - A14: exercise wie-oft-vorwaerts of the page “Condition-controlled loop”
 - A15: exercise wie-oft-pruefen of the page “Condition-controlled loop”
+- A16: exercise wo-nach-struktogramm of the page “Structogram” (always the same task, on its page too: right may be remembered)
+- A17: exercise verschachtelt-zaehlen of the page “Structogram”
+- A18: exercise welcher-pap of the page “Flowchart” (always the same task, on its page too: right may be remembered)
+- A19: exercise raute-zaehlen of the page “Flowchart”
+- A20: exercise zeilen-ordnen of the page “Pseudocode” (always the same task, on its page too: right may be remembered)
+- A21: exercise zeilen-zaehlen of the page “Pseudocode”
+- A22: exercise struktogramm-zu-pseudocode of the page “Converting representations” (always the same task, on its page too: right may be remembered)
+- A23: exercise ende-zeilen of the page “Converting representations” (always the same task, on its page too: right may be remembered)
+- A24: exercise fehler-zeile of the page “Text-based programming” (always the same task, on its page too: right may be remembered)
+- A25: exercise einrueckung-zaehlen of the page “Text-based programming” (always the same task, on its page too: right may be remembered)
+- A26: exercise fehler-in-der-tabelle of the page “Running an algorithm” (always the same task, on its page too: right may be remembered)
+- A27: exercise tabellenzeilen-zaehlen of the page “Running an algorithm”
+- A28: exercise welche-zeile-aendern of the page “Changing source code” (always the same task, on its page too: right may be remembered)
+- A29: exercise auskommentiert-zaehlen of the page “Changing source code” (always the same task, on its page too: right may be remembered)
+- A30: exercise testfaelle-waehlen of the page “Testing a program” (always the same task, on its page too: right may be remembered)
+- A31: exercise wie-viele-testfaelle-scheitern of the page “Testing a program”
+- A32: exercise wert-am-ende of the page “Variable”
+- A33: exercise zwei-variablen of the page “Variable” (always the same task, on its page too: right may be remembered)
+- A34: exercise definition-ohne-aufruf of the page “Subroutines” (always the same task, on its page too: right may be remembered)
+- A35: exercise befehle-durch-aufrufe of the page “Subroutines”
+- A36: exercise felder-insgesamt of the page “Parameters”
+- A37: exercise pixel-insgesamt of the page “Parameters” (always the same task, on its page too: right may be remembered)

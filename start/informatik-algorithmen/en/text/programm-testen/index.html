@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../../assets/index-CGoTKs_9.js"></script>
+    <link rel="stylesheet" crossorigin href="../../../assets/index-BwO9kFvM.css">
+    <title>Testing a program – Algorithms and programs</title>
+    <meta name="description" content="Checking programs with good test cases: different cases and edge cases that show a mistake." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../../text/programm-testen/" />
+    <link rel="alternate" hreflang="en" href="../../../en/text/programm-testen/" />
+  </head>
+  <body>
+    <div class="explainer-progress" role="progressbar" aria-valuenow="15" aria-valuemin="1" aria-valuemax="19" aria-label="Page 15 of 19"><span class="explainer-progress-fill" style="width: 79%"></span></div>
+<header class="page-header"><nav class="page-languages" aria-label="Language"><ul><li><a href="../../../text/programm-testen/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../en/text/programm-testen/" hreflang="en" lang="en" aria-current="page">English</a></li></ul></nav></header>
+<div class="explainer-layout">
+<aside class="explainer-sidebar">
+<details class="explainer-nav">
+<summary class="explainer-nav-toggle"><span class="explainer-nav-burger" aria-hidden="true">☰</span><span>Contents</span></summary>
+<nav class="explainer-nav-body" aria-label="Learning path">
+<p class="explainer-nav-overview"><a href="../../../en/">← Overview</a></p>
+<ol class="explainer-nav-chapters"><li><details class="explainer-nav-chapter"><summary>What is an algorithm?</summary><ul class="explainer-nav-pages"><li><a href="../../../en/algorithmen/algorithmus/" data-page-key="algorithmen/algorithmus">What is an algorithm?</a></li><li><a href="../../../en/algorithmen/eigenschaften/" data-page-key="algorithmen/eigenschaften">Properties of algorithms</a></li><li><a href="../../../en/algorithmen/sequenz/" data-page-key="algorithmen/sequenz">Sequence</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Programming with blocks</summary><ul class="explainer-nav-pages"><li><a href="../../../en/bloecke/bloecke/" data-page-key="bloecke/bloecke">Programming with blocks</a></li><li><a href="../../../en/bloecke/verzweigung/" data-page-key="bloecke/verzweigung">Selection</a></li><li><a href="../../../en/bloecke/zaehlschleife/" data-page-key="bloecke/zaehlschleife">Count-controlled loop</a></li><li><a href="../../../en/bloecke/bedingte-wiederholung/" data-page-key="bloecke/bedingte-wiederholung">Condition-controlled loop</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Writing down algorithms</summary><ul class="explainer-nav-pages"><li><a href="../../../en/darstellen/struktogramm/" data-page-key="darstellen/struktogramm">Structogram</a></li><li><a href="../../../en/darstellen/programmablaufplan/" data-page-key="darstellen/programmablaufplan">Flowchart</a></li><li><a href="../../../en/darstellen/pseudocode/" data-page-key="darstellen/pseudocode">Pseudocode</a></li><li><a href="../../../en/darstellen/darstellungen-ueberfuehren/" data-page-key="darstellen/darstellungen-ueberfuehren">Converting representations</a></li></ul></details></li><li><details class="explainer-nav-chapter" open><summary>From blocks to text</summary><ul class="explainer-nav-pages"><li><a href="../../../en/text/textbasierte-programmierung/" data-page-key="text/textbasierte-programmierung">Text-based programming</a></li><li><a href="../../../en/text/algorithmus-ausfuehren/" data-page-key="text/algorithmus-ausfuehren">Running an algorithm</a></li><li><a href="../../../en/text/quelltext-aendern/" data-page-key="text/quelltext-aendern">Changing source code</a></li><li><a href="../../../en/text/programm-testen/" data-page-key="text/programm-testen" aria-current="page">Testing a program</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Variables and subroutines</summary><ul class="explainer-nav-pages"><li class="explainer-nav-recap"><a href="../../../en/variablen/das-brauchst-du/" data-page-key="variablen/das-brauchst-du">What you need here</a></li><li><a href="../../../en/variablen/variable/" data-page-key="variablen/variable">Variable</a></li><li><a href="../../../en/variablen/unterprogramme/" data-page-key="variablen/unterprogramme">Subroutines</a></li><li><a href="../../../en/variablen/parameter/" data-page-key="variablen/parameter">Parameters</a></li></ul></details></li></ol>
+<p class="explainer-nav-footer"><a href="../../../en/glossar/">Glossary</a></p>
+</nav>
+</details>
+</aside>
+<div class="explainer-content">
+<nav class="explainer-breadcrumbs" aria-label="You are here"><ol><li><a href="../../../en/">Start</a></li><li><a href="../../../en/text/">From blocks to text</a></li><li aria-current="page">Testing a program</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-storage="informatik-algorithmen" data-page-key="text/programm-testen">
+<div class="explainer-title-row">
+<h1>Testing a program</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Learn with an AI tutor</summary>
+<p>An AI tutor explains this page to you and helps you with the exercises. Choose your assistant:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistant"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe does not load web pages when the link comes from a button. So we copy the sentence with the link for you. A click on “Learn with Mistral Vibe” opens Mistral Vibe with a short message. Then paste the copied sentence (Ctrl+V, ⌘+V on a Mac) and send it.">Mistral Vibe</option><option value="copy">Another one: copy the text</option></select> <button type="button" class="explainer-tutor-on">Switch on</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Open with Claude</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Open with ChatGPT</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Open with Mistral Vibe</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">You use your own account with the provider. The assistant is not offered by lernapps.net: lernapps only provides the content and the exercises. The choice holds for all pages, on this device only.</p>
+<p><a class="explainer-tutor-guide" href="../../../en/text/programm-testen/tutor/">See what your tutor gets for this page</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧text/programm-testen/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-algorithmen","page":{"id":"programm-testen","title":"Testing a program","exercises":[{"id":"welches-feld-zeigt-fehler","section":"einstieg","numbered":false},{"id":"testfaelle-waehlen","section":"uebung","numbered":false},{"id":"wand-direkt-davor","section":"uebung","numbered":false},{"id":"wie-viele-testfaelle-scheitern","section":"uebung","numbered":true},{"id":"ein-test-reicht","section":"uebung","numbered":false}],"sections":["einstieg","idee","ausprobieren","uebung","weiter"]},"tutor":"text/programm-testen/tutor/","markdown":"text/programm-testen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">It worked for me</a></li><li><a href="#idee">Good test cases</a></li><li><a href="#ausprobieren">Try it yourself</a></li><li><a href="#uebung">Practice</a></li><li><a href="#weiter">What comes next</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">It worked for me</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="4d6b3b60" data-block-type="text" data-block-order="1">
+<div class="block-text"><p><strong>Frau Berg:</strong> Before a program goes to the stand, we test it.</p>
+<p><strong>Ben:</strong> Done that. Kiko reached the goal.</p>
+<p><strong>Frau Berg:</strong> On a single board?</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="f2df083c" data-block-type="single-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="welches-feld-zeigt-fehler">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-welches-feld-zeigt-fehler" data-id="welches-feld-zeigt-fehler" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Kiko should go up to the corner, turn right and go into the goal. Ben tested with board A, and it works. Which board shows that his program still has a mistake?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-testen-einstieg-en.svg" alt="Python program with line numbers: 1 for i in range(4):; 2 indented forward(); 3 right(); 4 forward()" loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own rendering after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own rendering after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Ben&#39;s program</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-testen-a.svg" alt="Board A: a corridor, Kiko on the left faces right. After 4 squares the corridor ends, the goal is one square below." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Board A</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-testen-b.svg" alt="Board B: a corridor, Kiko on the left faces right. After 5 squares the corridor ends, the goal is one square below." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Board B</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-testen-c.svg" alt="Board C: a room with two rows, Kiko in the lower row on the left faces right. After 4 squares comes the wall, the goal is one square below." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Board C</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-welches-feld-zeigt-fehler" value="0"> <span>Board A</span></label>
+<label class="question-option"><input type="radio" name="frage-welches-feld-zeigt-fehler" value="1"> <span>Board B</span></label>
+<label class="question-option"><input type="radio" name="frage-welches-feld-zeigt-fehler" value="2"> <span>Board C</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Board A</strong></p><p>Ben has already tested with A. A second test with A shows nothing new.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Board B</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Here the corridor is 5 squares long. Kiko turns after 4 squares and walks into the wall.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Board C</strong></p><p>Here too the corner comes after 4 squares. The room looks different but tests the same as A.</p></li>
+</ul>
+<p class="question-explanation">The program always counts exactly 4 squares. A good test case has a corridor of a different length.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Board A</strong></p><p>Ben has already tested with A. A second test with A shows nothing new.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Board B</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Here the corridor is 5 squares long. Kiko turns after 4 squares and walks into the wall.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Board C</strong></p><p>Here too the corner comes after 4 squares. The room looks different but tests the same as A.</p></li>
+</ul>
+<p class="question-explanation">The program always counts exactly 4 squares. A good test case has a corridor of a different length.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"welches-feld-zeigt-fehler","text":"Kiko should go up to the corner, turn right and go into the goal. Ben tested with board A, and it works. Which board shows that his program still has a mistake?","explanation":"The program always counts exactly 4 squares. A good test case has a corridor of a different length.","links":[],"material":[{"type":"figure","image":"images/kiko-testen-einstieg-en.svg","alt":"Python program with line numbers: 1 for i in range(4):; 2 indented forward(); 3 right(); 4 forward()","caption":"Ben's program","source":"own rendering after lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-testen-a.svg","alt":"Board A: a corridor, Kiko on the left faces right. After 4 squares the corridor ends, the goal is one square below.","caption":"Board A","source":"own drawing, Kiko after lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-testen-b.svg","alt":"Board B: a corridor, Kiko on the left faces right. After 5 squares the corridor ends, the goal is one square below.","caption":"Board B","source":"own drawing, Kiko after lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-testen-c.svg","alt":"Board C: a room with two rows, Kiko in the lower row on the left faces right. After 4 squares comes the wall, the goal is one square below.","caption":"Board C","source":"own drawing, Kiko after lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"single-choice","options":[{"text":"Board A","correct":false,"info":"Ben has already tested with A. A second test with A shows nothing new."},{"text":"Board B","correct":true,"info":"Here the corridor is 5 squares long. Kiko turns after 4 squares and walks into the wall."},{"text":"Board C","correct":false,"info":"Here too the corner comes after 4 squares. The room looks different but tests the same as A."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="idee">Good test cases</h2>
+<div class="explainer-block" data-block="idee/1" data-block-id="b3d1029e" data-block-type="definition" data-block-order="3">
+<dl class="explainer-definition"><dt><dfn id="begriff-testfall"><a href="../../../en/glossar/#testfall">test case</a></dfn></dt><dd><p>A test case is a starting situation you try a program with, together with what should come out, written down beforehand. For Kiko: a board and “Kiko reaches the goal”.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/2" data-block-id="cb72e87b" data-block-type="definition" data-block-order="4">
+<dl class="explainer-definition"><dt><dfn id="begriff-grenzfall"><a href="../../../en/glossar/#grenzfall">edge case</a></dfn></dt><dd><p>An edge case is a test case at the edge: the shortest corridor, no room at all, the goal right in front of Kiko.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/3" data-block-id="60b7d7d4" data-block-type="figure" data-block-order="5">
+<figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-testen-grenzfall.svg" alt="An edge case: a corridor with only one free square. Kiko faces right, the goal is right in front of it, the wall behind that." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>An edge case: the goal is right in front of Kiko.</p></figcaption></figure>
+</div>
+<div class="explainer-block" data-block="idee/4" data-block-id="76b7e916" data-block-type="text" data-block-order="6">
+<div class="block-text"><p>How to choose test cases:</p>
+<ul>
+<li><strong>Different:</strong> corridors of other lengths, bends to the left and to the right.</li>
+<li><strong>Edge cases:</strong> a corridor with only one square, a wall right in front of Kiko.</li>
+<li><strong>Not twice:</strong> a test case that tests the same as another finds nothing new.</li>
+</ul></div>
+</div>
+<div class="explainer-block" data-block="idee/5" data-block-id="690fdf1c" data-block-type="note" data-block-order="7">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Remember</h3>
+<div class="explainer-block" data-block="idee/5/1" data-block-id="482afdd9" data-block-type="text" data-block-order="8">
+<div class="block-text"><p>A test that works doesn&#39;t prove the program always works. A test that fails shows you that there is a mistake, and in which case.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="ausprobieren">Try it yourself</h2>
+<div class="explainer-block" data-block="ausprobieren/1" data-block-id="9f2e1234" data-block-type="text" data-block-order="9">
+<div class="block-text"><p><strong>In the workshop, challenge 1:</strong></p>
+<ol>
+<li>Open the <a href="https://lernapps.net/coding/en/app/?c=lVXNbuNGDH4VYnKVlS5608VAu1hs0RyKZIsACXKgJUoz0GjGGI6stQMDfpBsT3mMvflN_CQLjmw5CbItah_0R37kR3I-Pqrahw6jKj5kylSqUK1p_SwSR3KzDypT0URLqnhUFalCfTKuIqjIwSfSlkIBt2RLTQxXuFgH46Keq0yRO9pC1ASd4YgtFTBoU2rocENztc1URG4n5I_I8FfwTcCuA40RyLgpTAYVBXB9AOOgQ1dqcueI5AD7ut4_WxtzuDLEQAy9q4BLjT1UJkBlCFaGAlzvnyOTBXQ5_OFgSOl30GGpo7hRHJChRsulnsPt_llbcWb5ZBxN_gJfhf33soXD7p-biCEedk_5ifwXTbAc6YBGBjxVAaKQY-0HBu_sWhix7yiVhXO4JqzAREBXgfW-BYypiLXvAyz7zcaKlWSeiukdQeWJxaXyCSlq4xoYgnfNHH7X3rMENZxsR4SEvgzEDIfd03XvDrtvubRk8MFW0pO4XkpX7KnGKlMrCmy8S6NSelebRgw7XKriXl2MP5Wpi5s8z8e7i4uL893ddCd2D5mqsTSuUYUi5Ki2MhDe24X_KngrHwakEFllyhrXyjVQqdML9hZdQypTAzk3Y-84qkw5U2q5Duiq2coH7MUYu9nGkJWILF0akzZOFfePilWhBm2sYJXeJerC23kBwtMjk2MxcdjJ4wkyUxgaVsX9g2S_8NV6AjX1G8Q3EG9yPMFkSsZ5Qim76uwy0Z-sHzJFlul985cVPHukv5S0M5ElN460ZFX8-ovEJpaX94__2d-7V73cbrN_d7nLZSZOLvkEk_8_mJt3YO7egXnIVKmpbIWLkk7NKAQ6ToeQrNHaWS1aFmd1UhgZj1H1JDT2PKC2adSP3yedMgR_B8ZSUwGvRKsKpCOwnEp0SSwC3MpBM10n6oWlhrGHOXwWKdL75xgJ_jSthzTjgIuFoYYcdPvvzOReyUmJPVMheoAwoLVJFk4ag3bANUPsg2MIptExh88UjuiD720FGlcEGiuIPhmCpTrm6eRp446dTyRvUaDi6PyKzBw-JpoURqYjt8ZKdSflvxWJS6qUACp_TnoOH49q9SLjxISxIxhwLavhmMZNX2qJfZb6TOSyou6dzMYCv1fHSFMdr0RRax9Ej3FDgjbq6NsyvSzROftcyWytDA2qUAvrqWzlTC-wTIusD3aak0vjxtVq2hnaxgcTdUfuMtLXeHnsWndctJen9H7m9FM_Ocq4oHPYu37cSZs-wA2ZSLKdphEd3Q67p1PA37BsE1cZJWzE-ukLcZQNgqfhOuy-qe12-wM" rel="noopener">challenge “Find the mistake: which maze?”</a>.</li>
+<li>Read the program. What does Kiko do at a wall?</li>
+<li>Look at each puzzle. Find the one where Kiko would have to turn the other way.</li>
+<li>Choose it under “Which puzzle do you test with?” and press “Run”.</li>
+</ol>
+<p><strong>Challenge 2:</strong></p>
+<ol>
+<li>Open the <a href="https://lernapps.net/coding/en/app/?c=pVXNbtxGDH4Vgr5q5dYpetAlQJO6DppDkaQNYMMHrkRpppqf7czI611jAT9I2lMeoze_iZ-k4Gglr90aCFKdCA3Jjx_J-eYGWx8sJay-LVA3WGGve79IHBO7xQkWmHQyjNUNNowVnmrXMDTs4JSV4VDBqbjCOSnDDgtkt_eCpBisjol6rqDV19yAG-ySQ8RdgYliP2d9rTlyhF-C7wJZC9u7z8okiKwdw_taBZ2SJEvQ5sL2cCW8cWDJ1YodvKXlJmiXxO4NrVYJGooFaAeSxoLTtUolvNUc5eQBrWNHAwyuGXGh0QynbBoOEvw7N2zh3d3nFNmU8HF0oZizTv8zjPhxhFgr1olDKqd2fFA6wmqEg9oPLkXQKUJMvIqw1kk97k_mFb1lsLTlCEni1z70Ix3vGHSCxnME51MJ75jGds8Yxkc2GyDXjHj5NP4xUOCYO0K1gtWw3Rou4ZXyPnJ2kdTjb_FaK10rgWpJm1jK2NY-mEbmljYrmZyZuo4FXnGI2ru8SrV3re7E0dIKqws8Gj8s8Oh9WZZltuR7sM5n6-gILwtsqdauwwqZYsKdLI33ZumvJd-VD2vikCIWGLhW2Vhrbjgob1jiY6KQxhK0w-riBiNWGHjFlPJiW45yLDzcYIUBmYGx-m5X4NI3mzmmtg0W6MiK6yEyhS5idXG5u9wV_-E6Fzb7FV9cxMnXFHG5K9Boq1POmfcLq--_kdZxlJ8XN181mueGtBNCX5awnNOU_yeNRD9YT9NcFlgrrnthilvNZsEhsFx8HFvQkjGLVkQsLdqsYLIpo9wJNA1xTcrkHd6fH4gU_Boi1YoreP1YQFQCJ1dKNOPHumfQ1nLYK8vJXk1KONOiKTFlv5_IdfBiUhpDrjsQDIaahsgVUJs45LtZ--D25nTPyaxpE6ETJeBrqpPZwMl0z0s448BTaNCNF2x4MeuA8QIp90ppt1-OzPSjZrjSbGYZzAQfaeaVDzPZAtZzQEPSh5fwG4fOSONzmCj3Yx2dmJ75tSj4Zi4qq9ohx87Dklv_wMRxKEBNcbk_L-GVtyvKPpRGRT2UOJT9ytTOs3w_lfVDBnvKP-veP5npUkfYDhbONRtpCTuwQ4wzlzePdLXYK696yjBntkNMQu3f4_UQchb513kyJcpWX2leY4VL47nuGQtcUp3fzyGYeUOPtRtfc90vyHQ-6KQsu-PE1-l430-7f9uPp6qfC3o2TiSGlvwAez6Eu7_rHrZDgPfy9MH97V_zpoxh97efJsAfqO6FZh4ydeL96QPHpF0HNI39_vZP3O12_wA" rel="noopener">challenge “Find the mistake: fixed numbers”</a>.</li>
+<li>Read how many squares the program goes before and after the corner.</li>
+<li>Count the squares in each puzzle and choose the one where the numbers don&#39;t fit.</li>
+<li>Press “Run”. If Kiko fails in your puzzle, you have found the mistake.</li>
+</ol>
+<p><strong>Without a computer:</strong> draw three boards on squared paper that test the program from the first task. One of them should be an edge case.</p></div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Practice</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="b15e0995" data-block-type="multiple-choice" data-block-order="10">
+<div class="explainer-exercise explainer-question" id="testfaelle-waehlen">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-testfaelle-waehlen" data-id="testfaelle-waehlen" data-type="multiple-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Kiko should go up to the wall. But the program always makes it go exactly 3 squares. Which test cases show the mistake?</legend>
+<label class="question-option"><input type="checkbox" name="frage-testfaelle-waehlen" value="0"> <span>a corridor with 3 free squares</span></label>
+<label class="question-option"><input type="checkbox" name="frage-testfaelle-waehlen" value="1"> <span>a corridor with 5 free squares</span></label>
+<label class="question-option"><input type="checkbox" name="frage-testfaelle-waehlen" value="2"> <span>a corridor with 1 free square</span></label>
+<label class="question-option"><input type="checkbox" name="frage-testfaelle-waehlen" value="3"> <span>the same corridor with 3 squares again</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>a corridor with 3 free squares</strong></p><p>Here the fixed 3 happens to fit. Kiko then stands in front of the wall.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>a corridor with 5 free squares</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Kiko stops 2 squares before the wall.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>a corridor with 1 free square</strong> <span class="question-badge question-badge-right">right answer</span></p><p>An edge case. Kiko wants to go on although the wall comes after just one square.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>the same corridor with 3 squares again</strong></p><p>A test case that tests the same thing finds nothing new.</p></li>
+</ul>
+<p class="question-explanation">Every corridor that is not exactly 3 squares long shows the mistake.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>a corridor with 3 free squares</strong></p><p>Here the fixed 3 happens to fit. Kiko then stands in front of the wall.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>a corridor with 5 free squares</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Kiko stops 2 squares before the wall.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>a corridor with 1 free square</strong> <span class="question-badge question-badge-right">right answer</span></p><p>An edge case. Kiko wants to go on although the wall comes after just one square.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>the same corridor with 3 squares again</strong></p><p>A test case that tests the same thing finds nothing new.</p></li>
+</ul>
+<p class="question-explanation">Every corridor that is not exactly 3 squares long shows the mistake.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"testfaelle-waehlen","text":"Kiko should go up to the wall. But the program always makes it go exactly 3 squares. Which test cases show the mistake?","explanation":"Every corridor that is not exactly 3 squares long shows the mistake.","links":[],"type":"multiple-choice","options":[{"text":"a corridor with 3 free squares","correct":false,"info":"Here the fixed 3 happens to fit. Kiko then stands in front of the wall."},{"text":"a corridor with 5 free squares","correct":true,"info":"Kiko stops 2 squares before the wall."},{"text":"a corridor with 1 free square","correct":true,"info":"An edge case. Kiko wants to go on although the wall comes after just one square."},{"text":"the same corridor with 3 squares again","correct":false,"info":"A test case that tests the same thing finds nothing new."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="e0831e46" data-block-type="number" data-block-order="11">
+<div class="explainer-exercise explainer-question" id="wand-direkt-davor">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-wand-direkt-davor" data-id="wand-direkt-davor" data-type="number">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Edge case: Kiko stands right in front of a wall. How many times does it move forward with “while not wall_ahead(): forward()”?</legend>
+<label class="question-number">Your answer <input type="text" inputmode="decimal" autocomplete="off" name="frage-wand-direkt-davor">  </label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> 0</p>
+<p class="question-explanation">The while loop asks before the first step. Good programs work in an edge case too.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> 0</p>
+<p class="question-explanation">The while loop asks before the first step. Good programs work in an edge case too.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"wand-direkt-davor","text":"Edge case: Kiko stands right in front of a wall. How many times does it move forward with “while not wall_ahead(): forward()”?","explanation":"The while loop asks before the first step. Good programs work in an edge case too.","links":[],"type":"number","answer":0,"tolerance":0,"mistakes":[{"answer":1,"message":"The question comes first. If there is already a wall ahead, “forward()” doesn't run even once."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="380bbc82" data-block-type="generated" data-block-order="12">
+<div class="explainer-exercise explainer-generated" id="wie-viele-testfaelle-scheitern">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="explainer-live" hidden></div>
+<p class="explainer-worked-intro">Three worked tasks, each with its solution:</p>
+<ol class="explainer-worked"><li class="explainer-worked-task"><p class="explainer-task-number">Task no. 1</p><p class="explainer-task">A program should take Kiko up to the wall, but it always goes exactly 5 squares. You test with corridors of 1 to 9 free squares, each corridor once. In how many test cases does the mistake show?</p><details class="explainer-hint"><summary>Hint</summary><p>In which corridor does the fixed number fit exactly?</p></details><details class="explainer-solution"><summary>Solution</summary><ol class="explainer-steps"><li>There are 9 test cases. Only in the corridor with 5 squares does Kiko get exactly up to the wall.</li><li>All the others show the mistake: 9 − 1 = 8.</li></ol><p><strong>Right answer:</strong> 8</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Task no. 2</p><p class="explainer-task">A program should take Kiko up to the wall, but it always goes exactly 4 squares. You test with corridors of 1 to 9 free squares, each corridor once. In how many test cases does the mistake show?</p><details class="explainer-hint"><summary>Hint</summary><p>In which corridor does the fixed number fit exactly?</p></details><details class="explainer-solution"><summary>Solution</summary><ol class="explainer-steps"><li>There are 9 test cases. Only in the corridor with 4 squares does Kiko get exactly up to the wall.</li><li>All the others show the mistake: 9 − 1 = 8.</li></ol><p><strong>Right answer:</strong> 8</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Task no. 3</p><p class="explainer-task">A program should take Kiko up to the wall, but it always goes exactly 2 squares. You test with corridors of 1 to 7 free squares, each corridor once. In how many test cases does the mistake show?</p><details class="explainer-hint"><summary>Hint</summary><p>In which corridor does the fixed number fit exactly?</p></details><details class="explainer-solution"><summary>Solution</summary><ol class="explainer-steps"><li>There are 7 test cases. Only in the corridor with 2 squares does Kiko get exactly up to the wall.</li><li>All the others show the mistake: 7 − 1 = 6.</li></ol><p><strong>Right answer:</strong> 6</p></details></li></ol>
+<script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"en","spec":{"type":"generated","id":"wie-viele-testfaelle-scheitern","given":{"k":{"int":[2,5]},"m":{"int":[5,9]}},"where":["k \u003c m","m - 1 != m - k","m - k != 1"],"task":{"text":{"de":"Ein Programm soll Kiko bis zur Wand bringen, geht aber immer genau {{k}} Felder. Ihr testet mit Gängen von 1 bis {{m}} freien Feldern, jeden Gang einmal. In wie vielen Testfällen zeigt sich der Fehler?","en":"A program should take Kiko up to the wall, but it always goes exactly {{k}} squares. You test with corridors of 1 to {{m}} free squares, each corridor once. In how many test cases does the mistake show?"}},"answer":{"value":"m - 1","compare":{"number":{"format":"integer"}}},"mistakes":[{"value":"m","message":{"de":"Im Gang mit genau {{k}} Feldern klappt es. Dieser Testfall zeigt keinen Fehler.","en":"In the corridor with exactly {{k}} squares it works. That test case shows no mistake."}},{"value":"1","message":{"de":"Andersherum. Nur ein Gang passt, alle anderen zeigen den Fehler.","en":"The other way round. Only one corridor fits, all the others show the mistake."}},{"value":"m - k","message":{"de":"Auch die kürzeren Gänge zeigen den Fehler, nicht nur die längeren.","en":"The shorter corridors show the mistake too, not just the longer ones."}}],"hint":{"de":"In welchem Gang passt die feste Zahl genau?","en":"In which corridor does the fixed number fit exactly?"},"steps":[{"de":"Es gibt {{m}} Testfälle. Nur im Gang mit {{k}} Feldern kommt Kiko genau bis zur Wand.","en":"There are {{m}} test cases. Only in the corridor with {{k}} squares does Kiko get exactly up to the wall."},{"de":"Alle anderen zeigen den Fehler: {{m}} − 1 = {{answer}}.","en":"All the others show the mistake: {{m}} − 1 = {{answer}}."}]},"templates":{"en":{"task":"A program should take Kiko up to the wall, but it always goes exactly ⟦k⟧ squares. You test with corridors of 1 to ⟦m⟧ free squares, each corridor once. In how many test cases does the mistake show?","steps":["There are ⟦m⟧ test cases. Only in the corridor with ⟦k⟧ squares does Kiko get exactly up to the wall.","All the others show the mistake: ⟦m⟧ − 1 = ⟦answer⟧."],"hint":"In which corridor does the fixed number fit exactly?","messages":["In the corridor with exactly ⟦k⟧ squares it works. That test case shows no mistake.","The other way round. Only one corridor fits, all the others show the mistake.","The shorter corridors show the mistake too, not just the longer ones."]}},"data":{},"seeds":[1,2,3,4,6,9,10,11,18,22,23,25,28,33,47,63,146],"texts":{"newTask":"New task","practice":"Practise yourself, with new tasks each time:","hint":"Hint","solution":"Solution","taskNumber":"Task no. {n}"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="973516b2" data-block-type="true-false" data-block-order="13">
+<div class="explainer-exercise explainer-question" id="ein-test-reicht">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-ein-test-reicht" data-id="ein-test-reicht" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ben says: “In my test case Kiko reached the goal. So the program has no mistake.” Is that true?</legend>
+<label class="question-option"><input type="radio" name="frage-ein-test-reicht" value="true"> <span>True</span></label>
+<label class="question-option"><input type="radio" name="frage-ein-test-reicht" value="false"> <span>False</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> The statement is false.</p>
+<p class="question-explanation">A test that works only proves that it works in this one case. Other test cases can show a mistake.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> The statement is false.</p>
+<p class="question-explanation">A test that works only proves that it works in this one case. Other test cases can show a mistake.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"ein-test-reicht","text":"Ben says: “In my test case Kiko reached the goal. So the program has no mistake.” Is that true?","explanation":"A test that works only proves that it works in this one case. Other test cases can show a mistake.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="weiter">What comes next</h2>
+<div class="explainer-block" data-block="weiter/1" data-block-id="61a83350" data-block-type="text" data-block-order="14">
+<div class="block-text"><p>You can now check programs with good test cases. In the next chapter Kiko remembers numbers: with variables.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Found a mistake or have an idea for this app?</span> <button type="button" class="explainer-feedback-switch">Give feedback on “Algorithms and programs”</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Page through"><a rel="prev" href="../../../en/text/quelltext-aendern/">Back: Changing source code</a><a rel="next" href="../../../en/variablen/das-brauchst-du/">Next: What you need here</a></nav>
+</div>
+</div>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Help</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Collapse the bar" title="Collapse the bar"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Expand the feedback bar</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">How to give feedback</h3>
+<ol><li>Go through the pages. Every paragraph, figure and exercise shows “Note”.</li><li>If you mark text in the block first, the note quotes it.</li><li>When you are done, choose “Open an issue on GitHub”. The app copies your notes, and you paste them into the issue. You need a GitHub account for this.</li></ol>
+<p class="explainer-feedback-privacy">Your notes stay in this browser on this device only. The app sends nothing. If you clear the browser's data, the notes are gone.</p>
+<p><button type="button" class="explainer-feedback-help-done">Got it</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">New note on</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Your note</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Save</button> <button type="button" class="explainer-feedback-cancel">Cancel</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Copy</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Open an issue on GitHub</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text to copy" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Delete all …</button>
+<span class="explainer-feedback-local">Kept in this browser only</span>
+<button type="button" class="explainer-feedback-off">End</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithms and programs","root":"../../../en/","repository":"lernapps/informatik-algorithmen","revision":"f5054bb","page":{"title":"Testing a program","order":14}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
+  </body>
+</html>

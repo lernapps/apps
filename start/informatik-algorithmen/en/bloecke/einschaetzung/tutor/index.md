@@ -53,6 +53,30 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “Count-controlled loop” · Tasks A5, A6
 - “Condition-controlled loop” · Tasks A7, A8
 
+### Chapter “Writing down algorithms”
+
+- self-assessment of the chapter
+- “Structogram”
+- “Flowchart”
+- “Pseudocode”
+- “Converting representations”
+
+### Chapter “From blocks to text”
+
+- self-assessment of the chapter
+- “Text-based programming”
+- “Running an algorithm”
+- “Changing source code”
+- “Testing a program”
+
+### Chapter “Variables and subroutines”
+
+- self-assessment of the chapter
+- “What you need here”
+- “Variable”
+- “Subroutines”
+- “Parameters”
+
 ## The tasks of this self-assessment
 
 - A1: exercise was-macht-das-programm of the page “Programming with blocks” (always the same task, on its page too: right may be remembered)

@@ -100,8 +100,8 @@ You can now build a program with “if … then … else” that works on differ
 - Task: Kiko faces right on the board and carries out the program on board 2. What happens?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Kiko ends on square A. – Wall ahead? Yes: Kiko turns right and faces down the board. Then the block after the selection: one square forward.
   - ✗ Kiko ends on square B. – You carried out both branches. Kiko does either “then” or “else”, never both.
+  - ✓ Kiko ends on square A. – Wall ahead? Yes: Kiko turns right and faces down the board. Then the block after the selection: one square forward.
   - ✗ Kiko walks into the wall. – That would be the “else” branch. But the condition is true, so the “then” branch applies.
   - ✗ Kiko turns and stays on its square. – You forgot the last block. It comes after the selection and is always carried out.
 - Solution: Kiko ends on square A.

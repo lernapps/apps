@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../assets/index-CGoTKs_9.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/index-BwO9kFvM.css">
+    <title>Struktogramm – Algorithmen und Programme</title>
+    <meta name="description" content="Ein Programm als Kästen von oben nach unten: Struktogramme lesen und zeichnen, mit Anweisung, Wiederholung und Verzweigung." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../darstellen/struktogramm/" />
+    <link rel="alternate" hreflang="en" href="../../en/darstellen/struktogramm/" />
+  </head>
+  <body>
+    <div class="explainer-progress" role="progressbar" aria-valuenow="8" aria-valuemin="1" aria-valuemax="19" aria-label="Seite 8 von 19"><span class="explainer-progress-fill" style="width: 42%"></span></div>
+<header class="page-header"><nav class="page-languages" aria-label="Sprache"><ul><li><a href="../../darstellen/struktogramm/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../../en/darstellen/struktogramm/" hreflang="en" lang="en">English</a></li></ul></nav></header>
+<div class="explainer-layout">
+<aside class="explainer-sidebar">
+<details class="explainer-nav">
+<summary class="explainer-nav-toggle"><span class="explainer-nav-burger" aria-hidden="true">☰</span><span>Inhalt</span></summary>
+<nav class="explainer-nav-body" aria-label="Lernweg">
+<p class="explainer-nav-overview"><a href="../../">← Übersicht</a></p>
+<ol class="explainer-nav-chapters"><li><details class="explainer-nav-chapter"><summary>Was ist ein Algorithmus?</summary><ul class="explainer-nav-pages"><li><a href="../../algorithmen/algorithmus/" data-page-key="algorithmen/algorithmus">Was ist ein Algorithmus?</a></li><li><a href="../../algorithmen/eigenschaften/" data-page-key="algorithmen/eigenschaften">Eigenschaften von Algorithmen</a></li><li><a href="../../algorithmen/sequenz/" data-page-key="algorithmen/sequenz">Sequenz</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Programmieren mit Blöcken</summary><ul class="explainer-nav-pages"><li><a href="../../bloecke/bloecke/" data-page-key="bloecke/bloecke">Programmieren mit Blöcken</a></li><li><a href="../../bloecke/verzweigung/" data-page-key="bloecke/verzweigung">Verzweigung</a></li><li><a href="../../bloecke/zaehlschleife/" data-page-key="bloecke/zaehlschleife">Zählschleife</a></li><li><a href="../../bloecke/bedingte-wiederholung/" data-page-key="bloecke/bedingte-wiederholung">Bedingte Wiederholung</a></li></ul></details></li><li><details class="explainer-nav-chapter" open><summary>Algorithmen aufschreiben</summary><ul class="explainer-nav-pages"><li><a href="../../darstellen/struktogramm/" data-page-key="darstellen/struktogramm" aria-current="page">Struktogramm</a></li><li><a href="../../darstellen/programmablaufplan/" data-page-key="darstellen/programmablaufplan">Programmablaufplan</a></li><li><a href="../../darstellen/pseudocode/" data-page-key="darstellen/pseudocode">Pseudocode</a></li><li><a href="../../darstellen/darstellungen-ueberfuehren/" data-page-key="darstellen/darstellungen-ueberfuehren">Darstellungen überführen</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Von Blöcken zu Text</summary><ul class="explainer-nav-pages"><li><a href="../../text/textbasierte-programmierung/" data-page-key="text/textbasierte-programmierung">Textbasierte Programmierung</a></li><li><a href="../../text/algorithmus-ausfuehren/" data-page-key="text/algorithmus-ausfuehren">Algorithmus ausführen</a></li><li><a href="../../text/quelltext-aendern/" data-page-key="text/quelltext-aendern">Quelltext ändern</a></li><li><a href="../../text/programm-testen/" data-page-key="text/programm-testen">Programm testen</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Variablen und Unterprogramme</summary><ul class="explainer-nav-pages"><li class="explainer-nav-recap"><a href="../../variablen/das-brauchst-du/" data-page-key="variablen/das-brauchst-du">Das brauchst du hier</a></li><li><a href="../../variablen/variable/" data-page-key="variablen/variable">Variable</a></li><li><a href="../../variablen/unterprogramme/" data-page-key="variablen/unterprogramme">Unterprogramme</a></li><li><a href="../../variablen/parameter/" data-page-key="variablen/parameter">Parameter</a></li></ul></details></li></ol>
+<p class="explainer-nav-footer"><a href="../../glossar/">Glossar</a></p>
+</nav>
+</details>
+</aside>
+<div class="explainer-content">
+<nav class="explainer-breadcrumbs" aria-label="Du bist hier"><ol><li><a href="../../">Start</a></li><li><a href="../../darstellen/">Algorithmen aufschreiben</a></li><li aria-current="page">Struktogramm</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-storage="informatik-algorithmen" data-page-key="darstellen/struktogramm">
+<div class="explainer-title-row">
+<h1>Struktogramm</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Mit einem KI-Tutor lernen</summary>
+<p>Ein KI-Tutor erklärt dir diese Seite und hilft dir bei den Aufgaben. Wähl deinen Assistenten:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistent"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe lädt keine Webseiten, wenn der Link aus einem Knopf kommt. Darum kopieren wir den Satz mit dem Link für dich. Ein Klick auf „Mit Mistral Vibe lernen“ öffnet Mistral Vibe mit einer kurzen Nachricht. Füg danach den kopierten Satz ein (Strg+V, am Mac ⌘+V) und schick ihn ab.">Mistral Vibe</option><option value="copy">Ein anderer: Text kopieren</option></select> <button type="button" class="explainer-tutor-on">Einschalten</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Mit Claude öffnen</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Mit ChatGPT öffnen</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Mit Mistral Vibe öffnen</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">Du nutzt dein eigenes Konto beim Anbieter. Der Assistent ist kein Angebot von lernapps.net: lernapps liefert nur Inhalte und Aufgaben. Die Wahl gilt für alle Seiten, nur auf diesem Gerät.</p>
+<p><a class="explainer-tutor-guide" href="../../darstellen/struktogramm/tutor/">Ansehen, was dein Tutor zu dieser Seite bekommt</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧darstellen/struktogramm/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-algorithmen","page":{"id":"struktogramm","title":"Struktogramm","exercises":[{"id":"balken-links","section":"einstieg","numbered":false},{"id":"wo-nach-struktogramm","section":"uebung","numbered":false},{"id":"struktogramm-zeichnen","section":"uebung","numbered":false},{"id":"welches-struktogramm","section":"uebung","numbered":false},{"id":"verschachtelt-zaehlen","section":"uebung","numbered":true},{"id":"beide-seiten","section":"uebung","numbered":false}],"sections":["einstieg","idee","ausprobieren","uebung","weiter"]},"tutor":"darstellen/struktogramm/tutor/","markdown":"darstellen/struktogramm/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Ein Plakat für den Tag der offenen Tür</a></li><li><a href="#idee">Kästen statt Blöcke</a></li><li><a href="#ausprobieren">Selbst ausprobieren</a></li><li><a href="#uebung">Übung</a></li><li><a href="#weiter">Wie es weitergeht</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Ein Plakat für den Tag der offenen Tür</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="ea55d215" data-block-type="text" data-block-order="1">
+<div class="block-text"><p>Im Chat der 9b, der 7b von früher, jetzt alle 14. Frau Berg ist ihre Klassen- und Informatiklehrerin.</p>
+<p><strong>Frau Berg:</strong> Am Tag der offenen Tür zeigt ihr Kiko. Plakate sollen zeigen, was seine Programme tun, ohne Blöcke.</p>
+<p><strong>Jona:</strong> Blöcke abmalen?</p>
+<p><strong>Selin:</strong> Dafür gibt es das Struktogramm. Ich hab schon eins gemacht.</p>
+<p>Du brauchst die Blöcke aus <a href="../../bloecke/bloecke/">Programmieren mit Blöcken</a>.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="ccf62ab1" data-block-type="single-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="balken-links">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-balken-links" data-id="balken-links" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Selin hat die Blöcke als Struktogramm gezeichnet. Was bedeutet der blaue Balken links im oberen Kasten?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-struktogramm-einstieg-bloecke-de.svg" alt="Blöcke unter dem Kopf „Programm“: wiederhole 4 mal, darin gehe vorwärts. Danach drehe dich nach rechts und gehe vorwärts." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Das Programm als Blöcke</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-struktogramm-einstieg-de.svg" alt="Ein Struktogramm aus Kästen untereinander. Oben ein Kasten „wiederhole 4 mal“ mit einem blauen Balken links, rechts daneben eingerückt der Kasten „gehe vorwärts“. Darunter die Kästen „drehe dich nach rechts“ und „gehe vorwärts“." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Dasselbe Programm als Struktogramm</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-balken-links" value="0"> <span>Kiko dreht sich hier nach links.</span></label>
+<label class="question-option"><input type="radio" name="frage-balken-links" value="1"> <span>Alle Kästen darunter werden wiederholt.</span></label>
+<label class="question-option"><input type="radio" name="frage-balken-links" value="2"> <span>Was rechts vom Balken eingerückt steht, wird wiederholt.</span></label>
+<label class="question-option"><input type="radio" name="frage-balken-links" value="3"> <span>Hier endet das Programm.</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Kiko dreht sich hier nach links.</strong></p><p>Der Balken ist kein Befehl.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Alle Kästen darunter werden wiederholt.</strong></p><p>„drehe dich nach rechts“ steht nicht rechts vom Balken, kommt also einmal nach der Schleife.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Was rechts vom Balken eingerückt steht, wird wiederholt.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>„gehe vorwärts“ steckt in der Schleife, im Struktogramm rechts vom Balken.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Hier endet das Programm.</strong></p><p>Darunter geht es weiter.</p></li>
+</ul>
+<p class="question-explanation">Ein Kasten mit Balken links ist eine Wiederholung; der Balken umfasst den Schleifenrumpf.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Kiko dreht sich hier nach links.</strong></p><p>Der Balken ist kein Befehl.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Alle Kästen darunter werden wiederholt.</strong></p><p>„drehe dich nach rechts“ steht nicht rechts vom Balken, kommt also einmal nach der Schleife.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Was rechts vom Balken eingerückt steht, wird wiederholt.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>„gehe vorwärts“ steckt in der Schleife, im Struktogramm rechts vom Balken.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Hier endet das Programm.</strong></p><p>Darunter geht es weiter.</p></li>
+</ul>
+<p class="question-explanation">Ein Kasten mit Balken links ist eine Wiederholung; der Balken umfasst den Schleifenrumpf.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"balken-links","text":"Selin hat die Blöcke als Struktogramm gezeichnet. Was bedeutet der blaue Balken links im oberen Kasten?","explanation":"Ein Kasten mit Balken links ist eine Wiederholung; der Balken umfasst den Schleifenrumpf.","links":[],"material":[{"type":"figure","image":"images/kiko-struktogramm-einstieg-bloecke-de.svg","alt":"Blöcke unter dem Kopf „Programm“: wiederhole 4 mal, darin gehe vorwärts. Danach drehe dich nach rechts und gehe vorwärts.","caption":"Das Programm als Blöcke","source":"eigene Zeichnung nach lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-struktogramm-einstieg-de.svg","alt":"Ein Struktogramm aus Kästen untereinander. Oben ein Kasten „wiederhole 4 mal“ mit einem blauen Balken links, rechts daneben eingerückt der Kasten „gehe vorwärts“. Darunter die Kästen „drehe dich nach rechts“ und „gehe vorwärts“.","caption":"Dasselbe Programm als Struktogramm","source":"eigene Zeichnung nach lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"single-choice","options":[{"text":"Kiko dreht sich hier nach links.","correct":false,"info":"Der Balken ist kein Befehl."},{"text":"Alle Kästen darunter werden wiederholt.","correct":false,"info":"„drehe dich nach rechts“ steht nicht rechts vom Balken, kommt also einmal nach der Schleife."},{"text":"Was rechts vom Balken eingerückt steht, wird wiederholt.","correct":true,"info":"„gehe vorwärts“ steckt in der Schleife, im Struktogramm rechts vom Balken."},{"text":"Hier endet das Programm.","correct":false,"info":"Darunter geht es weiter."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="idee">Kästen statt Blöcke</h2>
+<div class="explainer-block" data-block="idee/1" data-block-id="c9d7b9a7" data-block-type="definition" data-block-order="3">
+<dl class="explainer-definition"><dt><dfn id="begriff-struktogramm"><a href="../../glossar/#struktogramm">Struktogramm</a></dfn></dt><dd><p>Ein Struktogramm zeigt einen Algorithmus als einen großen Kasten aus kleineren Kästen, den Strukturblöcken. Du liest es von oben nach unten. Nach seinen zwei Erfindern heißt es auch Nassi-Shneiderman-Diagramm.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/2" data-block-id="33457be0" data-block-type="figure" data-block-order="4">
+<figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-struktogramm-bausteine-de.svg" alt="Ein Struktogramm mit drei Arten von Strukturblöcken. Oben die Anweisung „gehe vorwärts“. Darunter eine Wiederholung „wiederhole 3 mal“ mit blauem Balken links. Rechts vom Balken steht eine Verzweigung: ein Kasten mit zwei Dreiecken und der Frage „Wand voraus?“, links „ja“ mit „drehe dich nach links“, rechts „nein“ mit „gehe vorwärts“." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Selins zweites Plakat: die drei Strukturblöcke Anweisung, Wiederholung, Verzweigung</p></figcaption></figure>
+</div>
+<div class="explainer-block" data-block="idee/3" data-block-id="1bbb9bba" data-block-type="text" data-block-order="5">
+<div class="block-text"><ul>
+<li><strong>Anweisung:</strong> ein einfacher Kasten.</li>
+<li><strong>Wiederholung:</strong> Kasten mit Balken links. Oben steht, wie oft oder solange was gilt.</li>
+<li><strong>Verzweigung:</strong> Kasten mit zwei Dreiecken und der Bedingung. Kiko macht nur eine Seite: links bei „ja“, rechts bei „nein“.</li>
+</ul>
+<p>Im Bild steckt die Verzweigung in der Wiederholung: Kästen ineinander heißen <strong>Schachtelung</strong>. Kiko geht ein Feld vor und prüft dann 3-mal, ob eine Wand voraus ist.</p></div>
+</div>
+<div class="explainer-block" data-block="idee/4" data-block-id="20c554be" data-block-type="note" data-block-order="6">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Merke</h3>
+<div class="explainer-block" data-block="idee/4/1" data-block-id="b2d4bc35" data-block-type="text" data-block-order="7">
+<div class="block-text"><p>Ein Struktogramm hat keine Pfeile. Die Bedingung einer Wiederholung steht hier immer oben. Steht sie in einem Buch unten, läuft der Rumpf erst einmal, bevor geprüft wird.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="ausprobieren">Selbst ausprobieren</h2>
+<div class="explainer-block" data-block="ausprobieren/1" data-block-id="61f5140c" data-block-type="text" data-block-order="8">
+<div class="block-text"><p><strong>In der Werkstatt, Challenge 1:</strong></p>
+<ol>
+<li>Öffne die <a href="https://lernapps.net/coding/app/?c=zVbNbtw2EH6Vwfgqy0hy08WwWyNo00PRLWDAhg-UNCsSosgFOfJ6YyywD-L0lGfoKTe_yT5JMNSP10ZbpDm49YmmvhnODL_vW97j0odOMRZvMjQ1Ftia1h9HDn3Lvgmq647fYIZs2BIW91gTFnhJttIUYXEAg5WKkU8xQ3IC0abSIHmqAQCdYgk6xW2GrGI7Z7sw7nmmj2QaBjIOfg3jlrIRPjx-jkwug9rQGNCH0j7-WbWUw89UU4BzWpK2YOIQ_0FJRA4XxhFcGoFob3vXvEBAZ9K_1MG5si05sMa1sYBLFSFQpTnCrZ8_knENhccvVcsQmTRnsDahhvV0Audw-fhZW6jV8yllaachp3pZRbIlQVQNS2xq7Hxq6EflHNTpFNjv_liwCrzfPeTThM-eTTdqv46gYDVMDFSE0t9RzIA1jcg-EJTWV23M4UJVGirfdcrVYCSy9Hc5nIH1fjVvwNqwlqUK4F1KZWnJBay1YkEZV5NjqiGYRjP4ZcII3MjgVqSY6hx-0N5HOihlKJIlS1SbCHSnKrabAaE6kvpTprHc3zU5WAWKEfa7h996t999yoVJax9sLVTizUrIZFW5CcaxxgxvKUTjXeJ25d3SNALs1AqLazwa_jDDo_zo6CqfVvmwWuT5uBpxNxkuVWVcgwWSioxb4bH3tvR3ku_Wh7WiwBEzTOTBDAfmYIYzMUjyRLnKoRTjsLi-x4gFDtNKWusoymfpx_WddKJsT1i822ZY-nozx1RdjRk61Qn0sAIVmojF9c32Zpv9BXQqcIZl31zD2--p4WYrQ-kMS06ZG0VO3zKsNFVtHCeoKUTVpCFp4xJkNIn3pOHWO_AlOXBC3t4xuWIS8PLxSzgU87kQZ9hNyxzOKs0Eql8mmV0pbcnNYnrvYRl8B-xXwB5Kz-y7Ikmg3DwpIdEx7Qw5f_G-BcWJqq7vSgpRWDnZpBKBJF8Jz91nNA0xIdM9N7_U22g5Bz6Tw0JixAnqQFq8otIDOF3mfvcgZ9UvT_KyU6sg0woH7jzJN5qaQM2qn_XMPjU1yNq4l9LN4aekRO6DS5aw332asiWXkHw-QEnWr8HwKW5vMrw1tMYCS-upakk49XTlxT0qF02lGQs8_P3BDEdTE4Zd_4eqmeX8irL59-2-_R-YxLtX6_Y7TvqmXl_hbsUUS1Wlh1Af7PweOjFueJSZ9ljZxgfDuiN3UqsQmawld3Koj5NJ1H8X90-h4suqpKfDr_rhxfGxD7AgwzS8PZ5i9ruH6cBzVbWTUaxUI9CHxZNH7HefcLvdfgU" rel="noopener">Challenge „Welches Struktogramm passt?“</a>.</li>
+<li>Vergleiche jedes Struktogramm Kasten für Kasten mit den Blöcken.</li>
+<li>Wähl eins und drück „Start“.</li>
+</ol>
+<p><strong>Challenge 2:</strong></p>
+<ol>
+<li>Öffne die <a href="https://lernapps.net/coding/app/?c=fVbNjts2EH6VwexV9qY56rLIIumlPRRwmwAJ9kBLY3EqaiiQ1CqbwIAfZLe95Bl66m3fxE9SDGX5Z5HUPlimPn4zw_m-kb7ixofOJCx_KpBrLLHl1i9iCkObfBNM1y1eY4GJkyMsv2JNWOKtGUBMZaGmDlZnWCyQRAEDuxo2wXeQLIHSVRMEtwUmE9sj11smeO-DMw0BxwTEckG5BI3WcYKaBG7d8z9VSwINiRmgZooU4bcwY9-xEKwq64g3lHftd39F74w0tN89QmSyCcwQYWTSWEfQyFRTsN4prgS_JoGYFF0zwS3VLM0gTQGBKpsi3PsObo1rSQoYTeab9icYOdRLeEsBfjExkRyy7-BtIKaqneskeE_hy0isxCU4ljZOMSfKNbFm9qfRzHsTI1NIcwIXECGWc9AS_pBE4fLItPaYoB6g1kMmbkgoXh723MDfLUGirncmaVvAnPdwCVN_6bOpknuAZDlCP_UARk42N33tfNXGJbwB530_re93j6NlPeInXW0jOG4JvNDxfqCeTNrvnsrMUnmpObGXnEXKa8n3BYzWJF2b8FRD4MYm8JspuAlL0CLW_vMppRTYSOPmishRpdQleMn3HW3SRGxN35NE2PigST1Q3O-eihk3hTrcE7_fPS3hlpwfzwqHBz9AJNLfAH6UixNUG4w-uFp9kB56dYIz64fAkiwWeE8hspdsy8rLhhsFdqbH8hNeTR8s8Orjcrlc5iv9TFeri7WrK7wrcGMqlgZLJBMTbtWE3ru1_6x89z6MhkKKWGAWIRY4iQwLPJgHCxxJZBG9xIQFCldWf0cj9eLeBzMo2HSLL0xOI8ZkQsJSBueUteMUtYSYqI9Yvn71SnOgqKuf7gqsLFWtXqMSLCgEmiMwaQAdEMprWfKeeXxQgOdvw_PfFGi2m9rrZHvIqYLp4COT2-8el_DGOYonIwtEdePs54PtWaCmcBwmF9bwg7pLtcXxKGoQn2aJNt64LIt39xQekmVpTgLlFFWgupclck2T-LzvVReHwlaVNcOUhPxgjpTwwcTLbLV9JLDqjUsEQx4C8wiZJsYBmIsnOUEOI-QGPpCrLAW4VRmDmkFHFESvy_Dz8ze9ezOfxq_et3PR3_VaeXQqn5ms8m7oNHpNFwabsOcu09lwhGWv3cAHy5WdfAbWREijhzhUFqLzKd7g9q7Ae6YRS1w7T1Wr8p01VH5FIzGLq8R4-fA6DLFuMhtL1lnEEnODMXsxW1Y7JF7laea_kSQqREynf2crFGhCk0Wurlv7-uFIypsXjC8oXnhrpikwWTqlVnX1acts3yP4rkBykb6PPjf-aUf-bov5lHKoy4O6K3BtqvwMH4I7PsqvWaa3CW4XxjU-cLIdyXVtQkzkHMn1Oc31rKEf7fu_rdtC5yWdgn8cwvO_VQtfhgAr4kQq6vNn2373eHw9MVULyWeV9frisd89rk7Teb97wu12-x8" rel="noopener">Challenge „Bau nach dem Struktogramm“</a>.</li>
+<li>Bau die Blöcke so ineinander wie die Kästen in der Vorlage: Was rechts vom Balken steht, kommt in die Schleife; „ja“ kommt in „dann“, „nein“ in „sonst“.</li>
+<li>Drück „Start“. Kommt Kiko ins Ziel, ist die Challenge geschafft.</li>
+</ol>
+<p><strong>Ohne Computer:</strong> Zeichne ein Programm aus Kapitel 2 als Struktogramm. Jemand spielt Kiko danach.</p></div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Übung</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="194282b2" data-block-type="single-choice" data-block-order="9">
+<div class="explainer-exercise explainer-question" id="wo-nach-struktogramm">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-wo-nach-struktogramm" data-id="wo-nach-struktogramm" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Kiko schaut im Bild nach rechts und führt das Struktogramm aus. Auf welchem Feld endet er?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-struktogramm-wo-de.svg" alt="Ein Struktogramm: wiederhole 2 mal, darin gehe vorwärts, gehe vorwärts, drehe dich nach links. Darunter, nach der Wiederholung: gehe vorwärts." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Das Struktogramm</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-struktogramm-wo.svg" alt="Ein Spielfeld mit Spalten 1 bis 7 und Zeilen 1 bis 7. Kiko steht in Spalte 2, Zeile 6 und schaut im Bild nach rechts. Markiert sind A in Spalte 4, Zeile 5; B in Spalte 3, Zeile 3; C in Spalte 3, Zeile 4; D in Spalte 2, Zeile 5." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung, Kiko nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Das Spielfeld. Dunkle Felder sind Wände.</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-wo-nach-struktogramm" value="0"> <span>Feld A</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-nach-struktogramm" value="1"> <span>Feld B</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-nach-struktogramm" value="2"> <span>Feld C</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-nach-struktogramm" value="3"> <span>Feld D</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Feld A</strong></p><p>Das wäre ein Durchlauf und der Kasten darunter. Die Wiederholung läuft aber 2-mal.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Feld B</strong></p><p>Du hast den letzten Kasten in die Wiederholung gezählt. Er steht unter ihr, nicht rechts vom Balken.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Feld C</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Richtig: 2 Felder nach rechts, links drehen, 2 Felder nach oben, links drehen, dann 1 Feld nach links.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Feld D</strong></p><p>Das wären 3 Durchläufe und der Kasten darunter. Oben steht aber „wiederhole 2 mal“.</p></li>
+</ul>
+<p class="question-explanation">Erst läuft der ganze Rumpf zweimal, dann einmal der Kasten darunter.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Feld A</strong></p><p>Das wäre ein Durchlauf und der Kasten darunter. Die Wiederholung läuft aber 2-mal.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Feld B</strong></p><p>Du hast den letzten Kasten in die Wiederholung gezählt. Er steht unter ihr, nicht rechts vom Balken.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Feld C</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Richtig: 2 Felder nach rechts, links drehen, 2 Felder nach oben, links drehen, dann 1 Feld nach links.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Feld D</strong></p><p>Das wären 3 Durchläufe und der Kasten darunter. Oben steht aber „wiederhole 2 mal“.</p></li>
+</ul>
+<p class="question-explanation">Erst läuft der ganze Rumpf zweimal, dann einmal der Kasten darunter.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"wo-nach-struktogramm","text":"Kiko schaut im Bild nach rechts und führt das Struktogramm aus. Auf welchem Feld endet er?","explanation":"Erst läuft der ganze Rumpf zweimal, dann einmal der Kasten darunter.","links":[],"material":[{"type":"figure","image":"images/kiko-struktogramm-wo-de.svg","alt":"Ein Struktogramm: wiederhole 2 mal, darin gehe vorwärts, gehe vorwärts, drehe dich nach links. Darunter, nach der Wiederholung: gehe vorwärts.","caption":"Das Struktogramm","source":"eigene Zeichnung nach lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-struktogramm-wo.svg","alt":"Ein Spielfeld mit Spalten 1 bis 7 und Zeilen 1 bis 7. Kiko steht in Spalte 2, Zeile 6 und schaut im Bild nach rechts. Markiert sind A in Spalte 4, Zeile 5; B in Spalte 3, Zeile 3; C in Spalte 3, Zeile 4; D in Spalte 2, Zeile 5.","caption":"Das Spielfeld. Dunkle Felder sind Wände.","source":"eigene Zeichnung, Kiko nach lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"single-choice","options":[{"text":"Feld A","correct":false,"info":"Das wäre ein Durchlauf und der Kasten darunter. Die Wiederholung läuft aber 2-mal."},{"text":"Feld B","correct":false,"info":"Du hast den letzten Kasten in die Wiederholung gezählt. Er steht unter ihr, nicht rechts vom Balken."},{"text":"Feld C","correct":true,"info":"Richtig: 2 Felder nach rechts, links drehen, 2 Felder nach oben, links drehen, dann 1 Feld nach links."},{"text":"Feld D","correct":false,"info":"Das wären 3 Durchläufe und der Kasten darunter. Oben steht aber „wiederhole 2 mal“."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="dc770b2a" data-block-type="ordering" data-block-order="10">
+<div class="explainer-exercise explainer-question" id="struktogramm-zeichnen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-struktogramm-zeichnen" data-id="struktogramm-zeichnen" data-type="ordering">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Selin zeichnet das Struktogramm zu diesen Blöcken. In welcher Reihenfolge zeichnet sie die Kästen, von oben nach unten?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-struktogramm-zeichnen-bloecke-de.svg" alt="Blöcke: drehe dich nach links. Dann wiederhole 2 mal, darin gehe vorwärts und drehe dich nach rechts. Danach, außerhalb der Schleife: gehe vorwärts." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Die Blöcke</p></figcaption></figure></div>
+<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
+<ul class="question-pairs">
+<li><label><span>Kasten mit Balken, oben „wiederhole 2 mal“</span> <select name="frage-struktogramm-zeichnen-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+<li><label><span>Kasten „drehe dich nach links“</span> <select name="frage-struktogramm-zeichnen-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+<li><label><span>unter dem Kasten mit Balken: „gehe vorwärts“</span> <select name="frage-struktogramm-zeichnen-4" data-item="4"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+<li><label><span>rechts vom Balken: „gehe vorwärts“</span> <select name="frage-struktogramm-zeichnen-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+<li><label><span>rechts vom Balken: „drehe dich nach rechts“</span> <select name="frage-struktogramm-zeichnen-3" data-item="3"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> 1. Kasten „drehe dich nach links“, 2. Kasten mit Balken, oben „wiederhole 2 mal“, 3. rechts vom Balken: „gehe vorwärts“, 4. rechts vom Balken: „drehe dich nach rechts“, 5. unter dem Kasten mit Balken: „gehe vorwärts“</p>
+<p class="question-explanation">Was in der Schleife steckt, steht rechts vom Balken.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> 1. Kasten „drehe dich nach links“, 2. Kasten mit Balken, oben „wiederhole 2 mal“, 3. rechts vom Balken: „gehe vorwärts“, 4. rechts vom Balken: „drehe dich nach rechts“, 5. unter dem Kasten mit Balken: „gehe vorwärts“</p>
+<p class="question-explanation">Was in der Schleife steckt, steht rechts vom Balken.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"struktogramm-zeichnen","text":"Selin zeichnet das Struktogramm zu diesen Blöcken. In welcher Reihenfolge zeichnet sie die Kästen, von oben nach unten?","explanation":"Was in der Schleife steckt, steht rechts vom Balken.","links":[],"material":[{"type":"figure","image":"images/kiko-struktogramm-zeichnen-bloecke-de.svg","alt":"Blöcke: drehe dich nach links. Dann wiederhole 2 mal, darin gehe vorwärts und drehe dich nach rechts. Danach, außerhalb der Schleife: gehe vorwärts.","caption":"Die Blöcke","source":"eigene Zeichnung nach lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"ordering","items":["Kasten „drehe dich nach links“","Kasten mit Balken, oben „wiederhole 2 mal“","rechts vom Balken: „gehe vorwärts“","rechts vom Balken: „drehe dich nach rechts“","unter dem Kasten mit Balken: „gehe vorwärts“"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="7d92dcc8" data-block-type="single-choice" data-block-order="11">
+<div class="explainer-exercise explainer-question" id="welches-struktogramm">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-welches-struktogramm" data-id="welches-struktogramm" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Welches Struktogramm sagt genau dasselbe wie die Blöcke?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-struktogramm-passt-bloecke-de.svg" alt="Blöcke: wiederhole 3 mal, darin gehe vorwärts und drehe dich nach links. Danach, außerhalb der Schleife: gehe vorwärts." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Die Blöcke</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-struktogramm-passt-a-de.svg" alt="Struktogramm A: wiederhole 3 mal, darin gehe vorwärts. Darunter drehe dich nach links und gehe vorwärts." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Struktogramm A</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-struktogramm-passt-b-de.svg" alt="Struktogramm B: wiederhole 3 mal, darin gehe vorwärts und drehe dich nach links. Darunter gehe vorwärts." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Struktogramm B</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-struktogramm-passt-c-de.svg" alt="Struktogramm C: wiederhole 3 mal, darin gehe vorwärts, drehe dich nach links und gehe vorwärts." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Struktogramm C</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-welches-struktogramm" value="0"> <span>Struktogramm A</span></label>
+<label class="question-option"><input type="radio" name="frage-welches-struktogramm" value="1"> <span>Struktogramm B</span></label>
+<label class="question-option"><input type="radio" name="frage-welches-struktogramm" value="2"> <span>Struktogramm C</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Struktogramm A</strong></p><p>Hier steht „drehe dich nach links“ unter der Schleife, also nur einmal.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Struktogramm B</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Rechts vom Balken stehen genau die zwei Blöcke aus der Schleife, darunter das letzte „gehe vorwärts“.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Struktogramm C</strong></p><p>Hier steht das letzte „gehe vorwärts“ rechts vom Balken und liefe 3-mal.</p></li>
+</ul>
+<p class="question-explanation">Entscheidend ist, was rechts vom Balken steht und was darunter.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Struktogramm A</strong></p><p>Hier steht „drehe dich nach links“ unter der Schleife, also nur einmal.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Struktogramm B</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Rechts vom Balken stehen genau die zwei Blöcke aus der Schleife, darunter das letzte „gehe vorwärts“.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Struktogramm C</strong></p><p>Hier steht das letzte „gehe vorwärts“ rechts vom Balken und liefe 3-mal.</p></li>
+</ul>
+<p class="question-explanation">Entscheidend ist, was rechts vom Balken steht und was darunter.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"welches-struktogramm","text":"Welches Struktogramm sagt genau dasselbe wie die Blöcke?","explanation":"Entscheidend ist, was rechts vom Balken steht und was darunter.","links":[],"material":[{"type":"figure","image":"images/kiko-struktogramm-passt-bloecke-de.svg","alt":"Blöcke: wiederhole 3 mal, darin gehe vorwärts und drehe dich nach links. Danach, außerhalb der Schleife: gehe vorwärts.","caption":"Die Blöcke","source":"eigene Zeichnung nach lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-struktogramm-passt-a-de.svg","alt":"Struktogramm A: wiederhole 3 mal, darin gehe vorwärts. Darunter drehe dich nach links und gehe vorwärts.","caption":"Struktogramm A","source":"eigene Zeichnung nach lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-struktogramm-passt-b-de.svg","alt":"Struktogramm B: wiederhole 3 mal, darin gehe vorwärts und drehe dich nach links. Darunter gehe vorwärts.","caption":"Struktogramm B","source":"eigene Zeichnung nach lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-struktogramm-passt-c-de.svg","alt":"Struktogramm C: wiederhole 3 mal, darin gehe vorwärts, drehe dich nach links und gehe vorwärts.","caption":"Struktogramm C","source":"eigene Zeichnung nach lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"single-choice","options":[{"text":"Struktogramm A","correct":false,"info":"Hier steht „drehe dich nach links“ unter der Schleife, also nur einmal."},{"text":"Struktogramm B","correct":true,"info":"Rechts vom Balken stehen genau die zwei Blöcke aus der Schleife, darunter das letzte „gehe vorwärts“."},{"text":"Struktogramm C","correct":false,"info":"Hier steht das letzte „gehe vorwärts“ rechts vom Balken und liefe 3-mal."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="5633625f" data-block-type="generated" data-block-order="12">
+<div class="explainer-exercise explainer-generated" id="verschachtelt-zaehlen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="explainer-live" hidden></div>
+<p class="explainer-worked-intro">Drei Beispielaufgaben, jede mit ihrer Lösung:</p>
+<ol class="explainer-worked"><li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 1</p><p class="explainer-task">Ein Struktogramm hat außen den Kasten „wiederhole 3 mal“. Rechts von seinem Balken steht ein zweiter Kasten „wiederhole 5 mal“, und rechts von dessen Balken steht nur „gehe vorwärts“. Wie oft geht Kiko vorwärts?</p><details class="explainer-hint"><summary>Tipp</summary><p>Zähl zuerst, wie oft Kiko in einem einzigen äußeren Durchlauf vorwärts geht.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Ein äußerer Durchlauf: Die innere Wiederholung lässt Kiko 5-mal vorwärts gehen.</li><li>3 äußere Durchläufe: 3 · 5 = 15.</li></ol><p><strong>Richtige Antwort:</strong> 15</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 2</p><p class="explainer-task">Ein Struktogramm hat außen den Kasten „wiederhole 5 mal“. Rechts von seinem Balken steht ein zweiter Kasten „wiederhole 3 mal“, und rechts von dessen Balken steht nur „gehe vorwärts“. Wie oft geht Kiko vorwärts?</p><details class="explainer-hint"><summary>Tipp</summary><p>Zähl zuerst, wie oft Kiko in einem einzigen äußeren Durchlauf vorwärts geht.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Ein äußerer Durchlauf: Die innere Wiederholung lässt Kiko 3-mal vorwärts gehen.</li><li>5 äußere Durchläufe: 5 · 3 = 15.</li></ol><p><strong>Richtige Antwort:</strong> 15</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 3</p><p class="explainer-task">Ein Struktogramm hat außen den Kasten „wiederhole 3 mal“. Rechts von seinem Balken steht ein zweiter Kasten „wiederhole 2 mal“, und rechts von dessen Balken steht nur „gehe vorwärts“. Wie oft geht Kiko vorwärts?</p><details class="explainer-hint"><summary>Tipp</summary><p>Zähl zuerst, wie oft Kiko in einem einzigen äußeren Durchlauf vorwärts geht.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Ein äußerer Durchlauf: Die innere Wiederholung lässt Kiko 2-mal vorwärts gehen.</li><li>3 äußere Durchläufe: 3 · 2 = 6.</li></ol><p><strong>Richtige Antwort:</strong> 6</p></details></li></ol>
+<script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"de","spec":{"type":"generated","id":"verschachtelt-zaehlen","given":{"a":{"int":[2,5]},"b":{"int":[2,5]}},"where":["a != b","a * b != a + b"],"task":{"text":{"de":"Ein Struktogramm hat außen den Kasten „wiederhole {{a}} mal“. Rechts von seinem Balken steht ein zweiter Kasten „wiederhole {{b}} mal“, und rechts von dessen Balken steht nur „gehe vorwärts“. Wie oft geht Kiko vorwärts?","en":"A structogram has the box “repeat {{a}} times” on the outside. To the right of its bar is a second box “repeat {{b}} times”, and to the right of that bar is only “move forward”. How many times does Kiko move forward?"}},"answer":{"value":"a * b","compare":{"number":{"format":"integer"}}},"mistakes":[{"value":"a + b","message":{"de":"Du hast addiert. In jedem der {{a}} äußeren Durchläufe läuft die innere Wiederholung {{b}}-mal.","en":"You added. In each of the {{a}} outer passes the inner loop runs {{b}} times."}},{"value":"a","message":{"de":"Das sind nur die äußeren Durchläufe. In jedem davon geht Kiko {{b}}-mal vorwärts.","en":"Those are only the outer passes. In each of them Kiko moves forward {{b}} times."}},{"value":"b","message":{"de":"Das ist nur ein äußerer Durchlauf. Die äußere Wiederholung läuft {{a}}-mal.","en":"That is only one outer pass. The outer loop runs {{a}} times."}}],"hint":{"de":"Zähl zuerst, wie oft Kiko in einem einzigen äußeren Durchlauf vorwärts geht.","en":"First count how often Kiko moves forward in one single outer pass."},"steps":[{"de":"Ein äußerer Durchlauf: Die innere Wiederholung lässt Kiko {{b}}-mal vorwärts gehen.","en":"One outer pass: the inner loop makes Kiko move forward {{b}} times."},{"de":"{{a}} äußere Durchläufe: {{a}} · {{b}} = {{answer}}.","en":"{{a}} outer passes: {{a}} · {{b}} = {{answer}}."}]},"templates":{"de":{"task":"Ein Struktogramm hat außen den Kasten „wiederhole ⟦a⟧ mal“. Rechts von seinem Balken steht ein zweiter Kasten „wiederhole ⟦b⟧ mal“, und rechts von dessen Balken steht nur „gehe vorwärts“. Wie oft geht Kiko vorwärts?","steps":["Ein äußerer Durchlauf: Die innere Wiederholung lässt Kiko ⟦b⟧-mal vorwärts gehen.","⟦a⟧ äußere Durchläufe: ⟦a⟧ · ⟦b⟧ = ⟦answer⟧."],"hint":"Zähl zuerst, wie oft Kiko in einem einzigen äußeren Durchlauf vorwärts geht.","messages":["Du hast addiert. In jedem der ⟦a⟧ äußeren Durchläufe läuft die innere Wiederholung ⟦b⟧-mal.","Das sind nur die äußeren Durchläufe. In jedem davon geht Kiko ⟦b⟧-mal vorwärts.","Das ist nur ein äußerer Durchlauf. Die äußere Wiederholung läuft ⟦a⟧-mal."]}},"data":{},"seeds":[1,2,3,4,5,7,10,11,12,17,23,28],"texts":{"newTask":"Neue Aufgabe","practice":"Übe selbst, mit immer neuen Aufgaben:","hint":"Tipp","solution":"Lösung","taskNumber":"Aufgabe Nr. {n}"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="3b2e185c" data-block-type="true-false" data-block-order="13">
+<div class="explainer-exercise explainer-question" id="beide-seiten">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-beide-seiten" data-id="beide-seiten" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">In einer Verzweigung „Wand voraus?“ steht bei „ja“ „drehe dich nach links“, bei „nein“ „gehe vorwärts“. Ben sagt: „Kiko macht erst die ja-Seite, dann die nein-Seite.“ Stimmt das?</legend>
+<label class="question-option"><input type="radio" name="frage-beide-seiten" value="true"> <span>Stimmt</span></label>
+<label class="question-option"><input type="radio" name="frage-beide-seiten" value="false"> <span>Stimmt nicht</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Kiko macht nur eine Seite: bei Wand voraus links drehen, sonst vorwärts.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Kiko macht nur eine Seite: bei Wand voraus links drehen, sonst vorwärts.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"beide-seiten","text":"In einer Verzweigung „Wand voraus?“ steht bei „ja“ „drehe dich nach links“, bei „nein“ „gehe vorwärts“. Ben sagt: „Kiko macht erst die ja-Seite, dann die nein-Seite.“ Stimmt das?","explanation":"Kiko macht nur eine Seite: bei Wand voraus links drehen, sonst vorwärts.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="weiter">Wie es weitergeht</h2>
+<div class="explainer-block" data-block="weiter/1" data-block-id="87d4e73e" data-block-type="text" data-block-order="14">
+<div class="block-text"><p><strong>Lea</strong> schreibt: „Ich mag Pfeile lieber. Gibt es auch eine Zeichnung, bei der man einem Weg folgt?“ Ja: den Programmablaufplan, auf der nächsten Seite.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Fehler gefunden oder eine Idee für diese App?</span> <button type="button" class="explainer-feedback-switch">Feedback zu „Algorithmen und Programme“ geben</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Weiterblättern"><a rel="prev" href="../../bloecke/bedingte-wiederholung/">Zurück: Bedingte Wiederholung</a><a rel="next" href="../../darstellen/programmablaufplan/">Weiter: Programmablaufplan</a></nav>
+</div>
+</div>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Hilfe</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Leiste einklappen" title="Leiste einklappen"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Feedback-Leiste ausklappen</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">So gibst du Feedback</h3>
+<ol><li>Geh die Seiten durch. Bei jedem Absatz, jeder Abbildung und jeder Aufgabe erscheint „Notiz“.</li><li>Markierst du vorher Text im Block, steht er als Zitat in der Notiz.</li><li>Bist du fertig, wähl „Issue auf GitHub öffnen“. Die App kopiert dabei deine Notizen, und du fügst sie im Issue ein. Dafür brauchst du ein GitHub-Konto.</li></ol>
+<p class="explainer-feedback-privacy">Deine Notizen bleiben nur in diesem Browser, auf diesem Gerät. Die App sendet nichts. Wenn du die Browserdaten löschst, sind die Notizen weg.</p>
+<p><button type="button" class="explainer-feedback-help-done">Verstanden</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">Neue Notiz zu</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Deine Notiz</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Speichern</button> <button type="button" class="explainer-feedback-cancel">Abbrechen</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Kopieren</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Issue auf GitHub öffnen</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text zum Kopieren" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Alle löschen …</button>
+<span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
+<button type="button" class="explainer-feedback-off">Beenden</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithmen und Programme","root":"../../","repository":"lernapps/informatik-algorithmen","revision":"f5054bb","page":{"title":"Struktogramm","order":7}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
+  </body>
+</html>

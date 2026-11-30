@@ -98,8 +98,8 @@ You can now check with four questions whether a set of instructions is an algori
 - Task: What is the problem with Tom's card “move a bit”?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Everyone understands something different by it. – One square? Three squares? Up to the wall? Whoever carries out the card has to guess.
   - ✗ Kiko can't do that at all. – Kiko can move. It's only unclear how far. That applies to “jump over the wall”.
+  - ✓ Everyone understands something different by it. – One square? Three squares? Up to the wall? Whoever carries out the card has to guess.
   - ✗ Kiko then never stops. – A bit is walked at some point. Kiko would never stop with Tom's third card.
   - ✗ The card has too many words. – The card is short. Length doesn't matter; what matters is whether it is clear.
 - Solution: Everyone understands something different by it.

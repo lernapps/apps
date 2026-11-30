@@ -100,8 +100,8 @@ Du kannst jetzt mit „wenn … dann … sonst“ ein Programm bauen, das auf ve
 - Aufgabe: Kiko schaut im Bild nach rechts und führt das Programm auf Spielfeld 2 aus. Was passiert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kiko endet auf Feld A. – Wand voraus? Ja: Kiko dreht sich nach rechts und schaut im Bild nach unten. Dann der Block nach der Verzweigung: ein Feld vorwärts.
   - ✗ Kiko endet auf Feld B. – Du hast beide Zweige ausgeführt. Kiko macht entweder „dann“ oder „sonst“, nie beides.
+  - ✓ Kiko endet auf Feld A. – Wand voraus? Ja: Kiko dreht sich nach rechts und schaut im Bild nach unten. Dann der Block nach der Verzweigung: ein Feld vorwärts.
   - ✗ Kiko läuft gegen die Wand. – Das wäre der „sonst“-Zweig. Die Bedingung ist aber wahr, also gilt der „dann“-Zweig.
   - ✗ Kiko dreht sich und bleibt auf seinem Feld. – Du hast den letzten Block vergessen. Er steht nach der Verzweigung und wird immer ausgeführt.
 - Lösung: Kiko endet auf Feld A.

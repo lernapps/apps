@@ -43,7 +43,7 @@ A precise set of steps that solves a task: spotting algorithms in everyday life 
 
 ### Ali looks for the computer room
 
-Class 7b, all aged 12 or 13, have a group chat. On the first day of school:
+Class 7b, all aged 12 or 13, have a group chat; among others Ali, Jona, Selin, Mia, Tom, Ben and Lea write in it. On the first day of school:
 
 **Ali:** Hi, I'm new 👋 Where is computing tomorrow?
 
@@ -97,9 +97,9 @@ You can now explain what an algorithm is and write down a route as steps. **Frau
 - Task: Ali doesn't know the school yet. With which description is he sure to find room 112?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Selin's four steps – Each step says exactly what Ali has to do, and the order is clear. He doesn't have to guess anything.
   - ✗ Jona's “Just go in, then left somewhere” – “Left somewhere” can mean many things: Ali has to guess where to turn.
   - ✗ “Room 112 is on the first floor.” – That's true, but it doesn't say what Ali should do. He doesn't know where the stairs are.
+  - ✓ Selin's four steps – Each step says exactly what Ali has to do, and the order is clear. He doesn't have to guess anything.
   - ✗ “Just ask someone in the corridor.” – That only passes the task on. It doesn't say how Ali finds the room.
 - Solution: Selin's four steps
 - Explanation: Selin's message is made of steps that Ali can carry out one after another until he reaches the goal.

@@ -71,7 +71,7 @@ Geprüft wird nur vor jedem Durchlauf, nicht mitten im Rumpf. Der Block „nicht
 
 **Ohne Computer:** Legt die Karten [„solange ___ tue“ und „Weg frei?“](https://lernapps.net/coding/karten/de/befehlskarten-2.svg) mit „gehe vorwärts“ darin. Jemand stellt die Wand heimlich irgendwohin. Kiko fragt vor jedem Schritt laut: „Weg frei?“
 
-**Mit Computer, zwei Challenges:**
+**Mit Computer, drei Challenges:**
 
 - Drei Gänge, jeder anders lang, mit höchstens 3 Blöcken: [Challenge „Wie lang ist der Gang?“ öffnen](https://lernapps.net/coding/app/?c=hVTNbuM2EH6VAfcqK7vITZcAaYou0MsCKRA0QQ4jcSSyooYCSVlNAgN-EG9ORR9hT73lTfwk26Ecx10gqC8yhvPNfPPNz5NqfRgwqepToaxWlept71cdcreauKYemZMqVLLJkaqelCZVqRtL4JA7sDGBpgC_IHcXqlDEqlKf_QzO51dIhqDxIVjtw4XaFCph7I9xrg7QHMcy_EGaBrgeLbmWnAZkTSHmVCVcYYRbS25xHgYKgAP8zJpg7UOmcYOsS7jECcgyfAm-CzgMBWiMEh6dIwYdyL7loMDQOxzHVMLVBAZjAvPyrTExEUc4h0v38q3pqXyt7reTisQdELRtWwrECRxxlwx4BsLGQO0x6BIE0nkU5oBuxocImLI0xLoQZm3wnMC32TijcyVcTlYUgHGpApLBBLMPfZTw6BwkE4iWHLGE372wX5OEHnxMcA61800fS5F99sFp0T09jKK8w_ohWE5GFWpNIVrPeQQaz63txHHAUVV36sPyU4X6cF2W5W3-d7DdF6rFxnKnKkUYk9pIg713tf9TsGsfZqSQoiqUs9zLN1BjsiF6aSupQs3UrdpAVuLFhCGpiifnBDPYFIXMUomqzsWDxqiqTx8_SjKK4nD39C7xE-4_0M8VbDbFe9gF9oYQ5_tCNYYylTv1aMmtKASyjZEdqYmn9JhWmWz1Wt99oYzlA8s89fvt82xJUzDeEey3f8OAbr_dgbGuTWAsBWCJWcGVJbhF42B--SvQ-ytynM79dhdoJEw5brIDxf32K2hPEdgnMORGMBSoyqPG01BTgNlPTkNNJ5P83xFWIlMm_6vtPUTvnCydsEoROjLEBRwqzttozQDSU1nWI7kFa3Kywa8JWhmQoAHjcjAwHhbgAdAQalmYxhGGEwLXiZoe9tvnG-pyiguRzrKYXhnk2ieSh4m1vAjFN8aL2EyWj9y-TCLZ7i11znsh4llOPr8Ze-iX9mLHHHp3WsniHq0msKlUMi9rS_O_jamdp6aXca-xyRdwCu54CM8sL3fY9it0nQ82mYH47IA6q0lb7hKtjoMzcXf2yv099P8H2BRyCeiNyO0UXv5penicAlyTTVLv8-UBDDcn4P1295r_Epseks-9GzHrv_vJs7bJel41nlPwzpEG5_24335Vm83mOw)
 - Gänge mit Ecken, eine Schleife mit Verzweigung darin: [Challenge „Um jede Ecke“ öffnen](https://lernapps.net/coding/app/?c=hVXNbuM2EH6VweQqKVv0UugSbJpNEbSHAmmxQAIfKHEkTkWRBknF6wQG_CBOT4s-xd7yJn6SYmjZyS6wrS7mz8zHb36-8RN2PowqYf1DgayxxoEHX_I4Uig1jWWvXF861RosMHGyhPUTasIa_xzhL9IEH9qBsEByWOP74CengR4orKH1wVHATYFJxeHkd0UBLq1vB9hv_47eKtcTOG5NAjXCHZO9gDTRfrsDy9QniK3xDrQCgeaYoKOYKrh--WItsHEQfQFaxQi_8uBBT6E10BBrgl9ePgs6u5iBYfDjmGq4iQk0BfhIPXSBuICeTDq4P_iwevkcUiwgeieGQe4oQOTWgKQCArUmxeoY9R-GoJkj2q0MWwLnE6gEyRD0XtkL0H6_fQaOoGwgpddyFQiU09DxJ9IVXLOEkyB6SEbNbHpKEZIJfuoNND4ZyWpg7UOE5E_4NXCXNyu1BmVISaKgtaRCcQAa_QNF6HxYqaALIBtJHktTcBEC9yZVUqmVD1ZLqdJ6KcWyqlkHdknK_0Ahsne5VVrvOu7FcFRLrO_xbP6wwLPbSr68zN9heffN6dkZLgrsVMuuxxpJxYQbaRbvbeM_CajUQlFIEQu07Ab5PeQeC5xbBwtckXNlLhYWmDspH_al1BYLVGP5yGTluZhUSAfa7LC-f8KINeaaYY4qBy-ROy8o6riN5KKYODXK9ghZoAp9xPp-IdQbr9eyLlC6gTTWKUy0WWyE_sgpClrulIj1T8KGlhHrH9-9k7gpisH9038nt6qqu-PyzelXBlV1-908ryjneVFgaygTuUcJpaQQaM5dQ25Kj6nMVOs36V0UaNjNNLOab1xW0m1rLHFHQC7F1oj45g5uiPOcGOFKhGnV1IGj6SSeGxdFqdK81vvl3K6aWtYUQfWKHXg3j5SlilH6dH78N-pliAhB2G__Aa3mRWYrE4QdaKYTvQqug-prcTpq_2K_3R25_D4lkTB3GSQZOqCJWLJ6v6Zawfs41FnzJ9VlyV3st8-vJK-Uc_nFngy9jpf9dlfBrfDMlzJlCPQ3I0aM3kyZjLMTKR-VvN8-V_DBRso3ouaDmOUcpcgPTCuspenoMKcb1eZZPAV7Gsnn7A5_AzyUyvY-cDIjufPZ67whza5PVK6YNAXj7eT68yOx73n_P4DoQjX0SuRuCi9f2gEepwC3xIkkNZezM3x84_ymapeqHY7DcKl68dn97J3mxN6VrXcpeGtJ56Ll0mw2_wI)
@@ -91,16 +91,16 @@ Bild: Spielfeld 1 der Challenge „Um jede Ecke“: Kiko steht in Spalte 2, Zeil
 
 ### Rückblick und wie es weitergeht
 
-In diesem Kapitel hast du Programme aus Blöcken gebaut und debuggt, Kiko mit Verzweigungen entscheiden und mit Schleifen wiederholen lassen. **Selin** schreibt: „Kiko findet jetzt durch mein ganzes Labyrinth! 🎉“ Später, in Klasse 9 und 10, schreibst du dieselben Programme als Struktogramm, als Pseudocode und als Text.
+In diesem Kapitel hast du Programme aus Blöcken gebaut und debuggt, Kiko mit Verzweigungen entscheiden und mit Schleifen wiederholen lassen. **Selin** schreibt: „Kiko findet jetzt durch mein ganzes Labyrinth! 🎉“ Später, in Klasse 9 und 10, schreibst du dieselben Programme als Struktogramm, als Programmablaufplan, als Pseudocode und als Text.
 
 ### Aufgabe welche-schleife
 
 - Aufgabe: Kiko soll in jedem Gang bis kurz vor die Wand laufen, egal wie lang der Gang ist. Welches Programm klappt immer?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ solange Weg frei? tue gehe vorwärts – Vor jedem Schritt prüft Kiko, ob frei ist. Kommt die Wand, hört er auf, egal nach wie vielen Feldern.
   - ✗ wiederhole 5 mal: gehe vorwärts – Das klappt nur bei einem Gang mit genau 5 freien Feldern. Bei einem kürzeren läuft Kiko gegen die Wand.
   - ✗ wenn Weg frei? dann gehe vorwärts – Eine Verzweigung prüft nur einmal. Kiko geht höchstens ein Feld.
+  - ✓ solange Weg frei? tue gehe vorwärts – Vor jedem Schritt prüft Kiko, ob frei ist. Kommt die Wand, hört er auf, egal nach wie vielen Feldern.
   - ✗ solange Wand voraus? tue gehe vorwärts – Die Bedingung ist verkehrt herum. Ist frei, ist sie falsch, und Kiko geht gar nicht los.
 - Lösung: solange Weg frei? tue gehe vorwärts
 - Erklärung: Wenn niemand vorher weiß, wie oft, hilft eine Schleife mit Bedingung statt mit Zahl.

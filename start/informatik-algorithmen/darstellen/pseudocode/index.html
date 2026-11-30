@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../assets/index-CGoTKs_9.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/index-BwO9kFvM.css">
+    <title>Pseudocode – Algorithmen und Programme</title>
+    <meta name="description" content="Ein Programm als Zeilen mit festen Wörtern: Pseudocode lesen, mit WIEDERHOLE, SOLANGE und WENN." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../darstellen/pseudocode/" />
+    <link rel="alternate" hreflang="en" href="../../en/darstellen/pseudocode/" />
+  </head>
+  <body>
+    <div class="explainer-progress" role="progressbar" aria-valuenow="10" aria-valuemin="1" aria-valuemax="19" aria-label="Seite 10 von 19"><span class="explainer-progress-fill" style="width: 53%"></span></div>
+<header class="page-header"><nav class="page-languages" aria-label="Sprache"><ul><li><a href="../../darstellen/pseudocode/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../../en/darstellen/pseudocode/" hreflang="en" lang="en">English</a></li></ul></nav></header>
+<div class="explainer-layout">
+<aside class="explainer-sidebar">
+<details class="explainer-nav">
+<summary class="explainer-nav-toggle"><span class="explainer-nav-burger" aria-hidden="true">☰</span><span>Inhalt</span></summary>
+<nav class="explainer-nav-body" aria-label="Lernweg">
+<p class="explainer-nav-overview"><a href="../../">← Übersicht</a></p>
+<ol class="explainer-nav-chapters"><li><details class="explainer-nav-chapter"><summary>Was ist ein Algorithmus?</summary><ul class="explainer-nav-pages"><li><a href="../../algorithmen/algorithmus/" data-page-key="algorithmen/algorithmus">Was ist ein Algorithmus?</a></li><li><a href="../../algorithmen/eigenschaften/" data-page-key="algorithmen/eigenschaften">Eigenschaften von Algorithmen</a></li><li><a href="../../algorithmen/sequenz/" data-page-key="algorithmen/sequenz">Sequenz</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Programmieren mit Blöcken</summary><ul class="explainer-nav-pages"><li><a href="../../bloecke/bloecke/" data-page-key="bloecke/bloecke">Programmieren mit Blöcken</a></li><li><a href="../../bloecke/verzweigung/" data-page-key="bloecke/verzweigung">Verzweigung</a></li><li><a href="../../bloecke/zaehlschleife/" data-page-key="bloecke/zaehlschleife">Zählschleife</a></li><li><a href="../../bloecke/bedingte-wiederholung/" data-page-key="bloecke/bedingte-wiederholung">Bedingte Wiederholung</a></li></ul></details></li><li><details class="explainer-nav-chapter" open><summary>Algorithmen aufschreiben</summary><ul class="explainer-nav-pages"><li><a href="../../darstellen/struktogramm/" data-page-key="darstellen/struktogramm">Struktogramm</a></li><li><a href="../../darstellen/programmablaufplan/" data-page-key="darstellen/programmablaufplan">Programmablaufplan</a></li><li><a href="../../darstellen/pseudocode/" data-page-key="darstellen/pseudocode" aria-current="page">Pseudocode</a></li><li><a href="../../darstellen/darstellungen-ueberfuehren/" data-page-key="darstellen/darstellungen-ueberfuehren">Darstellungen überführen</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Von Blöcken zu Text</summary><ul class="explainer-nav-pages"><li><a href="../../text/textbasierte-programmierung/" data-page-key="text/textbasierte-programmierung">Textbasierte Programmierung</a></li><li><a href="../../text/algorithmus-ausfuehren/" data-page-key="text/algorithmus-ausfuehren">Algorithmus ausführen</a></li><li><a href="../../text/quelltext-aendern/" data-page-key="text/quelltext-aendern">Quelltext ändern</a></li><li><a href="../../text/programm-testen/" data-page-key="text/programm-testen">Programm testen</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Variablen und Unterprogramme</summary><ul class="explainer-nav-pages"><li class="explainer-nav-recap"><a href="../../variablen/das-brauchst-du/" data-page-key="variablen/das-brauchst-du">Das brauchst du hier</a></li><li><a href="../../variablen/variable/" data-page-key="variablen/variable">Variable</a></li><li><a href="../../variablen/unterprogramme/" data-page-key="variablen/unterprogramme">Unterprogramme</a></li><li><a href="../../variablen/parameter/" data-page-key="variablen/parameter">Parameter</a></li></ul></details></li></ol>
+<p class="explainer-nav-footer"><a href="../../glossar/">Glossar</a></p>
+</nav>
+</details>
+</aside>
+<div class="explainer-content">
+<nav class="explainer-breadcrumbs" aria-label="Du bist hier"><ol><li><a href="../../">Start</a></li><li><a href="../../darstellen/">Algorithmen aufschreiben</a></li><li aria-current="page">Pseudocode</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-storage="informatik-algorithmen" data-page-key="darstellen/pseudocode">
+<div class="explainer-title-row">
+<h1>Pseudocode</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Mit einem KI-Tutor lernen</summary>
+<p>Ein KI-Tutor erklärt dir diese Seite und hilft dir bei den Aufgaben. Wähl deinen Assistenten:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistent"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe lädt keine Webseiten, wenn der Link aus einem Knopf kommt. Darum kopieren wir den Satz mit dem Link für dich. Ein Klick auf „Mit Mistral Vibe lernen“ öffnet Mistral Vibe mit einer kurzen Nachricht. Füg danach den kopierten Satz ein (Strg+V, am Mac ⌘+V) und schick ihn ab.">Mistral Vibe</option><option value="copy">Ein anderer: Text kopieren</option></select> <button type="button" class="explainer-tutor-on">Einschalten</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Mit Claude öffnen</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Mit ChatGPT öffnen</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Mit Mistral Vibe öffnen</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">Du nutzt dein eigenes Konto beim Anbieter. Der Assistent ist kein Angebot von lernapps.net: lernapps liefert nur Inhalte und Aufgaben. Die Wahl gilt für alle Seiten, nur auf diesem Gerät.</p>
+<p><a class="explainer-tutor-guide" href="../../darstellen/pseudocode/tutor/">Ansehen, was dein Tutor zu dieser Seite bekommt</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧darstellen/pseudocode/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-algorithmen","page":{"id":"pseudocode","title":"Pseudocode","exercises":[{"id":"ende-wiederhole","section":"einstieg","numbered":false},{"id":"zeilen-ordnen","section":"uebung","numbered":false},{"id":"welcher-pseudocode","section":"uebung","numbered":false},{"id":"zeilen-zaehlen","section":"uebung","numbered":true},{"id":"klein-schreiben","section":"uebung","numbered":false}],"sections":["einstieg","idee","ausprobieren","uebung","weiter"]},"tutor":"darstellen/pseudocode/tutor/","markdown":"darstellen/pseudocode/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Tippen statt zeichnen</a></li><li><a href="#idee">Zeilen mit festen Wörtern</a></li><li><a href="#ausprobieren">Selbst ausprobieren</a></li><li><a href="#uebung">Übung</a></li><li><a href="#weiter">Wie es weitergeht</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Tippen statt zeichnen</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="a0fbaa77" data-block-type="text" data-block-order="1">
+<div class="block-text"><p><strong>Ben:</strong> Zeichnen dauert ewig. Ich tippe Selins zweites Plakat einfach ab.</p>
+<p><strong>Jona:</strong> Wie willst du Kästen tippen?</p>
+<p><strong>Ben:</strong> Mit Wörtern, die Anfang und Ende zeigen.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="c69a1e90" data-block-type="single-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="ende-wiederhole">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-ende-wiederhole" data-id="ende-wiederhole" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ben hat das Struktogramm als Pseudocode getippt. Wozu steht unten „ENDE WIEDERHOLE“?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-struktogramm-bausteine-de.svg" alt="Selins zweites Plakat, ein Struktogramm: oben „gehe vorwärts“. Darunter „wiederhole 3 mal“ mit blauem Balken, rechts davon die Verzweigung „Wand voraus?“ mit „drehe dich nach links“ bei ja und „gehe vorwärts“ bei nein." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Selins zweites Plakat</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-pseudocode-einstieg-de.svg" alt="Pseudocode mit Zeilennummern: 1 gehe vorwärts; 2 WIEDERHOLE 3 MAL; 3 eingerückt WENN Wand voraus DANN; 4 doppelt eingerückt drehe dich nach links; 5 eingerückt SONST; 6 doppelt eingerückt gehe vorwärts; 7 eingerückt ENDE WENN; 8 ENDE WIEDERHOLE" loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Darstellung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Darstellung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Bens Pseudocode</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-ende-wiederhole" value="0"> <span>Kiko bleibt hier stehen.</span></label>
+<label class="question-option"><input type="radio" name="frage-ende-wiederhole" value="1"> <span>Ab hier wird alles noch einmal gemacht.</span></label>
+<label class="question-option"><input type="radio" name="frage-ende-wiederhole" value="2"> <span>Hier endet die Frage „Wand voraus“.</span></label>
+<label class="question-option"><input type="radio" name="frage-ende-wiederhole" value="3"> <span>Es zeigt, wo die Wiederholung aufhört.</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Kiko bleibt hier stehen.</strong></p><p>Die Zeile ist kein Befehl für Kiko. Sie zeigt nur ein Ende.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ab hier wird alles noch einmal gemacht.</strong></p><p>Wie oft wiederholt wird, steht oben bei „WIEDERHOLE 3 MAL“.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Hier endet die Frage „Wand voraus“.</strong></p><p>Die Verzweigung endet schon eine Zeile davor, bei „ENDE WENN“.</p></li>
+<li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>Es zeigt, wo die Wiederholung aufhört.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Es ist das untere Ende des blauen Balkens im Struktogramm.</p></li>
+</ul>
+<p class="question-explanation">Jede Wiederholung und jede Verzweigung hat eine Zeile mit ENDE. Was dazwischen steht und eingerückt ist, gehört dazu.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Kiko bleibt hier stehen.</strong></p><p>Die Zeile ist kein Befehl für Kiko. Sie zeigt nur ein Ende.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ab hier wird alles noch einmal gemacht.</strong></p><p>Wie oft wiederholt wird, steht oben bei „WIEDERHOLE 3 MAL“.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Hier endet die Frage „Wand voraus“.</strong></p><p>Die Verzweigung endet schon eine Zeile davor, bei „ENDE WENN“.</p></li>
+<li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>Es zeigt, wo die Wiederholung aufhört.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Es ist das untere Ende des blauen Balkens im Struktogramm.</p></li>
+</ul>
+<p class="question-explanation">Jede Wiederholung und jede Verzweigung hat eine Zeile mit ENDE. Was dazwischen steht und eingerückt ist, gehört dazu.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"ende-wiederhole","text":"Ben hat das Struktogramm als Pseudocode getippt. Wozu steht unten „ENDE WIEDERHOLE“?","explanation":"Jede Wiederholung und jede Verzweigung hat eine Zeile mit ENDE. Was dazwischen steht und eingerückt ist, gehört dazu.","links":[],"material":[{"type":"figure","image":"images/kiko-struktogramm-bausteine-de.svg","alt":"Selins zweites Plakat, ein Struktogramm: oben „gehe vorwärts“. Darunter „wiederhole 3 mal“ mit blauem Balken, rechts davon die Verzweigung „Wand voraus?“ mit „drehe dich nach links“ bei ja und „gehe vorwärts“ bei nein.","caption":"Selins zweites Plakat","source":"eigene Zeichnung nach lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-pseudocode-einstieg-de.svg","alt":"Pseudocode mit Zeilennummern: 1 gehe vorwärts; 2 WIEDERHOLE 3 MAL; 3 eingerückt WENN Wand voraus DANN; 4 doppelt eingerückt drehe dich nach links; 5 eingerückt SONST; 6 doppelt eingerückt gehe vorwärts; 7 eingerückt ENDE WENN; 8 ENDE WIEDERHOLE","caption":"Bens Pseudocode","source":"eigene Darstellung nach lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"single-choice","options":[{"text":"Kiko bleibt hier stehen.","correct":false,"info":"Die Zeile ist kein Befehl für Kiko. Sie zeigt nur ein Ende."},{"text":"Ab hier wird alles noch einmal gemacht.","correct":false,"info":"Wie oft wiederholt wird, steht oben bei „WIEDERHOLE 3 MAL“."},{"text":"Hier endet die Frage „Wand voraus“.","correct":false,"info":"Die Verzweigung endet schon eine Zeile davor, bei „ENDE WENN“."},{"text":"Es zeigt, wo die Wiederholung aufhört.","correct":true,"info":"Es ist das untere Ende des blauen Balkens im Struktogramm."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="idee">Zeilen mit festen Wörtern</h2>
+<div class="explainer-block" data-block="idee/1" data-block-id="6e0a0f39" data-block-type="definition" data-block-order="3">
+<dl class="explainer-definition"><dt><dfn id="begriff-pseudocode"><a href="../../glossar/#pseudocode">Pseudocode</a></dfn></dt><dd><p>Pseudocode schreibt einen Algorithmus in Zeilen, fast wie Sätze, mit festen Schlüsselwörtern. Er ist für Menschen zum Lesen da; kein Computer führt ihn aus.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/2" data-block-id="7c203474" data-block-type="text" data-block-order="4">
+<div class="block-text"><ul>
+<li><strong>WIEDERHOLE 3 MAL … ENDE WIEDERHOLE:</strong> Zählschleife.</li>
+<li><strong>SOLANGE nicht Wand voraus TUE … ENDE SOLANGE:</strong> bedingte Wiederholung.</li>
+<li><strong>WENN Wand voraus DANN … SONST … ENDE WENN:</strong> Verzweigung. Ohne „nein“-Fall fehlt SONST.</li>
+<li><strong>Einrücken:</strong> Die Zeilen in einer Schleife oder Verzweigung stehen weiter rechts, wie der Schleifenrumpf.</li>
+</ul></div>
+</div>
+<div class="explainer-block" data-block="idee/3" data-block-id="4e5deef4" data-block-type="note" data-block-order="5">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Merke</h3>
+<div class="explainer-block" data-block="idee/3/1" data-block-id="1d088bf8" data-block-type="text" data-block-order="6">
+<div class="block-text"><p>Für Pseudocode gibt es keine Norm. Wichtig ist, dass du dieselben Wörter durchhältst. Hier und in der Werkstatt stehen sie groß; klein schreiben ist auch erlaubt.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="ausprobieren">Selbst ausprobieren</h2>
+<div class="explainer-block" data-block="ausprobieren/1" data-block-id="2ed95d28" data-block-type="text" data-block-order="7">
+<div class="block-text"><p><strong>In der Werkstatt, Challenge 1:</strong></p>
+<ol>
+<li>Öffne die <a href="https://lernapps.net/coding/app/?c=1VbNcts2EH6VHfgK0UmPzMGT1kriqSunUTqaSSaHJbkiUIKAioWsyh7P6EGcnjp9hJxy85voSTpLipLqSXrppaEOBJaLb3-w-2lv1TzEFpPKn2plK5WrxjZhtGBaVqEMFY2eKq2STY5UfqsqUrmakSsNRXi9V4IFMqczpRV5UTC2NHDAgBZTaYjP1J1WCbnZQx1BcGki2SIBWQ-vY6gjti1YD37ZthQtxUQe3pF15DOYXl0-n7wcw3bzF7z9ZQwrSxVFE1x6BrPxZNJ9OH8-mUBtXYKCLGw3f_yK2829hunVZPp2kHmyfru5z2CGLLZrig-fyyaB5aShJvPwKSa4WcbeNlQYHz4XFKG1aXBD9zZDRbEH11BYhvHkfAxNaNuUwYuINXngRIY8BOOpF92QLUVSYQazhz-Ng4r8UWo1CGiFzOQKAsY6SbBQWYLv3cOnsqEMztF7qDq_JaRpwpgkpuFCjtK8ijYRA8KiT_EuwwVFqsBZT5zB7NXFZZ_a8yuItCBM_AwuXvTZfjWegAmuYpiHCNvN_Zp4u_moYXw5HQ8yH7abjxnMDEoiwfqKfKIKCnLB1wwpQDLUGQQswjXByibTW9ZiKsQOT8PSJ-sklVCGVrz7eUmcbPAMBq8JfIDfdhJoMTYZ_GBCYOrwj2owiSuMa-4-MLYE2K8LF8qGM3gr97CIxCwRvFl6CUFKdhWiq6Rm03ohVeuwWEfrk1FaXVNkG3zXP2Xwc1uLYosLlb9XJ_2jtDqZZlmWdSt5-tW7f8hOTtQHreZYWl-rXBFyUnfSMCG4IvwueNchrpBiYqWVs76Rd6TSdAIODn1NSqsVeT_i4DkprbwtjbxX6KvRdYi4FGVsRzeWnFhkqZbeaetV_v5WscrVylgnWGXwXegStw8ChMOWybOoeGxlO0BqhbFmlb__IN4XoVrvQe38EeIjiEc-DjBaJUMH18q2OhzZh7_X_qAVOaYvqx9n8HCi-0lKW5tYfONEC1b5d0-eiHHi1ClqVRoqG95dhaHIWJPk0Fjfqexo7dIS7-hi_vB5YI7Wpp5lhAQSVDZSk8BjaTr60LBC7rcdh-zp9A1hBSh90_dLse7eu-7qugKirU0CnCeKcPFCw0o-9VtpI2HenW8vO47tqI4G_hp1Dp7BldDStDSO7JxgHoVsfrRNAL-MHS-T9Te2Joaf0O3Z5aJro0iAO-YQ785gZpMJywQILoRFj4PcMATv1hB8SZmSy7q2tFK5KlygspFiOEptfqvQc1fBuTo0s9JqR19tf8_fZOl-uRb_rXq_UOx96X6jGRg47L_37qME_M-JpsCym4GW0e1HoVPr-1HMNiN0dYg2mZb8aYWREzlH_vTQAKdD733t1NcPCs9hQQfD75b94CAjzpRsIhkhDhPDdnM_GPsey2b4515gLYr3x4of1d3d3d8" rel="noopener">Challenge „Welcher Pseudocode passt?“</a>.</li>
+<li>Lies jeden Pseudocode Zeile für Zeile und vergleiche ihn mit den Blöcken.</li>
+<li>Wähl einen und drück „Start“.</li>
+</ol>
+<p><strong>Challenge 2:</strong></p>
+<ol>
+<li>Öffne die <a href="https://lernapps.net/coding/app/?c=7VbNbhs3EH6VwZxXsuxDiu4liGsBCRC0hp02gA0dqOVoOVjuUCC5kmVjAT2Ik1Oeoafc_CZ6koK7-gtso4f0WOgg7ZLzfd8M5-PoAWfO1ypifpoha8yx4soN5oEa7QqnaXCGGUaOljB_QE2Y47lqQFRhQFMNl_udmCFJWm7Yaph5V0M0BAcobDOMKlR7oAsm-Mt5q0oCDvEIawiJpOYImgTO7dPfRUUCJYlqQDMFCnDpXelVXQ_hnbUU4H7JoTAk8PnD-GJ89f6Pj2NoRMP494vx8bvK1XUEli20KyrYrL8umTR54yxt1o9D-FMi-R_JA5MJEXQDmlj29KCawoCy4Vj-rhafDEGkem5VTCkeFWMIfZ3oThXRriCatNxjwpKj6Yo3TfLCEMYL8qtoWEqYUlwSCVyNL8fvPoHqM9w9lo4CsETXhW_Wj57mpOJm_aXHGsI5Wbc8AoeVa5J8B4EoPfi9DPWD4HR8S-etTucXV_N0grHxqTMyXJAP7KRro8LJjMu0657Jpu9asWB--4ABc-wVdV1VU0jLCUmaOsEo2xDmZ22GU6dX-5ii1pihqDptLckkSuXL0G14Fn56NmonbfZCqPZkaOCpMDEMupDXUX59DeRf-d_8Z_Tpk2GIysdUqDvMfxlluML89M0owyVLlQo8attkLefs1N1hfrtT2NNZlmrL9pz_0PY42RNJY22GlmuO3fmESPOA-dlolGgopLe3kwwLQ0WVfuOUrR6UlrgwPehg0fs6oRqW2CfZuf7m6ZuxycRALCX5p-9FFUnghtiS5HDtYMFkaee8zrAkybHPfLrz2W-ukdg1NYsmiaTBslDIIRoVoVay2rV76Xp_HHsj9fZW3Uem0Im7Ucb2rOkWeElqfx0N4TpyulFS0BWxIZk5WxJo8vsUOhQW8vB5p7-Rcn_BbfGevk_JE8vbXVpXpHSXlTT1lHxy9gtJQmFdILsawofQLTufuN3s2OUsvbf7nLuVoGpKHn8W0qG-xXaS4YJpiTlOraOi6oy-Pdf8AZUELkzEHOfHQ2B7e9T_G_8njd9muxKnZrg9rvIkw6kquknaeLsfqCcs_TjnaqBs6TxHU5OcaOVDJGtJTg4gJ7suey3q9cA2Q6umdCC-aTpvwH3j4Zo4ptHz9TAPN-vH_b8DVVSwHU_zNPg368fjjV-wbdt_AA" rel="noopener">Challenge „Bau nach dem Pseudocode“</a>.</li>
+<li>Hier zeichnet Kiko Linien: „gehe 120 Pixel“ ist ein Strich nach vorn, „drehe dich um 90 Grad nach rechts“ eine Vierteldrehung.</li>
+<li>Alles zwischen WIEDERHOLE und ENDE WIEDERHOLE kommt in den Block „wiederhole“, in derselben Reihenfolge.</li>
+<li>Drück „Start“. Stimmt Kikos Bild mit der Vorlage überein, ist die Challenge geschafft.</li>
+</ol>
+<p><strong>Ohne Computer:</strong> Schreib deinen Morgen als Pseudocode, mit einer Zeile WENN … DANN … SONST.</p></div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Übung</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="5a7e3a9a" data-block-type="ordering" data-block-order="8">
+<div class="explainer-exercise explainer-question" id="zeilen-ordnen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-zeilen-ordnen" data-id="zeilen-ordnen" data-type="ordering">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Kiko soll sich nach links drehen, dann bis zur Wand gehen und sich dort nach rechts drehen. Bring die Zeilen in die richtige Reihenfolge.</legend>
+<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
+<ul class="question-pairs">
+<li><label><span>drehe dich nach rechts</span> <select name="frage-zeilen-ordnen-4" data-item="4"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+<li><label><span>drehe dich nach links</span> <select name="frage-zeilen-ordnen-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+<li><label><span>ENDE SOLANGE</span> <select name="frage-zeilen-ordnen-3" data-item="3"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+<li><label><span>SOLANGE nicht Wand voraus TUE</span> <select name="frage-zeilen-ordnen-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+<li><label><span>gehe vorwärts</span> <select name="frage-zeilen-ordnen-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> 1. drehe dich nach links, 2. SOLANGE nicht Wand voraus TUE, 3. gehe vorwärts, 4. ENDE SOLANGE, 5. drehe dich nach rechts</p>
+<p class="question-explanation">„gehe vorwärts“ steht zwischen SOLANGE und ENDE SOLANGE, die Drehungen davor und danach.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> 1. drehe dich nach links, 2. SOLANGE nicht Wand voraus TUE, 3. gehe vorwärts, 4. ENDE SOLANGE, 5. drehe dich nach rechts</p>
+<p class="question-explanation">„gehe vorwärts“ steht zwischen SOLANGE und ENDE SOLANGE, die Drehungen davor und danach.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"zeilen-ordnen","text":"Kiko soll sich nach links drehen, dann bis zur Wand gehen und sich dort nach rechts drehen. Bring die Zeilen in die richtige Reihenfolge.","explanation":"„gehe vorwärts“ steht zwischen SOLANGE und ENDE SOLANGE, die Drehungen davor und danach.","links":[],"type":"ordering","items":["drehe dich nach links","SOLANGE nicht Wand voraus TUE","gehe vorwärts","ENDE SOLANGE","drehe dich nach rechts"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="96b4a343" data-block-type="single-choice" data-block-order="9">
+<div class="explainer-exercise explainer-question" id="welcher-pseudocode">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-welcher-pseudocode" data-id="welcher-pseudocode" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Welcher Pseudocode sagt genau dasselbe wie die Blöcke?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-pseudocode-passt-bloecke-de.svg" alt="Blöcke: wiederhole 4 mal, darin wenn Wand voraus dann drehe dich nach rechts, sonst gehe vorwärts." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Die Blöcke</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-pseudocode-passt-a-de.svg" alt="Pseudocode mit Zeilennummern: 1 WIEDERHOLE 4 MAL; 2 eingerückt WENN Wand voraus DANN; 3 doppelt eingerückt gehe vorwärts; 4 eingerückt SONST; 5 doppelt eingerückt drehe dich nach rechts; 6 eingerückt ENDE WENN; 7 ENDE WIEDERHOLE" loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Darstellung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Darstellung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Pseudocode A</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-pseudocode-passt-b-de.svg" alt="Pseudocode mit Zeilennummern: 1 WIEDERHOLE 4 MAL; 2 eingerückt WENN Wand voraus DANN; 3 doppelt eingerückt drehe dich nach rechts; 4 eingerückt ENDE WENN; 5 eingerückt gehe vorwärts; 6 ENDE WIEDERHOLE" loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Darstellung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Darstellung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Pseudocode B</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../images/kiko-pseudocode-passt-c-de.svg" alt="Pseudocode mit Zeilennummern: 1 WIEDERHOLE 4 MAL; 2 eingerückt WENN Wand voraus DANN; 3 doppelt eingerückt drehe dich nach rechts; 4 eingerückt SONST; 5 doppelt eingerückt gehe vorwärts; 6 eingerückt ENDE WENN; 7 ENDE WIEDERHOLE" loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Darstellung nach lernapps.net/coding. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Darstellung nach lernapps.net/coding. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Pseudocode C</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-welcher-pseudocode" value="0"> <span>Pseudocode A</span></label>
+<label class="question-option"><input type="radio" name="frage-welcher-pseudocode" value="1"> <span>Pseudocode B</span></label>
+<label class="question-option"><input type="radio" name="frage-welcher-pseudocode" value="2"> <span>Pseudocode C</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Pseudocode A</strong></p><p>Hier sind DANN und SONST vertauscht. Kiko liefe gegen die Wand.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Pseudocode B</strong></p><p>Hier fehlt SONST. „gehe vorwärts“ steht nach ENDE WENN und liefe jedes Mal, auch nach der Drehung.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Pseudocode C</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Bei „ja“ dreht Kiko sich, bei „nein“ geht er vorwärts, und das 4-mal.</p></li>
+</ul>
+<p class="question-explanation">Prüf bei jeder Verzweigung, was nach DANN steht und was nach SONST.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Pseudocode A</strong></p><p>Hier sind DANN und SONST vertauscht. Kiko liefe gegen die Wand.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Pseudocode B</strong></p><p>Hier fehlt SONST. „gehe vorwärts“ steht nach ENDE WENN und liefe jedes Mal, auch nach der Drehung.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Pseudocode C</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Bei „ja“ dreht Kiko sich, bei „nein“ geht er vorwärts, und das 4-mal.</p></li>
+</ul>
+<p class="question-explanation">Prüf bei jeder Verzweigung, was nach DANN steht und was nach SONST.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"welcher-pseudocode","text":"Welcher Pseudocode sagt genau dasselbe wie die Blöcke?","explanation":"Prüf bei jeder Verzweigung, was nach DANN steht und was nach SONST.","links":[],"material":[{"type":"figure","image":"images/kiko-pseudocode-passt-bloecke-de.svg","alt":"Blöcke: wiederhole 4 mal, darin wenn Wand voraus dann drehe dich nach rechts, sonst gehe vorwärts.","caption":"Die Blöcke","source":"eigene Zeichnung nach lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-pseudocode-passt-a-de.svg","alt":"Pseudocode mit Zeilennummern: 1 WIEDERHOLE 4 MAL; 2 eingerückt WENN Wand voraus DANN; 3 doppelt eingerückt gehe vorwärts; 4 eingerückt SONST; 5 doppelt eingerückt drehe dich nach rechts; 6 eingerückt ENDE WENN; 7 ENDE WIEDERHOLE","caption":"Pseudocode A","source":"eigene Darstellung nach lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-pseudocode-passt-b-de.svg","alt":"Pseudocode mit Zeilennummern: 1 WIEDERHOLE 4 MAL; 2 eingerückt WENN Wand voraus DANN; 3 doppelt eingerückt drehe dich nach rechts; 4 eingerückt ENDE WENN; 5 eingerückt gehe vorwärts; 6 ENDE WIEDERHOLE","caption":"Pseudocode B","source":"eigene Darstellung nach lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-pseudocode-passt-c-de.svg","alt":"Pseudocode mit Zeilennummern: 1 WIEDERHOLE 4 MAL; 2 eingerückt WENN Wand voraus DANN; 3 doppelt eingerückt drehe dich nach rechts; 4 eingerückt SONST; 5 doppelt eingerückt gehe vorwärts; 6 eingerückt ENDE WENN; 7 ENDE WIEDERHOLE","caption":"Pseudocode C","source":"eigene Darstellung nach lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"single-choice","options":[{"text":"Pseudocode A","correct":false,"info":"Hier sind DANN und SONST vertauscht. Kiko liefe gegen die Wand."},{"text":"Pseudocode B","correct":false,"info":"Hier fehlt SONST. „gehe vorwärts“ steht nach ENDE WENN und liefe jedes Mal, auch nach der Drehung."},{"text":"Pseudocode C","correct":true,"info":"Bei „ja“ dreht Kiko sich, bei „nein“ geht er vorwärts, und das 4-mal."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="c5122b0a" data-block-type="generated" data-block-order="10">
+<div class="explainer-exercise explainer-generated" id="zeilen-zaehlen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="explainer-live" hidden></div>
+<p class="explainer-worked-intro">Drei Beispielaufgaben, jede mit ihrer Lösung:</p>
+<ol class="explainer-worked"><li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 1</p><p class="explainer-task">Zwischen „WIEDERHOLE 5 MAL“ und „ENDE WIEDERHOLE“ stehen zwei Zeilen: „gehe vorwärts“ und „drehe dich nach links“. Nach „ENDE WIEDERHOLE“ steht noch „gehe vorwärts“. Wie viele Befehle führt Kiko insgesamt aus?</p><details class="explainer-hint"><summary>Tipp</summary><p>Zähl erst die Befehle in einem Durchlauf, dann die Zeile danach.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Ein Durchlauf: 2 Befehle. 5 Durchläufe: 2 · 5 Befehle.</li><li>Dazu die Zeile nach ENDE WIEDERHOLE: 2 · 5 + 1 = 11.</li></ol><p><strong>Richtige Antwort:</strong> 11</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 2</p><p class="explainer-task">Zwischen „WIEDERHOLE 8 MAL“ und „ENDE WIEDERHOLE“ stehen zwei Zeilen: „gehe vorwärts“ und „drehe dich nach links“. Nach „ENDE WIEDERHOLE“ steht noch „gehe vorwärts“. Wie viele Befehle führt Kiko insgesamt aus?</p><details class="explainer-hint"><summary>Tipp</summary><p>Zähl erst die Befehle in einem Durchlauf, dann die Zeile danach.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Ein Durchlauf: 2 Befehle. 8 Durchläufe: 2 · 8 Befehle.</li><li>Dazu die Zeile nach ENDE WIEDERHOLE: 2 · 8 + 1 = 17.</li></ol><p><strong>Richtige Antwort:</strong> 17</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 3</p><p class="explainer-task">Zwischen „WIEDERHOLE 6 MAL“ und „ENDE WIEDERHOLE“ stehen zwei Zeilen: „gehe vorwärts“ und „drehe dich nach links“. Nach „ENDE WIEDERHOLE“ steht noch „gehe vorwärts“. Wie viele Befehle führt Kiko insgesamt aus?</p><details class="explainer-hint"><summary>Tipp</summary><p>Zähl erst die Befehle in einem Durchlauf, dann die Zeile danach.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Ein Durchlauf: 2 Befehle. 6 Durchläufe: 2 · 6 Befehle.</li><li>Dazu die Zeile nach ENDE WIEDERHOLE: 2 · 6 + 1 = 13.</li></ol><p><strong>Richtige Antwort:</strong> 13</p></details></li></ol>
+<script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"de","spec":{"type":"generated","id":"zeilen-zaehlen","given":{"a":{"int":[3,9]}},"task":{"text":{"de":"Zwischen „WIEDERHOLE {{a}} MAL“ und „ENDE WIEDERHOLE“ stehen zwei Zeilen: „gehe vorwärts“ und „drehe dich nach links“. Nach „ENDE WIEDERHOLE“ steht noch „gehe vorwärts“. Wie viele Befehle führt Kiko insgesamt aus?","en":"Between “REPEAT {{a}} TIMES” and “END REPEAT” there are two lines: “move forward” and “turn left”. After “END REPEAT” there is one more “move forward”. How many commands does Kiko carry out in total?"}},"answer":{"value":"2 * a + 1","compare":{"number":{"format":"integer"}}},"mistakes":[{"value":"3","message":{"de":"Du hast jede Zeile nur einmal gezählt. Die zwei eingerückten Zeilen laufen {{a}}-mal.","en":"You counted each line only once. The two indented lines run {{a}} times."}},{"value":"2 * a","message":{"de":"Fast. Die Zeile nach ENDE WIEDERHOLE läuft auch noch, einmal.","en":"Nearly. The line after END REPEAT runs too, once."}},{"value":"a + 1","message":{"de":"In jedem Durchlauf laufen zwei Zeilen, nicht eine.","en":"Two lines run in each pass, not one."}}],"hint":{"de":"Zähl erst die Befehle in einem Durchlauf, dann die Zeile danach.","en":"First count the commands in one pass, then the line after it."},"steps":[{"de":"Ein Durchlauf: 2 Befehle. {{a}} Durchläufe: 2 · {{a}} Befehle.","en":"One pass: 2 commands. {{a}} passes: 2 · {{a}} commands."},{"de":"Dazu die Zeile nach ENDE WIEDERHOLE: 2 · {{a}} + 1 = {{answer}}.","en":"Plus the line after END REPEAT: 2 · {{a}} + 1 = {{answer}}."}]},"templates":{"de":{"task":"Zwischen „WIEDERHOLE ⟦a⟧ MAL“ und „ENDE WIEDERHOLE“ stehen zwei Zeilen: „gehe vorwärts“ und „drehe dich nach links“. Nach „ENDE WIEDERHOLE“ steht noch „gehe vorwärts“. Wie viele Befehle führt Kiko insgesamt aus?","steps":["Ein Durchlauf: 2 Befehle. ⟦a⟧ Durchläufe: 2 · ⟦a⟧ Befehle.","Dazu die Zeile nach ENDE WIEDERHOLE: 2 · ⟦a⟧ + 1 = ⟦answer⟧."],"hint":"Zähl erst die Befehle in einem Durchlauf, dann die Zeile danach.","messages":["Du hast jede Zeile nur einmal gezählt. Die zwei eingerückten Zeilen laufen ⟦a⟧-mal.","Fast. Die Zeile nach ENDE WIEDERHOLE läuft auch noch, einmal.","In jedem Durchlauf laufen zwei Zeilen, nicht eine."]}},"data":{},"seeds":[1,3,4,5,6,16,19],"texts":{"newTask":"Neue Aufgabe","practice":"Übe selbst, mit immer neuen Aufgaben:","hint":"Tipp","solution":"Lösung","taskNumber":"Aufgabe Nr. {n}"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="9227fd58" data-block-type="true-false" data-block-order="11">
+<div class="explainer-exercise explainer-question" id="klein-schreiben">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-klein-schreiben" data-id="klein-schreiben" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ben schreibt „solange nicht Wand voraus tue … ende solange“ klein. Lea sagt: „Das ist falsch, Pseudocode muss groß sein.“ Stimmt das?</legend>
+<label class="question-option"><input type="radio" name="frage-klein-schreiben" value="true"> <span>Stimmt</span></label>
+<label class="question-option"><input type="radio" name="frage-klein-schreiben" value="false"> <span>Stimmt nicht</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Für Pseudocode gibt es keine Norm. Klein ist erlaubt, solange Ben immer dieselben Wörter benutzt.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Für Pseudocode gibt es keine Norm. Klein ist erlaubt, solange Ben immer dieselben Wörter benutzt.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"klein-schreiben","text":"Ben schreibt „solange nicht Wand voraus tue … ende solange“ klein. Lea sagt: „Das ist falsch, Pseudocode muss groß sein.“ Stimmt das?","explanation":"Für Pseudocode gibt es keine Norm. Klein ist erlaubt, solange Ben immer dieselben Wörter benutzt.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="weiter">Wie es weitergeht</h2>
+<div class="explainer-block" data-block="weiter/1" data-block-id="7be3eb35" data-block-type="text" data-block-order="12">
+<div class="block-text"><p>Du kannst jetzt Pseudocode lesen. Für die Plakate braucht die 9b jedes Programm in allen drei Formen: Auf der nächsten Seite bringst du ein Programm von einer Form in die andere.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Fehler gefunden oder eine Idee für diese App?</span> <button type="button" class="explainer-feedback-switch">Feedback zu „Algorithmen und Programme“ geben</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Weiterblättern"><a rel="prev" href="../../darstellen/programmablaufplan/">Zurück: Programmablaufplan</a><a rel="next" href="../../darstellen/darstellungen-ueberfuehren/">Weiter: Darstellungen überführen</a></nav>
+</div>
+</div>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Hilfe</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Leiste einklappen" title="Leiste einklappen"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Feedback-Leiste ausklappen</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">So gibst du Feedback</h3>
+<ol><li>Geh die Seiten durch. Bei jedem Absatz, jeder Abbildung und jeder Aufgabe erscheint „Notiz“.</li><li>Markierst du vorher Text im Block, steht er als Zitat in der Notiz.</li><li>Bist du fertig, wähl „Issue auf GitHub öffnen“. Die App kopiert dabei deine Notizen, und du fügst sie im Issue ein. Dafür brauchst du ein GitHub-Konto.</li></ol>
+<p class="explainer-feedback-privacy">Deine Notizen bleiben nur in diesem Browser, auf diesem Gerät. Die App sendet nichts. Wenn du die Browserdaten löschst, sind die Notizen weg.</p>
+<p><button type="button" class="explainer-feedback-help-done">Verstanden</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">Neue Notiz zu</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Deine Notiz</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Speichern</button> <button type="button" class="explainer-feedback-cancel">Abbrechen</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Kopieren</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Issue auf GitHub öffnen</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text zum Kopieren" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Alle löschen …</button>
+<span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
+<button type="button" class="explainer-feedback-off">Beenden</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithmen und Programme","root":"../../","repository":"lernapps/informatik-algorithmen","revision":"f5054bb","page":{"title":"Pseudocode","order":9}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
+  </body>
+</html>

@@ -53,6 +53,30 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Zählschleife“ · Aufgaben A12, A13
 - „Bedingte Wiederholung“ · Aufgaben A14, A15
 
+### Kapitel „Algorithmen aufschreiben“
+
+- Selbsteinschätzung des Kapitels
+- „Struktogramm“ · Aufgaben A16, A17
+- „Programmablaufplan“ · Aufgaben A18, A19
+- „Pseudocode“ · Aufgaben A20, A21
+- „Darstellungen überführen“ · Aufgaben A22, A23
+
+### Kapitel „Von Blöcken zu Text“
+
+- Selbsteinschätzung des Kapitels
+- „Textbasierte Programmierung“ · Aufgaben A24, A25
+- „Algorithmus ausführen“ · Aufgaben A26, A27
+- „Quelltext ändern“ · Aufgaben A28, A29
+- „Programm testen“ · Aufgaben A30, A31
+
+### Kapitel „Variablen und Unterprogramme“
+
+- Selbsteinschätzung des Kapitels
+- „Das brauchst du hier“
+- „Variable“ · Aufgaben A32, A33
+- „Unterprogramme“ · Aufgaben A34, A35
+- „Parameter“ · Aufgaben A36, A37
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe welche-sind-algorithmen der Seite „Was ist ein Algorithmus?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
@@ -70,3 +94,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A13: Aufgabe wie-oft-wiederholen der Seite „Zählschleife“
 - A14: Aufgabe wie-oft-vorwaerts der Seite „Bedingte Wiederholung“
 - A15: Aufgabe wie-oft-pruefen der Seite „Bedingte Wiederholung“
+- A16: Aufgabe wo-nach-struktogramm der Seite „Struktogramm“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe verschachtelt-zaehlen der Seite „Struktogramm“
+- A18: Aufgabe welcher-pap der Seite „Programmablaufplan“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A19: Aufgabe raute-zaehlen der Seite „Programmablaufplan“
+- A20: Aufgabe zeilen-ordnen der Seite „Pseudocode“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A21: Aufgabe zeilen-zaehlen der Seite „Pseudocode“
+- A22: Aufgabe struktogramm-zu-pseudocode der Seite „Darstellungen überführen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A23: Aufgabe ende-zeilen der Seite „Darstellungen überführen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A24: Aufgabe fehler-zeile der Seite „Textbasierte Programmierung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A25: Aufgabe einrueckung-zaehlen der Seite „Textbasierte Programmierung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A26: Aufgabe fehler-in-der-tabelle der Seite „Algorithmus ausführen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A27: Aufgabe tabellenzeilen-zaehlen der Seite „Algorithmus ausführen“
+- A28: Aufgabe welche-zeile-aendern der Seite „Quelltext ändern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A29: Aufgabe auskommentiert-zaehlen der Seite „Quelltext ändern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A30: Aufgabe testfaelle-waehlen der Seite „Programm testen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A31: Aufgabe wie-viele-testfaelle-scheitern der Seite „Programm testen“
+- A32: Aufgabe wert-am-ende der Seite „Variable“
+- A33: Aufgabe zwei-variablen der Seite „Variable“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A34: Aufgabe definition-ohne-aufruf der Seite „Unterprogramme“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A35: Aufgabe befehle-durch-aufrufe der Seite „Unterprogramme“
+- A36: Aufgabe felder-insgesamt der Seite „Parameter“
+- A37: Aufgabe pixel-insgesamt der Seite „Parameter“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

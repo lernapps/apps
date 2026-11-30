@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../../assets/index-CGoTKs_9.js"></script>
+    <link rel="stylesheet" crossorigin href="../../../assets/index-BwO9kFvM.css">
+    <title>Structogram – Algorithms and programs</title>
+    <meta name="description" content="A program as boxes from top to bottom: reading and drawing structograms, with instruction, loop and selection." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../../darstellen/struktogramm/" />
+    <link rel="alternate" hreflang="en" href="../../../en/darstellen/struktogramm/" />
+  </head>
+  <body>
+    <div class="explainer-progress" role="progressbar" aria-valuenow="8" aria-valuemin="1" aria-valuemax="19" aria-label="Page 8 of 19"><span class="explainer-progress-fill" style="width: 42%"></span></div>
+<header class="page-header"><nav class="page-languages" aria-label="Language"><ul><li><a href="../../../darstellen/struktogramm/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../en/darstellen/struktogramm/" hreflang="en" lang="en" aria-current="page">English</a></li></ul></nav></header>
+<div class="explainer-layout">
+<aside class="explainer-sidebar">
+<details class="explainer-nav">
+<summary class="explainer-nav-toggle"><span class="explainer-nav-burger" aria-hidden="true">☰</span><span>Contents</span></summary>
+<nav class="explainer-nav-body" aria-label="Learning path">
+<p class="explainer-nav-overview"><a href="../../../en/">← Overview</a></p>
+<ol class="explainer-nav-chapters"><li><details class="explainer-nav-chapter"><summary>What is an algorithm?</summary><ul class="explainer-nav-pages"><li><a href="../../../en/algorithmen/algorithmus/" data-page-key="algorithmen/algorithmus">What is an algorithm?</a></li><li><a href="../../../en/algorithmen/eigenschaften/" data-page-key="algorithmen/eigenschaften">Properties of algorithms</a></li><li><a href="../../../en/algorithmen/sequenz/" data-page-key="algorithmen/sequenz">Sequence</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Programming with blocks</summary><ul class="explainer-nav-pages"><li><a href="../../../en/bloecke/bloecke/" data-page-key="bloecke/bloecke">Programming with blocks</a></li><li><a href="../../../en/bloecke/verzweigung/" data-page-key="bloecke/verzweigung">Selection</a></li><li><a href="../../../en/bloecke/zaehlschleife/" data-page-key="bloecke/zaehlschleife">Count-controlled loop</a></li><li><a href="../../../en/bloecke/bedingte-wiederholung/" data-page-key="bloecke/bedingte-wiederholung">Condition-controlled loop</a></li></ul></details></li><li><details class="explainer-nav-chapter" open><summary>Writing down algorithms</summary><ul class="explainer-nav-pages"><li><a href="../../../en/darstellen/struktogramm/" data-page-key="darstellen/struktogramm" aria-current="page">Structogram</a></li><li><a href="../../../en/darstellen/programmablaufplan/" data-page-key="darstellen/programmablaufplan">Flowchart</a></li><li><a href="../../../en/darstellen/pseudocode/" data-page-key="darstellen/pseudocode">Pseudocode</a></li><li><a href="../../../en/darstellen/darstellungen-ueberfuehren/" data-page-key="darstellen/darstellungen-ueberfuehren">Converting representations</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>From blocks to text</summary><ul class="explainer-nav-pages"><li><a href="../../../en/text/textbasierte-programmierung/" data-page-key="text/textbasierte-programmierung">Text-based programming</a></li><li><a href="../../../en/text/algorithmus-ausfuehren/" data-page-key="text/algorithmus-ausfuehren">Running an algorithm</a></li><li><a href="../../../en/text/quelltext-aendern/" data-page-key="text/quelltext-aendern">Changing source code</a></li><li><a href="../../../en/text/programm-testen/" data-page-key="text/programm-testen">Testing a program</a></li></ul></details></li><li><details class="explainer-nav-chapter"><summary>Variables and subroutines</summary><ul class="explainer-nav-pages"><li class="explainer-nav-recap"><a href="../../../en/variablen/das-brauchst-du/" data-page-key="variablen/das-brauchst-du">What you need here</a></li><li><a href="../../../en/variablen/variable/" data-page-key="variablen/variable">Variable</a></li><li><a href="../../../en/variablen/unterprogramme/" data-page-key="variablen/unterprogramme">Subroutines</a></li><li><a href="../../../en/variablen/parameter/" data-page-key="variablen/parameter">Parameters</a></li></ul></details></li></ol>
+<p class="explainer-nav-footer"><a href="../../../en/glossar/">Glossary</a></p>
+</nav>
+</details>
+</aside>
+<div class="explainer-content">
+<nav class="explainer-breadcrumbs" aria-label="You are here"><ol><li><a href="../../../en/">Start</a></li><li><a href="../../../en/darstellen/">Writing down algorithms</a></li><li aria-current="page">Structogram</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-storage="informatik-algorithmen" data-page-key="darstellen/struktogramm">
+<div class="explainer-title-row">
+<h1>Structogram</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Learn with an AI tutor</summary>
+<p>An AI tutor explains this page to you and helps you with the exercises. Choose your assistant:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistant"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe does not load web pages when the link comes from a button. So we copy the sentence with the link for you. A click on “Learn with Mistral Vibe” opens Mistral Vibe with a short message. Then paste the copied sentence (Ctrl+V, ⌘+V on a Mac) and send it.">Mistral Vibe</option><option value="copy">Another one: copy the text</option></select> <button type="button" class="explainer-tutor-on">Switch on</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Open with Claude</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Open with ChatGPT</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Open with Mistral Vibe</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">You use your own account with the provider. The assistant is not offered by lernapps.net: lernapps only provides the content and the exercises. The choice holds for all pages, on this device only.</p>
+<p><a class="explainer-tutor-guide" href="../../../en/darstellen/struktogramm/tutor/">See what your tutor gets for this page</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧darstellen/struktogramm/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-algorithmen","page":{"id":"struktogramm","title":"Structogram","exercises":[{"id":"balken-links","section":"einstieg","numbered":false},{"id":"wo-nach-struktogramm","section":"uebung","numbered":false},{"id":"struktogramm-zeichnen","section":"uebung","numbered":false},{"id":"welches-struktogramm","section":"uebung","numbered":false},{"id":"verschachtelt-zaehlen","section":"uebung","numbered":true},{"id":"beide-seiten","section":"uebung","numbered":false}],"sections":["einstieg","idee","ausprobieren","uebung","weiter"]},"tutor":"darstellen/struktogramm/tutor/","markdown":"darstellen/struktogramm/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">A poster for the open day</a></li><li><a href="#idee">Boxes instead of blocks</a></li><li><a href="#ausprobieren">Try it yourself</a></li><li><a href="#uebung">Practice</a></li><li><a href="#weiter">What comes next</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">A poster for the open day</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="ea55d215" data-block-type="text" data-block-order="1">
+<div class="block-text"><p>In the 9b group chat, the former 7b, now all 14. Frau Berg is their class and computing teacher.</p>
+<p><strong>Frau Berg:</strong> At the open day you will show Kiko. Posters should show what its programs do, without blocks.</p>
+<p><strong>Jona:</strong> Copy the blocks?</p>
+<p><strong>Selin:</strong> That&#39;s what structograms are for. I&#39;ve already made one.</p>
+<p>You need the blocks from <a href="../../../en/bloecke/bloecke/">Programming with blocks</a>.</p></div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="ccf62ab1" data-block-type="single-choice" data-block-order="2">
+<div class="explainer-exercise explainer-question" id="balken-links">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-balken-links" data-id="balken-links" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Selin has drawn the blocks as a structogram. What does the blue bar on the left of the top box mean?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-struktogramm-einstieg-bloecke-en.svg" alt="Blocks under the head “Program”: repeat 4 times, inside it move forward. After that turn right and move forward." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>The program as blocks</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-struktogramm-einstieg-en.svg" alt="A structogram of boxes one below the other. At the top a box “repeat 4 times” with a blue bar on the left, and indented to its right the box “move forward”. Below that the boxes “turn right” and “move forward”." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>The same program as a structogram</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-balken-links" value="0"> <span>Kiko turns left here.</span></label>
+<label class="question-option"><input type="radio" name="frage-balken-links" value="1"> <span>All boxes below it are repeated.</span></label>
+<label class="question-option"><input type="radio" name="frage-balken-links" value="2"> <span>What is indented to the right of the bar is repeated.</span></label>
+<label class="question-option"><input type="radio" name="frage-balken-links" value="3"> <span>The program ends here.</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Kiko turns left here.</strong></p><p>The bar is not a command.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>All boxes below it are repeated.</strong></p><p>“turn right” is not right of the bar, so it comes once after the loop.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>What is indented to the right of the bar is repeated.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>“move forward” sits inside the loop; in the structogram it is right of the bar.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>The program ends here.</strong></p><p>It carries on below.</p></li>
+</ul>
+<p class="question-explanation">A box with a bar on the left is a loop; the bar wraps around the loop body.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Kiko turns left here.</strong></p><p>The bar is not a command.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>All boxes below it are repeated.</strong></p><p>“turn right” is not right of the bar, so it comes once after the loop.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>What is indented to the right of the bar is repeated.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>“move forward” sits inside the loop; in the structogram it is right of the bar.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>The program ends here.</strong></p><p>It carries on below.</p></li>
+</ul>
+<p class="question-explanation">A box with a bar on the left is a loop; the bar wraps around the loop body.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"balken-links","text":"Selin has drawn the blocks as a structogram. What does the blue bar on the left of the top box mean?","explanation":"A box with a bar on the left is a loop; the bar wraps around the loop body.","links":[],"material":[{"type":"figure","image":"images/kiko-struktogramm-einstieg-bloecke-en.svg","alt":"Blocks under the head “Program”: repeat 4 times, inside it move forward. After that turn right and move forward.","caption":"The program as blocks","source":"own drawing after lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-struktogramm-einstieg-en.svg","alt":"A structogram of boxes one below the other. At the top a box “repeat 4 times” with a blue bar on the left, and indented to its right the box “move forward”. Below that the boxes “turn right” and “move forward”.","caption":"The same program as a structogram","source":"own drawing after lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"single-choice","options":[{"text":"Kiko turns left here.","correct":false,"info":"The bar is not a command."},{"text":"All boxes below it are repeated.","correct":false,"info":"“turn right” is not right of the bar, so it comes once after the loop."},{"text":"What is indented to the right of the bar is repeated.","correct":true,"info":"“move forward” sits inside the loop; in the structogram it is right of the bar."},{"text":"The program ends here.","correct":false,"info":"It carries on below."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="idee">Boxes instead of blocks</h2>
+<div class="explainer-block" data-block="idee/1" data-block-id="c9d7b9a7" data-block-type="definition" data-block-order="3">
+<dl class="explainer-definition"><dt><dfn id="begriff-struktogramm"><a href="../../../en/glossar/#struktogramm">structogram</a></dfn></dt><dd><p>A structogram (Nassi-Shneiderman diagram) shows an algorithm as one big box made of smaller boxes, the structure blocks. You read it from top to bottom. It is used mainly in German schools.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/2" data-block-id="33457be0" data-block-type="figure" data-block-order="4">
+<figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-struktogramm-bausteine-en.svg" alt="A structogram with three kinds of structure block. At the top the instruction “move forward”. Below it a loop “repeat 3 times” with a blue bar on the left. To the right of the bar is a selection: a box with two triangles and the question “wall ahead?”, on the left “yes” with “turn left”, on the right “no” with “move forward”." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Selin&#39;s second poster: the three kinds of structure block instruction, loop, selection</p></figcaption></figure>
+</div>
+<div class="explainer-block" data-block="idee/3" data-block-id="1bbb9bba" data-block-type="text" data-block-order="5">
+<div class="block-text"><ul>
+<li><strong>Instruction:</strong> a simple box.</li>
+<li><strong>Loop:</strong> a box with a bar on the left. The top says how often or while what is true.</li>
+<li><strong>Selection:</strong> a box with two triangles and the condition. Kiko does only one side: the left one for “yes”, the right one for “no”.</li>
+</ul>
+<p>In the figure the selection sits inside the loop: boxes inside boxes are called <strong>nesting</strong>. Kiko moves one square and then checks 3 times whether there is a wall ahead.</p></div>
+</div>
+<div class="explainer-block" data-block="idee/4" data-block-id="20c554be" data-block-type="note" data-block-order="6">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Remember</h3>
+<div class="explainer-block" data-block="idee/4/1" data-block-id="b2d4bc35" data-block-type="text" data-block-order="7">
+<div class="block-text"><p>A structogram has no arrows. Here the condition of a loop is always at the top. If a book puts it at the bottom, the body runs once before the condition is checked.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="ausprobieren">Try it yourself</h2>
+<div class="explainer-block" data-block="ausprobieren/1" data-block-id="61f5140c" data-block-type="text" data-block-order="8">
+<div class="block-text"><p><strong>In the workshop, challenge 1:</strong></p>
+<ol>
+<li>Open the <a href="https://lernapps.net/coding/en/app/?c=zVbNbtw2EH6Vwfgqy0hy08WwWyNo00PRLWDAhg-UNCsSosgFOfJ6YyywD-L0lGfoKTe_yT5JMNSP10ZbpDm49YmmvhnODL_vW97j0odOMRZvMjQ1Ftia1h9HDn3Lvgmq647fYIZs2BIW91gTFnhJttIUYXEAg5WKkU8xQ3IC0abSIHmqAQCdYgk6xW2GrGI7Z7sw7nmmj2QaBjIOfg3jlrIRPjx-jkwug9rQGNCH0j7-WbWUw89UU4BzWpK2YOIQ_0FJRA4XxhFcGoFob3vXvEBAZ9K_1MG5si05sMa1sYBLFSFQpTnCrZ8_knENhccvVcsQmTRnsDahhvV0Audw-fhZW6jV8yllaachp3pZRbIlQVQNS2xq7Hxq6EflHNTpFNjv_liwCrzfPeTThM-eTTdqv46gYDVMDFSE0t9RzIA1jcg-EJTWV23M4UJVGirfdcrVYCSy9Hc5nIH1fjVvwNqwlqUK4F1KZWnJBay1YkEZV5NjqiGYRjP4ZcII3MjgVqSY6hx-0N5HOihlKJIlS1SbCHSnKrabAaE6kvpTprHc3zU5WAWKEfa7h996t999yoVJax9sLVTizUrIZFW5CcaxxgxvKUTjXeJ25d3SNALs1AqLazwa_jDDo_zo6CqfVvmwWuT5uBpxNxkuVWVcgwWSioxb4bH3tvR3ku_Wh7WiwBEzTOTBDAfmYIYzMUjyRLnKoRTjsLi-x4gFDtNKWusoymfpx_WddKJsT1i822ZY-nozx1RdjRk61Qn0sAIVmojF9c32Zpv9BXQqcIZl31zD2--p4WYrQ-kMS06ZG0VO3zKsNFVtHCeoKUTVpCFp4xJkNIn3pOHWO_AlOXBC3t4xuWIS8PLxSzgU87kQZ9hNyxzOKs0Eql8mmV0pbcnNYnrvYRl8B-xXwB5Kz-y7Ikmg3DwpIdEx7Qw5f_G-BcWJqq7vSgpRWDnZpBKBJF8Jz91nNA0xIdM9N7_U22g5Bz6Tw0JixAnqQFq8otIDOF3mfvcgZ9UvT_KyU6sg0woH7jzJN5qaQM2qn_XMPjU1yNq4l9LN4aekRO6DS5aw332asiWXkHw-QEnWr8HwKW5vMrw1tMYCS-upakk49XTlxT0qF02lGQs8_P3BDEdTE4Zd_4eqmeX8irL59-2-_R-YxLtX6_Y7TvqmXl_hbsUUS1Wlh1Af7PweOjFueJSZ9ljZxgfDuiN3UqsQmawld3Koj5NJ1H8X90-h4suqpKfDr_rhxfGxD7AgwzS8PZ5i9ruH6cBzVbWTUaxUI9CHxZNH7HefcLvdfgU" rel="noopener">challenge “Which structogram matches?”</a>.</li>
+<li>Compare each structogram box by box with the blocks.</li>
+<li>Choose one and press “Run”.</li>
+</ol>
+<p><strong>Challenge 2:</strong></p>
+<ol>
+<li>Open the <a href="https://lernapps.net/coding/en/app/?c=fVbNjts2EH6VwexV9qY56rLIIumlPRRwmwAJ9kBLY3EqaiiQ1CqbwIAfZLe95Bl66m3fxE9SDGX5Z5HUPlimPn4zw_m-kb7ixofOJCx_KpBrLLHl1i9iCkObfBNM1y1eY4GJkyMsv2JNWOKtGUBMZaGmDlZnWCyQRAEDuxo2wXeQLIHSVRMEtwUmE9sj11smeO-DMw0BxwTEckG5BI3WcYKaBG7d8z9VSwINiRmgZooU4bcwY9-xEKwq64g3lHftd39F74w0tN89QmSyCcwQYWTSWEfQyFRTsN4prgS_JoGYFF0zwS3VLM0gTQGBKpsi3PsObo1rSQoYTeab9icYOdRLeEsBfjExkRyy7-BtIKaqneskeE_hy0isxCU4ljZOMSfKNbFm9qfRzHsTI1NIcwIXECGWc9AS_pBE4fLItPaYoB6g1kMmbkgoXh723MDfLUGirncmaVvAnPdwCVN_6bOpknuAZDlCP_UARk42N33tfNXGJbwB530_re93j6NlPeInXW0jOG4JvNDxfqCeTNrvnsrMUnmpObGXnEXKa8n3BYzWJF2b8FRD4MYm8JspuAlL0CLW_vMppRTYSOPmishRpdQleMn3HW3SRGxN35NE2PigST1Q3O-eihk3hTrcE7_fPS3hlpwfzwqHBz9AJNLfAH6UixNUG4w-uFp9kB56dYIz64fAkiwWeE8hspdsy8rLhhsFdqbH8hNeTR8s8Orjcrlc5iv9TFeri7WrK7wrcGMqlgZLJBMTbtWE3ru1_6x89z6MhkKKWGAWIRY4iQwLPJgHCxxJZBG9xIQFCldWf0cj9eLeBzMo2HSLL0xOI8ZkQsJSBueUteMUtYSYqI9Yvn71SnOgqKuf7gqsLFWtXqMSLCgEmiMwaQAdEMprWfKeeXxQgOdvw_PfFGi2m9rrZHvIqYLp4COT2-8el_DGOYonIwtEdePs54PtWaCmcBwmF9bwg7pLtcXxKGoQn2aJNt64LIt39xQekmVpTgLlFFWgupclck2T-LzvVReHwlaVNcOUhPxgjpTwwcTLbLV9JLDqjUsEQx4C8wiZJsYBmIsnOUEOI-QGPpCrLAW4VRmDmkFHFESvy_Dz8ze9ezOfxq_et3PR3_VaeXQqn5ms8m7oNHpNFwabsOcu09lwhGWv3cAHy5WdfAbWREijhzhUFqLzKd7g9q7Ae6YRS1w7T1Wr8p01VH5FIzGLq8R4-fA6DLFuMhtL1lnEEnODMXsxW1Y7JF7laea_kSQqREynf2crFGhCk0Wurlv7-uFIypsXjC8oXnhrpikwWTqlVnX1acts3yP4rkBykb6PPjf-aUf-bov5lHKoy4O6K3BtqvwMH4I7PsqvWaa3CW4XxjU-cLIdyXVtQkzkHMn1Oc31rKEf7fu_rdtC5yWdgn8cwvO_VQtfhgAr4kQq6vNn2373eHw9MVULyWeV9frisd89rk7Teb97wu12-x8" rel="noopener">challenge “Build from the structogram”</a>.</li>
+<li>Nest the blocks like the boxes in the template: what is right of the bar goes into the loop; “yes” goes into “then”, “no” into “else”.</li>
+<li>Press “Run”. If Kiko reaches the goal, the challenge is done.</li>
+</ol>
+<p><strong>Without a computer:</strong> draw a program from chapter 2 as a structogram. Someone plays Kiko from it.</p></div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Practice</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="194282b2" data-block-type="single-choice" data-block-order="9">
+<div class="explainer-exercise explainer-question" id="wo-nach-struktogramm">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-wo-nach-struktogramm" data-id="wo-nach-struktogramm" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Kiko faces right on the board and carries out the structogram. Which square does it end on?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-struktogramm-wo-en.svg" alt="A structogram: repeat 2 times, inside it move forward, move forward, turn left. Below it, after the loop: move forward." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>The structogram</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-struktogramm-wo.svg" alt="A board with columns 1 to 7 and rows 1 to 7. Kiko stands in column 2, row 6 and faces right on the board. Marked are A in column 4, row 5; B in column 3, row 3; C in column 3, row 4; D in column 2, row 5." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>The board. Dark squares are walls.</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-wo-nach-struktogramm" value="0"> <span>Square A</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-nach-struktogramm" value="1"> <span>Square B</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-nach-struktogramm" value="2"> <span>Square C</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-nach-struktogramm" value="3"> <span>Square D</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Square A</strong></p><p>That would be after one pass and the box below. But the loop runs 2 times.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Square B</strong></p><p>You counted the last box as part of the loop. It stands below it, not to the right of the bar.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Square C</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: 2 squares right, turn left, 2 squares up, turn left, then 1 square left.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Square D</strong></p><p>That would be after 3 passes and the box below. But the top says “repeat 2 times”.</p></li>
+</ul>
+<p class="question-explanation">First the whole body runs twice, then the box below it once.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Square A</strong></p><p>That would be after one pass and the box below. But the loop runs 2 times.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Square B</strong></p><p>You counted the last box as part of the loop. It stands below it, not to the right of the bar.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Square C</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: 2 squares right, turn left, 2 squares up, turn left, then 1 square left.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Square D</strong></p><p>That would be after 3 passes and the box below. But the top says “repeat 2 times”.</p></li>
+</ul>
+<p class="question-explanation">First the whole body runs twice, then the box below it once.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"wo-nach-struktogramm","text":"Kiko faces right on the board and carries out the structogram. Which square does it end on?","explanation":"First the whole body runs twice, then the box below it once.","links":[],"material":[{"type":"figure","image":"images/kiko-struktogramm-wo-en.svg","alt":"A structogram: repeat 2 times, inside it move forward, move forward, turn left. Below it, after the loop: move forward.","caption":"The structogram","source":"own drawing after lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-struktogramm-wo.svg","alt":"A board with columns 1 to 7 and rows 1 to 7. Kiko stands in column 2, row 6 and faces right on the board. Marked are A in column 4, row 5; B in column 3, row 3; C in column 3, row 4; D in column 2, row 5.","caption":"The board. Dark squares are walls.","source":"own drawing, Kiko after lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"single-choice","options":[{"text":"Square A","correct":false,"info":"That would be after one pass and the box below. But the loop runs 2 times."},{"text":"Square B","correct":false,"info":"You counted the last box as part of the loop. It stands below it, not to the right of the bar."},{"text":"Square C","correct":true,"info":"Right: 2 squares right, turn left, 2 squares up, turn left, then 1 square left."},{"text":"Square D","correct":false,"info":"That would be after 3 passes and the box below. But the top says “repeat 2 times”."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="dc770b2a" data-block-type="ordering" data-block-order="10">
+<div class="explainer-exercise explainer-question" id="struktogramm-zeichnen">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-struktogramm-zeichnen" data-id="struktogramm-zeichnen" data-type="ordering">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Selin draws the structogram for these blocks. In which order does she draw the boxes, from top to bottom?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-struktogramm-zeichnen-bloecke-en.svg" alt="Blocks: turn left. Then repeat 2 times, inside it move forward and turn right. After that, outside the loop: move forward." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>The blocks</p></figcaption></figure></div>
+<p class="question-hint">Give each entry its place: 1 for the first.</p>
+<ul class="question-pairs">
+<li><label><span>box with a bar, “repeat 2 times” at the top</span> <select name="frage-struktogramm-zeichnen-1" data-item="1"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option><option value="4">Place 5</option></select></label></li>
+<li><label><span>box “turn left”</span> <select name="frage-struktogramm-zeichnen-0" data-item="0"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option><option value="4">Place 5</option></select></label></li>
+<li><label><span>below the box with the bar: “move forward”</span> <select name="frage-struktogramm-zeichnen-4" data-item="4"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option><option value="4">Place 5</option></select></label></li>
+<li><label><span>right of the bar: “move forward”</span> <select name="frage-struktogramm-zeichnen-2" data-item="2"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option><option value="4">Place 5</option></select></label></li>
+<li><label><span>right of the bar: “turn right”</span> <select name="frage-struktogramm-zeichnen-3" data-item="3"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option><option value="4">Place 5</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> 1. box “turn left”, 2. box with a bar, “repeat 2 times” at the top, 3. right of the bar: “move forward”, 4. right of the bar: “turn right”, 5. below the box with the bar: “move forward”</p>
+<p class="question-explanation">What is inside the loop stands right of the bar.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> 1. box “turn left”, 2. box with a bar, “repeat 2 times” at the top, 3. right of the bar: “move forward”, 4. right of the bar: “turn right”, 5. below the box with the bar: “move forward”</p>
+<p class="question-explanation">What is inside the loop stands right of the bar.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"struktogramm-zeichnen","text":"Selin draws the structogram for these blocks. In which order does she draw the boxes, from top to bottom?","explanation":"What is inside the loop stands right of the bar.","links":[],"material":[{"type":"figure","image":"images/kiko-struktogramm-zeichnen-bloecke-en.svg","alt":"Blocks: turn left. Then repeat 2 times, inside it move forward and turn right. After that, outside the loop: move forward.","caption":"The blocks","source":"own drawing after lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"ordering","items":["box “turn left”","box with a bar, “repeat 2 times” at the top","right of the bar: “move forward”","right of the bar: “turn right”","below the box with the bar: “move forward”"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="7d92dcc8" data-block-type="single-choice" data-block-order="11">
+<div class="explainer-exercise explainer-question" id="welches-struktogramm">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-welches-struktogramm" data-id="welches-struktogramm" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Which structogram says exactly the same as the blocks?</legend>
+<div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-struktogramm-passt-bloecke-en.svg" alt="Blocks: repeat 3 times, inside it move forward and turn left. After that, outside the loop: move forward." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>The blocks</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-struktogramm-passt-a-en.svg" alt="Structogram A: repeat 3 times, inside it move forward. Below it turn left and move forward." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Structogram A</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-struktogramm-passt-b-en.svg" alt="Structogram B: repeat 3 times, inside it move forward and turn left. Below it move forward." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Structogram B</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-struktogramm-passt-c-en.svg" alt="Structogram C: repeat 3 times, inside it move forward, turn left and move forward." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Structogram C</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-welches-struktogramm" value="0"> <span>Structogram A</span></label>
+<label class="question-option"><input type="radio" name="frage-welches-struktogramm" value="1"> <span>Structogram B</span></label>
+<label class="question-option"><input type="radio" name="frage-welches-struktogramm" value="2"> <span>Structogram C</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Structogram A</strong></p><p>Here “turn left” is below the loop, so only once.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Structogram B</strong> <span class="question-badge question-badge-right">right answer</span></p><p>To the right of the bar are exactly the two blocks from the loop, and below it the last “move forward”.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Structogram C</strong></p><p>Here the last “move forward” is right of the bar and would run 3 times.</p></li>
+</ul>
+<p class="question-explanation">What matters is what is to the right of the bar and what is below it.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Structogram A</strong></p><p>Here “turn left” is below the loop, so only once.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Structogram B</strong> <span class="question-badge question-badge-right">right answer</span></p><p>To the right of the bar are exactly the two blocks from the loop, and below it the last “move forward”.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Structogram C</strong></p><p>Here the last “move forward” is right of the bar and would run 3 times.</p></li>
+</ul>
+<p class="question-explanation">What matters is what is to the right of the bar and what is below it.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"welches-struktogramm","text":"Which structogram says exactly the same as the blocks?","explanation":"What matters is what is to the right of the bar and what is below it.","links":[],"material":[{"type":"figure","image":"images/kiko-struktogramm-passt-bloecke-en.svg","alt":"Blocks: repeat 3 times, inside it move forward and turn left. After that, outside the loop: move forward.","caption":"The blocks","source":"own drawing after lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-struktogramm-passt-a-en.svg","alt":"Structogram A: repeat 3 times, inside it move forward. Below it turn left and move forward.","caption":"Structogram A","source":"own drawing after lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-struktogramm-passt-b-en.svg","alt":"Structogram B: repeat 3 times, inside it move forward and turn left. Below it move forward.","caption":"Structogram B","source":"own drawing after lernapps.net/coding","licence":"CC-BY-4.0"},{"type":"figure","image":"images/kiko-struktogramm-passt-c-en.svg","alt":"Structogram C: repeat 3 times, inside it move forward, turn left and move forward.","caption":"Structogram C","source":"own drawing after lernapps.net/coding","licence":"CC-BY-4.0"}],"type":"single-choice","options":[{"text":"Structogram A","correct":false,"info":"Here “turn left” is below the loop, so only once."},{"text":"Structogram B","correct":true,"info":"To the right of the bar are exactly the two blocks from the loop, and below it the last “move forward”."},{"text":"Structogram C","correct":false,"info":"Here the last “move forward” is right of the bar and would run 3 times."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="5633625f" data-block-type="generated" data-block-order="12">
+<div class="explainer-exercise explainer-generated" id="verschachtelt-zaehlen">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="explainer-live" hidden></div>
+<p class="explainer-worked-intro">Three worked tasks, each with its solution:</p>
+<ol class="explainer-worked"><li class="explainer-worked-task"><p class="explainer-task-number">Task no. 1</p><p class="explainer-task">A structogram has the box “repeat 3 times” on the outside. To the right of its bar is a second box “repeat 5 times”, and to the right of that bar is only “move forward”. How many times does Kiko move forward?</p><details class="explainer-hint"><summary>Hint</summary><p>First count how often Kiko moves forward in one single outer pass.</p></details><details class="explainer-solution"><summary>Solution</summary><ol class="explainer-steps"><li>One outer pass: the inner loop makes Kiko move forward 5 times.</li><li>3 outer passes: 3 · 5 = 15.</li></ol><p><strong>Right answer:</strong> 15</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Task no. 2</p><p class="explainer-task">A structogram has the box “repeat 5 times” on the outside. To the right of its bar is a second box “repeat 3 times”, and to the right of that bar is only “move forward”. How many times does Kiko move forward?</p><details class="explainer-hint"><summary>Hint</summary><p>First count how often Kiko moves forward in one single outer pass.</p></details><details class="explainer-solution"><summary>Solution</summary><ol class="explainer-steps"><li>One outer pass: the inner loop makes Kiko move forward 3 times.</li><li>5 outer passes: 5 · 3 = 15.</li></ol><p><strong>Right answer:</strong> 15</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Task no. 3</p><p class="explainer-task">A structogram has the box “repeat 3 times” on the outside. To the right of its bar is a second box “repeat 2 times”, and to the right of that bar is only “move forward”. How many times does Kiko move forward?</p><details class="explainer-hint"><summary>Hint</summary><p>First count how often Kiko moves forward in one single outer pass.</p></details><details class="explainer-solution"><summary>Solution</summary><ol class="explainer-steps"><li>One outer pass: the inner loop makes Kiko move forward 2 times.</li><li>3 outer passes: 3 · 2 = 6.</li></ol><p><strong>Right answer:</strong> 6</p></details></li></ol>
+<script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"en","spec":{"type":"generated","id":"verschachtelt-zaehlen","given":{"a":{"int":[2,5]},"b":{"int":[2,5]}},"where":["a != b","a * b != a + b"],"task":{"text":{"de":"Ein Struktogramm hat außen den Kasten „wiederhole {{a}} mal“. Rechts von seinem Balken steht ein zweiter Kasten „wiederhole {{b}} mal“, und rechts von dessen Balken steht nur „gehe vorwärts“. Wie oft geht Kiko vorwärts?","en":"A structogram has the box “repeat {{a}} times” on the outside. To the right of its bar is a second box “repeat {{b}} times”, and to the right of that bar is only “move forward”. How many times does Kiko move forward?"}},"answer":{"value":"a * b","compare":{"number":{"format":"integer"}}},"mistakes":[{"value":"a + b","message":{"de":"Du hast addiert. In jedem der {{a}} äußeren Durchläufe läuft die innere Wiederholung {{b}}-mal.","en":"You added. In each of the {{a}} outer passes the inner loop runs {{b}} times."}},{"value":"a","message":{"de":"Das sind nur die äußeren Durchläufe. In jedem davon geht Kiko {{b}}-mal vorwärts.","en":"Those are only the outer passes. In each of them Kiko moves forward {{b}} times."}},{"value":"b","message":{"de":"Das ist nur ein äußerer Durchlauf. Die äußere Wiederholung läuft {{a}}-mal.","en":"That is only one outer pass. The outer loop runs {{a}} times."}}],"hint":{"de":"Zähl zuerst, wie oft Kiko in einem einzigen äußeren Durchlauf vorwärts geht.","en":"First count how often Kiko moves forward in one single outer pass."},"steps":[{"de":"Ein äußerer Durchlauf: Die innere Wiederholung lässt Kiko {{b}}-mal vorwärts gehen.","en":"One outer pass: the inner loop makes Kiko move forward {{b}} times."},{"de":"{{a}} äußere Durchläufe: {{a}} · {{b}} = {{answer}}.","en":"{{a}} outer passes: {{a}} · {{b}} = {{answer}}."}]},"templates":{"en":{"task":"A structogram has the box “repeat ⟦a⟧ times” on the outside. To the right of its bar is a second box “repeat ⟦b⟧ times”, and to the right of that bar is only “move forward”. How many times does Kiko move forward?","steps":["One outer pass: the inner loop makes Kiko move forward ⟦b⟧ times.","⟦a⟧ outer passes: ⟦a⟧ · ⟦b⟧ = ⟦answer⟧."],"hint":"First count how often Kiko moves forward in one single outer pass.","messages":["You added. In each of the ⟦a⟧ outer passes the inner loop runs ⟦b⟧ times.","Those are only the outer passes. In each of them Kiko moves forward ⟦b⟧ times.","That is only one outer pass. The outer loop runs ⟦a⟧ times."]}},"data":{},"seeds":[1,2,3,4,5,7,10,11,12,17,23,28],"texts":{"newTask":"New task","practice":"Practise yourself, with new tasks each time:","hint":"Hint","solution":"Solution","taskNumber":"Task no. {n}"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="3b2e185c" data-block-type="true-false" data-block-order="13">
+<div class="explainer-exercise explainer-question" id="beide-seiten">
+<p class="explainer-exercise-label">Exercise</p>
+<div class="question" id="frage-beide-seiten" data-id="beide-seiten" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">A selection “wall ahead?” has “turn left” under “yes” and “move forward” under “no”. Ben says: “Kiko does the yes side first, then the no side.” Is that true?</legend>
+<label class="question-option"><input type="radio" name="frage-beide-seiten" value="true"> <span>True</span></label>
+<label class="question-option"><input type="radio" name="frage-beide-seiten" value="false"> <span>False</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Right answer:</strong> The statement is false.</p>
+<p class="question-explanation">Kiko does only one side: turn left if there is a wall ahead, otherwise move forward.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Check</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Solution</summary>
+<p><strong>Right answer:</strong> The statement is false.</p>
+<p class="question-explanation">Kiko does only one side: turn left if there is a wall ahead, otherwise move forward.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"en","question":{"id":"beide-seiten","text":"A selection “wall ahead?” has “turn left” under “yes” and “move forward” under “no”. Ben says: “Kiko does the yes side first, then the no side.” Is that true?","explanation":"Kiko does only one side: turn left if there is a wall ahead, otherwise move forward.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="weiter">What comes next</h2>
+<div class="explainer-block" data-block="weiter/1" data-block-id="87d4e73e" data-block-type="text" data-block-order="14">
+<div class="block-text"><p><strong>Lea</strong> writes: “I like arrows better. Is there a drawing where you follow a path?” Yes: the flowchart, on the next page.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Found a mistake or have an idea for this app?</span> <button type="button" class="explainer-feedback-switch">Give feedback on “Algorithms and programs”</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Page through"><a rel="prev" href="../../../en/bloecke/bedingte-wiederholung/">Back: Condition-controlled loop</a><a rel="next" href="../../../en/darstellen/programmablaufplan/">Next: Flowchart</a></nav>
+</div>
+</div>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Help</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Collapse the bar" title="Collapse the bar"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Expand the feedback bar</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">How to give feedback</h3>
+<ol><li>Go through the pages. Every paragraph, figure and exercise shows “Note”.</li><li>If you mark text in the block first, the note quotes it.</li><li>When you are done, choose “Open an issue on GitHub”. The app copies your notes, and you paste them into the issue. You need a GitHub account for this.</li></ol>
+<p class="explainer-feedback-privacy">Your notes stay in this browser on this device only. The app sends nothing. If you clear the browser's data, the notes are gone.</p>
+<p><button type="button" class="explainer-feedback-help-done">Got it</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">New note on</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Your note</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Save</button> <button type="button" class="explainer-feedback-cancel">Cancel</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Copy</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Open an issue on GitHub</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text to copy" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Delete all …</button>
+<span class="explainer-feedback-local">Kept in this browser only</span>
+<button type="button" class="explainer-feedback-off">End</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithms and programs","root":"../../../en/","repository":"lernapps/informatik-algorithmen","revision":"f5054bb","page":{"title":"Structogram","order":7}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
+  </body>
+</html>

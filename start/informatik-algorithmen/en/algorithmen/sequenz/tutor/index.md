@@ -128,10 +128,10 @@ Your first sequence has taken Kiko to the goal. That ends the chapter. **Mia** w
 - Task: Kiko faces up the board. Which sequence takes it to the goal? (For short: forward, left, right.)
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ forward, forward, right, forward, forward, forward – Right: 2 squares up, turn right, 3 squares to the goal.
   - ✗ forward, forward, left, forward, forward, forward – Turning left makes Kiko face the wall. From its point of view the goal is on the right.
   - ✗ forward, forward, forward, right, forward, forward – On the third “forward” Kiko walks into the wall. The bend comes after 2 squares.
   - ✗ right, forward, forward, forward, forward, forward – The cards are right, the order is not: Kiko walks into the wall.
+  - ✓ forward, forward, right, forward, forward, forward – Right: 2 squares up, turn right, 3 squares to the goal.
 - Solution: forward, forward, right, forward, forward, forward
 - Explanation: First go straight to the bend, then turn, then go on to the goal.
 - Link: [../?via=tutor#welche-folge](../?via=tutor#welche-folge)

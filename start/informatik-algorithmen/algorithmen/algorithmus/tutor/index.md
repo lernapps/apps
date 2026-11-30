@@ -43,7 +43,7 @@ Eine genaue Anleitung aus Schritten, die eine Aufgabe löst: Algorithmen im Allt
 
 ### Ali sucht den Computerraum
 
-Die Klasse 7b, alle 12 oder 13 Jahre alt, hat einen Klassenchat. Am ersten Schultag:
+Die Klasse 7b, alle 12 oder 13 Jahre alt, hat einen Klassenchat; darin schreiben unter anderen Ali, Jona, Selin, Mia, Tom, Ben und Lea. Am ersten Schultag:
 
 **Ali:** Hi, ich bin neu 👋 Wo ist morgen Informatik?
 
@@ -97,9 +97,9 @@ Du kannst jetzt erklären, was ein Algorithmus ist, und einen Weg als Schritte a
 - Aufgabe: Ali kennt die Schule noch nicht. Mit welcher Beschreibung findet er Raum 112 sicher?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Selins vier Schritte – Jeder Schritt sagt genau, was Ali tun soll, und die Reihenfolge ist klar. Er muss nichts raten.
   - ✗ Jonas „Einfach rein, dann irgendwo links“ – „Irgendwo links“ kann vieles heißen: Ali muss raten, wo er abbiegen soll.
   - ✗ „Raum 112 ist im 1. Stock.“ – Das stimmt, sagt aber nicht, was Ali tun soll. Wo die Treppe ist, weiß er nicht.
+  - ✓ Selins vier Schritte – Jeder Schritt sagt genau, was Ali tun soll, und die Reihenfolge ist klar. Er muss nichts raten.
   - ✗ „Frag im Gang einfach jemanden.“ – Damit wird die Aufgabe nur weitergeschoben. Wie Ali den Raum findet, steht nicht darin.
 - Lösung: Selins vier Schritte
 - Erklärung: Selins Nachricht besteht aus Schritten, die Ali nacheinander ausführen kann, bis er am Ziel ist.

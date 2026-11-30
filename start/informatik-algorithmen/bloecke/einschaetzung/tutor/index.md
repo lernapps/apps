@@ -53,6 +53,30 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Zählschleife“ · Aufgaben A5, A6
 - „Bedingte Wiederholung“ · Aufgaben A7, A8
 
+### Kapitel „Algorithmen aufschreiben“
+
+- Selbsteinschätzung des Kapitels
+- „Struktogramm“
+- „Programmablaufplan“
+- „Pseudocode“
+- „Darstellungen überführen“
+
+### Kapitel „Von Blöcken zu Text“
+
+- Selbsteinschätzung des Kapitels
+- „Textbasierte Programmierung“
+- „Algorithmus ausführen“
+- „Quelltext ändern“
+- „Programm testen“
+
+### Kapitel „Variablen und Unterprogramme“
+
+- Selbsteinschätzung des Kapitels
+- „Das brauchst du hier“
+- „Variable“
+- „Unterprogramme“
+- „Parameter“
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe was-macht-das-programm der Seite „Programmieren mit Blöcken“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

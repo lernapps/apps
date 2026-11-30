@@ -111,10 +111,10 @@ Du kannst jetzt ein Programm aus Blöcken bauen, laufen lassen und debuggen. **L
 - Aufgabe: Toms Programm soll Kiko zum Ziel bringen, aber Kiko läuft gegen eine Wand. Welcher Block ist falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Block 3 – Nach zwei Schritten muss Kiko im Bild nach unten. Dafür dreht er sich nach rechts, nicht nach links.
   - ✗ Block 6 – Dieser Block stimmt. Kiko schaut dann im Bild nach unten, und nach links gedreht schaut er zum Ziel.
   - ✗ Block 2 – Zwei Schritte geradeaus passen, die Kurve kommt nach dem zweiten Feld.
   - ✗ Block 7 – Bis Block 7 kommt Kiko gar nicht. Er läuft schon vorher gegen die Wand.
+  - ✓ Block 3 – Nach zwei Schritten muss Kiko im Bild nach unten. Dafür dreht er sich nach rechts, nicht nach links.
 - Lösung: Block 3
 - Erklärung: Geh das Programm Block für Block durch. Bei Block 3 schaut Kiko nach links gedreht im Bild nach oben, und bei Block 4 läuft er gegen die Wand.
 - Link: [../?via=tutor#welcher-block-falsch](../?via=tutor#welcher-block-falsch)

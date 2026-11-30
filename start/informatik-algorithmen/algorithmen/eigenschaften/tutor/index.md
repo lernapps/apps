@@ -98,8 +98,8 @@ Du kannst jetzt mit vier Fragen prüfen, ob eine Anleitung ein Algorithmus ist. 
 - Aufgabe: Was ist an Toms Karte „gehe ein Stück“ das Problem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Jede und jeder versteht etwas anderes darunter. – Ein Feld? Drei Felder? Bis zur Wand? Wer die Karte ausführt, muss raten.
   - ✗ Kiko kann das gar nicht. – Gehen kann Kiko. Unklar ist nur, wie weit. Das gilt für „spring über die Wand“.
+  - ✓ Jede und jeder versteht etwas anderes darunter. – Ein Feld? Drei Felder? Bis zur Wand? Wer die Karte ausführt, muss raten.
   - ✗ Kiko hört dann nie mehr auf. – Ein Stück ist irgendwann gegangen. Nie aufhören würde Kiko bei Toms dritter Karte.
   - ✗ Die Karte hat zu viele Wörter. – Die Karte ist kurz. Es kommt nicht auf die Länge an, sondern darauf, ob sie klar ist.
 - Lösung: Jede und jeder versteht etwas anderes darunter.
