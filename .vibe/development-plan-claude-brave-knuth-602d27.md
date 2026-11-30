@@ -166,3 +166,4 @@ SQL (#498) ist ein Grenzfall.
 - Für Nachtrag 8 (Rückmeldung des Erstellers über coding): Aufträge, die etwas Neues verlangen, in nummerierten Schritten (was tun, wann „Start“/„Prüfen“); bei Vorhersage-Tabellen allgemein melden, wenn die Zahl der Felder nicht zu den Durchläufen passt.
 - app-templates (#504): string-Props werden auf HTML-Tags geprüft, auch @verbatim und Datendateien → Prop-Art `@code html` erbeten.
 - coding (#504): challenge-check.v1.mjs prüft html-Lösungen nicht; Syntaxprüfung meldet Attribut im End-Tag nicht.
+- Regeländerung (für Nachtrag 8): Pseudocode-Schlüsselwörter wie in `coding` groß (WIEDERHOLE … MAL, SOLANGE … TUE, WENN … DANN … SONST); klein ist auch richtig. Englisch: structogram (Nassi-Shneiderman diagram), flowchart.
