@@ -167,3 +167,4 @@ SQL (#498) ist ein Grenzfall.
 - app-templates (#504): string-Props werden auf HTML-Tags geprüft, auch @verbatim und Datendateien → Prop-Art `@code html` erbeten.
 - coding (#504): challenge-check.v1.mjs prüft html-Lösungen nicht; Syntaxprüfung meldet Attribut im End-Tag nicht.
 - Regeländerung (für Nachtrag 8): Pseudocode-Schlüsselwörter wie in `coding` groß (WIEDERHOLE … MAL, SOLANGE … TUE, WENN … DANN … SONST); klein ist auch richtig. Englisch: structogram (Nassi-Shneiderman diagram), flowchart.
+- #496-Retro: Bausteinsätze mit zwei Verben beide üben; Lernenden-Prüfer löst Werkstatt-Aufgaben selbst (Chromium mit proxy HTTPS_PROXY); nach jedem Erklärblock die folgende Übung gegenlesen; Beispielwerte ohne Zufallstreffer; app-templates von Hand heben.
