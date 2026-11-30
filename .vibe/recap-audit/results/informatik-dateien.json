@@ -1,0 +1,63 @@
+{
+ "repo": "informatik-dateien",
+ "verdict": "both",
+ "dependencies": [
+  {
+   "kind": "term",
+   "term": "Knoten",
+   "recapQuote": "Knoten: ein Kästchen im Baum",
+   "recapFile": "informatik-dateien/src/ordnen/das-brauchst-du.yaml",
+   "firstPageQuote": "Im Baum hängt dann ein Knoten unter einem Knoten.",
+   "firstPageFile": "informatik-dateien/src/ordnen/ordner-und-dateien.yaml",
+   "severity": "minor"
+  },
+  {
+   "kind": "term",
+   "term": "Blatt",
+   "recapQuote": "Blatt: ein Knoten ohne Knoten darunter",
+   "recapFile": "informatik-dateien/src/ordnen/das-brauchst-du.yaml",
+   "firstPageQuote": "Ganz unten die **Dateien** mit gestricheltem Rand, das sind die Blätter.",
+   "firstPageFile": "informatik-dateien/src/ordnen/ordner-und-dateien.yaml",
+   "severity": "minor"
+  },
+  {
+   "kind": "term",
+   "term": "Wurzel",
+   "recapQuote": "Wurzel: der oberste Knoten",
+   "recapFile": "informatik-dateien/src/ordnen/das-brauchst-du.yaml",
+   "firstPageQuote": "oben die Wurzel (hellblau), das ist das Tablet selbst.",
+   "firstPageFile": "informatik-dateien/src/ordnen/ordner-und-dateien.yaml",
+   "severity": "minor"
+  }
+ ],
+ "newContentOnRecap": [
+  {
+   "what": "Abbildung gläserner Computer mit Festspeicher 'Hier liegen Mias Dateien' (Material/Schauplatz Tablet)",
+   "quote": "Der gläserne Computer: ein Tablet aus Glas. Das orange Kästchen (3) ist der Festspeicher.",
+   "file": "informatik-dateien/src/ordnen/das-brauchst-du.yaml"
+  },
+  {
+   "what": "Figuren und Schauplatz: Zimmerplan Klassenfahrt Seeberg, Mia, Selin, Jona, Klasse 6b",
+   "quote": "Der Zimmerplan von Mias Klassenfahrt an den Seeberg: die Kinder der 6b, unter ihnen Mia und ihre Freunde Selin und Jona.",
+   "file": "informatik-dateien/src/ordnen/das-brauchst-du.yaml"
+  },
+  {
+   "what": "App-spezifische Rechenkonvention 1000 statt 1024 (Notation/Material für die Seite Speicherorte vergleichen)",
+   "quote": "Die Einheiten, wie wir in dieser App rechnen",
+   "file": "informatik-dateien/src/ordnen/das-brauchst-du.yaml"
+  },
+  {
+   "what": "Bedienung Ausschneiden/Einfügen/Speichern als Mini-Erklärung mit Ausblick auf das Kapitel",
+   "quote": "**Ausschneiden** merkt sich etwas, damit du es woanders hinlegen kannst.",
+   "file": "informatik-dateien/src/ordnen/das-brauchst-du.yaml"
+  }
+ ],
+ "recapSize": {
+  "blocks": 9,
+  "exercises": 0
+ },
+ "proposedFix": "move-to-first-page",
+ "fixDetail": "Wurzel/Knoten/Blatt sind auf der ersten Seite nur teilweise erklärt: in ordner-und-dateien.yaml, Abschnitt idee, Text 'Mia macht für alles ... einen Ordner' den Satz ergänzen 'Ein Kästchen im Baum heißt Knoten; ein Knoten ohne Knoten darunter heißt Blatt.' Die Abbildung glaeserner-computer.svg und der Zimmerplan baum-zimmer.svg gehören nicht auf die recap-Seite; baum-zimmer (Selin, Jona, Seeberg) in die erste Seite oder in die Seite, die Selin/Seeberg braucht (dateipfad). Einheitentabelle 1000-basiert nach speicherorte.yaml verschieben. Danach recap auf Ich-kann-Sätze kürzen. Mia, 6b und Tablet nennt appIntro bereits.",
+ "machineEditable": "partly",
+ "notes": "Erste Seite ist weitgehend verständlich (Ordnerbaum selbst erklärt, Ausschneiden/Einfügen im Abschnitt ausprobieren erklärt, Mia im Einstieg-Bild). Einzige echte Lücke: Knoten wird nur im recap definiert, und 'Dafür brauchst du den Baum wieder' / 'den du schon kennst' setzt Baum-Begriffe voraus. Die Einheitentabelle (1000er-Schritte) und die Festspeicher-Abbildung sind Material, das nicht auf eine recap-Seite gehört; speicherorte.yaml nicht geprüft, daher Zielort der Tabelle ist angenommen (recap sagt selbst 'Du brauchst sie auf der Seite „Speicherorte vergleichen“')."
+}
