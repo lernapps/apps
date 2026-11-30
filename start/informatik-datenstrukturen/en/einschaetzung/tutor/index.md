@@ -47,6 +47,13 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “A graph made of pages” · Tasks A6, A7
 - “Class 7b's town guide” · Tasks A8, A9, A10
 
+### Chapter “Data in a row: the array”
+
+- self-assessment of the chapter
+- “What you need here”
+- “Lockers with numbers” · Tasks A11, A12, A13, A14
+- “Going through every locker” · Tasks A15, A16, A17
+
 ## The tasks of this self-assessment
 
 - A1: exercise freundesnetz-bauen of the page “From tree to graph”
@@ -59,3 +66,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A8: exercise sackgasse of the page “Class 7b's town guide” (always the same task, on its page too: right may be remembered)
 - A9: exercise stadtfuehrer-bauen of the page “Class 7b's town guide”
 - A10: exercise quellenangabe-vollstaendig of the page “Class 7b's town guide” (always the same task, on its page too: right may be remembered)
+- A11: exercise wert-lesen of the page “Lockers with numbers”
+- A12: exercise wert-lesen of the page “Lockers with numbers”
+- A13: exercise letzter-index of the page “Lockers with numbers” (always the same task, on its page too: right may be remembered)
+- A14: exercise index-von-6 of the page “Lockers with numbers” (always the same task, on its page too: right may be remembered)
+- A15: exercise summe-lesen of the page “Going through every locker” (always the same task, on its page too: right may be remembered)
+- A16: exercise wie-oft of the page “Going through every locker” (always the same task, on its page too: right may be remembered)
+- A17: exercise tauschen-ordnen of the page “Going through every locker” (always the same task, on its page too: right may be remembered)

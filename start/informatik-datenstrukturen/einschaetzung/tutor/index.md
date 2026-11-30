@@ -47,6 +47,13 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Ein Graph aus Seiten“ · Aufgaben A6, A7
 - „Der Stadtführer der 7b“ · Aufgaben A8, A9, A10
 
+### Kapitel „Daten in einer Reihe: das Feld“
+
+- Selbsteinschätzung des Kapitels
+- „Das brauchst du hier“
+- „Fächer mit Nummern“ · Aufgaben A11, A12, A13, A14
+- „Durch alle Fächer gehen“ · Aufgaben A15, A16, A17
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe freundesnetz-bauen der Seite „Vom Baum zum Graphen“
@@ -59,3 +66,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A8: Aufgabe sackgasse der Seite „Der Stadtführer der 7b“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A9: Aufgabe stadtfuehrer-bauen der Seite „Der Stadtführer der 7b“
 - A10: Aufgabe quellenangabe-vollstaendig der Seite „Der Stadtführer der 7b“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A11: Aufgabe wert-lesen der Seite „Fächer mit Nummern“
+- A12: Aufgabe wert-lesen der Seite „Fächer mit Nummern“
+- A13: Aufgabe letzter-index der Seite „Fächer mit Nummern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A14: Aufgabe index-von-6 der Seite „Fächer mit Nummern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A15: Aufgabe summe-lesen der Seite „Durch alle Fächer gehen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A16: Aufgabe wie-oft der Seite „Durch alle Fächer gehen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe tauschen-ordnen der Seite „Durch alle Fächer gehen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

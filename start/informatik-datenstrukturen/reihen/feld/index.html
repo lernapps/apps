@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" crossorigin src="../../assets/index-DDAyjs91.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
+    <link rel="stylesheet" crossorigin href="../../assets/index-BwO9kFvM.css">
+    <title>Fächer mit Nummern – Netze und Reihen von Daten</title>
+    <meta name="description" content="Das Feld (Array): gleichartige Daten in einer Reihe, Element, Index ab 0 und Länge. Lesen und Schreiben mit feld[i]." />
+    <meta name="lernapps-archetype" content="explainer" />
+    <link rel="alternate" hreflang="de" href="../../reihen/feld/" />
+    <link rel="alternate" hreflang="en" href="../../en/reihen/feld/" />
+  </head>
+  <body>
+    <div class="explainer-progress" role="progressbar" aria-valuenow="7" aria-valuemin="1" aria-valuemax="8" aria-label="Seite 7 von 8"><span class="explainer-progress-fill" style="width: 88%"></span></div>
+<header class="page-header"><nav class="page-languages" aria-label="Sprache"><ul><li><a href="../../reihen/feld/" hreflang="de" lang="de" aria-current="page">Deutsch</a></li><li><a href="../../en/reihen/feld/" hreflang="en" lang="en">English</a></li></ul></nav></header>
+<div class="explainer-layout">
+<aside class="explainer-sidebar">
+<details class="explainer-nav">
+<summary class="explainer-nav-toggle"><span class="explainer-nav-burger" aria-hidden="true">☰</span><span>Inhalt</span></summary>
+<nav class="explainer-nav-body" aria-label="Lernweg">
+<p class="explainer-nav-overview"><a href="../../">← Übersicht</a></p>
+<ol class="explainer-nav-chapters"><li><details class="explainer-nav-chapter"><summary>Netze aus Knoten und Links</summary><ul class="explainer-nav-pages"><li class="explainer-nav-recap"><a href="../../netze/das-brauchst-du/" data-page-key="netze/das-brauchst-du">Das brauchst du hier</a></li><li><a href="../../netze/graph/" data-page-key="netze/graph">Vom Baum zum Graphen</a></li><li><a href="../../netze/pfeile/" data-page-key="netze/pfeile">Kanten mit Richtung</a></li><li><a href="../../netze/hypertext/" data-page-key="netze/hypertext">Ein Graph aus Seiten</a></li><li><a href="../../netze/stadtfuehrer/" data-page-key="netze/stadtfuehrer">Der Stadtführer der 7b</a></li></ul></details></li><li><details class="explainer-nav-chapter" open><summary>Daten in einer Reihe: das Feld</summary><ul class="explainer-nav-pages"><li class="explainer-nav-recap"><a href="../../reihen/das-brauchst-du/" data-page-key="reihen/das-brauchst-du">Das brauchst du hier</a></li><li><a href="../../reihen/feld/" data-page-key="reihen/feld" aria-current="page">Fächer mit Nummern</a></li><li><a href="../../reihen/werkstatt/" data-page-key="reihen/werkstatt">Durch alle Fächer gehen</a></li></ul></details></li></ol>
+<p class="explainer-nav-footer"><a href="../../glossar/">Glossar</a></p>
+</nav>
+</details>
+</aside>
+<div class="explainer-content">
+<nav class="explainer-breadcrumbs" aria-label="Du bist hier"><ol><li><a href="../../">Start</a></li><li><a href="../../reihen/">Daten in einer Reihe: das Feld</a></li><li aria-current="page">Fächer mit Nummern</li></ol></nav>
+<main class="explainer" id="inhalt-der-seite" data-task-start="first" data-storage="informatik-datenstrukturen" data-page-key="reihen/feld">
+<div class="explainer-title-row">
+<h1>Fächer mit Nummern</h1>
+<div class="explainer-tutor explainer-tutor-page">
+<details class="explainer-tutor-off">
+<summary>Mit einem KI-Tutor lernen</summary>
+<p>Ein KI-Tutor erklärt dir diese Seite und hilft dir bei den Aufgaben. Wähl deinen Assistenten:</p>
+<p class="explainer-tutor-actions"><span class="explainer-tutor-way" hidden><select class="explainer-tutor-select" aria-label="Assistent"><option value="Claude">Claude</option><option value="ChatGPT">ChatGPT</option><option value="Mistral Vibe" data-hint="Mistral Vibe lädt keine Webseiten, wenn der Link aus einem Knopf kommt. Darum kopieren wir den Satz mit dem Link für dich. Ein Klick auf „Mit Mistral Vibe lernen“ öffnet Mistral Vibe mit einer kurzen Nachricht. Füg danach den kopierten Satz ein (Strg+V, am Mac ⌘+V) und schick ihn ab.">Mistral Vibe</option><option value="copy">Ein anderer: Text kopieren</option></select> <button type="button" class="explainer-tutor-on">Einschalten</button></span> <span class="explainer-tutor-plain"><a class="explainer-tutor-provider" href="https://claude.ai/new" rel="noopener" target="_blank">Mit Claude öffnen</a> <a class="explainer-tutor-provider" href="https://chatgpt.com/" rel="noopener" target="_blank">Mit ChatGPT öffnen</a> <a class="explainer-tutor-provider" href="https://chat.mistral.ai/chat" rel="noopener" target="_blank">Mit Mistral Vibe öffnen</a></span></p>
+<p class="explainer-tutor-hint" role="status" aria-live="polite" hidden></p>
+<p class="explainer-tutor-note">Du nutzt dein eigenes Konto beim Anbieter. Der Assistent ist kein Angebot von lernapps.net: lernapps liefert nur Inhalte und Aufgaben. Die Wahl gilt für alle Seiten, nur auf diesem Gerät.</p>
+<p><a class="explainer-tutor-guide" href="../../reihen/feld/tutor/">Ansehen, was dein Tutor zu dieser Seite bekommt</a></p>
+</details>
+<p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
+<p class="explainer-tutor-status" role="status" aria-live="polite"></p>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧reihen/feld/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-datenstrukturen","page":{"id":"feld","title":"Fächer mit Nummern","exercises":[{"id":"viertes-fach","section":"einstieg","numbered":false},{"id":"index-von-6","section":"beispiel","numbered":false},{"id":"feld-anlegen","section":"beispiel","numbered":false},{"id":"wert-lesen","section":"uebung","numbered":true},{"id":"letzter-index","section":"uebung","numbered":false},{"id":"feld-laenger","section":"uebung","numbered":false}],"sections":["einstieg","idee","beispiel","unplugged","uebung"]},"tutor":"reihen/feld/tutor/","markdown":"reihen/feld/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+</div>
+</div>
+
+<nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Welche Nummer hat das vierte Fach?</a></li><li><a href="#idee">Feld, Element, Index</a></li><li><a href="#beispiel">Das Feld im Programm</a></li><li><a href="#unplugged">Ein Feld aus Schachteln</a></li><li><a href="#uebung">Übung</a></li></ol></nav>
+<section class="explainer-section">
+<h2 id="einstieg">Welche Nummer hat das vierte Fach?</h2>
+<div class="explainer-block" data-block="einstieg/1" data-block-id="5476fa5f" data-block-type="note" data-block-order="1">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Klassenchat 9b</h3>
+<div class="explainer-block" data-block="einstieg/1/1" data-block-id="7cf56ce6" data-block-type="text" data-block-order="2">
+<div class="block-text"><p><strong>Frau Berg:</strong> Im Informatikraum stehen vier neue Schließfächer. Ich habe sie so nummeriert, wie ein
+Computer zählt.</p>
+<p><strong>Jona:</strong> Und wie zählt ein Computer?</p>
+<p><strong>Frau Berg:</strong> Schau auf die Tür des ersten Fachs. Morgen lege ich in jedes Fach einen Zettel mit einer Zahl.</p></div>
+</div>
+</div>
+</div>
+<div class="explainer-block" data-block="einstieg/2" data-block-id="2a769a73" data-block-type="number" data-block-order="3">
+<div class="explainer-exercise explainer-question" id="viertes-fach">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-viertes-fach" data-id="viertes-fach" data-type="number">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Auf der Tür des ersten Fachs steht eine 0. Die Nummern gehen der Reihe nach weiter. Welche Nummer hat das vierte Fach?</legend>
+<label class="question-number">Deine Antwort <input type="text" inputmode="decimal" autocomplete="off" name="frage-viertes-fach">  </label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> 3</p>
+<p class="question-explanation">Die Nummern sind 0, 1, 2 und 3. Das vierte Fach hat die Nummer 3.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> 3</p>
+<p class="question-explanation">Die Nummern sind 0, 1, 2 und 3. Das vierte Fach hat die Nummer 3.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"viertes-fach","text":"Auf der Tür des ersten Fachs steht eine 0. Die Nummern gehen der Reihe nach weiter. Welche Nummer hat das vierte Fach?","explanation":"Die Nummern sind 0, 1, 2 und 3. Das vierte Fach hat die Nummer 3.","links":[],"type":"number","answer":3,"tolerance":0,"mistakes":[{"answer":4,"message":"So zählst du ab 1. Hier hat das erste Fach die Nummer 0."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="idee">Feld, Element, Index</h2>
+<div class="explainer-block" data-block="idee/1" data-block-id="0ae67dff" data-block-type="text" data-block-order="4">
+<div class="block-text"><p>Auf dieser Seite lernst du, wie ein Computer solche Zahlen in einem <strong>Feld</strong> speichert und wie du jedes
+Element über seine Nummer findest.</p></div>
+</div>
+<div class="explainer-block" data-block="idee/2" data-block-id="e13c735f" data-block-type="definition" data-block-order="5">
+<dl class="explainer-definition"><dt><dfn id="begriff-feld-array"><a href="../../glossar/#feld-array">Feld (Array)</a></dfn></dt><dd><p>Ein Feld speichert gleichartige Daten in einer Reihe, zum Beispiel nur Zahlen. Jeder Wert darin heißt Element. Seine Länge steht beim Anlegen fest.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/3" data-block-id="fcfcee78" data-block-type="definition" data-block-order="6">
+<dl class="explainer-definition"><dt><dfn id="begriff-index"><a href="../../glossar/#index">Index</a></dfn></dt><dd><p>Der Index ist die Nummer eines Elements im Feld, wie die Nummer eines Fachs. In Python beginnt er bei 0; es gibt Sprachen, die bei 1 zählen.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/4" data-block-id="8cb57eac" data-block-type="definition" data-block-order="7">
+<dl class="explainer-definition"><dt><dfn id="begriff-laenge-eines-feldes"><a href="../../glossar/#laenge-eines-feldes">Länge eines Feldes</a></dfn></dt><dd><p>Die Länge eines Feldes ist die Anzahl seiner Elemente. Vier Fächer sind ein Feld der Länge 4.</p></dd></dl>
+</div>
+<div class="explainer-block" data-block="idee/5" data-block-id="f2d7a77e" data-block-type="labelled-figure" data-block-order="8">
+<figure class="block-figure block-labelled"><div class="block-labelled-image block-labelled-fill"><img src="../../images/schliessfaecher.svg" alt="Vier Schließfächer nebeneinander. Über den Türen stehen die Nummern 0, 1, 2 und 3. In den Fächern liegen Zettel mit den Zahlen 3, 5, 2 und 6." loading="lazy" decoding="async"><span class="block-marker" style="left: 5%; top: 9%" aria-hidden="true">1</span><span class="block-marker" style="left: 23%; top: 31%" aria-hidden="true">2</span><span class="block-marker" style="left: 50%; top: 90%" aria-hidden="true">3</span><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung, Oliver Jägle. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung, Oliver Jägle. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><ol class="block-legend"><li>Index: die Nummer eines Fachs</li><li>Element: der Wert in einem Fach</li><li>Feld: die ganze Reihe der Fächer</li></ol><figcaption><p>Frau Bergs Fächer am nächsten Tag. Die Marken 1 bis 3 zeigen die Teile eines Feldes; die Klammer unten fasst die ganze Reihe.</p></figcaption></figure>
+</div>
+<div class="explainer-block" data-block="idee/6" data-block-id="f21aa0a3" data-block-type="note" data-block-order="9">
+<div class="explainer-box explainer-note">
+<h3 class="explainer-box-title">Merke</h3>
+<div class="explainer-block" data-block="idee/6/1" data-block-id="faca6a9f" data-block-type="text" data-block-order="10">
+<div class="block-text"><p>Das letzte Element hat den Index <strong>Länge − 1</strong>, weil der Index bei 0 beginnt. Index und Wert sind
+verschiedene Dinge: Der Index ist die Hausnummer, der Wert liegt im Fach. Im Fach mit dem Index 0 liegt
+die 3.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="beispiel">Das Feld im Programm</h2>
+<div class="explainer-block" data-block="beispiel/1" data-block-id="196dcd9f" data-block-type="text" data-block-order="11">
+<div class="block-text"><p>Auf der nächsten Seite programmierst du in der Werkstatt, einer Lern-App von lernapps.net, in Python. Python
+nennt das Feld eine Liste. Wir benutzen sie wie ein Feld: gleichartige Werte, Zugriff über den Index. Die
+Länge bleibt gleich, du änderst nur, was in den Fächern liegt.</p></div>
+</div>
+<div class="explainer-block" data-block="beispiel/2" data-block-id="8fcd9064" data-block-type="code" data-block-order="12">
+<figure class="block-code"><pre role="region" aria-label="Code in python" tabindex="0"><code class="hljs language-python">feld = [<span class="hljs-number">3</span>, <span class="hljs-number">5</span>, <span class="hljs-number">2</span>, <span class="hljs-number">6</span>]
+x = feld[<span class="hljs-number">1</span>]
+feld[<span class="hljs-number">1</span>] = <span class="hljs-number">9</span>
+</code></pre><figcaption>Frau Bergs Fächer als Feld in eckigen Klammern. x = feld[1] liest das Element mit dem Index 1, also ist x danach 5. feld[1] = 9 legt die 9 hinein; danach ist das Feld [3, 9, 2, 6].</figcaption></figure>
+</div>
+<div class="explainer-block" data-block="beispiel/3" data-block-id="5edf7746" data-block-type="single-choice" data-block-order="13">
+<div class="explainer-exercise explainer-question" id="index-von-6">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-index-von-6" data-id="index-von-6" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Das Feld ist feld = [3, 5, 2, 6]. Welchen Index hat die 6?</legend>
+<label class="question-option"><input type="radio" name="frage-index-von-6" value="0"> <span>3</span></label>
+<label class="question-option"><input type="radio" name="frage-index-von-6" value="1"> <span>6</span></label>
+<label class="question-option"><input type="radio" name="frage-index-von-6" value="2"> <span>4</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>3</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Vierte Stelle, ab 0 gezählt: Index 3.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>6</strong></p><p>6 ist der Wert. Der Index ist die Nummer des Fachs, in dem die 6 liegt.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>4</strong></p><p>Die 6 ist das vierte Element, wenn man ab 1 zählt. Der Index zählt ab 0.</p></li>
+</ul>
+<p class="question-explanation">Die 6 ist der Wert im Fach mit dem Index 3.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>3</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Vierte Stelle, ab 0 gezählt: Index 3.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>6</strong></p><p>6 ist der Wert. Der Index ist die Nummer des Fachs, in dem die 6 liegt.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>4</strong></p><p>Die 6 ist das vierte Element, wenn man ab 1 zählt. Der Index zählt ab 0.</p></li>
+</ul>
+<p class="question-explanation">Die 6 ist der Wert im Fach mit dem Index 3.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"index-von-6","text":"Das Feld ist feld = [3, 5, 2, 6]. Welchen Index hat die 6?","explanation":"Die 6 ist der Wert im Fach mit dem Index 3.","links":[],"type":"single-choice","options":[{"text":"3","correct":true,"info":"Vierte Stelle, ab 0 gezählt: Index 3."},{"text":"6","correct":false,"info":"6 ist der Wert. Der Index ist die Nummer des Fachs, in dem die 6 liegt."},{"text":"4","correct":false,"info":"Die 6 ist das vierte Element, wenn man ab 1 zählt. Der Index zählt ab 0."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="beispiel/4" data-block-id="17f0a7a0" data-block-type="single-choice" data-block-order="14">
+<div class="explainer-exercise explainer-question" id="feld-anlegen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-feld-anlegen" data-id="feld-anlegen" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Welche Zeile speichert die Zahlen 3, 5, 2 und 6 als Feld?</legend>
+<label class="question-option"><input type="radio" name="frage-feld-anlegen" value="0"> <span>feld = [3, 5, 2, 6]</span></label>
+<label class="question-option"><input type="radio" name="frage-feld-anlegen" value="1"> <span>feld = (3 5 2 6)</span></label>
+<label class="question-option"><input type="radio" name="frage-feld-anlegen" value="2"> <span>feld[4] = 3, 5, 2, 6</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>feld = [3, 5, 2, 6]</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Eckige Klammern, Werte mit Komma getrennt.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>feld = (3 5 2 6)</strong></p><p>Ein Feld steht in eckigen Klammern, mit Kommas.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>feld[4] = 3, 5, 2, 6</strong></p><p>feld[4] meint ein einzelnes Fach.</p></li>
+</ul>
+<p class="question-explanation">feld = [3, 5, 2, 6] legt ein Feld der Länge 4 an: feld[0] ist 3, feld[3] ist 6.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>feld = [3, 5, 2, 6]</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Eckige Klammern, Werte mit Komma getrennt.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>feld = (3 5 2 6)</strong></p><p>Ein Feld steht in eckigen Klammern, mit Kommas.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>feld[4] = 3, 5, 2, 6</strong></p><p>feld[4] meint ein einzelnes Fach.</p></li>
+</ul>
+<p class="question-explanation">feld = [3, 5, 2, 6] legt ein Feld der Länge 4 an: feld[0] ist 3, feld[3] ist 6.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"feld-anlegen","text":"Welche Zeile speichert die Zahlen 3, 5, 2 und 6 als Feld?","explanation":"feld = [3, 5, 2, 6] legt ein Feld der Länge 4 an: feld[0] ist 3, feld[3] ist 6.","links":[],"type":"single-choice","options":[{"text":"feld = [3, 5, 2, 6]","correct":true,"info":"Eckige Klammern, Werte mit Komma getrennt."},{"text":"feld = (3 5 2 6)","correct":false,"info":"Ein Feld steht in eckigen Klammern, mit Kommas."},{"text":"feld[4] = 3, 5, 2, 6","correct":false,"info":"feld[4] meint ein einzelnes Fach."}]},"rendered":{}}</script>
+</div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="unplugged">Ein Feld aus Schachteln</h2>
+<div class="explainer-block" data-block="unplugged/1" data-block-id="0ff9ebb9" data-block-type="text" data-block-order="15">
+<div class="block-text"><p>Baut in der Klasse ein Feld, ohne Rechner. Ihr braucht fünf Schachteln, Zettel und einen Stift.</p>
+<ol>
+<li>Stellt die Schachteln in eine Reihe und schreibt die Nummern 0 bis 4 darauf.</li>
+<li>Legt in jede Schachtel einen Zettel mit einer Zahl.</li>
+<li>Eine Person gibt Aufträge, die anderen führen sie aus: „Lies Fach 3.“ – „Leg die 7 in Fach 0.“ Beim
+Hineinlegen kommt der alte Zettel heraus: Ein Fach hat immer genau einen Wert.</li>
+<li>Fragt euch: Welche Nummer hat die letzte Schachtel? Gibt es ein Fach 5?</li>
+</ol></div>
+</div>
+</section>
+<section class="explainer-section">
+<h2 id="uebung">Übung</h2>
+<div class="explainer-block" data-block="uebung/1" data-block-id="315179b9" data-block-type="generated" data-block-order="16">
+<div class="explainer-exercise explainer-generated" id="wert-lesen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="explainer-live" hidden></div>
+<p class="explainer-worked-intro">Drei Beispielaufgaben, jede mit ihrer Lösung:</p>
+<ol class="explainer-worked"><li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 1</p><p class="explainer-task">Das Feld ist feld = [8, 14, 9, 13, 16, 15]. Welcher Wert steht in feld[2]?</p><details class="explainer-hint"><summary>Tipp</summary><p>Zähle die Elemente ab 0: das erste hat den Index 0.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Die Indizes beginnen bei 0. Das Element mit dem Index 2 ist das 3. Element von links.</li><li>In feld = [8, 14, 9, 13, 16, 15] steht dort die 9.</li></ol><p><strong>Richtige Antwort:</strong> 9</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 2</p><p class="explainer-task">Das Feld ist feld = [16, 2, 9, 5, 11]. Welcher Wert steht in feld[3]?</p><details class="explainer-hint"><summary>Tipp</summary><p>Zähle die Elemente ab 0: das erste hat den Index 0.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Die Indizes beginnen bei 0. Das Element mit dem Index 3 ist das 4. Element von links.</li><li>In feld = [16, 2, 9, 5, 11] steht dort die 5.</li></ol><p><strong>Richtige Antwort:</strong> 5</p></details></li>
+<li class="explainer-worked-task"><p class="explainer-task-number">Aufgabe Nr. 3</p><p class="explainer-task">Das Feld ist feld = [15, 3, 13, 6, 14, 12]. Welcher Wert steht in feld[2]?</p><details class="explainer-hint"><summary>Tipp</summary><p>Zähle die Elemente ab 0: das erste hat den Index 0.</p></details><details class="explainer-solution"><summary>Lösung</summary><ol class="explainer-steps"><li>Die Indizes beginnen bei 0. Das Element mit dem Index 2 ist das 3. Element von links.</li><li>In feld = [15, 3, 13, 6, 14, 12] steht dort die 13.</li></ol><p><strong>Richtige Antwort:</strong> 13</p></details></li></ol>
+<script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"de","spec":{"type":"generated","id":"wert-lesen","given":{"e":{"pick":1,"from":{"data":"felder"}}},"task":{"text":{"de":"Das Feld ist feld = {{e.feld}}. Welcher Wert steht in feld[{{e.i}}]?","en":"The array is feld = {{e.feld}}. What value is in feld[{{e.i}}]?"}},"answer":{"value":"e.wert","compare":{"number":{"format":"integer"}}},"mistakes":[{"value":"e.vorher","message":{"de":"Du hast ab 1 gezählt. Der Index {{e.i}} gehört zum {{e.stelle}}. Element von links.","en":"You counted from 1. Index {{e.i}} belongs to element number {{e.stelle}} from the left."}},{"value":"e.nachher","message":{"de":"Du bist ein Fach zu weit gegangen. Das ist feld[{{e.i}} + 1].","en":"You went one locker too far. That is feld[{{e.i}} + 1]."}},{"value":"e.i","message":{"de":"Das ist der Index. Gefragt ist der Wert.","en":"That is the index. The question asks for the value."}}],"hint":{"de":"Zähle die Elemente ab 0: das erste hat den Index 0.","en":"Count the elements from 0: the first one has index 0."},"steps":[{"de":"Die Indizes beginnen bei 0. Das Element mit dem Index {{e.i}} ist das {{e.stelle}}. Element von links.","en":"The indices start at 0. The element with index {{e.i}} is element number {{e.stelle}} from the left."},{"de":"In feld = {{e.feld}} steht dort die {{answer}}.","en":"In feld = {{e.feld}} that is the {{answer}}."}]},"templates":{"de":{"task":"Das Feld ist feld = ⟦e.feld⟧. Welcher Wert steht in feld[⟦e.i⟧]?","steps":["Die Indizes beginnen bei 0. Das Element mit dem Index ⟦e.i⟧ ist das ⟦e.stelle⟧. Element von links.","In feld = ⟦e.feld⟧ steht dort die ⟦answer⟧."],"hint":"Zähle die Elemente ab 0: das erste hat den Index 0.","messages":["Du hast ab 1 gezählt. Der Index ⟦e.i⟧ gehört zum ⟦e.stelle⟧. Element von links.","Du bist ein Fach zu weit gegangen. Das ist feld[⟦e.i⟧ + 1].","Das ist der Index. Gefragt ist der Wert."]}},"data":{"felder":[{"feld":"[14, 19, 10, 16, 18]","i":1,"stelle":2,"wert":19,"vorher":14,"nachher":10},{"feld":"[2, 14, 18, 15, 1]","i":2,"stelle":3,"wert":18,"vorher":14,"nachher":15},{"feld":"[11, 16, 13, 9, 1, 14]","i":1,"stelle":2,"wert":16,"vorher":11,"nachher":13},{"feld":"[14, 12, 6, 2, 11]","i":3,"stelle":4,"wert":2,"vorher":6,"nachher":11},{"feld":"[8, 19, 6, 3, 18, 13]","i":4,"stelle":5,"wert":18,"vorher":3,"nachher":13},{"feld":"[2, 10, 19, 9, 11, 5]","i":1,"stelle":2,"wert":10,"vorher":2,"nachher":19},{"feld":"[8, 6, 13, 3, 14, 18]","i":2,"stelle":3,"wert":13,"vorher":6,"nachher":3},{"feld":"[16, 2, 9, 5, 11]","i":3,"stelle":4,"wert":5,"vorher":9,"nachher":11},{"feld":"[1, 7, 12, 5, 15, 6]","i":4,"stelle":5,"wert":15,"vorher":5,"nachher":6},{"feld":"[19, 16, 10, 5, 9, 17]","i":3,"stelle":4,"wert":5,"vorher":10,"nachher":9},{"feld":"[8, 14, 9, 13, 16, 15]","i":2,"stelle":3,"wert":9,"vorher":14,"nachher":13},{"feld":"[5, 4, 13, 18, 3]","i":1,"stelle":2,"wert":4,"vorher":5,"nachher":13},{"feld":"[5, 3, 4, 10, 18, 19]","i":3,"stelle":4,"wert":10,"vorher":4,"nachher":18},{"feld":"[16, 8, 6, 17, 3, 14]","i":4,"stelle":5,"wert":3,"vorher":17,"nachher":14},{"feld":"[15, 3, 13, 6, 14, 12]","i":2,"stelle":3,"wert":13,"vorher":3,"nachher":6},{"feld":"[19, 4, 2, 11, 9, 5]","i":3,"stelle":4,"wert":11,"vorher":2,"nachher":9}]},"seeds":[1,2,3,4,6,8,9,10,13,15,16,18,23,30,39,55],"texts":{"newTask":"Neue Aufgabe","practice":"Übe selbst, mit immer neuen Aufgaben:","hint":"Tipp","solution":"Lösung","taskNumber":"Aufgabe Nr. {n}"}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="6d4a0747" data-block-type="number" data-block-order="17">
+<div class="explainer-exercise explainer-question" id="letzter-index">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-letzter-index" data-id="letzter-index" data-type="number">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Das Feld ist feld = [7, 1, 4, 8, 2, 9]. Welchen Index hat das letzte Element?</legend>
+<label class="question-number">Deine Antwort <input type="text" inputmode="decimal" autocomplete="off" name="frage-letzter-index">  </label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> 5</p>
+<p class="question-explanation">6 Elemente haben die Indizes 0 bis 5.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> 5</p>
+<p class="question-explanation">6 Elemente haben die Indizes 0 bis 5.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"letzter-index","text":"Das Feld ist feld = [7, 1, 4, 8, 2, 9]. Welchen Index hat das letzte Element?","explanation":"6 Elemente haben die Indizes 0 bis 5.","links":[],"type":"number","answer":5,"tolerance":0,"mistakes":[{"answer":6,"message":"6 ist die Länge. Das letzte Element hat den Index Länge − 1."},{"answer":4,"message":"Das ist der Index des vorletzten Elements."},{"answer":9,"message":"9 ist der Wert des letzten Elements. Gefragt ist seine Nummer, der Index."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="afee191d" data-block-type="true-false" data-block-order="18">
+<div class="explainer-exercise explainer-question" id="feld-laenger">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-feld-laenger" data-id="feld-laenger" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Das Feld ist feld = [8, 1, 4]. Nach feld[0] = 7 ist das Feld [7, 8, 1, 4].</legend>
+<label class="question-option"><input type="radio" name="frage-feld-laenger" value="true"> <span>Stimmt</span></label>
+<label class="question-option"><input type="radio" name="frage-feld-laenger" value="false"> <span>Stimmt nicht</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">feld[0] = 7 ersetzt den Wert im Fach 0: [7, 1, 4], weiter drei Elemente.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">feld[0] = 7 ersetzt den Wert im Fach 0: [7, 1, 4], weiter drei Elemente.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"feld-laenger","text":"Das Feld ist feld = [8, 1, 4]. Nach feld[0] = 7 ist das Feld [7, 8, 1, 4].","explanation":"feld[0] = 7 ersetzt den Wert im Fach 0: [7, 1, 4], weiter drei Elemente.","links":[],"hint":"Bekommt das Feld ein neues Fach, oder ändert sich nur, was in Fach 0 liegt?","type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="c66d326b" data-block-type="text" data-block-order="19">
+<div class="block-text"><p>Als Nächstes geht die 9b in die Programmierwerkstatt und lässt den Computer durch alle Fächer gehen.</p></div>
+</div>
+</section>
+<p class="explainer-feedback-invite" hidden><span>Fehler gefunden oder eine Idee für diese App?</span> <button type="button" class="explainer-feedback-switch">Feedback zu „Netze und Reihen von Daten“ geben</button></p>
+</main>
+<nav class="explainer-pager" aria-label="Weiterblättern"><a rel="prev" href="../../reihen/das-brauchst-du/">Zurück: Das brauchst du hier</a><a rel="next" href="../../reihen/werkstatt/">Weiter: Durch alle Fächer gehen</a></nav>
+</div>
+</div>
+<template class="explainer-feedback-template">
+<aside class="explainer-feedback" aria-labelledby="feedback-titel" hidden>
+<div class="explainer-feedback-head">
+<h2 id="feedback-titel">Feedback</h2>
+<button type="button" class="explainer-feedback-help-open" aria-expanded="false" aria-controls="feedback-hilfe">Hilfe</button>
+<button type="button" class="explainer-feedback-collapse" aria-expanded="true" aria-controls="feedback-inhalt" aria-label="Leiste einklappen" title="Leiste einklappen"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+<button type="button" class="explainer-feedback-expand" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Feedback-Leiste ausklappen</span></button>
+<div class="explainer-feedback-body" id="feedback-inhalt">
+<section class="explainer-feedback-help" id="feedback-hilfe" aria-labelledby="feedback-hilfe-titel" hidden>
+<h3 id="feedback-hilfe-titel">So gibst du Feedback</h3>
+<ol><li>Geh die Seiten durch. Bei jedem Absatz, jeder Abbildung und jeder Aufgabe erscheint „Notiz“.</li><li>Markierst du vorher Text im Block, steht er als Zitat in der Notiz.</li><li>Bist du fertig, wähl „Issue auf GitHub öffnen“. Die App kopiert dabei deine Notizen, und du fügst sie im Issue ein. Dafür brauchst du ein GitHub-Konto.</li></ol>
+<p class="explainer-feedback-privacy">Deine Notizen bleiben nur in diesem Browser, auf diesem Gerät. Die App sendet nichts. Wenn du die Browserdaten löschst, sind die Notizen weg.</p>
+<p><button type="button" class="explainer-feedback-help-done">Verstanden</button></p>
+</section>
+<form class="explainer-feedback-form" hidden>
+<p class="explainer-feedback-new">Neue Notiz zu</p>
+<p class="explainer-feedback-where"></p>
+<blockquote class="explainer-feedback-quote" hidden></blockquote>
+<label for="feedback-text">Deine Notiz</label>
+<textarea id="feedback-text" class="explainer-feedback-text" rows="5" required></textarea>
+<p class="explainer-feedback-buttons"><button type="submit" class="explainer-feedback-save">Speichern</button> <button type="button" class="explainer-feedback-cancel">Abbrechen</button></p>
+</form>
+<p class="explainer-feedback-status" role="status" aria-live="polite"></p>
+<section class="explainer-feedback-notes" aria-labelledby="feedback-notizen">
+<h3 id="feedback-notizen" class="explainer-feedback-count"></h3>
+<p class="explainer-feedback-actions"><button type="button" class="explainer-feedback-copy">Kopieren</button> <a class="explainer-feedback-issue" href="#" target="_blank" rel="noopener">Issue auf GitHub öffnen</a></p>
+<textarea class="explainer-feedback-export" readonly rows="6" aria-label="Text zum Kopieren" hidden></textarea>
+<div class="explainer-feedback-list"></div>
+</section>
+</div>
+<div class="explainer-feedback-foot">
+<button type="button" class="explainer-feedback-delete-all">Alle löschen …</button>
+<span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
+<button type="button" class="explainer-feedback-off">Beenden</button>
+</div>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"812dffc","page":{"title":"Fächer mit Nummern","order":6}}</script>
+</aside>
+</template>
+<footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
+  </body>
+</html>
