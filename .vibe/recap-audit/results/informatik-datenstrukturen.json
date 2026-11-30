@@ -1,0 +1,72 @@
+{
+ "repo": "informatik-datenstrukturen",
+ "verdict": "both",
+ "dependencies": [
+  {
+   "kind": "material",
+   "term": "Zimmerbaum vom Seeberg",
+   "recapQuote": "Der Zimmerbaum vom Seeberg",
+   "recapFile": "informatik-datenstrukturen/src/netze/das-brauchst-du.yaml",
+   "firstPageQuote": "Mia: Sieht aus wie unser Zimmerbaum vom Seeberg!",
+   "firstPageFile": "informatik-datenstrukturen/src/netze/graph.yaml",
+   "severity": "minor"
+  },
+  {
+   "kind": "other",
+   "term": "Ein Baum hat immer eine Kante weniger als Knoten",
+   "recapQuote": "ein Baum hat immer eine Kante weniger als Knoten.",
+   "recapFile": "informatik-datenstrukturen/src/netze/das-brauchst-du.yaml",
+   "firstPageQuote": "Erinnere dich an den Zimmerbaum: Wie viele Kanten hat ein Baum im Vergleich zu seinen Knoten?",
+   "firstPageFile": "informatik-datenstrukturen/src/netze/graph.yaml",
+   "severity": "blocks-understanding"
+  },
+  {
+   "kind": "figure",
+   "term": "Klassenchat 7b, Jona, Selin, Mia, Frau Berg",
+   "recapQuote": "Jona, Selin und Mia sind 12 und gehen in die Klasse 7b. Frau Berg ist ihre Klassenlehrerin.",
+   "recapFile": "informatik-datenstrukturen/src/netze/das-brauchst-du.yaml",
+   "firstPageQuote": "Selin: Samstag ins Schwimmbad? Wir treffen uns am Bahnhof.",
+   "firstPageFile": "informatik-datenstrukturen/src/netze/graph.yaml",
+   "severity": "minor"
+  },
+  {
+   "kind": "term",
+   "term": "Galerie der Datenstrukturen",
+   "recapQuote": "Die Galerie der Datenstrukturen. Der Baum hängt schon, die leeren Rahmen füllst du in dieser App.",
+   "recapFile": "informatik-datenstrukturen/src/netze/das-brauchst-du.yaml",
+   "firstPageQuote": "Die Galerie der Datenstrukturen. Neu ist der Graph im zweiten Rahmen. Die leeren Rahmen füllst du später.",
+   "firstPageFile": "informatik-datenstrukturen/src/netze/graph.yaml",
+   "severity": "minor"
+  }
+ ],
+ "newContentOnRecap": [
+  {
+   "what": "Klassenchat, Figuren und Schauplatz (Jona, Selin, Mia, Frau Berg, 7b, Seeberg)",
+   "quote": "Letztes Jahr, in der 6b, war die Klasse auf Klassenfahrt am Seeberg.",
+   "file": "informatik-datenstrukturen/src/netze/das-brauchst-du.yaml"
+  },
+  {
+   "what": "Material Zimmerbaum (labelled-figure baum-zimmer.svg) mit Beschriftung der Baumteile",
+   "quote": "Frau Bergs Zimmerplan als Baum. Die Zahlen 1 bis 4 zeigen die Teile des Baums.",
+   "file": "informatik-datenstrukturen/src/netze/das-brauchst-du.yaml"
+  },
+  {
+   "what": "Satz Kanten = Knoten - 1 und genau ein Weg zu jedem Knoten",
+   "quote": "Darum führt von der Wurzel genau **ein** Weg zu jedem Knoten, und ein Baum hat immer eine Kante weniger als Knoten.",
+   "file": "informatik-datenstrukturen/src/netze/das-brauchst-du.yaml"
+  },
+  {
+   "what": "Leitidee der App: Galerie der Datenstrukturen und Frage 'Wie finde ich ein Element?' (Figur galerie-1.svg)",
+   "quote": "Zu jeder Struktur der Galerie fragst du: **Wie finde ich ein Element?**",
+   "file": "informatik-datenstrukturen/src/netze/das-brauchst-du.yaml"
+  }
+ ],
+ "recapSize": {
+  "blocks": 12,
+  "exercises": 1
+ },
+ "proposedFix": "add-sentence-to-first-page",
+ "fixDetail": "In graph.yaml: (1) in den Merke-Kasten (id 'idee', note 'Merke') ergaenzen: 'Ein Baum mit n Knoten hat genau n − 1 Kanten.' oder die Aufgabe fuenf-kanten: Hint 'Erinnere dich an den Zimmerbaum' ersetzen durch 'Wie viele Kanten hat ein Baum mit 5 Knoten? Merke: n Knoten, n − 1 Kanten.' (2) Mias Satz im Einstieg 'unser Zimmerbaum vom Seeberg' ersetzen durch 'unser Zimmerbaum von der Klassenfahrt' plus einen Satz ('Frau Berg hatte die Zimmer der 6b als Baum gezeichnet') oder Verweis streichen. (3) Klassenfigur 7b in die App-Intro (appIntro enthaelt schon 'Die Klasse 7b'; Jona, Selin, Mia ergaenzen). Galerie braucht nichts: graph.yaml erklaert sie im Abschnitt 'galerie'. Die Recap-Seite behalten, aber Zimmerbaum-Figur und Chat dort nur als Wiederholung, nicht als einzigen Ort der Einfuehrung.",
+ "machineEditable": "partly",
+ "notes": "Echte Luecke: die Aufgabe fuenf-kanten und der Hinweis darauf setzen die Kanten-Knoten-Regel voraus, die nur auf der Recap-Seite (und erst danach nachtraeglich in explanation) steht. Die Zimmerbaum-Anspielung im Chat ist verstaendlich genug, kein Blocker. Die Recap-Seite hat 3 Figuren, einen Chat und 1 Aufgabe und fuehrt Schauplatz/Figuren/Galerie ein, was nicht auf eine recap-Seite gehoert."
+}
