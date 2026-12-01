@@ -53,7 +53,7 @@ test("appCard renders one primary Loslegen/Start button pointing to startUrl and
   assert.match(htmlEn, /href="\/apps\/en\/typonaut\/"[^>]*>Details, fitness &amp; QR code<\/a>/);
 });
 
-test("catalog resolves startUrl to the first non-recap page for format-2 explainers and to start for interactive apps", async () => {
+test("catalog resolves startUrl to the first page with recapSkip, else to the first non-recap page, and to start for interactive apps", async () => {
   const dir = mkdtempSync(join(tmpdir(), "lernapps-start-pages-"));
   const prevPages = process.env.LERNAPPS_PAGES;
   const prevCopies = process.env.LERNAPPS_COPIES;
@@ -69,6 +69,27 @@ test("catalog resolves startUrl to the first non-recap page for format-2 explain
         ],
       }),
     );
+    writeFileSync(
+      join(dir, "mathe-kreis-koerper.json"),
+      JSON.stringify({
+        format: 1,
+        strand: "mathematik/geometrie",
+        recapSkip: true,
+        pages: [
+          { path: "kreis/start/", title: "Das brauchst du hier", recap: ["mathematik/dezimalbrueche-rechnen"] },
+          { path: "kreis/pi/", title: "Die Zahl π", competencies: ["kreis-umfang-flaeche"] },
+        ],
+      }),
+    );
+    writeFileSync(
+      join(dir, "mathe-muster-zaehlen.json"),
+      JSON.stringify({
+        format: 1,
+        strand: "mathematik/arithmetik",
+        recapSkip: true,
+        pages: [{ path: "muster/folgen/", title: "Muster fortsetzen", competencies: ["folgen"] }],
+      }),
+    );
     process.env.LERNAPPS_PAGES = dir;
     process.env.LERNAPPS_COPIES = join(dir, "none.txt");
     const mod = await import(`../src/_data/catalog.js?startTest=${Date.now()}`);
@@ -77,6 +98,16 @@ test("catalog resolves startUrl to the first non-recap page for format-2 explain
     const brueche = catalog.apps.find((a) => a.id === "mathe-brueche-dezimal");
     assert.ok(brueche, "mathe-brueche-dezimal exists in catalog");
     assert.equal(brueche.startUrl, "https://lernapps.net/mathe-brueche-dezimal/anteile/darstellen/");
+
+    // an app whose recap pages carry the banner (recapSkip): "Loslegen" leads to its first page, a recap page included
+    const kreis = catalog.apps.find((a) => a.id === "mathe-kreis-koerper");
+    assert.ok(kreis, "mathe-kreis-koerper exists in catalog");
+    assert.equal(kreis.startUrl, "https://lernapps.net/mathe-kreis-koerper/kreis/start/");
+
+    // without the flag, and when the first page is no recap page, nothing changes
+    const muster = catalog.apps.find((a) => a.id === "mathe-muster-zaehlen");
+    assert.ok(muster, "mathe-muster-zaehlen exists in catalog");
+    assert.equal(muster.startUrl, "https://lernapps.net/mathe-muster-zaehlen/muster/folgen/");
 
     const typonaut = catalog.apps.find((a) => a.id === "typonaut");
     assert.ok(typonaut, "typonaut exists in catalog");

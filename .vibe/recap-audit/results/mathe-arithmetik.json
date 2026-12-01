@@ -1,0 +1,35 @@
+{
+ "repo": "mathe-arithmetik",
+ "verdict": "both",
+ "dependencies": [
+  {
+   "kind": "term",
+   "term": "Prozent = Hundertstel",
+   "recapQuote": "Prozent heißt Hundertstel: 12 % sind $\\frac{12}{100}$ = 0,12.",
+   "recapFile": "mathe-arithmetik/src/prozent/recap.yaml",
+   "firstPageQuote": "Der Prozentsatz $p\\,\\%$ ist der Anteil in Hundertsteln. Er ist die Zahl mit dem %-Zeichen.",
+   "firstPageFile": "mathe-arithmetik/src/prozent/grundbegriffe.yaml",
+   "severity": "minor"
+  }
+ ],
+ "newContentOnRecap": [
+  {
+   "what": "Bedeutung von Prozent (12 von 100, Hundertstel) ist Prozent-Stoff, keine Kartenvoraussetzung",
+   "quote": "Wenn du verstehen willst, was 12 % bedeuten, brauchst du Brüche: 12 % sind 12 von 100 gleichen Teilen.",
+   "file": "mathe-arithmetik/src/prozent/recap.yaml"
+  },
+  {
+   "what": "Prozent als Hundertstel, Umwandlung in Dezimalzahl",
+   "quote": "Prozent heißt Hundertstel: 12 % sind $\\frac{12}{100}$ = 0,12.",
+   "file": "mathe-arithmetik/src/prozent/recap.yaml"
+  }
+ ],
+ "recapSize": {
+  "blocks": 15,
+  "exercises": 2
+ },
+ "proposedFix": "add-sentence-to-first-page",
+ "fixDetail": "In grundbegriffe.yaml Abschnitt 'regel' vor der Definition Prozentsatz einen Satz ergänzen: 'Prozent heißt Hundertstel: 12 % sind 12 von 100, also $\\frac{12}{100}$.' Die zwei Sätze in recap.yaml (Abschnitte 'bruchbegriff' und 'dezimalbrueche') dann streichen.",
+ "machineEditable": "yes",
+ "notes": "Sonst reine Wiederholung (Stellenwert, Bruch, Dezimalbruch). Hunderterfeld und Prozentstreifen werden auf der ersten Seite selbst erklärt bzw. im Bild beschriftet; kein Blocker."
+}

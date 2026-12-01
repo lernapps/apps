@@ -1,0 +1,42 @@
+{
+  "repo": "mathe-saetze-entdecken",
+  "verdict": "dependsOnRecap",
+  "dependencies": [
+    {
+      "kind": "term",
+      "term": "benachbart",
+      "recapQuote": "Zwei Seiten sind benachbart, wenn sie an einer Ecke zusammenstoßen, und gegenüberliegend, wenn sie keine Ecke gemeinsam haben.",
+      "recapFile": "mathe-saetze-entdecken/src/haus/recap.yaml",
+      "firstPageQuote": "Drachen, zwei Paare benachbarter gleich langer Seiten",
+      "firstPageFile": "mathe-saetze-entdecken/src/haus/haus-der-vierecke.yaml",
+      "severity": "minor"
+    },
+    {
+      "kind": "term",
+      "term": "punktsymmetrisch",
+      "recapQuote": "Eine Figur ist punktsymmetrisch, wenn sie nach einer halben Drehung (180°) um einen Punkt genau auf sich selbst fällt.",
+      "recapFile": "mathe-saetze-entdecken/src/haus/recap.yaml",
+      "firstPageQuote": "Symmetrieachsen: {achsen} · punktsymmetrisch: {punkt}",
+      "firstPageFile": "mathe-saetze-entdecken/src/haus/haus-der-vierecke.yaml",
+      "severity": "minor"
+    },
+    {
+      "kind": "term",
+      "term": "Symmetrieachse",
+      "recapQuote": "Eine Gerade, an der du die Figur spiegeln kannst, sodass sie genau auf sich selbst fällt.",
+      "recapFile": "mathe-saetze-entdecken/src/haus/recap.yaml",
+      "firstPageQuote": "Wie viele Symmetrieachsen hat es?",
+      "firstPageFile": "mathe-saetze-entdecken/src/haus/haus-der-vierecke.yaml",
+      "severity": "minor"
+    }
+  ],
+  "newContentOnRecap": [],
+  "recapSize": {
+    "blocks": 21,
+    "exercises": 2
+  },
+  "proposedFix": "add-sentence-to-first-page",
+  "fixDetail": "In haus-der-vierecke.yaml, Abschnitt 'warum' oder 'merke', je einen kurzen Halbsatz ergänzen: 'benachbart: zwei Seiten stoßen an einer Ecke zusammen' (bei der Drachen-Zeile der Tabelle im Abschnitt 'merke') und Symmetrieachse/punktsymmetrisch in der Übung 'achsen-zaehlen' bzw. als Satz im Abschnitt 'entdecken' vor der Komponente zug-viereck (Messzeile).",
+  "machineEditable": "yes",
+  "notes": "Alle drei sind Kartenvoraussetzungen (vierecke-grundfiguren, symmetrie), die Lernseite erklärt die Eigenschaften der sechs Vierecke selbst (Tabelle im Abschnitt 'merke'; Figur, Selin und Piet sind im Text). Nur die Wörter benachbart, Symmetrieachse und punktsymmetrisch stehen ohne Erklärung; ohne Recap ist die Seite für Lernende mit der Voraussetzung lesbar, daher alle minor. Recap-Scope sagt 'ohne Aufgaben', die Datei hat aber 2 Aufgaben (test-parallel, test-achsen). Recap enthält zusätzlich Diagonale und Drehsymmetrie, die die erste Seite nicht braucht."
+}

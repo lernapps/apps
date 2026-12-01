@@ -1,0 +1,58 @@
+{
+ "repo": "informatik-html-css",
+ "verdict": "both",
+ "dependencies": [
+  {
+   "kind": "term",
+   "term": "Quelltext",
+   "recapQuote": "Ein Programm, das du als Text schreibst, heißt **Quelltext**. Ein anderes Programm liest ihn Zeichen für Zeichen und führt genau aus, was dasteht.",
+   "recapFile": "informatik-html-css/src/regeln/quelltext.yaml",
+   "firstPageQuote": "Du kennst schon den Quelltext, den ein Programm genau liest.",
+   "firstPageFile": "informatik-html-css/src/regeln/syntax-und-semantik.yaml",
+   "severity": "minor"
+  },
+  {
+   "kind": "term",
+   "term": "HTML als Auszeichnungssprache, Browser, CSS",
+   "recapQuote": "Er ist in **HTML** geschrieben, einer **Auszeichnungssprache**: Sie beschreibt, was auf der Seite steht, und ist keine Programmiersprache. Das Aussehen kommt später mit **CSS** dazu.",
+   "recapFile": "informatik-html-css/src/regeln/quelltext.yaml",
+   "firstPageQuote": "In HTML gehört zur Syntax, dass jedes Element mit Start-Tag und End-Tag richtig verschachtelt ist.",
+   "firstPageFile": "informatik-html-css/src/regeln/syntax-und-semantik.yaml",
+   "severity": "minor"
+  },
+  {
+   "kind": "character",
+   "term": "Ben, Ali, Tom, Selin, Jona (Klasse 9b, Schulfest)",
+   "recapQuote": "Das ist die Klasse 9b: Jona, Selin, Mia, Tom, Ben, Ali und Lea sind 14 Jahre alt.",
+   "recapFile": "informatik-html-css/src/regeln/quelltext.yaml",
+   "firstPageQuote": "**Ben:** Waffel 2,50 € kostet eine.",
+   "firstPageFile": "informatik-html-css/src/regeln/syntax-und-semantik.yaml",
+   "severity": "minor"
+  }
+ ],
+ "newContentOnRecap": [
+  {
+   "what": "Schauplatz und Figuren: Klasse 9b, Frau Berg, Schulfest, Auftrag Webseite, Abbildung klasse-9b.svg",
+   "quote": "Am Samstag ist Schulfest. Die 9b macht die Kasse, und vorher baut sie die Webseite für das Fest.",
+   "file": "informatik-html-css/src/regeln/quelltext.yaml"
+  },
+  {
+   "what": "Neu: HTML als Auszeichnungssprache (keine Programmiersprache), Browser, CSS-Ausblick",
+   "quote": "Er ist in **HTML** geschrieben, einer **Auszeichnungssprache**: Sie beschreibt, was auf der Seite steht, und ist keine Programmiersprache.",
+   "file": "informatik-html-css/src/regeln/quelltext.yaml"
+  },
+  {
+   "what": "Python-Codebeispiel preis*anzahl (Wiederholung der Programmierung, nicht nötig)",
+   "quote": "print(preis * anzahl)",
+   "file": "informatik-html-css/src/regeln/quelltext.yaml"
+  }
+ ],
+ "recapSize": {
+  "blocks": 7,
+  "exercises": 0
+ },
+ "proposedFix": "move-to-first-page",
+ "fixDetail": "In syntax-und-semantik.yaml, Abschnitt einstieg: Der Absatz \"Die Klasse 9b (alle 14 Jahre alt) ...\" führt 9b und Frau Berg schon ein; ergänzen: Satz zu HTML als Auszeichnungssprache vor \"In HTML gehört zur Syntax\" (Abschnitt erklaerung) und die Figur klasse-9b.svg samt Namen. Danach quelltext.yaml auf Abschnitt wiederholung (Quelltext, Python-Beispiel) kürzen; Abschnitt einstieg dort entfallen lassen.",
+ "machineEditable": "partly",
+ "notes": "Die erste Lernseite ist ohne Recap verständlich (alle Abhängigkeiten minor): sie stellt 9b und Frau Berg selbst vor. Aber HTML/Auszeichnungssprache und die Klassenfigur stehen nur im Recap, und Recap enthält Figuren, Szene und Neues (HTML, Auszeichnungssprache) statt nur Karten-Voraussetzung (textbasierte Programmierung). Zusätzlich: \"Werkstatt\" auf der Lernseite wird nur im appIntro erklärt."
+}
