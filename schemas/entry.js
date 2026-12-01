@@ -44,7 +44,7 @@ export const Entry = z
     url: https.describe("Link to the app at the creator's own address, where the listing check opens it"),
     start: Text.optional().describe(
       "Direct start path relative to url (or a map by language { de, en }), e.g. app/ for an interactive app. " +
-        "Format-2 explainers automatically start at their first non-recap page",
+        "Format-2 explainers automatically start at their first page (their recap pages have a button to the next lesson page), or at their first non-recap page while they lack that button",
     ),
     topics: z
       .array(

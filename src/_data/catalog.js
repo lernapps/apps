@@ -99,7 +99,11 @@ async function build() {
     // hand-written topics (KD-13).
     const own = await explainerPages(id, base);
     const pages = own?.pages.map((p) => ({ ...p, url: new URL(p.path, base).href }));
+    // "Loslegen" leads to the first page of the app, a recap page included, when the app's recap pages carry the
+    // banner with the button to the next lesson page (`recapSkip` in its page list, app-templates 0.36); else to the
+    // first page that is not a recap page, as before, so no one lands on a recap page without a way past it.
     const firstLesson = pages?.find((p) => p.recap === undefined) ?? pages?.[0];
+    const firstPage = own?.recapSkip === true ? pages?.[0] : firstLesson;
     const resolveStart = (start) =>
       typeof start === "string"
         ? new URL(start, base).href
@@ -107,7 +111,7 @@ async function build() {
             de: new URL(start.de, base).href,
             ...(start.en !== undefined ? { en: new URL(start.en, base).href } : {}),
           };
-    const startUrl = entry.start !== undefined ? resolveStart(entry.start) : (firstLesson?.url ?? url);
+    const startUrl = entry.start !== undefined ? resolveStart(entry.start) : (firstPage?.url ?? url);
     const strand = own ? (own.strand === undefined || own.strand === "none" ? undefined : own.strand) : entry.strand;
     if (own?.subject && own.subject !== entry.subject) {
       throw new Error(`entries/${id}.yaml:\n  - subject: the entry says ${entry.subject}, the app's src/app.yaml says ${own.subject}`);
