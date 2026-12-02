@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-D_NITgGu.js"></script>
-    <link rel="modulepreload" crossorigin href="../../assets/tasks-DxvG-De8-Coc4yuiM.js">
-    <link rel="stylesheet" crossorigin href="../../assets/index-CeAiD0R2.css">
+    <script type="module" crossorigin src="../../assets/index-D5n8s-59.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
+    <link rel="stylesheet" crossorigin href="../../assets/index-BdRwwL6M.css">
     <title>Winkel mit Sinus, Kosinus und Tangens berechnen – Ähnlichkeit, Pythagoras und Trigonometrie</title>
     <meta name="description" content="Aus zwei Seiten eines rechtwinkligen Dreiecks mit den Umkehrfunktionen des Taschenrechners einen Winkel bestimmen." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -43,6 +43,7 @@
 <script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧dreieck/winkel-berechnen/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"mathe-aehnlichkeit-pythagoras","page":{"id":"winkel-berechnen","title":"Winkel mit Sinus, Kosinus und Tangens berechnen","exercises":[{"id":"winkel-aus-sinus","section":"einstieg","numbered":false},{"id":"welche-funktion","section":"uebung","numbered":false},{"id":"winkel-sinus","section":"uebung","numbered":true},{"id":"winkel-tangens","section":"uebung","numbered":true},{"id":"beide-winkel","section":"uebung","numbered":true}],"sections":["einstieg","idee","beispiel","uebung","weiter"]},"tutor":"dreieck/winkel-berechnen/tutor/","markdown":"dreieck/winkel-berechnen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
+
 
 <nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Was du hier lernst</a></li><li><a href="#idee">Die Umkehrfunktionen</a></li><li><a href="#beispiel">Beispiele</a></li><li><a href="#uebung">Übung</a></li><li><a href="#weiter">Wie es weitergeht</a></li></ol></nav>
 <section class="explainer-section">
@@ -91,16 +92,16 @@
 <section class="explainer-section">
 <h2 id="idee">Die Umkehrfunktionen</h2>
 <div class="explainer-block" data-block="idee/1" data-block-id="de1fb44e" data-block-type="text" data-block-order="4">
-<div class="block-text"><p>Wenn zwei Seiten bekannt sind und der Winkel gesucht wird, kehrst du Sinus, Kosinus oder Tangens um. Der Sinus macht aus einem Winkel ein Verhältnis. Die Umkehrfunktion macht aus dem Verhältnis wieder den Winkel. Auf dem Taschenrechner heißt sie sin⁻¹, cos⁻¹ und tan⁻¹ (oft über den Tasten sin, cos, tan, erreichbar mit SHIFT oder 2nd). Für spitze Winkel gilt: Ist <math><mrow><mrow><mi>sin</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mi>α</mi><mo>=</mo><mi>x</mi></mrow></math>, dann ist <math><mrow><mi>α</mi><mo>=</mo><msup><mi>sin</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.</p></div>
+<div class="block-text"><p>Wenn zwei Seiten bekannt sind und der Winkel gesucht wird, kehrst du Sinus, Kosinus oder Tangens um. Der Sinus macht aus einem Winkel ein Verhältnis. Die Umkehrfunktion macht aus dem Verhältnis wieder den Winkel. Auf dem Taschenrechner heißt sie sin⁻¹, cos⁻¹ und tan⁻¹ (oft über den Tasten sin, cos, tan, erreichbar mit SHIFT oder 2nd). Für spitze Winkel gilt: Ist <math data-speech="Sinus alpha ist gleich x"><mrow><mrow><mi>sin</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><mi>α</mi><mo>=</mo><mi>x</mi></mrow></math>, dann ist <math data-speech="alpha ist gleich der inverse Sinus von x"><mrow><mi>α</mi><mo>=</mo><msup><mi>sin</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.</p></div>
 </div>
 <div class="explainer-block" data-block="idee/2" data-block-id="a5fa06a9" data-block-type="formula" data-block-order="5">
-<div class="block-formula"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>α</mi><mo>=</mo><msup><mi>sin</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mtext>Gegenkathete</mtext><mtext>Hypotenuse</mtext></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math></div>
+<div class="block-formula"><math data-speech="alpha ist gleich der inverse Sinus von Klammer auf Gegenkathete geteilt durch Hypotenuse Klammer zu" display="block" class="tml-display" style="display:block math;"><mrow><mi>α</mi><mo>=</mo><msup><mi>sin</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mtext>Gegenkathete</mtext><mtext>Hypotenuse</mtext></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math></div>
 </div>
 <div class="explainer-block" data-block="idee/3" data-block-id="173ef9ce" data-block-type="formula" data-block-order="6">
-<div class="block-formula"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>α</mi><mo>=</mo><msup><mi>cos</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mtext>Ankathete</mtext><mtext>Hypotenuse</mtext></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math></div>
+<div class="block-formula"><math data-speech="alpha ist gleich der inverse Kosinus von Klammer auf Ankathete geteilt durch Hypotenuse Klammer zu" display="block" class="tml-display" style="display:block math;"><mrow><mi>α</mi><mo>=</mo><msup><mi>cos</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mtext>Ankathete</mtext><mtext>Hypotenuse</mtext></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math></div>
 </div>
 <div class="explainer-block" data-block="idee/4" data-block-id="0a7c2892" data-block-type="formula" data-block-order="7">
-<div class="block-formula"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>α</mi><mo>=</mo><msup><mi>tan</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mtext>Gegenkathete</mtext><mtext>Ankathete</mtext></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math></div>
+<div class="block-formula"><math data-speech="alpha ist gleich der inverse Tangens von Klammer auf Gegenkathete geteilt durch Ankathete Klammer zu" display="block" class="tml-display" style="display:block math;"><mrow><mi>α</mi><mo>=</mo><msup><mi>tan</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mtext>Gegenkathete</mtext><mtext>Ankathete</mtext></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math></div>
 </div>
 <div class="explainer-block" data-block="idee/5" data-block-id="505d5513" data-block-type="note" data-block-order="8">
 <div class="explainer-box explainer-note">
@@ -123,10 +124,10 @@
 <div class="block-text"><p>Die Rampe ist 4 m lang und überwindet 0,5 m. Bekannt sind Gegenkathete und Hypotenuse, also Sinus.</p></div>
 </div>
 <div class="explainer-block" data-block="beispiel/2/2" data-block-id="812778f3" data-block-type="formula" data-block-order="13">
-<div class="block-formula"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>α</mi><mo>=</mo><msup><mi>sin</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>0,5</mn><mn>4</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math></div>
+<div class="block-formula"><math data-speech="alpha ist gleich der inverse Sinus von Klammer auf 0,5 geteilt durch 4 Klammer zu" display="block" class="tml-display" style="display:block math;"><mrow><mi>α</mi><mo>=</mo><msup><mi>sin</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>0,5</mn><mn>4</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math></div>
 </div>
 <div class="explainer-block" data-block="beispiel/2/3" data-block-id="0e9aeb8f" data-block-type="formula" data-block-order="14">
-<div class="block-formula"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>α</mi><mo>=</mo><msup><mi>sin</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,125</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≈</mo><msup><mn>7,2</mn><mo>∘</mo></msup></mrow></math></div>
+<div class="block-formula"><math data-speech="alpha ist gleich der inverse Sinus von 0,125 beinahe gleich 7,2 hoch verknüpft mit" display="block" class="tml-display" style="display:block math;"><mrow><mi>α</mi><mo>=</mo><msup><mi>sin</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,125</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≈</mo><msup><mn>7,2</mn><mo>∘</mo></msup></mrow></math></div>
 </div>
 </div>
 </div>
@@ -134,7 +135,7 @@
 <div class="explainer-box explainer-example">
 <h3 class="explainer-box-title">Beide Winkel eines Dreiecks</h3>
 <div class="explainer-block" data-block="beispiel/3/1" data-block-id="0f78e698" data-block-type="text" data-block-order="16">
-<div class="block-text"><p>Wenn du beide spitzen Winkel brauchst, berechnest du einen und ergänzt den anderen zu 90°. Ein rechtwinkliges Dreieck hat die Katheten 5 cm und 12 cm. Der Winkel, der der 12 gegenüberliegt, ist <math><mrow><msup><mi>tan</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>12</mn><mn>5</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>≈</mo><msup><mn>67,4</mn><mo>∘</mo></msup></mrow></math>. Der andere spitze Winkel ist <math><mrow><msup><mn>90</mn><mo>∘</mo></msup><mo>−</mo><msup><mn>67,4</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>22,6</mn><mo>∘</mo></msup></mrow></math>.</p></div>
+<div class="block-text"><p>Wenn du beide spitzen Winkel brauchst, berechnest du einen und ergänzt den anderen zu 90°. Ein rechtwinkliges Dreieck hat die Katheten 5 cm und 12 cm. Der Winkel, der der 12 gegenüberliegt, ist <math data-speech="der inverse Tangens von zwölf fünftel beinahe gleich 67,4 hoch verknüpft mit"><mrow><msup><mi>tan</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></msup><mo>⁡</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>12</mn><mn>5</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>≈</mo><msup><mn>67,4</mn><mo>∘</mo></msup></mrow></math>. Der andere spitze Winkel ist <math data-speech="90 hoch verknüpft mit minus 67,4 hoch verknüpft mit ist gleich 22,6 hoch verknüpft mit"><mrow><msup><mn>90</mn><mo>∘</mo></msup><mo>−</mo><msup><mn>67,4</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>22,6</mn><mo>∘</mo></msup></mrow></math>.</p></div>
 </div>
 </div>
 </div>
@@ -256,7 +257,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"mathe-aehnlichkeit-pythagoras","app":"Ähnlichkeit, Pythagoras und Trigonometrie","root":"../../","repository":"lernapps/mathe-aehnlichkeit-pythagoras","revision":"b4f0f40","page":{"title":"Winkel mit Sinus, Kosinus und Tangens berechnen","order":10}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"mathe-aehnlichkeit-pythagoras","app":"Ähnlichkeit, Pythagoras und Trigonometrie","root":"../../","repository":"lernapps/mathe-aehnlichkeit-pythagoras","revision":"1821f8b","page":{"title":"Winkel mit Sinus, Kosinus und Tangens berechnen","order":10}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
