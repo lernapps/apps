@@ -39,8 +39,8 @@ Decisions of the owner: see the epic and `.vibe/development-plan-claude-quirky-n
 - [x] Plan done.
 
 ### Tasks
-- [ ] Look at the result in the browser (de/en, 360 px, desktop)
-- [ ] `npm test`, `npm run build`, `npm run check`
+- [x] Looked at card and app page in the browser (de/en, 360 px, desktop); fixed the wide locator at 360 px
+- [x] `npm run build`, `npm run check` green; `npm test`: 3 link tests fail only without network to lernapps.net (ENOTFOUND), all others pass
 
 ### Completed
 - [x] Implemented (see Plan)
