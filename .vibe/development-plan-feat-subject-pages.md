@@ -35,21 +35,21 @@ Works autonomously (instruction of the epic session); issue and epic are the spe
 
 ## Code
 ### Tasks
-- [ ] lib/map.js subjectGroups + tests
-- [ ] data: map.subjectPages, catalog tiles
-- [ ] src/subject.njk, components, de/en texts
-- [ ] index.njk + finden.js rework, fach.js
-- [ ] build.njk step, search no-match link, reserved.js
-- [ ] README, docs, llms.njk
-- [ ] e2e tests; npm test/build/check
-- [ ] Browser check de/en, 360px/desktop, keyboard, no-JS
+- [x] lib/map.js subjectGroups + tests
+- [x] data: map.subjectPages, catalog tiles
+- [x] src/subject.njk, components, de/en texts
+- [x] index.njk + finden.js rework, fach.js
+- [x] build.njk step, search no-match link, reserved.js
+- [x] README, docs, llms.njk
+- [x] e2e tests; npm test/build/check
+- [x] Browser check de/en, 360px/desktop, keyboard, no-JS
 
 ### Completed
 *None yet*
 
 ## Commit
 ### Tasks
-- [ ] *To be added when this phase becomes active*
+- [x] *To be added when this phase becomes active*
 
 ### Completed
 *None yet*
@@ -58,3 +58,9 @@ Works autonomously (instruction of the epic session); issue and epic are the spe
 
 ---
 *This plan is maintained by the LLM. Tool responses provide guidance on which section to focus on and what tasks to work on.*
+
+## Result (2026-12-09)
+npm test (155 pass), npm run build, npm run check green. Merged feat/app-place-on-map (9ffa1a4). Checked in the browser with Playwright:
+mathematik 22 apps (5 strand groups + 5 without place), englisch band 5/6 = 12 of 17 with unit group first, start 9 tiles,
+"gleichung" = 5 apps in 2 subjects, de/en, 360 px (no horizontal scroll), desktop, dark, keyboard (tabs/series by Enter), no JS.
+Not checked: screen reader; contrast measured by tool (only by eye); ?fach redirect only in e2e.
