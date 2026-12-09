@@ -96,7 +96,8 @@ const de = {
       unit: (n, strands) => `${n} ${n === 1 ? "Baustein" : "Bausteine"} in ${strands} Strängen:`,
       more: (n) => `und ${n} weitere`,
       and: "und",
-      legend: "Klassenstufen von links nach rechts, Stränge von oben nach unten. Hell: 1 bis 3 Bausteine der App, dunkel: 4 oder mehr.",
+      legend: "Wie auf der Lernlandkarte: Stränge von links nach rechts, Klassen von oben nach unten. Hell: 1 bis 3 Bausteine der App, dunkel: 4 oder mehr.",
+      linkLabel: (alt) => `${alt}. Zur Lernlandkarte`,
     },
     // The link to the learning map above the results when a subject is chosen.
     mapLink: (subject) => `${subject} auf der Lernlandkarte ansehen`,

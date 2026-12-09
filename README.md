@@ -45,7 +45,8 @@ first-draft MVP (D8 `mvp-first-draft`):
   `neighbours(subject, apps, id)` → `{ before, after }`, lists of `{ app, links, band }` (`apps`: `Map` of app id →
   competency ids; A is before B when more competencies of B require A's than the other way round, equal counts list
   neither); `curricula(subject, ids)` → `[{ curriculum, land, schoolType, grades, units, placed }]`. `src/_data/map.js`
-  offers them as `map.byApp[<id>]`; the card (locator, `appCard`) and the app page ("Wo die App steht") draw them.
+  offers them as `map.byApp[<id>]`; the card (locator, `appCard`) and the app page ("Wo die App steht") draw them; the locator is turned like the map of
+  the subject, a column per strand and a row per grade band (decision of the owner, 2026-12-09).
 - Schema: `schemas/entry.js` (Zod) is the single source of the entry format. `npm run schema` writes
   `schemas/entry.v1.schema.json`, published at <https://lernapps.net/apps/schemas/entry.v1.schema.json>
   for editors and agents; `npm run check` fails if it is out of date.
