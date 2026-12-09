@@ -4,7 +4,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { fileURLToPath } from "node:url";
-import { loadMap, checkApp, checkPages, recapsOf, coverage, rows, placedCount, ancestors, descendants, byStep, stepRows, positionOf } from "../lib/map.js";
+import { loadMap, checkApp, checkPages, recapsOf, coverage, rows, placedCount, ancestors, descendants, byStep, stepRows, place, neighbours, curricula } from "../lib/map.js";
 
 const fixture = (name) => fileURLToPath(new URL(`fixtures/map/${name}`, import.meta.url));
 const [subject] = loadMap(fixture("ok"));
@@ -196,28 +196,59 @@ test("the status of a map: draft by default in the files, checked with its revie
   assert.throws(() => loadMap(fixture("status-missing-review")), /status reviewed needs at least 2 reviews/);
 });
 
-test("the position of an app: its rows as fractions of the subject, the band ends, the first and last band it touches", () => {
-  // The fixture has three rows, one per grade band: a1 and b1 in row 1, a2 and b2 in row 2, a3 in row 3.
-  const near = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-9, `${actual} is not ${expected}`);
-  const across = positionOf(subject, ["a1", "a2"]);
-  near(across.from, 0);
-  near(across.to, 2 / 3);
-  assert.deepEqual([across.first, across.last], [0, 1]);
-  assert.equal(across.cuts.length, 2);
-  near(across.cuts[0], 1 / 3);
-  near(across.cuts[1], 2 / 3);
-  const middle = positionOf(subject, ["b2"]);
-  near(middle.from, 1 / 3);
-  near(middle.to, 2 / 3);
-  assert.deepEqual([middle.first, middle.last], [1, 1]);
-  const late = positionOf(subject, ["a3", "b2"]);
-  assert.deepEqual([late.first, late.last], [1, 2]);
+test("the place of an app: per strand and grade band, what it practises and what the strand has there", () => {
+  const p = place(subject, ["a1", "a2", "b1", "gibt-es-nicht"]);
+  assert.equal(p.practised, 3);
+  assert.equal(p.total, 5);
+  assert.deepEqual(p.strands.map((s) => [s.id, s.practised, s.total]), [["alpha", 2, 3], ["beta", 1, 2]]);
+  const bands = (strand) => p.strands.find((s) => s.id === strand).bands.map((b) => `${b.band}:${b.practised}/${b.total}`);
+  assert.deepEqual(bands("alpha"), ["5-6:1/1", "7-8:1/1", "9-10:0/1"]);
+  assert.deepEqual(bands("beta"), ["5-6:1/1", "7-8:0/1", "9-10:0/0"]);
 });
 
-test("the position leaves out ids that are no competency of the subject, and is none without any", () => {
-  assert.deepEqual(positionOf(subject, ["gibt-es-nicht", "a3"]), positionOf(subject, ["a3"]));
-  assert.equal(positionOf(subject, []), undefined);
-  assert.equal(positionOf(subject, ["gibt-es-nicht"]), undefined);
+test("the place is none without a competency of the subject", () => {
+  assert.equal(place(subject, []), undefined);
+  assert.equal(place(subject, ["gibt-es-nicht"]), undefined);
+});
+
+test("the neighbours of an app: the apps it builds on and the apps that build on it, by the net direction", () => {
+  const apps = new Map([
+    ["one", ["a1"]],
+    ["two", ["a2", "b2"]],
+    ["three", ["a3", "b1"]],
+    ["none", []],
+  ]);
+  // two builds on one (a2 requires a1); three builds on two (a3 and b1 require a2).
+  const two = neighbours(subject, apps, "two");
+  assert.deepEqual(two.before, [{ app: "one", links: 1, band: 0 }]);
+  assert.deepEqual(two.after, [{ app: "three", links: 2, band: 0 }]);
+  assert.deepEqual(neighbours(subject, apps, "one").after, [{ app: "two", links: 1, band: 1 }]);
+  assert.deepEqual(neighbours(subject, apps, "three").before, [{ app: "two", links: 2, band: 1 }]);
+  assert.deepEqual(neighbours(subject, apps, "none"), { before: [], after: [] });
+  assert.deepEqual(neighbours(subject, apps, "unknown"), { before: [], after: [] });
+});
+
+test("apps that point at each other with equal counts list neither", () => {
+  // x practises a1 and a3, y practises a2: a2 requires a1 (y builds on x), a3 requires a2 (x builds on y), once each.
+  const apps = new Map([["x", ["a1", "a3"]], ["y", ["a2"]]]);
+  assert.deepEqual(neighbours(subject, apps, "x"), { before: [], after: [] });
+  assert.deepEqual(neighbours(subject, apps, "y"), { before: [], after: [] });
+});
+
+test("the apps after are sorted by earliest grade band, then by links; the apps before by links", () => {
+  const late = new Map([["base", ["a1", "a2"]], ["early", ["b1"]], ["later", ["a3"]], ["strong", ["a3", "b1"]]]);
+  // "before" by links: base is built on by nobody here, but a1 is built on by a2.
+  const { after } = neighbours(subject, late, "base");
+  // early: b1 (5-6) builds on a2; strong: band 5-6 via b1, 2 links; later: a3 (9-10), 1 link.
+  assert.deepEqual(after.map((n) => [n.app, n.links, n.band]), [["strong", 2, 0], ["early", 1, 0], ["later", 1, 2]]);
+});
+
+test("the curricula of an app: grades and units of the placed competencies, per captured curriculum", () => {
+  assert.deepEqual(curricula(subject, ["a2", "b1", "gibt-es-nicht", "a3"]), [
+    { curriculum: "he-gymnasium", land: "HE", schoolType: "Gymnasium", grades: [6, 7, 8, 9], units: ["7.1"], placed: 2 },
+  ]);
+  assert.deepEqual(curricula(subject, ["a3"]), []);
+  assert.deepEqual(curricula(subject, []), []);
 });
 
 test("bandLabels and English-only competency name/iCan are accepted and validated", async () => {

@@ -271,13 +271,28 @@ The search shows "Millbrook 2/6" on the card ("Teil 2" without `of`), finds the 
 apps of a series together in the order of `part`, then by title, where the series' title belongs alphabetically
 (`lib/series.js`).
 
-The **position** of an app in the map is computed, never written down: from the steps (section 1) of the competencies
-its pages practise (or its entry names; a recap page does not count), `lib/map.js` `positionOf` gives the span of rows
-the app covers, as fractions of the subject's rows, and the first and last grade band it touches. The card in the search
-shows it as a strip of the three grade bands to scale with the span marked, without visible text: the text ("Lernweg:
-von Anfang bis Mitte") is the strip's `aria-label` and `title`. The bands are named Anfang, Mitte and später, not 5–6,
-7–8 and 9–10, because a language may be learnt as first, second or third foreign language. An app without competencies
-has no strip.
+The **place** of an app in the map is computed, never written down (lernapps/apps#1297), from the competencies its
+pages practise (or its entry names; a recap page does not count). Three pure functions of `lib/map.js` give it:
+
+- `place(subject, ids)` → `{ practised, total, strands: [{ id, practised, total, bands: [{ band, practised, total }] }] }`:
+  for each strand and each grade band, how many competencies the app practises and how many the strand has there;
+  `undefined` when no id is a competency of the subject.
+- `neighbours(subject, apps, id)` → `{ before, after }`, each a list of `{ app, links, band }`; `apps` is a `Map` of app
+  id → competency ids (the apps of the subject). A stands before B when more competencies of B require competencies of
+  A than the other way round; `links` is that number, `band` the index in the grade bands of the other app's earliest
+  competency. Equal counts, mutual links included, list neither. `after` is sorted by earliest band, then links (most
+  first); `before` by links.
+- `curricula(subject, ids)` → `[{ curriculum, land, schoolType, grades, units, placed }]`, one per captured curriculum
+  that places a competency of the app: the grades (ascending) and units of those placements.
+
+`src/_data/map.js` puts the three into `map.byApp[<id>]`. The card in the search draws `place` as the **locator**, a small
+picture of the subject's map: one column per strand in the order of the map, one row per grade band, the earliest on
+top (as on `/map/<subject>/`: grades down, strands across); the bands stand as labels left of the rows. A cell is
+empty, light (1 to 3 competencies) or strong (4 or more); the cells get narrower with many strands. It has a text
+alternative that names strands and grades, which does not depend on the direction. Below the summary a line says
+"10 von 31 Bausteinen im Strang …" with the first three names, or, for a unit app, the strands with their counts.
+The app page shows the same, bigger and as a link to the map of the subject, under "Wo die App steht", with
+`curricula` and `neighbours`. An app without competencies has neither.
 
 Checks of the listing (rule `entry-learning-map`, an error): every id exists; every competency of an app belongs to the
 app's strand (KD-19), or, for a unit app, the subject allows several strands; an explainer's `strand` in the entry, if

@@ -1,6 +1,6 @@
 // The learning map for the pages: the subjects of map/ (checked by lib/map.js; a broken file fails the build), which
 // apps of the catalog practise which competency, and one entry per page the map has (src/map-*.njk paginate over them).
-import { loadMap, checkApp, recapsOf, coverage, rows, placedCount, ancestors, descendants, byStep, stepRows, positionOf } from "../../lib/map.js";
+import { loadMap, checkApp, recapsOf, coverage, rows, placedCount, ancestors, descendants, byStep, stepRows, place, neighbours, curricula } from "../../lib/map.js";
 import { LANDS, GRADE_BANDS } from "../../schemas/map.js";
 import catalog from "./catalog.js";
 import languages from "./languages.js";
@@ -176,15 +176,22 @@ export default async function () {
   // competencies.
   const byApp = {};
   for (const s of views) {
-    for (const app of apps.filter((a) => a.subjectId === s.id && (a.strand || a.pages?.some((p) => p.competencies?.length) || a.competencies))) {
-      const mine = s.competencies.filter((c) => c.practisedBy.some((p) => p.app.id === app.id));
+    const subject = subjects.find((x) => x.id === s.id);
+    const mapped = apps.filter((a) => a.subjectId === s.id && (a.strand || a.pages?.some((p) => p.competencies?.length) || a.competencies));
+    // Which competencies each app practises, for the neighbours.
+    const practised = new Map(mapped.map((app) => [app.id, s.competencies.filter((c) => c.practisedBy.some((p) => p.app.id === app.id)).map((c) => c.id)]));
+    for (const app of mapped) {
+      const ids = practised.get(app.id);
+      const mine = s.competencies.filter((c) => ids.includes(c.id));
       byApp[app.id] = {
         subject: s.id,
         strand: app.strand?.split("/")[1],
         strands: s.strands.filter((st) => mine.some((c) => c.strand === st.id)).map((st) => st.id),
-        competencies: mine.map((c) => c.id),
-        // Where the app stands in the subject's chain: the strip on its card in the search.
-        position: positionOf(subjects.find((x) => x.id === s.id), mine.map((c) => c.id)),
+        competencies: ids,
+        // Where the app stands (lib/map.js place, neighbours, curricula): the locator on its card and "Wo die App steht".
+        place: place(subject, ids),
+        neighbours: neighbours(subject, practised, app.id),
+        curricula: curricula(subject, ids),
       };
     }
   }

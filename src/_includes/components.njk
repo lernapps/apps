@@ -12,20 +12,18 @@
     data-subject="{{ app.subject | tx("de") }}"
     data-grades="{{ app.grades | join(' ') }}"
     data-search="{{ [app.title | tx(lang), app.subject | tx(lang), app.summary | tx(lang), app.keywords | txAll(lang) | join(' '), app.creator.name, (app.series.title | tx(lang)) if app.series else ''] | join(' ') }}">
-  <p class="m-0 text-sm text-slate-500"><span{{ app.subject | fallbackLang(lang) | safe }}>{{ app.subject | tx(lang) }}</span> · {{ app.grades | gradeLabel(lang) }}
-    {%- if app.series %} · <span class="font-semibold text-blue-800"><span class="sr-only">{{ t.find.seriesSpoken(app.series.title | tx(lang), app.series.part, app.series.of) }}</span><span aria-hidden="true"{{ app.series.title | fallbackLang(lang) | safe }}>{{ app.series.title | tx(lang) }} {{ t.find.seriesMark(app.series.part, app.series.of) }}</span></span>{% endif %}</p>
-  <h2 class="m-0 mt-1 text-xl font-bold text-slate-900"{{ app.title | fallbackLang(lang) | safe }}><a href="{{ ('/' + app.id + '/') | inLang(lang) | url }}" class="no-underline text-inherit hover:underline underline-offset-2">{{ app.title | tx(lang) }}</a></h2>
-  <p class="m-0 mt-2 text-slate-700"{{ app.summary | fallbackLang(lang) | safe }}>{{ app.summary | tx(lang) }}</p>
-  {#- Where the app stands in the subject's chain (lib/map.js positionOf): a strip without visible text, read as aria-label. #}
-  {%- set pos = map.byApp[app.id].position if map.byApp[app.id] else undefined %}
-  {%- if pos %}
-  {%- set posNames = t.find.position.names %}
-  {%- set posText = t.find.position.one(posNames[pos.first]) if pos.first == pos.last else t.find.position.range(posNames[pos.first], posNames[pos.last]) %}
-  <div class="path mt-3" role="img" aria-label="{{ posText }}" title="{{ posText }}">
-    {%- for cut in pos.cuts %}<span class="path-cut" style="left: {{ (cut * 100) | round(1) }}%"></span>{% endfor %}
-    <span class="path-span" style="left: {{ (pos.from * 100) | round(1) }}%; width: {{ ((pos.to - pos.from) * 100) | round(1) }}%"></span>
+  {%- set onMap = map.byApp[app.id] %}
+  {#- The locator stands beside the meta line and the title only; the summary below has the full width. #}
+  <div class="{{ 'with-loc' if onMap else '' }}">
+    <div class="min-w-0">
+    <p class="m-0 text-sm text-slate-500"><span{{ app.subject | fallbackLang(lang) | safe }}>{{ app.subject | tx(lang) }}</span> · {{ app.grades | gradeLabel(lang) }}
+      {%- if app.series %} · <span class="font-semibold text-blue-800"><span class="sr-only">{{ t.find.seriesSpoken(app.series.title | tx(lang), app.series.part, app.series.of) }}</span><span aria-hidden="true"{{ app.series.title | fallbackLang(lang) | safe }}>{{ app.series.title | tx(lang) }} {{ t.find.seriesMark(app.series.part, app.series.of) }}</span></span>{% endif %}</p>
+      <h2 class="m-0 mt-1 text-xl font-bold text-slate-900"{{ app.title | fallbackLang(lang) | safe }}><a href="{{ ('/' + app.id + '/') | inLang(lang) | url }}" class="no-underline text-inherit hover:underline underline-offset-2">{{ app.title | tx(lang) }}</a></h2>
+    </div>
+    {%- if onMap %}{{ locator(onMap) }}{% endif %}
   </div>
-  {%- endif %}
+  <p class="m-0 mt-2 text-slate-700"{{ app.summary | fallbackLang(lang) | safe }}>{{ app.summary | tx(lang) }}</p>
+  {{ placeLine(app) }}
   <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
     <a href="{{ app.startUrl | tx(lang) }}" target="_blank" rel="noopener" class="btn btn-primary" data-start data-la-count="app/{{ app.id }}">{{ t.find.start }} <span aria-hidden="true">→</span></a>
     <a href="{{ ('/' + app.id + '/') | inLang(lang) | url }}" class="text-sm font-medium text-slate-600 hover:text-slate-900 underline underline-offset-2" aria-label="{{ t.find.cardLink(app.title | tx(lang)) }}">{{ t.find.details }}</a>
@@ -41,6 +39,62 @@
   </div>
   {%- endif %}
 </li>
+{% endmacro %}
+
+{#- The locator of an app (lib/map.js place), a small picture of the subject's map: one column per strand in the order of the
+    map, one row per grade band (the earliest on top), as on /map/<subject>/ ("Klasse ↓, Strang →"). A cell is empty,
+    light (1 to 3 building blocks of the app) or strong (4 or more). The text alternative names strands and grades. The
+    grade bands stand as labels left of the rows. wide (the app page): bigger, and the picture is a link to the map of the
+    subject. The cells get narrower with many strands (--n). onMap: map.byApp[id]. -#}
+{% macro locator(onMap, wide=false) %}
+{%- set subject = map.subjects | byId(onMap.subject) %}
+{%- set strands = onMap.place.strands %}
+{%- set parts = [] %}
+{%- for st in strands %}{% if st.practised %}
+  {%- set bands = [] %}
+  {%- for b in st.bands %}{% if b.practised %}{% set _ = bands.push(t.find.place.altBand(b.band | bandLabel(subject, lang), b.practised)) %}{% endif %}{% endfor %}
+  {%- set strandOf = subject.strands | byId(st.id) %}
+  {%- set _ = parts.push(t.find.place.altStrand(strandOf.name | tx(lang), bands)) %}
+{%- endif %}{% endfor %}
+{%- set alt = t.find.place.alt(parts) %}
+{%- set grid %}
+  <div class="loc-grid" aria-hidden="true">
+    {%- for row in strands[0].bands %}
+    {%- set bi = loop.index0 %}
+    <span class="loc-band">{{ row.band | bandShort(subject, lang) }}</span>
+    {%- for st in strands %}{% set b = st.bands[bi] %}<i class="{{ 'loc-strong' if b.practised >= 4 else ('loc-light' if b.practised else ('loc-none' if b.total else 'loc-off')) }}"></i>{% endfor %}
+    {%- endfor %}
+  </div>
+{%- endset %}
+{%- if wide %}
+<a class="loc-wrap loc-wide loc-link" style="--n: {{ strands.length }}" href="{{ ('/map/' + subject.id + '/') | inLang(lang) | url }}" aria-label="{{ t.find.place.linkLabel(alt) }}">{{ grid | safe }}</a>
+{%- else %}
+<div class="loc-wrap" role="img" style="--n: {{ strands.length }}" aria-label="{{ alt }}">{{ grid | safe }}</div>
+{%- endif %}
+{% endmacro %}
+
+{#- The line below the summary of a card: how many building blocks of its strand the app practises, with the first
+    three names and a link to the strand; for an app over several strands, the strands with their counts. -#}
+{% macro placeLine(app) %}
+{%- set onMap = map.byApp[app.id] %}
+{%- if onMap and onMap.place %}
+{%- set subject = map.subjects | byId(onMap.subject) %}
+{%- set P = t.find.place %}
+{%- set mine = [] %}
+{%- for st in onMap.place.strands %}{% if st.practised %}{% set _ = mine.push(st) %}{% endif %}{% endfor %}
+<p class="m-0 mt-2 text-sm text-slate-600">
+  {%- if mine.length == 1 %}
+  {%- set st = mine[0] %}{% set strand = subject.strands | byId(st.id) %}
+  {{ P.count(st.practised, st.total) }} <a href="{{ ('/map/' + subject.id + '/' + st.id + '/') | inLang(lang) | url }}" class="text-blue-700 underline underline-offset-2"{{ strand.name | fallbackLang(lang) | safe }}>{{ strand.name | tx(lang) }}</a>:
+  {%- set shown = onMap.competencies.slice(0, 3 if onMap.competencies.length > 3 else onMap.competencies.length) %}
+  {%- for id in shown %}{% set comp = subject.competencies | byId(id) %} <span{{ comp.name | fallbackLang(lang) | safe }}>{{ comp.name | tx(lang) }}</span>{% if not loop.last %},{% endif %}{% endfor %}
+  {%- if onMap.competencies.length > 3 %} {{ P.more(onMap.competencies.length - 3) }}{% endif %}
+  {%- else %}
+  {{ P.unit(onMap.place.practised, mine.length) }}
+  {%- for st in mine %}{% set strand = subject.strands | byId(st.id) %} <a href="{{ ('/map/' + subject.id + '/' + st.id + '/') | inLang(lang) | url }}" class="text-blue-700 underline underline-offset-2"{{ strand.name | fallbackLang(lang) | safe }}>{{ strand.name | tx(lang) }}</a> ({{ st.practised }}){% if not loop.last %} ·{% endif %}{% endfor %}
+  {%- endif %}
+</p>
+{%- endif %}
 {% endmacro %}
 
 {#- Full signal of fitness for use, for the app page. -#}
