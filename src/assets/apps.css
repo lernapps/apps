@@ -9,10 +9,26 @@
 .panel-thanks { border-color: #fecdd3; background: #fff1f2; }
 .panel-main { border: 2px solid #2563eb; }
 
-/* The strip on an app's card: where the app stands in the subject's learning path (no visible text, role="img"). */
-.path { position: relative; height: .75rem; border-radius: 999px; background: var(--la-border, #e2e8f0); overflow: hidden; }
-.path-span { position: absolute; top: 0; bottom: 0; min-width: .75rem; border-radius: 999px; background: #1d4ed8; }
-.path-cut { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--la-bg, #fff); z-index: 1; }
+/* The locator of an app (strands × grade bands, role="img"): where the app stands in its subject. Empty, light (1 to 3
+   building blocks) and strong (4 or more) differ in fill; the light cell has an outline of 4.7:1 against white. */
+.with-loc { display: flex; gap: 1rem; align-items: flex-start; }
+.with-loc > :first-child { flex: 1 1 0; }
+.where { flex-wrap: wrap; }
+.where-list { flex: 1 1 18rem; margin: 0; display: grid; gap: .75rem; min-width: 0; }
+.where-list dt { font-size: .875rem; font-weight: 600; color: var(--la-muted, #475569); }
+.where-list dd { margin: 0; }
+.loc-wrap { flex: none; margin-top: .25rem; }
+.loc-grid { display: grid; grid-template-columns: repeat(3, 1.375rem); grid-template-rows: auto; grid-auto-rows: .625rem; gap: 2px; align-items: stretch; }
+.loc-wide .loc-grid { grid-template-columns: auto repeat(3, 2.25rem); grid-template-rows: auto; grid-auto-rows: .875rem; gap: 3px; align-items: center; }
+.loc-grid .loc-h { grid-row: 1; font-size: .6875rem; line-height: 1; text-align: center; color: var(--la-muted, #475569); font-variant-numeric: tabular-nums; margin-bottom: 1px; }
+.loc-wide .loc-h { font-size: .75rem; }
+.loc-name { font-size: .75rem; line-height: 1.1; color: var(--la-muted, #475569); padding-right: .5rem; }
+.loc-name-on { font-weight: 600; color: var(--la-text, #0f172a); }
+.loc-grid i { border-radius: 2px; box-sizing: border-box; }
+.loc-none { background: #e2e8f0; }
+.loc-off { background: repeating-linear-gradient(135deg, #e2e8f0 0 2px, transparent 2px 4px); }
+.loc-light { background: #bfd4fb; border: 2px solid #2f6fdc; }
+.loc-strong { background: #1e3a8a; }
 .check { padding-left: 1.75rem; position: relative; }
 .check::before { content: "✓"; position: absolute; left: 0; top: -.05em; width: 1.25rem; height: 1.25rem; border-radius: 999px; background: #d1fae5; color: #065f46; font-weight: 700; font-size: .8rem; display: grid; place-items: center; }
 
@@ -235,7 +251,10 @@ textarea.field { resize: vertical; font-size: .875rem; }
 /* The colours that have no token of the frame: their dark values. */
 @media (prefers-color-scheme: dark) {
   .panel-thanks { border-color: #9f1239; background: #2a0f1a; }
-  .path-span { background: #60a5fa; }
+  .loc-none { background: #334155; }
+  .loc-off { background: repeating-linear-gradient(135deg, #334155 0 2px, transparent 2px 4px); }
+  .loc-light { background: #1e3a8a; border-color: #93c5fd; }
+  .loc-strong { background: #93c5fd; }
   .check::before { background: #14532d; color: #bbf7d0; }
   .btn[aria-pressed="true"] { background: #14532d; color: #bbf7d0; border-color: #166534; }
   .reminder { border: 1px solid #334155; }

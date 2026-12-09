@@ -57,6 +57,11 @@ eleventyComputed:
     <p class="m-0 text-slate-600" data-hint hidden>{{ F.hint.text }} <a href="{{ '/build/' | inLang(lang) | url }}" class="font-semibold text-blue-700 underline underline-offset-2 whitespace-nowrap" data-build-link>{{ F.hint.link }} <span aria-hidden="true">→</span></a></p>
   </div>
 
+  {#- With a subject chosen, the way to its learning map stands above the results (lernapps/apps#1297); finden.js shows the one that fits. -#}
+  {%- for subject in map.subjects %}
+  <p class="m-0 mt-2" data-map-link="{{ subject.name | tx("de") }}" hidden><a href="{{ ('/map/' + subject.id + '/') | inLang(lang) | url }}" class="font-semibold text-blue-700 underline underline-offset-2">{{ F.mapLink(subject.name | tx(lang)) }} <span aria-hidden="true">→</span></a></p>
+  {%- endfor %}
+
   <ul class="list-none p-0 m-0 mt-3 grid gap-4" data-results>
     {%- for app in catalog.apps %}
     {{ c.appCard(app) }}
