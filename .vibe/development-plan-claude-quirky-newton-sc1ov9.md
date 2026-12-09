@@ -43,8 +43,12 @@ Laufs von `pages.yml`: 10 min 43 s, davon Bau und Prüfung der Seite 1 min 5 s. 
 ### KD-07: Die Lernlandkarte bleibt unter `/apps/map/`; die Fachseite bekommt eine eigene Adresse (Owner, 2026-12-09)
 Hauptadressaten der Karte sind Lehrkräfte und Creators (Owner). Die Karte wird nicht umgebaut und nicht umgezogen
 (Adressen stehen in Explainern, `llms.txt`, JSON; GitHub Pages hat keine Weiterleitung). Neu ist eine Fachseite für
-Suchende, `/apps/fach/<fach>/` (offen: `fach` oder englisch `subject`), und bessere Wege zur Karte: Reiter auf der
+Suchende, `/apps/subject/<fach>/`, und bessere Wege zur Karte: Reiter auf der
 Fachseite, „Wo die App steht“, Schritt „Finde eine Lücke“ auf `/apps/build/`, Suche ohne Treffer.
+
+### KD-09: Pfade sind englisch (Owner, 2026-12-09)
+`/apps/subject/<fach>/`, `/apps/series/<id>/`, `/apps/next/<id>.json`. `subject`, `series`, `next` und `map` kommen in
+`SITE_PATHS`.
 
 ### KD-08: Start des Katalogs: Suche und Fächer mit Apps (Owner)
 Fächer ohne App stehen nicht einzeln da, sondern als eine gemeinsame gestrichelte Kachel „Für andere Fächer bauen“.
