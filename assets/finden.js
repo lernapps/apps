@@ -7,6 +7,7 @@ const count = document.querySelector("[data-count]");
 const empty = document.querySelector("[data-empty]");
 const emptyHeadline = document.querySelector("[data-empty-headline]");
 const hint = document.querySelector("[data-hint]");
+const mapLinks = [...document.querySelectorAll("[data-map-link]")];
 const buildBox = document.querySelector("[data-build]");
 const buildLinks = [...document.querySelectorAll("[data-build-link]")];
 const emptyDefault = emptyHeadline?.textContent;
@@ -42,6 +43,8 @@ if (form) {
     count.textContent = shown === 0 ? count.dataset.none : shown === 1 ? count.dataset.one : count.dataset.many.replace("{n}", shown);
     // The invitation to build: one line with a search and matches, the honest box without a match.
     const subject = fach.value ? fach.selectedOptions[0].textContent.trim() : "";
+    // The way to the subject's learning map, above the results, while a subject is chosen.
+    for (const link of mapLinks) link.hidden = !fach.value || link.dataset.mapLink !== fach.value || shown === 0;
     const searching = Boolean(thema.value.trim() || fach.value || klasse.value);
     empty.hidden = shown > 0;
     hint.hidden = !searching || shown === 0;
