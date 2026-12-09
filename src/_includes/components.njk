@@ -15,14 +15,14 @@
     data-subject="{{ app.subject | tx("de") }}"
     data-subject-id="{{ app.subjectId }}"
     data-grades="{{ app.grades | join(' ') }}"
-    {%- if app.series %} data-series="{{ app.series.title | tx("de") }}"{% endif %}
+    {%- if app.seriesId %} data-series="{{ app.seriesId }}"{% endif %}
     data-search="{{ [app.title | tx(lang), app.subject | tx(lang), app.summary | tx(lang), app.keywords | txAll(lang) | join(' '), app.creator.name, (app.series.title | tx(lang)) if app.series else ''] | join(' ') }}">
   {#- The locator stands beside the meta line and the title only; the summary below has the full width. #}
   <div class="{{ 'with-loc' if onMap and onMap.place else '' }}">
     <div class="min-w-0">
-      <p class="m-0 text-sm text-slate-500"><span{{ app.subject | fallbackLang(lang) | safe }}>{{ app.subject | tx(lang) }}</span> · {{ app.grades | gradeLabel(lang) }}
-        {%- if app.series and compact %} · <span class="font-semibold text-blue-800"{{ app.series.title | fallbackLang(lang) | safe }}>{{ app.series.title | tx(lang) }}</span>
-        {%- elif app.series %} · <span class="font-semibold text-blue-800"><span class="sr-only">{{ t.find.seriesSpoken(app.series.title | tx(lang), app.series.part, app.series.of) }}</span><span aria-hidden="true"{{ app.series.title | fallbackLang(lang) | safe }}>{{ app.series.title | tx(lang) }} {{ t.find.seriesMark(app.series.part, app.series.of) }}</span></span>{% endif %}</p>
+    <p class="m-0 text-sm text-slate-500"><span{{ app.subject | fallbackLang(lang) | safe }}>{{ app.subject | tx(lang) }}</span> · {{ app.grades | gradeLabel(lang) }}
+      {%- set inSeries = series.byApp[app.id] %}
+      {%- if inSeries %} · <a href="{{ ('/series/' + inSeries.series + '/') | inLang(lang) | url }}" class="font-semibold text-blue-800 underline underline-offset-2"><span class="sr-only">{{ t.find.seriesSpoken(inSeries.title | tx(lang), inSeries.index, inSeries.of) }}</span><span aria-hidden="true"{{ inSeries.title | fallbackLang(lang) | safe }}>{{ inSeries.title | tx(lang) }} {{ t.find.seriesMark(inSeries.index, inSeries.of) }}</span></a>{% endif %}</p>
       <h3 class="m-0 mt-1 text-xl font-bold text-slate-900"{{ app.title | fallbackLang(lang) | safe }}><a href="{{ ('/' + app.id + '/') | inLang(lang) | url }}" class="no-underline text-inherit hover:underline underline-offset-2">{{ app.title | tx(lang) }}</a></h3>
     </div>
     {%- if onMap and onMap.place %}{{ locator(onMap) }}{% endif %}

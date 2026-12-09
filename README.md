@@ -48,15 +48,20 @@ first-draft MVP (D8 `mvp-first-draft`):
   neither); `curricula(subject, ids)` → `[{ curriculum, land, schoolType, grades, units, placed }]`. `src/_data/map.js`
   offers them as `map.byApp[<id>]`; the card (locator, `appCard`) and the app page ("Wo die App steht") draw them; the locator is turned like the map of
   the subject, a column per strand and a row per grade band (decision of the owner, 2026-12-09).
+- Series: `series/<id>.yaml` (schema `schemas/series.js`, `series.v1`: `title`, `subject`, `summary`, optional `concept`
+  and `order`); an entry names its series with `series: <id>`. `lib/series.js` derives the order of a series from the
+  learning map (`arrange`, built on the rule of `neighbours`); `src/_data/series.js` offers it. The catalog writes the
+  page `/apps/series/<id>/` and, per app, `/apps/next/<id>.json` for the explainer's runtime (contract:
+  `docs/learning-map-contract.md`).
 - Subject pages (lernapps/apps#1298): `groupApps(subject, apps)` in `lib/map.js` (pure, tested) puts the apps of a subject in the
   groups of its page: `{ units, strands, none }` (apps without a strand that practise competencies of several strands; the
   strands that have an app, in the order of the map; apps without a place), each ordered as the map orders them (earliest grade band, mean step, title).
   `src/_data/map.js` offers the result as `map.catalogSubjects` (the tiles of `/apps/`, most apps first) and
   `map.catalogPages` (`src/subject.njk` paginates over it). `assets/finden.js` searches on both pages; the ids `map` and
   `subject` are reserved (`schemas/reserved.js`).
-- Schema: `schemas/entry.js` (Zod) is the single source of the entry format. `npm run schema` writes
-  `schemas/entry.v1.schema.json`, published at <https://lernapps.net/apps/schemas/entry.v1.schema.json>
-  for editors and agents; `npm run check` fails if it is out of date.
+- Schema: `schemas/entry.js` (Zod) is the single source of the entry format, `schemas/series.js` of a series. `npm run schema`
+  writes `schemas/entry.v1.schema.json` and `schemas/series.v1.schema.json`, published at
+  <https://lernapps.net/apps/schemas/entry.v1.schema.json> for editors and agents; `npm run check` fails if one is out of date.
 - `npm run check` runs `lernapps-check` from the same package on the output: no external resources, no
   broken links, privacy notice and imprint linked on every page.
 
@@ -122,7 +127,7 @@ names (`source`, `commit`; lernapps/docs KD-21, plan [`.vibe/development-plan-fe
   tooling: it runs `lernapps update` on the app's `main` and opens the pull request `lernapps/update` in the app with the
   GitHub App `lernapps-updater`; the workflow waits for the app's own check and merges when it is green. An app without the updater installed
   is skipped and listed in the issue "Listed apps the updater cannot move". The owner installs the App on the app's repo.
-- An id may not be another path of the catalog, e.g. `start` or `en` ([`schemas/reserved.js`](schemas/reserved.js)).
+- An id may not be another path of the catalog, e.g. `start`, `series` or `en` ([`schemas/reserved.js`](schemas/reserved.js)).
 
 ## Deploy and previews
 

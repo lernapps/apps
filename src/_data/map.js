@@ -207,12 +207,12 @@ export default async function () {
       const groups = groupApps(subject, appsOf.map((a) => ({ id: a.id, title: typeof a.title === "string" ? a.title : a.title.de, strand: byApp[a.id]?.strand, competencies: byApp[a.id]?.competencies ?? [] })));
       const pick = (ids) => ids.map((id) => byIdApp.get(id));
       const series = [];
+      // The series of the subject's apps (series/<id>.yaml, resolved by the catalog): id, title, summary, number of apps.
       for (const a of appsOf) {
-        if (!a.series) continue;
-        const title = typeof a.series.title === "string" ? a.series.title : a.series.title.de;
-        const found = series.find((x) => x.key === title);
+        if (!a.seriesId) continue;
+        const found = series.find((x) => x.id === a.seriesId);
         if (found) found.count++;
-        else series.push({ key: title, title: a.series.title, count: 1 });
+        else series.push({ id: a.seriesId, title: a.series.title, summary: a.series.summary, count: 1 });
       }
       return {
         subject: s,
