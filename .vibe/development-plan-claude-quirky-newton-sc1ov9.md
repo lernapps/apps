@@ -54,6 +54,18 @@ Fachseite, „Wo die App steht“, Schritt „Finde eine Lücke“ auf `/apps/bu
 Fächer ohne App stehen nicht einzeln da, sondern als eine gemeinsame gestrichelte Kachel „Für andere Fächer bauen“.
 Bedienbares Mock-up mit echten Daten im Konzept Teil 2, Abschnitt „Mock-up: Suche und Fach-Fokus“.
 
+### KD-10: Umsetzung als Epic mit drei Sub-Issues durch Sonnet-Sessions (Owner, 2026-12-09)
+Epic lernapps/apps#1296; Sub-Issues #1297 (Lage statt Balken), #1298 (Fachseite, Start nach Fach, Wege zur Karte),
+#1299 (Reihe für Lernende, `/apps/next/`, Laufzeit in app-templates). Reihenfolge: #1297 zuerst, #1298 und #1299
+bauen auf seinem Zweig auf. Diese Session führt das Epic und baut nicht selbst.
+- #1297: session_016NmpwaA1DYnt6VsrUDG6mu, Zweig `feat/app-place-on-map`, gestartet 2026-12-09.
+- #1298: noch nicht gestartet, geplant Zweig `feat/subject-pages` auf `feat/app-place-on-map`.
+- #1299: noch nicht gestartet, geplant Zweig `feat/series-for-learners` auf `feat/app-place-on-map`.
+Offen beim Owner: Dürfen die Sessions Vorschau-PRs öffnen? Bis dahin pushen sie nur ihren Zweig.
+Geprüft vor dem Epic: Die Laufzeit der Explainer (lernapps/app-templates) lädt für das Vorlesen schon Dateien von
+lernapps.net gleicher Herkunft (`read-aloud.ts`, `PIPER_BASE_URL`); der Abruf von `/apps/next/<id>.json` folgt diesem
+Muster. In lernapps/docs kommt „series“ bisher nicht vor (Glossar, Bausteine): Nachtrag nach den Sub-Issues.
+
 ### Vorschläge, noch nicht entschieden
 - Fach-Fokus (Wunsch Owner): Start des Katalogs zeigt Suche und Fächer; die Fachseite ist Katalog und Karte des Fachs
   in einem (Suche im Fach, Klasse, Apps nach Strang, Reihe als Einstieg). Offen: Adresse (`/apps/map/<fach>/` oder
@@ -102,8 +114,8 @@ Bedienbares Mock-up mit echten Daten im Konzept Teil 2, Abschnitt „Mock-up: Su
 - [x] Auftrag des Owners liegt vor.
 
 ### Tasks
-- [ ] Owner wählt Vorschlag (A, B oder die empfohlene Folge) und beantwortet die offenen Fragen
-- [ ] Einordnung in Plattform-Design und Architektur (pdt, arc42) nachholen
+- [ ] Sub-Issues #1297, #1298, #1299 durch Sessions umsetzen lassen und Ergebnisse prüfen
+- [ ] Nachtrag in lernapps/docs (Glossar: Reihe, Fachseite; Baustein Katalog: Schnittstelle `next`)
 
 ### Completed
 - [x] Created development plan file
@@ -111,6 +123,7 @@ Bedienbares Mock-up mit echten Daten im Konzept Teil 2, Abschnitt „Mock-up: Su
 - [x] Ansichten gelesen und aufgenommen: Katalog, App-Seite, Fach, Strang, Baustein
 - [x] Echte Daten ausgewertet: Reihen, Bausteine je App, Nachbarn über `requires`
 - [x] Zwei Vorschläge mit Mock-ups und Modell-Änderungen veröffentlicht
+- [x] Owner hat gewählt (KD-01 bis KD-10); Epic #1296 mit drei Sub-Issues angelegt
 
 ## Plan
 ### Phase Entrance Criteria
