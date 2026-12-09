@@ -18,9 +18,14 @@
   neue `@<sha> # v0.24.1`; das ist weder nur ein Kommentar noch der Commit des Tags der Gegenseite. Neue Regel
   (`isPinBump`): gleiche `uses: lernapps/<repo>/<pfad>@`-Zeile, neu 40-stelliger sha, alt sha oder Release-Tag
   `vX[.Y[.Z]]`; sonst gleiche Zeilen, gleiche Zeilenzahl.
-- Offen gelassen (nicht verlangt): `tooling-ref: "<tag>"`-Zeilen bleiben `review`.
+- Owner-Entscheidung 9.12.2026 (zusätzlich auto): (a) `isToolingRefBump`: nur der Wert in `tooling-ref: "<tag>"` ändert
+  sich (gleiche Einrückung, Quotes, Kommentar), neu `vX.Y.Z`, alt `vX.Y.Z` oder Commit. (b) `devcontainerBump`: nur der
+  `sha256`-Digest in `"image": "ghcr.io/lernapps/devcontainer:<tag>@sha256:<digest>"`, sonst keine Zeile anders.
+  (c) `skillsLockChanges`: nur `computedHash` (64 hex) und `version` (X.Y.Z) vorhandener Skills; `skillPath`, `source`,
+  `sourceType`, neue/entfernte Skills, andere Felder bleiben `review`. Grundlage: Diffs von #1286, #1273, #1261, #1260, #1248.
 
 ## Notes
+Stichprobe 40 offene Bot-PRs: vorher 6 `auto`, nachher 15 (Basis = Commit aus dem Compare-Link, nicht der Replay-Baum).
 Nach der Regel: #1294, #1293, #1304, #1305, #1306 bekommen `auto` (direkter Vergleich der Commits).
 
 ## Explore
@@ -47,6 +52,7 @@ Nach der Regel: #1294, #1293, #1304, #1305, #1306 bekommen `auto` (direkter Verg
 
 ## Commit
 ### Tasks
+- [x] Erweiterung (a)-(c) umgesetzt, Tests ergänzt
 - [ ] npm test, npm run check, npm run build; Commit; Push
 
 ### Completed
