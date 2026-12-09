@@ -140,6 +140,9 @@ GitHub Pages serves the `gh-pages` branch (Settings → Pages → Deploy from a 
   `https://lernapps.net/apps/pr-preview/pr-<number>/`, linked in a comment on the pull request,
   updated on every push and removed when the pull request closes. Previews are built with
   `SITE_PATH_PREFIX=/apps/pr-preview/pr-<number>/` and `SITE_PREVIEW=1` (banner, `noindex`).
+  Except the update pull requests of the publisher (`update/<id>`, opened by `lernapps-publisher[bot]`): they change one
+  entry file, and each preview is a copy of the whole site on `gh-pages`. Closing such a pull request still removes a
+  preview it has; `pages.yml` and its required check `site` run on it as on every pull request.
 
 ## Develop
 
