@@ -34,7 +34,7 @@ lernapps/app-templates (anhängbar mit `add_repo`, noch nicht gelesen).
 `series/<id>.yaml`, Schema `series.v1`: `title`, `subject`, `summary` (kurzer Text für Lernende), `concept`
 (Markdown, pädagogisches Konzept für Lehrkräfte und Eltern; kein HTML, keine fremden Bilder). Keine Liste der Apps;
 der Eintrag nennt `series: <id>`. Mein Zusatz, noch nicht bestätigt: optionales `order` für Reihen, deren Apps keine
-Bausteine haben; eine App gehört zu höchstens einer Reihe.
+Bausteine haben. Vom Owner bestätigt: Eine App gehört zu höchstens einer Reihe.
 
 ### KD-06: Bauzeit ist ein eigenes Thema (Owner)
 Der Owner hat dafür eine eigene Session starten lassen (Sonnet): session_016NmpwdX3LHVdnUiFZ7f3Vh. Messung eines
