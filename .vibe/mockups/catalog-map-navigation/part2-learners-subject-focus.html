@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reihe und Lernlandkarte für Lernende</title>
+<meta name="claude:search" content="Teil 2 eines Konzepts für den App-Katalog von lernapps.net, mit Bildschirmskizzen. Zeigt den einfachen Weg mit Lageplan auf der Karte im Katalog, wie Lernende am Ende eines Explainers zur nächsten App einer Reihe kommen und wie die Lernlandkarte zuerst Apps statt Bausteine zeigt. Nennt je die Änderungen am Datenmodell.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Layout: one reading column (max 46rem) for text; mock-ups break out to 64rem. Mock frames keep the product's own light look. */
+  --bg: #f6f7f9; --surface: #ffffff; --ink: #141a26; --muted: #556072; --line: #d9dee6;
+  --accent: #1d4ed8; --note: #8a4b00; --note-bg: #fff4d6;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { color-scheme: dark; --bg: #10141c; --surface: #181e29; --ink: #e8ecf3; --muted: #9aa6b8; --line: #2c3545; --accent: #8fb0ff; --note: #ffd58a; --note-bg: #3a2c0c; }
+}
+:root[data-theme="dark"] { color-scheme: dark; --bg: #10141c; --surface: #181e29; --ink: #e8ecf3; --muted: #9aa6b8; --line: #2c3545; --accent: #8fb0ff; --note: #ffd58a; --note-bg: #3a2c0c; }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 1rem; line-height: 1.55; }
+main { max-width: 64rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; display: flex; flex-direction: column; gap: 3rem; }
+section { display: flex; flex-direction: column; gap: 1.25rem; }
+.text { max-width: 46rem; display: flex; flex-direction: column; gap: .75rem; }
+h1, h2, h3, h4 { margin: 0; line-height: 1.2; text-wrap: balance; }
+h1 { font-size: clamp(1.75rem, 4.5vw, 2.5rem); font-weight: 700; letter-spacing: -.015em; }
+h2 { font-size: 1.5rem; font-weight: 700; padding-top: 1.5rem; border-top: 2px solid var(--ink); }
+h3 { font-size: 1.0625rem; font-weight: 600; }
+p, ul, ol { margin: 0; }
+ul, ol { padding-left: 1.25rem; display: flex; flex-direction: column; gap: .35rem; }
+a { color: var(--accent); }
+code { font-family: var(--mono); font-size: .875em; background: color-mix(in srgb, var(--line) 55%, transparent); padding: .05em .3em; border-radius: .25rem; }
+pre { margin: 0; font-family: var(--mono); font-size: .8125rem; line-height: 1.5; background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; padding: .875rem 1rem; overflow-x: auto; }
+.lead { font-size: 1.125rem; color: var(--muted); }
+.tag { font-family: var(--mono); font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.summary { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: .5rem; padding: 1rem 1.25rem; }
+.facts { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); gap: .75rem; }
+.facts li { background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; padding: .875rem 1rem; display: flex; flex-direction: column; gap: .25rem; }
+.facts b { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.facts span { color: var(--muted); font-size: .9375rem; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: .5rem; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: .9375rem; min-width: 34rem; }
+th, td { text-align: left; vertical-align: top; padding: .6rem .8rem; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+th { font-weight: 600; color: var(--muted); font-size: .8125rem; }
+.figs { display: grid; gap: 1.5rem; }
+figure { margin: 0; display: flex; flex-direction: column; gap: .6rem; min-width: 0; }
+figcaption { font-size: .9375rem; color: var(--muted); max-width: 46rem; }
+figcaption b { color: var(--ink); font-weight: 600; }
+.callout { background: var(--note-bg); color: var(--note); border-radius: .5rem; padding: .7rem .9rem; font-size: .9375rem; max-width: 46rem; }
+
+/* ── Mock frames: the product's light look, fixed in both themes ── */
+.mock { --m-ink: #0f172a; --m-text: #334155; --m-muted: #64748b; --m-line: #e2e8f0; --m-blue: #1d4ed8; --m-bg: #f8fafc;
+  color-scheme: light; background: var(--m-bg); color: var(--m-text); border: 1px solid #cbd5e1; border-radius: .75rem; overflow: hidden;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .9375rem; line-height: 1.45; }
+.mock-bar { background: #e2e8f0; color: #475569; font-family: var(--mono); font-size: .75rem; padding: .35rem .75rem; overflow-wrap: anywhere; }
+.mock-body { padding: 1rem; display: flex; flex-direction: column; gap: .875rem; }
+.mock-dark { background: #0f172a; color: #cbd5e1; padding: 1rem; display: flex; flex-direction: column; gap: .35rem; }
+.mock .mock-dark h4 { color: #fff; font-size: 1.375rem; font-weight: 800; }
+.mock h4 { color: var(--m-ink); font-size: 1.125rem; font-weight: 700; }
+.mock h5 { margin: 0; color: var(--m-ink); font-size: 1rem; font-weight: 700; }
+.mock a, .mock .lnk { color: var(--m-blue); text-decoration: underline; text-underline-offset: 2px; }
+.card { background: #fff; border: 1px solid var(--m-line); border-radius: .75rem; padding: 1rem 1.125rem; display: flex; flex-direction: column; gap: .5rem; box-shadow: 0 1px 2px rgb(15 23 42 / .05); }
+.meta { color: var(--m-muted); font-size: .8125rem; }
+.meta b { color: #1e40af; font-weight: 600; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.btn { display: inline-block; background: #2563eb; color: #fff; font-weight: 600; padding: .45rem .9rem; border-radius: .5rem; font-size: .875rem; white-space: nowrap; }
+.btn-2 { background: #fff; color: var(--m-ink); border: 1px solid #cbd5e1; }
+.small { font-size: .8125rem; color: var(--m-muted); }
+.oldbar { position: relative; height: .75rem; border-radius: 999px; background: #e2e8f0; overflow: hidden; }
+.oldbar i { position: absolute; top: 0; bottom: 0; background: #1d4ed8; border-radius: 999px; }
+.oldbar u { position: absolute; top: 0; bottom: 0; width: 2px; background: #fff; z-index: 1; }
+.pin { display: inline-block; background: #fde68a; color: #713f12; font-size: .75rem; font-weight: 700; border-radius: 999px; padding: 0 .45rem; margin-right: .25rem; font-family: var(--mono); }
+
+/* A: series */
+.stages { list-style: none; padding: 0; display: flex; flex-direction: column; gap: .75rem; counter-reset: st; }
+.stages > li { position: relative; padding-left: 2.5rem; counter-increment: st; display: flex; flex-direction: column; gap: .4rem; }
+.stages > li::before { content: counter(st); position: absolute; left: 0; top: 0; width: 1.75rem; height: 1.75rem; border-radius: 999px; border: 2px solid #2563eb; color: #1d4ed8; font-weight: 700; display: grid; place-items: center; background: #fff; font-size: .875rem; }
+.stages > li:not(:last-child)::after { content: ""; position: absolute; left: calc(.875rem - 1px); top: 1.75rem; bottom: -.75rem; width: 2px; background: #cbd5e1; }
+.applist { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .4rem; }
+.applist li { background: #fff; border: 1px solid var(--m-line); border-radius: .5rem; padding: .45rem .6rem; display: flex; flex-direction: column; }
+.applist li.here { border: 2px solid #1d4ed8; background: #eff6ff; }
+.applist strong { color: var(--m-ink); font-weight: 600; font-size: .875rem; }
+.steps { display: flex; gap: .25rem; align-items: center; }
+.steps i { width: 1.75rem; height: .375rem; border-radius: 999px; background: #cbd5e1; }
+.steps i.on { background: #1d4ed8; }
+.nav2 { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.nav2 > div { background: #fff; border: 1px solid var(--m-line); border-radius: .5rem; padding: .6rem .75rem; display: flex; flex-direction: column; gap: .15rem; min-width: 0; }
+.nav2 > div:last-child { text-align: right; }
+
+/* B: locator grid (strands × grade bands) */
+.loc { display: grid; grid-template-columns: repeat(3, 1.375rem); grid-auto-rows: .625rem; gap: 2px; flex: none; }
+.loc i { background: #e2e8f0; border-radius: 2px; }
+.loc i.a { background: #93b4f5; } .loc i.b { background: #1d4ed8; }
+.loc-wrap { display: flex; flex-direction: column; gap: .2rem; align-items: flex-start; flex: none; }
+.loc-head { display: grid; grid-template-columns: repeat(3, 1.375rem); gap: 2px; font-size: .625rem; color: var(--m-muted); text-align: center; font-variant-numeric: tabular-nums; }
+.withloc { display: flex; gap: 1rem; align-items: flex-start; }
+.withloc > div:first-child { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .5rem; }
+.grid { display: grid; grid-template-columns: minmax(8.5rem, 11rem) repeat(3, minmax(9.5rem, 1fr)); gap: 4px; min-width: 42rem; }
+.gscroll { overflow-x: auto; }
+.gh { font-weight: 700; color: var(--m-ink); font-size: .8125rem; padding: .3rem .4rem; border-bottom: 2px solid var(--m-ink); }
+.gs { font-weight: 600; color: var(--m-ink); font-size: .8125rem; padding: .4rem .4rem .4rem 0; border-top: 1px solid var(--m-line); line-height: 1.25; }
+.gs small { display: block; font-weight: 400; color: var(--m-muted); }
+.lane { grid-column: 2 / 5; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; border-top: 1px solid var(--m-line); padding: .3rem 0; align-content: start; }
+.tile { background: #0f172a; color: #fff; border-radius: .375rem; padding: .3rem .5rem; font-size: .8125rem; font-weight: 600; line-height: 1.25; display: flex; justify-content: space-between; gap: .5rem; align-items: baseline; }
+.tile small { font-weight: 400; color: #cbd5e1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tile.here { background: #1d4ed8; outline: 3px solid #93b4f5; }
+.tile.pre { background: #fff; color: var(--m-ink); border: 2px solid #0f172a; } .tile.pre small { color: var(--m-muted); }
+.tile.post { background: #fff; color: #1e40af; border: 2px dashed #1d4ed8; } .tile.post small { color: #1e40af; }
+.tile.dim { background: #e2e8f0; color: #475569; } .tile.dim small { color: #64748b; }
+.c1 { grid-column: 1; } .c2 { grid-column: 2; } .c3 { grid-column: 3; } .c12 { grid-column: 1 / 3; } .c23 { grid-column: 2 / 4; } .c13 { grid-column: 1 / 4; }
+.legend { display: flex; flex-wrap: wrap; gap: .4rem 1rem; font-size: .8125rem; color: var(--m-muted); align-items: center; }
+.legend .tile { padding: .1rem .45rem; font-size: .75rem; }
+dl.where { margin: 0; display: grid; grid-template-columns: 8.5rem 1fr; gap: .45rem .75rem; }
+dl.where dt { color: var(--m-muted); font-size: .8125rem; padding-top: .1rem; }
+dl.where dd { margin: 0; color: var(--m-ink); }
+@media (max-width: 30rem) { dl.where { grid-template-columns: 1fr; gap: .1rem; } dl.where dd { margin-bottom: .4rem; } .nav2 { grid-template-columns: 1fr; } .nav2 > div:last-child { text-align: left; } }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.5rem; align-items: start; }
+
+/* phone frames */
+.phones { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr)); gap: 1.5rem; align-items: start; }
+.phone { max-width: 21rem; width: 100%; border-radius: 1.25rem; border-width: 3px; border-color: #94a3b8; }
+.phone .mock-body { background: #fff; }
+.ex h4 { font-size: 1.125rem; font-weight: 800; }
+.ex-foot { border-top: 1px dashed #94a3b8; padding-top: .6rem; }
+.next { border: 2px solid #1d4ed8; background: #eff6ff; border-radius: .75rem; padding: .8rem .9rem; display: flex; flex-direction: column; gap: .5rem; }
+.next h5 { font-size: 1.0625rem; }
+.btn-block { display: block; text-align: left; white-space: normal; line-height: 1.3; padding: .6rem .8rem; }
+.dots { display: flex; flex-wrap: wrap; gap: 3px; }
+.dots i { width: .5rem; height: .5rem; border-radius: 999px; background: #cbd5e1; }
+.dots i.d { background: #1d4ed8; } .dots i.h { background: #fff; outline: 2px solid #1d4ed8; outline-offset: -2px; }
+.pick { width: 100%; font: inherit; font-size: .875rem; padding: .45rem .5rem; border: 1px solid #94a3b8; border-radius: .5rem; background: #fff; color: #0f172a; }
+.subj { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; }
+.subj span { background: #fff; border: 1px solid #cbd5e1; border-radius: .5rem; padding: .45rem .6rem; display: flex; flex-direction: column; line-height: 1.25; }
+.subj strong { color: #0f172a; font-size: .875rem; } .subj small { color: #64748b; }
+.build-tile { border: 2px dashed #94a3b8 !important; background: transparent !important; border-radius: .5rem; padding: .6rem .75rem; display: flex; flex-direction: column; line-height: 1.25; }
+.build-tile strong { color: #1d4ed8; font-size: .875rem; } .build-tile small { color: #64748b; }
+.dead { border: 2px dashed #b91c1c; border-radius: .5rem; padding: .5rem .7rem; color: #7f1d1d; font-size: .8125rem; background: #fef2f2; }
+.ghost { border: 1px dashed #cbd5e1; border-radius: .75rem; padding: .7rem 1rem; color: var(--m-muted); font-size: .8125rem; background: #fff; }
+.group-h { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1rem; border-bottom: 2px solid var(--m-ink); padding-bottom: .25rem; margin-top: .25rem; }
+.filter { background: #0f172a; padding: .75rem 1rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+.filter span { background: #1e293b; color: #e2e8f0; border: 1px solid #334155; border-radius: .5rem; padding: .35rem .7rem; font-size: .8125rem; }
+.tabs { display: flex; gap: .35rem; flex-wrap: wrap; }
+.tabs span { border: 1px solid #cbd5e1; border-radius: 999px; padding: .2rem .7rem; font-size: .8125rem; font-weight: 600; color: var(--m-ink); background: #fff; }
+.tabs span.on { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+.rowapp { display: flex; justify-content: space-between; gap: .75rem; align-items: center; border: 1px solid var(--m-line); border-radius: .5rem; padding: .5rem .65rem; background: #fff; }
+.rowapp > div { min-width: 0; display: flex; flex-direction: column; }
+.rowapp strong { color: var(--m-ink); font-size: .875rem; line-height: 1.3; }
+.rowapp.here { border: 2px solid #1d4ed8; background: #eff6ff; }
+.locbig { display: grid; grid-template-columns: auto repeat(3, 2.25rem); gap: 3px 3px; align-items: center; font-size: .75rem; color: var(--m-muted); }
+.locbig i { height: .875rem; background: #e2e8f0; border-radius: 3px; }
+.locbig i.a { background: #93b4f5; } .locbig i.b { background: #1d4ed8; }
+.locbig b { font-weight: 600; color: var(--m-ink); }
+.locbig span.h { text-align: center; font-variant-numeric: tabular-nums; }
+.path-today { list-style: none; padding: 0; display: flex; flex-direction: row; flex-wrap: wrap; gap: .4rem; align-items: center; font-size: .9375rem; }
+.path-today li { background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; padding: .3rem .6rem; }
+.path-today li.arrow { border: 0; background: none; padding: 0; color: var(--muted); }
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+#proto .pick { margin-top: .5rem; max-width: 34rem; display: block; }
+#proto .pick:focus-visible, #proto button:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+.linkbtn { font: inherit; background: none; border: 0; padding: 0; color: #1d4ed8; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; white-space: nowrap; }
+.linkbtn.light { color: #cbd5e1; font-size: .8125rem; }
+.subj-wide { grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); }
+.subj button { font: inherit; text-align: left; cursor: pointer; background: #fff; border: 1px solid #cbd5e1; border-radius: .5rem; padding: .6rem .75rem; display: flex; flex-direction: column; line-height: 1.25; }
+.subj button:hover { border-color: #1d4ed8; background: #eff6ff; }
+.tabs button { font: inherit; cursor: pointer; border: 1px solid #cbd5e1; border-radius: 999px; padding: .2rem .7rem; font-size: .8125rem; font-weight: 600; color: #0f172a; background: #fff; }
+.tabs button.on { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+#proto .mock-body { min-height: 24rem; }
+</style>
+</head>
+<body>
+<main>
+
+<header class="text">
+  <p class="tag">lernapps.net · Katalog und Lernlandkarte · Konzept, Teil 2 · 9. Dezember 2026</p>
+  <h1>Der einfache Weg, die Reihe für Lernende, die Karte für alle</h1>
+  <p class="lead">Drei Antworten auf deine Rückfragen, mit Skizzen: wie der einfache Weg aussieht, wie ein Lernender durch eine Reihe kommt und wie die Lernlandkarte leichter zu erreichen und zu verstehen ist.</p>
+  <div class="summary">
+    <p><strong>Kurz:</strong> Der einfache Weg zeigt die Lage einer App und passende Nachbarn. Einen Weg durch die Reihe bekommen Lernende erst, wenn der Explainer an seinem Ende ein „Weiter“ zeigt. Die nächste App lässt sich innerhalb der Reihe aus der Karte ableiten; eine von Hand gepflegte Reihenfolge braucht es nicht. Die Karte wird verständlich, wenn sie zuerst Apps zeigt und erst danach Bausteine.</p>
+  </div>
+  <p class="small" style="color:var(--muted)">Teil 1 mit den Vorschlägen A und B: <a href="https://claude.ai/artifact/2mgshwm4ybhvDVfNMwzEKM">Explainer im Katalog wiederfinden</a>. Mit „Karten“ sind die Lernlandkarten gemeint (vom Owner bestätigt). Titel, Stränge und Zahlen in den Skizzen sind echt; die Nummern in der Reihe und die Stichworte unter den Apps sind Beispiele.</p>
+</header>
+
+<section>
+  <div class="text">
+    <p class="tag">Frage 1</p>
+    <h2>Wie der einfache Weg aussieht</h2>
+    <p>Zwei Stellen ändern sich, keine neue Seite, keine Änderung an den Dateien der Einträge. Alles folgt aus den Bausteinen, die jede Seite eines Explainers schon nennt.</p>
+  </div>
+  <figure>
+    <div class="mock">
+      <div class="mock-bar">/apps/?fach=Mathematik · Katalog mit gewähltem Fach</div>
+      <div class="filter"><span>Thema: –</span><span>Fach: Mathematik ▾</span><span>Klasse: alle ▾</span></div>
+      <div class="mock-body">
+        <div class="row" style="justify-content:space-between">
+          <span style="font-weight:600;color:#475569">22 Apps</span>
+          <span><span class="pin">1</span><span class="lnk">Mathematik auf der Lernlandkarte ansehen →</span></span>
+        </div>
+
+        <div class="group-h"><h5><span class="pin">2</span>Strukturen und funktionaler Zusammenhang</h5><span class="small">3 Apps · Klasse 5 bis 10 · <span class="lnk">auf der Karte</span></span></div>
+        <div class="card">
+          <div class="withloc">
+            <div>
+              <p class="meta">Klasse 5 bis 8 · <b>Mathekarte</b></p>
+              <h4>Mathe: Algebra – Terme und Gleichungen</h4>
+              <p>Von Zahlenrätseln mit Platzhaltern über Terme und binomische Formeln bis zu linearen Gleichungen …</p>
+            </div>
+            <div class="loc-wrap" role="img" aria-label="Klasse 5 bis 8">
+              <div class="loc-head"><span>5/6</span><span>7/8</span><span>9/10</span></div>
+              <div class="loc"><i></i><i></i><i></i><i></i><i></i><i></i><i class="a"></i><i class="b"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <p class="small"><span class="pin">3</span>10 von 31 Bausteinen: Einfache Gleichungen, Terme mit Variablen, Lineare Gleichungen <span class="lnk">und 7 weitere</span></p>
+          <div class="row"><span class="btn">Loslegen →</span><span class="lnk small">Details, Eignung &amp; QR-Code</span></div>
+        </div>
+        <div class="card">
+          <div class="withloc">
+            <div>
+              <p class="meta">Klasse 9 und 10 · <b>Mathekarte</b></p>
+              <h4>Funktionsfamilien mit Schiebereglern</h4>
+            </div>
+            <div class="loc-wrap" role="img" aria-label="Klasse 7 bis 10">
+              <div class="loc-head"><span>5/6</span><span>7/8</span><span>9/10</span></div>
+              <div class="loc"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="a"></i><i class="b"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <p class="small">10 von 31 Bausteinen: Quadratische Funktionen, Exponentialfunktionen, Logarithmen <span class="lnk">und 7 weitere</span></p>
+        </div>
+
+        <div class="group-h"><h5>Daten und Zufall</h5><span class="small">2 Apps · Klasse 5 bis 10 · <span class="lnk">auf der Karte</span></span></div>
+        <div class="ghost">Daten erheben und auswerten · Mathe: Stochastik – Wahrscheinlichkeit</div>
+
+        <div class="group-h"><h5><span class="pin">4</span>Ohne Platz auf der Lernlandkarte</h5><span class="small">5 Apps</span></div>
+        <div class="ghost">Kniffel-Trainer · Mathe-Wettbewerb 8 (4 Apps) – wie heute, ohne Lageplan</div>
+      </div>
+    </div>
+    <figcaption><b>Katalog.</b> <span class="pin">1</span> Der Link zur Karte steht über den Treffern statt unter 68 Karten. <span class="pin">2</span> Mit gewähltem Fach stehen die Apps unter ihrem Strang, in der Folge der Karte. <span class="pin">3</span> Statt des Balkens: der Lageplan neben dem Text und die Namen der ersten Bausteine. <span class="pin">4</span> Apps ganz ohne Bausteine bleiben, wie sie sind. Apps mit Bausteinen aus mehreren Strängen zeigt die nächste Skizze.</figcaption>
+  </figure>
+
+  <figure>
+    <div class="mock">
+      <div class="mock-bar">/apps/?fach=Englisch · Fach, dessen Apps über mehrere Stränge gehen</div>
+      <div class="mock-body">
+        <div class="group-h"><h5>Ab Klasse 5/6</h5><span class="small">12 Apps · <span class="lnk">auf der Karte</span></span></div>
+        <div class="card">
+          <div class="withloc">
+            <div>
+              <p class="meta">Klasse 5 und 6 · <b>Millbrook</b></p>
+              <h4>Alltag: Ich, meine Familie, mein Zuhause</h4>
+            </div>
+            <div class="loc-wrap" role="img" aria-label="Wortschatz, Texte und Medien, Länder und Kulturen, Klasse 5 und 6">
+              <div class="loc-head"><span>5/6</span><span>7/8</span><span>9/10</span></div>
+              <div class="loc"><i></i><i></i><i></i><i class="b"></i><i></i><i></i><i></i><i></i><i></i><i class="a"></i><i></i><i></i><i class="a"></i><i></i><i></i></div>
+            </div>
+          </div>
+          <p class="small">11 Bausteine in 3 Strängen: <span class="lnk">Wortschatz</span> (7) · <span class="lnk">Texte und Medien</span> (3) · <span class="lnk">Länder und Kulturen</span> (1)</p>
+        </div>
+        <div class="card">
+          <div class="withloc">
+            <div>
+              <p class="meta">Klasse 5 bis 10 · <b>Millbrook</b></p>
+              <h4>Zeiten auf dem Zeitstrahl</h4>
+            </div>
+            <div class="loc-wrap" role="img" aria-label="Grammatik, Klasse 5 bis 10">
+              <div class="loc-head"><span>5/6</span><span>7/8</span><span>9/10</span></div>
+              <div class="loc"><i class="b"></i><i class="b"></i><i class="a"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <p class="small">24 von 94 Bausteinen im Strang <span class="lnk">Grammatik</span></p>
+        </div>
+      </div>
+    </div>
+    <figcaption><b>Apps ohne einen Strang.</b> 8 der 17 Millbrook-Apps und 2 der 5 Apps in Deutsch als Fremdsprache nennen nur das Fach und üben Bausteine aus mehreren Strängen. In solchen Fächern stehen die Gruppen deshalb nach Klassenstufe statt nach Strang. Der Lageplan zeigt dann mehrere Zeilen, die Textzeile nennt die Stränge mit ihrer Zahl an Bausteinen. Ob ein Fach so gruppiert, sagt seine Karte schon heute (<code>explainerFocus: competency</code>); ein neues Feld braucht es nicht.</figcaption>
+  </figure>
+
+  <figure>
+    <div class="mock">
+      <div class="mock-bar">/apps/mathe-algebra/ · App-Seite</div>
+      <div class="mock-dark">
+        <span class="small" style="color:#94a3b8">Mathematik · Klasse 5 bis 8 · Mathekarte</span>
+        <h4>Mathe: Algebra – Terme und Gleichungen</h4>
+        <span>Von Zahlenrätseln mit Platzhaltern über Terme und binomische Formeln …</span>
+        <span><span class="btn" style="margin-top:.4rem">Loslegen ↗</span></span>
+      </div>
+      <div class="mock-body">
+        <div class="card">
+          <h5>Wo die App steht</h5>
+          <div class="withloc" style="flex-wrap:wrap">
+            <div>
+              <dl class="where">
+                <dt>Thema</dt><dd><span class="lnk">Strukturen und funktionaler Zusammenhang</span><br><span class="small">10 von 31 Bausteinen dieses Strangs · <span class="lnk">alle 10 zeigen</span></span></dd>
+                <dt>Im Lehrplan</dt><dd>Hessen, Gymnasium (G9): Klasse 5 und 7 bis 9<br><span class="small">Einheiten 5.1, 7.2, 8.1, 9.3</span></dd>
+                <dt>Baut auf</dt><dd><span class="lnk">Große Zahlen und Rechnen</span> · <span class="lnk">Zahlen unter null</span></dd>
+                <dt>Danach passt</dt><dd><span class="lnk">Zuordnungen und lineare Funktionen</span> · <span class="lnk">Funktionsfamilien mit Schiebereglern</span> <span class="small">und 2 weitere</span></dd>
+              </dl>
+            </div>
+            <div class="locbig" role="img" aria-label="Lage im Fach Mathematik">
+              <span></span><span class="h">5/6</span><span class="h">7/8</span><span class="h">9/10</span>
+              <span>Zahl und Operation</span><i></i><i></i><i></i>
+              <span>Größen und Messen</span><i></i><i></i><i></i>
+              <b>Strukturen, funkt. Zusammenhang</b><i class="a"></i><i class="b"></i><i></i>
+              <span>Raum und Form</span><i></i><i></i><i></i>
+              <span>Daten und Zufall</span><i></i><i></i><i></i>
+            </div>
+          </div>
+        </div>
+        <div class="two" style="gap:.75rem">
+          <div class="ghost">Darfst du sie nutzen? – wie heute</div>
+          <div class="ghost">So kommt die App in deine Klasse – wie heute</div>
+        </div>
+        <div class="ghost">Direkt zu einem Thema – wie heute. Der Abschnitt „Auf der Lernlandkarte“ mit der Liste der Bausteine entfällt.</div>
+      </div>
+    </div>
+    <figcaption><b>App-Seite.</b> „Wo die App steht“ rückt direkt unter den Kopf. Hier hat der Lageplan Platz für die Namen der Stränge; so lernt man ihn einmal lesen und erkennt ihn auf den Karten im Katalog wieder.</figcaption>
+  </figure>
+
+  <div class="text">
+    <h3>Was dabei nicht gelöst ist</h3>
+    <ul>
+      <li><strong>Der Lageplan ohne Worte ist ein Rätsel.</strong> Im Katalog trägt deshalb die Überschrift der Gruppe den Namen des Strangs. Ohne gewähltes Fach fehlt sie; dann steht der Strang als Text auf der Karte.</li>
+      <li><strong>„Danach passt“ nennt mehrere Apps.</strong> Innerhalb einer Reihe lässt sich daraus die nächste App ableiten (dein Vorschlag im Kommentar, an den echten Daten geprüft): In beiden Reihen haben 15 von 17 Apps mindestens eine Nachfolgerin aus der Reihe, es gibt keinen Kreis, und die 2 Apps ohne Nachfolgerin sind die fachlichen Enden (Mathekarte: Funktionsfamilien, Stochastik). Offen ist nur, welche von mehreren Nachfolgerinnen der Knopf nennt; „Zeiten auf dem Zeitstrahl“ hat 10. Mehr dazu unter Frage 2.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="text">
+    <p class="tag">Frage 2</p>
+    <h2>Wie ein Lernender durch die Reihe kommt</h2>
+    <p>Lernende sind im Explainer, nicht im Katalog. Dort endet heute jede App in einer Sackgasse. Der Weg durch die Reihe muss also im Explainer beginnen.</p>
+  </div>
+  <div class="phones">
+    <figure>
+      <div class="mock phone ex">
+        <div class="mock-bar">Heute · letzte Seite von „Algebra“</div>
+        <div class="mock-body">
+          <p>Das kannst du jetzt: Du sagst, für welche Zahlen eine Bruchgleichung nicht definiert ist …</p>
+          <div class="ex-foot small">Fehler gefunden oder eine Idee für diese App? <span class="lnk">Feedback geben</span></div>
+          <p><span class="lnk">Zurück: Bruchterme kürzen und erweitern</span></p>
+          <p class="small">Eine Erklär-App auf lernapps.net · Impressum · Datenschutz</p>
+          <div class="dead">Ende. Kein „Weiter“, kein Hinweis auf die Reihe, kein Weg zu einer anderen App.</div>
+        </div>
+      </div>
+      <figcaption><b>Heute.</b> So endet die letzte Seite der App in der Kopie auf lernapps.net.</figcaption>
+    </figure>
+    <figure>
+      <div class="mock phone ex">
+        <div class="mock-bar">Neu · letzte Seite von „Algebra“</div>
+        <div class="mock-body">
+          <p>Das kannst du jetzt: Du sagst, für welche Zahlen eine Bruchgleichung nicht definiert ist …</p>
+          <div class="next">
+            <p class="small" style="color:#1e40af;font-weight:600">Geschafft: App 8 von 17 der Mathekarte</p>
+            <div class="dots" aria-hidden="true"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="h"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <h5>So geht es weiter</h5>
+            <label class="small" for="weiter-wahl" style="font-weight:600;color:#334155">Nächste App wählen (4 bauen auf dieser auf)</label>
+            <select id="weiter-wahl" class="pick"><option selected>Zuordnungen und lineare Funktionen · Klasse 5–8</option><option>Funktionsfamilien mit Schiebereglern · Klasse 7–10</option><option>Wurzeln, reelle Zahlen und Potenzgesetze · Klasse 9/10</option><option>Ähnlichkeit, Pythagoras und Trigonometrie · Klasse 9/10</option></select>
+            <span class="btn btn-block">Weiter →</span>
+            <p class="small"><span class="lnk">Alle 17 Apps der Mathekarte</span></p>
+          </div>
+          <p><span class="lnk">Zurück: Bruchterme kürzen und erweitern</span></p>
+        </div>
+      </div>
+      <figcaption><b>Am Ende der App.</b> Eine Auswahl nennt alle Apps derselben Reihe, deren Bausteine anschließen; die früheste ist vorgewählt (Entscheidung des Owners). Gibt es nur eine, steht sie direkt im Knopf. Am fachlichen Ende steht nur der Weg zur ganzen Reihe.</figcaption>
+    </figure>
+    <figure>
+      <div class="mock phone ex">
+        <div class="mock-bar">Neu · Startseite von „Algebra“</div>
+        <div class="mock-body">
+          <p class="small"><span class="lnk" style="font-weight:600">Mathekarte</span> · App 8 von 17 · Klasse 7/8</p>
+          <h4>Mathe: Algebra – Terme und Gleichungen</h4>
+          <p>Hier lernst du Terme und Gleichungen: erst Rätsel mit Platzhaltern, dann Terme umformen …</p>
+          <span class="btn btn-block">Loslegen: Zahlenrätsel durch Probieren lösen</span>
+          <p class="small">Das solltest du schon können: <span class="lnk">Große Zahlen und Rechnen</span> · <span class="lnk">Zahlen unter null</span></p>
+          <div class="ghost">Was kannst du schon? · Inhalt – wie heute</div>
+        </div>
+      </div>
+      <figcaption><b>Am Anfang der App.</b> Eine Zeile sagt, wo man in der Reihe ist und was man mitbringen sollte.</figcaption>
+    </figure>
+    <figure>
+      <div class="mock phone">
+        <div class="mock-bar">Neu · /apps/series/mathekarte/</div>
+        <div class="mock-dark">
+          <span class="small" style="color:#94a3b8">Reihe · Mathematik</span>
+          <h4>Mathekarte</h4>
+          <span>17 Apps von Klasse 5 bis 10. Fang oben an oder such dir deine Klasse.</span>
+        </div>
+        <div class="mock-body" style="background:#f8fafc">
+          <div class="tabs"><span>Klasse 5/6</span><span class="on">Klasse 7/8</span><span>Klasse 9/10</span></div>
+          <div class="rowapp"><div><strong>7 · Zahlen unter null</strong><span class="small">Negative Zahlen, rationale Zahlen</span></div><span class="lnk small">Start</span></div>
+          <div class="rowapp here"><div><strong>8 · Algebra – Terme und Gleichungen</strong><span class="small">Von hier kommst du</span></div><span class="lnk small">Start</span></div>
+          <div class="rowapp"><div><strong>9 · Arithmetik – Prozent- und Zinsrechnung</strong><span class="small">Prozent, Zinsen, Zinseszins</span></div><span class="btn">Start →</span></div>
+          <div class="rowapp"><div><strong>10 · Messen: Längen, Flächen, Volumen</strong><span class="small">Umfang, Flächeninhalt, Volumen</span></div><span class="lnk small">Start</span></div>
+          <p class="small">… und 2 weitere in Klasse 7/8</p>
+          <div class="ghost" style="color:#334155"><strong>Für Lehrkräfte und Eltern: das Konzept der Reihe ▸</strong><br>Aufklappbar. Der Text kommt aus <code>concept</code> der Reihe.</div>
+        </div>
+      </div>
+      <figcaption><b>Die Reihe.</b> Eine nummerierte Liste, nach Klassen geteilt. Sie merkt sich nichts: Die Marke „Von hier kommst du“ stammt aus dem Link. Darunter steht das pädagogische Konzept für Erwachsene.</figcaption>
+    </figure>
+  </div>
+
+  <div class="text">
+    <h3>Was das Modell dafür braucht</h3>
+  </div>
+  <div class="tablewrap"><table>
+    <tr><th>Baustein</th><th>Änderung</th><th>Wo</th></tr>
+    <tr><td>Reihenfolge der Reihe</td><td>Abgeleitet, keine neue Datei: App A steht vor App B, wenn mehr Bausteine von B auf A aufbauen als umgekehrt. Daraus folgen die Nachfolgerinnen je App und eine Nummer für die Seite der Reihe („App 8 von 17“). Im Eintrag entfallen <code>part</code> und <code>of</code>.</td><td>lernapps/apps: <code>lib/series.js</code>, <code>schemas/entry.js</code></td></tr>
+    <tr><td>Die nächsten Apps</td><td>Abgeleitet: alle Nachfolgerinnen derselben Reihe, sortiert nach frühester Klassenstufe, bei Gleichstand nach der Zahl der Verbindungen. Die erste ist in der Auswahl vorgewählt. Beispiel „Algebra“: Zuordnungen und lineare Funktionen (Klasse 5 bis 8) vor Funktionsfamilien (Klasse 7 bis 10). Ohne Reihe gilt dieselbe Regel über alle Apps des Fachs.</td><td>lernapps/apps: <code>lib/map.js</code>, <code>src/_data</code></td></tr>
+    <tr><td>Seite der Reihe</td><td><code>/apps/series/&lt;id&gt;/</code>, in „du“ für Lernende geschrieben, ohne Speicher im Browser. Die Seite braucht eine feste Id, einen Titel und einen Kurztext. Dafür gibt es eine kleine Datei <code>series/&lt;id&gt;.yaml</code> mit eigenem Schema <code>series.v1</code> (vom Owner bestätigt): <code>title</code>, <code>subject</code>, <code>summary</code> (ein bis zwei Sätze für Lernende, reiner Text) und <code>concept</code> (Markdown, das pädagogische Konzept der Reihe für Lehrkräfte und Eltern); beide Felder sind vom Owner bestätigt. In der Regel keine Liste der Apps und keine Reihenfolge. Nur eine Reihe, deren Apps keine Bausteine haben (etwa „Mathe-Wettbewerb 8“), nennt ihre Folge selbst mit einem optionalen <code>order</code>, weil die Karte sie nicht hergibt. Das Markdown erlaubt Absätze, Listen, Hervorhebungen und Links, aber kein HTML und keine Bilder von fremden Servern. Der Eintrag nennt die Reihe mit <code>series: &lt;id&gt;</code>. Eine App gehört zu höchstens einer Reihe (vom Owner bestätigt).</td><td>lernapps/apps: neues Schema, neue Vorlage, <code>schemas/entry.js</code></td></tr>
+    <tr><td>„Weiter“ im Explainer</td><td>Der Explainer kennt seine Nachbarn nicht und wird dafür auch nicht neu gebaut. Der Katalog schreibt bei jedem eigenen Bau eine kleine Datei je App: <code>/apps/next/&lt;id&gt;.json</code>. Die Laufzeit des Explainers liest sie, wenn die App als Kopie unter <code>/apps/start/&lt;id&gt;/</code> läuft, und zeigt den Block am Ende und die Zeile am Anfang. Fehlt die Datei, zeigt sie nichts.</td><td>lernapps/apps: neue Vorlage wie <code>map-json.njk</code>, Vertrag Abschnitt 3 · lernapps/app-templates: Laufzeit</td></tr>
+  </table></div>
+<pre># https://lernapps.net/apps/next/mathe-algebra.json – vom Katalog bei jedem Bau geschrieben, nicht von der App
+{ "format": 1,
+  "series": { "title": "Mathekarte", "url": "https://lernapps.net/apps/series/mathekarte/?von=mathe-algebra", "index": 8, "of": 17 },
+  "next":   [ { "title": "Zuordnungen und lineare Funktionen", "grades": "5–8", "url": "https://lernapps.net/apps/start/mathe-zuordnungen-funktionen/" },
+              { "title": "Funktionsfamilien mit Schiebereglern", "grades": "7–10", "url": "…" }, … ],   # die erste ist vorgewählt
+  "before": [ { "title": "Große Zahlen und Rechnen", "url": "…" }, { "title": "Zahlen unter null", "url": "…" } ] }</pre>
+  <div class="text">
+    <ul>
+      <li><strong>Warum nicht beim Bau der App:</strong> Jeder Explainer hat sein eigenes Repository, und der Katalog baut die Kopie nur neu, wenn sich der Eintrag der App ändert. Die Nachbarn ändern sich aber, sobald eine andere App gelistet wird. Stünden sie im Bau, müsste der Katalog dann viele Kopien neu bauen.</li>
+      <li><strong>Warum das erlaubt ist:</strong> Kopie und Katalog liegen beide auf lernapps.net. Die App fragt also keinen fremden Server. Der Katalog baut bei jedem Push auf <code>main</code> neu; die Datei ist damit immer aktuell.</li>
+      <li><strong>Bauzeit:</strong> Der Owner hat den Weg bestätigt und fragt, ob ein reiner Listing-Bau schlanker sein kann. Gemessen an einem Lauf von <code>pages.yml</code> auf <code>main</code> (9. Dezember, 10 min 43 s): Checkout im Job <code>changes</code> 4 min 7 s, Tests 3 min 27 s, Veröffentlichen 2 min 25 s, Bau und Prüfung der Seite 1 min 5 s. Weniger Seiten zu schreiben spart also wenig; die Zeit liegt im Checkout, in den Tests und im Veröffentlichen.</li>
+      <li><strong>Ohne JavaScript</strong> fehlt der Block. Die Seiten der App bleiben lesbar wie heute.</li>
+      <li><strong>Grenze:</strong> Das wirkt nur in der Kopie auf lernapps.net, nicht an der eigenen Adresse der Erstellerin oder des Erstellers. „Loslegen“ im Katalog führt schon heute zur Kopie.</li>
+      <li><strong>Nicht geprüft:</strong> Die Laufzeit der Explainer liegt in <code>lernapps/app-templates</code>. Das Repository ist in dieser Sitzung nicht erreichbar; ich habe nur die gebaute Kopie von „Algebra“ gesehen.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="text">
+    <p class="tag">Frage 3</p>
+    <h2>Die Lernlandkarte: leichter hin, leichter zu lesen</h2>
+    <h3>Der Weg heute</h3>
+  </div>
+  <ol class="path-today">
+    <li>Katalog, ganz unten, ein Satz nach 68 Karten</li><li class="arrow">→</li>
+    <li>20 Fächer als Kacheln</li><li class="arrow">→</li>
+    <li>Raster mit 129 blauen Bausteinen</li><li class="arrow">→</li>
+    <li>Seite eines Bausteins</li><li class="arrow">→</li>
+    <li>App</li>
+  </ol>
+  <div class="text">
+    <ul>
+      <li><strong>Schwer zu erreichen:</strong> Die Karte steht nicht in der Navigation. Weder die Karte im Katalog noch der Explainer führen hin, nur die Wiederholungsseiten.</li>
+      <li><strong>Schwer zu lesen:</strong> Die Fachseite spricht zu Menschen, die Apps bauen: „abgedeckt“, „Lücke“, „Strang“, „Richtstufe“. Wo ein Fach vollständig ist, sind alle 129 Felder gleich blau. Welche App wofür da ist, sieht man erst nach zwei weiteren Klicks.</li>
+      <li><strong>Der Hinweis „Entwurf“</strong> ist auf jeder Seite das Auffälligste.</li>
+    </ul>
+    <h3>Vorschlag: Fachseite für Suchende, Karte für Lehrkräfte und Creators</h3>
+    <p>Ein Mock-up zum Ausprobieren mit den echten Daten steht <a href="#ausprobieren">weiter unten</a>.</p>
+    <p>Die Suche bleibt der schnelle Weg quer durch alle Fächer. Wer stöbert, wählt ein Fach und sieht auf der Fachseite Apps nach Klasse und Thema. Die Lernlandkarte bleibt daneben bestehen, für Lehrkräfte und alle, die Apps bauen; die Fachseite führt gut sichtbar dorthin.</p>
+  </div>
+  <div class="phones">
+    <figure>
+      <div class="mock phone">
+        <div class="mock-bar">Neu · Fachseite Mathematik</div>
+        <div class="mock-dark">
+          <span class="small" style="color:#94a3b8">Lernlandkarte</span>
+          <h4>Mathematik</h4>
+          <span>Was du in Mathe lernst und welche App dabei hilft.</span>
+        </div>
+        <div class="mock-body" style="background:#f8fafc">
+          <span class="pick" style="display:block;color:#64748b">In Mathematik suchen …</span>
+          <div class="tabs"><span>Klasse 5/6</span><span class="on">Klasse 7/8</span><span>Klasse 9/10</span></div>
+          <h5 style="font-size:.875rem">Reihen in Mathematik</h5>
+          <div class="rowapp" style="border-color:#93b4f5;background:#eff6ff"><div><strong>Mathekarte</strong><span class="small">17 Apps · Klasse 5 bis 10 · alle Themen, der Reihe nach</span></div><span class="lnk small">Ansehen</span></div>
+          <div class="rowapp" style="border-color:#93b4f5;background:#eff6ff"><div><strong>Mathe-Wettbewerb 8</strong><span class="small">4 Apps · Klasse 8 · Vorbereitung auf den Wettbewerb in Hessen</span></div><span class="lnk small">Ansehen</span></div>
+          <div class="tabs"><span class="on">Alle Apps</span><span>nur Mathekarte</span><span>ohne Reihe</span></div>
+          <h5 style="font-size:.875rem">Strukturen und funktionaler Zusammenhang</h5>
+          <div class="rowapp"><div><strong>Algebra – Terme und Gleichungen</strong><span class="small">Terme, Klammern, lineare Gleichungen · 9 Bausteine · <b style="color:#1e40af">Mathekarte</b></span></div><span class="lnk small">Start</span></div>
+          <div class="rowapp"><div><strong>Zuordnungen und lineare Funktionen</strong><span class="small">Proportionalität, lineare Funktionen · 9 Bausteine</span></div><span class="lnk small">Start</span></div>
+          <h5 style="font-size:.875rem">Daten und Zufall</h5>
+          <div class="rowapp"><div><strong>Stochastik – Wahrscheinlichkeit</strong><span class="small">Laplace, Baumdiagramm · 12 Bausteine</span></div><span class="lnk small">Start</span></div>
+          <p class="small">… 3 weitere Themen · <span class="lnk">Alle 53 Bausteine in Klasse 7/8 zeigen</span></p>
+          <p class="small" style="color:#92400e">Entwurf: Noch hat keine Lehrkraft diese Karte geprüft. <span class="lnk">Mithelfen</span></p>
+        </div>
+      </div>
+      <figcaption><b>Fachseite.</b> Sie zeigt die Apps des Fachs in der Ordnung der Lernlandkarte: Suche im Fach, Klasse wählen, Thema lesen, App starten. Die Reihen des Fachs stehen als Einstieg oben, jede mit ihrem Kurztext; jede App nennt ihre Reihe, und ein Filter zeigt nur eine Reihe. „Mathe-Wettbewerb 8“ ist ein Beispiel: Die 4 Apps gibt es, eine Reihe sind sie heute noch nicht. Auf dem großen Bildschirm ist die Liste das Raster „Apps im Fach“ aus Teil 1 (B3).</figcaption>
+    </figure>
+    <figure>
+      <div class="mock phone">
+        <div class="mock-bar">Neu · /apps/ · Start des Katalogs</div>
+        <div class="mock-dark">
+          <h4>Eine Lern-App für deine nächste Stunde</h4>
+          <span class="pick" style="display:block;margin-top:.5rem;color:#64748b">Thema suchen, z. B. Prozent …</span>
+        </div>
+        <div class="mock-body" style="background:#f8fafc">
+          <h5 style="font-size:.875rem">Oder wähle ein Fach</h5>
+          <div class="subj">
+            <span><strong>Mathematik</strong><small>22 Apps</small></span>
+            <span><strong>Englisch</strong><small>17 Apps</small></span>
+            <span><strong>Informatik</strong><small>14 Apps</small></span>
+            <span><strong>Deutsch als Fremdsprache</strong><small>5 Apps</small></span>
+            <span><strong>Erdkunde</strong><small>3 Apps</small></span>
+            <span><strong>Musik</strong><small>3 Apps</small></span>
+          </div>
+          <div class="subj"><span><strong>…</strong><small>3 weitere Fächer</small></span><span class="build-tile"><strong>Für andere Fächer bauen</strong><small>Dein Fach fehlt?</small></span></div>
+          <div class="ghost">Tippt jemand ein Thema, erscheinen statt der Fächer die Treffer aus allen Fächern, nach Fach gruppiert.</div>
+        </div>
+      </div>
+      <figcaption><b>Start des Katalogs.</b> Die Suche bleibt oben und sucht über alle Fächer. Darunter stehen die Fächer mit Apps statt 68 Karten; ein Fach führt auf seine Fachseite. Fächer ohne App stehen nicht einzeln da: Eine gemeinsame gestrichelte Kachel lädt zum Bauen ein (Entscheidung des Owners).</figcaption>
+    </figure>
+  </div>
+  <div class="text">
+    <h3>Wie Lehrkräfte und Creators die Karte finden</h3>
+    <p>Die Lernlandkarte richtet sich vor allem an Lehrkräfte und an alle, die Apps bauen (Hinweis des Owners). Sie bleibt, wie und wo sie ist. Neu sind die Wege dorthin:</p>
+  </div>
+  <div class="tablewrap"><table>
+    <tr><th>Wer</th><th>Kommt von</th><th>Weg zur Karte</th></tr>
+    <tr><td>Lehrkraft</td><td>Fachseite</td><td>Zweiter Reiter oben, „Apps | Lernlandkarte“, mit einem Satz, was die Karte zeigt. Jede Überschrift eines Strangs führt auf die Seite des Strangs.</td></tr>
+    <tr><td>Lehrkraft</td><td>App-Seite</td><td>„Wo die App steht“: Strang und Bausteine sind Links in die Karte. Mit gewähltem Lehrplan sieht sie dort die Klassen ihres Landes.</td></tr>
+    <tr><td>Lehrkraft, die prüfen will</td><td>Fachseite eines Entwurfs</td><td>Der Hinweis „Entwurf“ lädt ein: „Du unterrichtest das Fach? Sieh die Karte durch.“</td></tr>
+    <tr><td>Creator</td><td>„App bauen“ (<code>/apps/build/</code>)</td><td>Ein eigener Schritt „Finde eine Lücke“ mit Link zur Karte. Heute nennt nur <code>llms.txt</code> die Karte, die Seite für Menschen nicht.</td></tr>
+    <tr><td>Creator</td><td>Suche ohne Treffer, Kachel „Für andere Fächer bauen“</td><td>„Zu ‚…‘ gibt es noch keine App“ führt auf die Karte des Fachs mit dem Filter „Lücke“. Die Kachel führt auf „App bauen“ und von dort zur Übersicht aller Karten.</td></tr>
+    <tr><td>Creator</td><td>Fachseite</td><td>Eine Zeile je Fach: „In Chemie fehlen noch Apps für 56 von 75 Bausteinen. Lücken ansehen.“</td></tr>
+    <tr><td>Assistent eines Creators</td><td><code>llms.txt</code></td><td>Wie heute: <code>/apps/map/&lt;fach&gt;.json</code>.</td></tr>
+  </table></div>
+  <div class="tablewrap"><table>
+    <tr><th>Änderung</th><th>Modell</th></tr>
+    <tr><td>Fachseite mit Apps nach Klasse und Strang</td><td>Nur Abgeleitetes: dieselben Daten wie der Lageplan (<code>place</code>). Die Fachseite bekommt eine eigene Adresse, <code>/apps/subject/&lt;fach&gt;/</code>. Pfade sind englisch (Entscheidung des Owners); die Seite der Reihe liegt entsprechend unter <code>/apps/series/&lt;id&gt;/</code>. Die Lernlandkarte bleibt unverändert unter <code>/apps/map/</code>: Ihre Adressen stehen in jedem Explainer (Wiederholungsseiten), in <code>llms.txt</code> und im JSON für Assistenten. <code>subject</code> wird, wie <code>series</code> und <code>next</code>, als Id eines Eintrags gesperrt (<code>schemas/reserved.js</code>); <code>map</code> fehlt dort heute und gehört dazu.</td></tr>
+    <tr><td>Worte für Suchende</td><td>Keine Änderung am Vertrag. In den Texten (<code>de.js</code>, <code>en.js</code>) steht „Thema“ neben dem Namen des Strangs. Ob „Strang“ für Suchende ganz verschwindet, betrifft das Glossar in lernapps/docs.</td></tr>
+    <tr><td>Start des Katalogs zeigt Fächer statt aller Karten</td><td>Keine Änderung am Modell. Die Auswahl „Fach“ der heutigen Suche entfällt: Ein Fach wählen heißt, auf die Fachseite gehen. Der Filter „Klasse“ wandert auf die Fachseite. Alte Links mit <code>?fach=</code> führen auf die Fachseite, Links mit <code>?thema=</code> zeigen weiter Treffer.</td></tr>
+    <tr><td>Suche und Fach zusammen</td><td>Keine. Die Suche auf der Fachseite ist dieselbe wie im Katalog, auf das Fach begrenzt (<code>finden.js</code>). Treffer über alle Fächer stehen nach Fach gruppiert, jede Gruppe mit Link zur Fachseite.</td></tr>
+    <tr><td>Hinweis „Entwurf“ als eine Zeile</td><td>Keine.</td></tr>
+  </table></div>
+</section>
+
+<section id="ausprobieren">
+  <div class="text">
+    <p class="tag">Zum Ausprobieren</p>
+    <h2>Mock-up: Suche und Fach-Fokus</h2>
+    <p>Das Mock-up läuft mit den echten 68 Apps und den echten Bausteinen. Tippe ein Thema, etwa „Gleichungen“ oder „past“, oder wähle ein Fach. Auf der Fachseite kannst du die Klasse wählen und im Fach suchen. „Loslegen“ und die Links zu Reihe und Bausteinen sind hier ohne Funktion.</p>
+  </div>
+  <div class="mock" id="proto">
+    <div class="mock-bar" id="p-addr">/apps/</div>
+    <div class="mock-dark" id="p-head"></div>
+    <div class="mock-body" id="p-body" aria-live="polite"></div>
+  </div>
+  <div class="text">
+    <ul>
+      <li><strong>Start:</strong> Suche über alle Fächer, darunter die Fächer mit Apps. Treffer stehen nach Fach gruppiert; ein Treffer nennt die Bausteine, die zur Suche passen.</li>
+      <li><strong>Fachseite:</strong> Reihen des Fachs, dann Apps nach Strang. Apps, die mehrere Stränge üben, stehen in einer eigenen ersten Gruppe. Mit gewählter Klasse zeigt jede App nur ihre Bausteine dieser Klassenstufe.</li>
+      <li><strong>Nicht im Mock-up:</strong> die Seite der Reihe, die Ansicht aller Bausteine, Englisch als zweite Sprache der Seite.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="text">
+    <h2>Was ich jetzt vorschlage</h2>
+    <ol>
+      <li><strong>Einfacher Weg</strong> (Frage 1): Lageplan, Gruppen nach Strang, „Wo die App steht“. Nur lernapps/apps, keine Formatänderung.</li>
+      <li><strong>Fachseite</strong> (Frage 3): neue Seite je Fach unter eigener Adresse; der Start des Katalogs zeigt Suche und Fächer; neue Wege zur Lernlandkarte, die bleibt, wo sie ist. Nur lernapps/apps.</li>
+      <li><strong>Reihe für Lernende</strong> (Frage 2): abgeleitete Folge, Seite der Reihe, „Weiter“ im Explainer. Betrifft auch lernapps/app-templates.</li>
+    </ol>
+    <h3>Noch offen</h3>
+    <ul>
+      <li>Die Laufzeit der Explainer (<code>lernapps/app-templates</code>) und das Plattform-Design (<code>lernapps/docs</code>) habe ich noch nicht gelesen. Beide lassen sich an diese Sitzung anhängen; das hole ich vor dem Plan nach.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<script type="application/json" id="p-data">{"subjects":[{"id":"biologie","n":"Biologie","st":["Lebewesen bestehen aus Zellen","Vielfalt und Veränderung von Lebewesen","Der Mensch als Lebewesen","Lebewesen in ihrer Umwelt"],"tot":113,"apps":0},{"id":"chemie","n":"Chemie","st":["Aufbau und Eigenschaften von Stoffen und Teilchen","Chemische Reaktion","Energie"],"tot":75,"apps":2},{"id":"deutsch","n":"Deutsch","st":["Sprechen und Zuhören","Schreiben","Lesen","Sich mit Texten und anderen Medien auseinandersetzen","Sprache und Sprachgebrauch untersuchen"],"tot":206,"apps":1},{"id":"daf","n":"Deutsch als Fremdsprache","st":["Grammatik","Wortschatz","Aussprache und Rechtschreibung","Länder und Kulturen","Texte und Medien"],"tot":151,"apps":5},{"id":"englisch","n":"Englisch","st":["Grammatik","Wortschatz","Aussprache und Rechtschreibung","Länder und Kulturen","Texte und Medien"],"tot":224,"apps":17},{"id":"erdkunde","n":"Erdkunde","st":["Orientierung und Karten","Planet Erde und Relief","Wetter, Klima und Landschaftszonen","Landwirtschaft und Ernährung","Wirtschaft, Verkehr und Tourismus","Siedlungen und Städte","Bevölkerung, Entwicklung und globale Verflechtung"],"tot":128,"apps":3},{"id":"ethik","n":"Ethik","st":["Ich und Identität","Die Anderen und das Zusammenleben","Gutes Handeln: Werte, Normen und Gewissen","Recht, Staat und Gerechtigkeit","Natur, Kultur und Technik","Wahrheit, Wirklichkeit und Medien","Religionen, Weltbilder und Sinn"],"tot":141,"apps":0},{"id":"evangelische-religion","n":"Evangelische Religion","st":["Mensch und Welt","Gott","Bibel","Jesus Christus","Kirche","Religionen und Weltanschauungen","Ethik und Verantwortung"],"tot":150,"apps":0},{"id":"franzoesisch","n":"Französisch","st":["Grammatik","Wortschatz","Aussprache und Rechtschreibung","Länder und Kulturen","Texte und Medien"],"tot":187,"apps":0},{"id":"geschichte","n":"Geschichte","st":["Geschichte und Zeit: Grundbegriffe","Urgeschichte und frühe Hochkulturen","Antike: Griechenland und Rom","Mittelalter","Frühe Neuzeit","Aufklärung, Revolutionen und 19. Jahrhundert","Imperialismus, Erster Weltkrieg und Weimarer Republik","Nationalsozialismus und Zweiter Weltkrieg","Teilung, Kalter Krieg und Wiedervereinigung"],"tot":197,"apps":0},{"id":"informatik","n":"Informatik","st":["Information und Daten","Algorithmen","Sprachen und Automaten","Informatiksysteme","Informatik, Mensch und Gesellschaft"],"tot":96,"apps":14},{"id":"katholische-religion","n":"Katholische Religion","st":["Mensch und Welt","Die Frage nach Gott","Bibel und Tradition","Jesus Christus","Kirche und Gemeinde","Religion in der pluralen Gesellschaft","Ethik und Verantwortung"],"tot":121,"apps":0},{"id":"kunst","n":"Kunst","st":["Farbe","Form und Fläche","Raum, Körper und Perspektive","Zeichnung und Druckgrafik","Plastik, Objekt und Material","Fotografie, Film und Aktion","Architektur und Design","Bildideen und Bildstrategien","Bilder beschreiben und deuten","Kunstgeschichte: Epochen und Werke"],"tot":136,"apps":0},{"id":"latein","n":"Latein","st":["Wortschatz, Wortbildung und Aussprache","Formenlehre","Satzlehre","Texte erschließen, übersetzen und deuten","Antike Kultur und ihr Fortwirken"],"tot":176,"apps":0},{"id":"mathematik","n":"Mathematik","st":["Zahl und Operation","Größen und Messen","Strukturen und funktionaler Zusammenhang","Raum und Form","Daten und Zufall"],"tot":129,"apps":22},{"id":"musik","n":"Musik","st":["Musik hören und beschreiben","Klang, Instrumente und Vortrag","Rhythmus, Takt und Tempo","Tonhöhe, Tonleitern und Harmonik","Form und Struktur","Singen, Instrumentalspiel und Erfinden","Bewegung und Gestaltungsmedien","Musik im Kontext"],"tot":187,"apps":3},{"id":"physik","n":"Physik","st":["Energie","Elektrizitätslehre","Mechanik","Elektromagnetische Strahlung","Ionisierende Strahlung"],"tot":109,"apps":1},{"id":"politik-wirtschaft","n":"Politik und Wirtschaft","st":["Individuum und Gesellschaft","Demokratie und Teilhabe","Grundgesetz und politisches System","Recht und Rechtsprechung","Haushalt, Markt und Wirtschaftsordnung","Arbeit, Beruf und Unternehmen","Sozialstaat und soziale Ungleichheit","Nachhaltige Entwicklung","Europäische Union","Internationale Politik und Globalisierung","Medien und Information"],"tot":144,"apps":0},{"id":"spanisch","n":"Spanisch","st":["Grammatik","Wortschatz","Aussprache und Rechtschreibung","Länder und Kulturen","Texte und Medien"],"tot":186,"apps":0},{"id":"sport","n":"Sport","st":["Den Körper trainieren, die Fitness verbessern","Gesundheit, Sicherheit und Wagnis","Laufen, Springen, Werfen – Leichtathletik","Bewegen im Wasser – Schwimmen","Bewegen an Geräten – Turnen","Gestalten, Tanzen, Darstellen","Spielen – Kleine Spiele und Sportspiele","Fairness, Regeln und Zusammenarbeit","Bewegungen lernen und Leistung beurteilen","Fahren, Rollen, Gleiten und Sport in der Natur","Ringen und Kämpfen"],"tot":152,"apps":0}],"apps":[{"id":"anorganische-chemie","t":"Anorganische Chemie – Einstieg","s":"chemie","g":"Klasse 7 bis 8","gr":[7,8],"se":"","su":"Du lernst, woraus Stoffe bestehen: Reinstoffe und Gemische, Teilchen und Atome, die Hauptgruppen des Periodensystems, Symbole und Formeln. Du …","k":"Atome Periodensystem Stoffe Formeln","c":[["Reinstoffe und Gemische",0,1],["Stoffeigenschaften",0,1],["Aggregatzustände und Übergänge",0,1],["Schmelz- und Siedetemperatur",0,1],["Stoffe erkennen und verwenden",0,1],["Teilchenmodell",0,1],["Aggregatzustände im Teilchenmodell",0,1],["Bausteine des Atoms",0,1],["Ordnungszahl und Massenzahl",0,2],["Periodensystem lesen",0,1],["Hauptgruppen",0,2],["Schalenmodell",0,2],["Metalle und Nichtmetalle",0,1],["Elementsymbole",0,1],["Formeln von Verbindungen",0,1]],"u":false},{"id":"chemie-reaktionen","t":"Chemie – Chemische Reaktionen","s":"chemie","g":"Klasse 7 bis 8","gr":[7,8],"se":"","su":"Wann ist etwas eine chemische Reaktion, und wie schreibt man sie auf? Die Lernenden unterscheiden Reaktionen von Zustandsänderungen und stellen …","k":"chemische Reaktion Reaktionsgleichung Zustandsänderung Formeln Massenerhaltung","c":[["Kennzeichen chemischer Reaktionen",1,1],["Reaktion oder Zustandsänderung",1,1],["Gesetz der Massenerhaltung",1,1],["Reaktionsgleichungen aufstellen",1,1]],"u":false},{"id":"coding","t":"Programmierwerkstatt","s":"informatik","g":"Klasse 7 bis 10","gr":[7,8,9,10],"se":"","su":"Du programmierst mit Blöcken und Kiko, ein Roboter, führt dein Programm aus. Er läuft durch Labyrinthe und zeichnet Bilder; dabei lernst du …","k":"Programmieren Blöcke Blockly Roboter Labyrinth Turtle-Grafik Schleife Algorithmus","c":[["Sequenz",1,1],["Blockbasierte Programmierung",1,1],["Zählschleife",1,1],["Bedingte Wiederholung",1,1],["Verzweigung",1,1],["Algorithmus von Hand ausführen",1,2]],"u":false},{"id":"daf-alltag-bei-webers","t":"Alltag bei Webers","s":"daf","g":"Klasse 5 bis 10","gr":[5,6,7,8,9,10],"se":"","su":"Mit Peters Lindenberg-Heft erkundest du den Alltag bei Familie Weber: Familie, Zimmer und Möbel, Tagesablauf, Einkaufen, Mahlzeiten, Körper, Wetter, …","k":"Familie und Wohnen Tagesablauf und Einkaufen Esskultur und Mahlzeiten Wetter und Feiertage Kleidung und Aussehen Arztbesuch und Gesundheit Hausordnung und Mülltrennung Private E-Mails","c":[["Family and friends",1,0],["Home, rooms, and furniture",1,0],["Daily routine and hobbies",1,0],["Food, drinks, and shopping",1,0],["Food culture and meals",3,0],["Body parts and basic health",1,0],["Weather, seasons, and colors",1,0],["Public holidays and traditions",3,0],["Simple everyday dialogues",4,0],["Clothing and appearance",1,1],["Doctor visits and health",1,1],["Housing and neighborhood norms",3,1],["Informal emails and letters",4,1],["Nutrition, fitness, and well-being",1,2]],"u":true},{"id":"daf-hallo-lindenberg","t":"Hallo, Lindenberg! Erste Tage in Deutschland","s":"daf","g":"Klasse 5 bis 6","gr":[5,6],"se":"","su":"Du begleitest Peter (12) bei seinem Start in Klasse 6 in Lindenberg und baust Schritt für Schritt sein Lindenberg-Heft auf. Du übst Begrüßungen, du …","k":"Begrüßung du und Sie Formulare Zahlen und Preise Uhrzeit und Datum Schule und Unterricht Schilder und Durchsagen Kurze Nachrichten","c":[["Greetings and introductions",1,0],["Informal du vs. formal Sie",3,0],["Everyday politeness in D-A-CH",3,0],["Filling in simple forms",4,0],["Introducing oneself aloud",4,0],["Numbers and prices",1,0],["Time, days, months, and dates",1,0],["School and classroom phrases",1,0],["Reading signs and notices",4,0],["Understanding short announcements",4,0],["Reading short messages",4,0],["Writing short messages",4,0],["Relaying simple information",4,0]],"u":true},{"id":"daf-laute-schrift","t":"Laute und Schrift des Deutschen","s":"daf","g":"Klasse 5 bis 10","gr":[5,6,7,8,9,10],"se":"","su":"In Herr Brauns Unterricht in Lindenberg baust du mit Peter eine Laut-Schrift-Tafel auf. Du lernst Buchstaben, Umlaute, ß, Vokallänge und …","k":"Aussprache Umlaute und ß Vokallänge Großschreibung Auslautverhärtung Präfixakzent ss und ß Kommaregeln","c":[["German alphabet and spelling",2,0],["Umlauts and diphthongs",2,0],["Key consonant sounds (ch, sch, sp, st)",2,0],["Long and short vowels",2,0],["Capitalization of nouns",2,0],["Word stress and basic intonation",2,0],["Final consonant devoicing",2,1],["R-sounds and unstressed endings",2,1],["Stress on verb prefixes",2,1],["Spelling s, ss, and ß",2,1],["Basic comma rules",2,1],["Sentence stress and emphasis",2,2],["Pronouncing common loanwords",2,2],["Commas in complex sentences",2,2],["Compounds & nominalizations",2,2]],"u":false},{"id":"daf-nomen-kasus","t":"Nomen, Pronomen und die vier Fälle","s":"daf","g":"Klasse 5 bis 10","gr":[5,6,7,8,9,10],"se":"","su":"Mit einer wachsenden Kasus-Tafel begleitest du Peter durch den Alltag in Lindenberg und meisterst Genus, Plural, nicht/kein, Akkusativ, Dativ, …","k":"Artikel und Genus Pluralbildung Negation nicht und kein Akkusativ Dativ Possessivartikel Reflexive Verben Genitiv und n-Deklination","c":[["Articles and noun gender",0,0],["Noun plurals",0,0],["Negation with nicht and kein",0,0],["Accusative case and articles",0,0],["Accusative personal pronouns",0,0],["Possessive determiners (nom./acc.)",0,0],["Dative case and articles",0,1],["Dative personal pronouns",0,1],["Verbs with dative",0,1],["Dative and accusative objects",0,1],["Possessive determiners (dative)",0,1],["Reflexive verbs",0,1],["Demonstrative & indefinite pronouns",0,1],["Genitive case & prepositions",0,2],["Weak masculine nouns (n-declension)",0,2]],"u":false},{"id":"daf-verben-grundlagen","t":"Präsens und erste Sätze","s":"daf","g":"Klasse 5 bis 6","gr":[5,6],"se":"","su":"Mit beweglichen Satzkarten und dem festen Verb-Anker auf Position 2 baust du mit Peter in Lindenberg deine ersten deutschen Sätze. Du übst …","k":"Präsens Verbzweitstellung sein und haben Vokalwechsel W-Fragen Imperativ Trennbare Verben Satzklammer","c":[["Personal pronouns (nominative)",0,0],["Verbs sein and haben",0,0],["Regular verbs in present tense",0,0],["Stem-changing present verbs",0,0],["Verb-second word order",0,0],["W-questions",0,0],["Yes/no questions",0,0],["Imperative (du, ihr, Sie)",0,0],["Separable prefix verbs",0,0],["Coordinating conjunctions",0,0]],"u":false},{"id":"elektrizitaet","t":"Elektrizität","s":"physik","g":"Klasse 5 bis 8","gr":[5,6,7,8],"se":"","su":"Lernende erklären sich Schritt für Schritt, wie ein Stromkreis funktioniert, welche Stoffe den Strom leiten und wie sich Reihen- und …","k":"Stromkreis Leiter Nichtleiter Schalter Reihenschaltung Parallelschaltung Schaltplan Kurzschluss Elektrizität Stromstärke Spannung Widerstand ohmsches Gesetz Gleichstrom Amperemeter Voltmeter","c":[["Einfacher Stromkreis",1,0],["Leiter und Nichtleiter",1,0],["Schalter",1,0],["Schaltzeichen und Schaltplan",1,0],["Reihenschaltung",1,0],["Parallelschaltung",1,0],["Wärmewirkung des Stroms",1,0],["Lichtwirkung des Stroms",1,0],["Magnetwirkung des Stroms",1,1],["Gefahren des Stroms",1,0],["Sicherer Umgang mit Strom",1,0],["Stromstärke",1,1],["Stromstärke messen",1,1],["Spannung",1,1],["Spannung messen",1,1],["Elektrischer Widerstand",1,2],["Widerstand eines Drahtes",1,2],["Ohmsches Gesetz",1,2],["Rechnen mit dem ohmschen Gesetz",1,2],["Größen in der Reihenschaltung",1,2],["Größen in der Parallelschaltung",1,2]],"u":false},{"id":"englisch-adjektive-adverbien","t":"Beschreiben und vergleichen: Adjektive und Adverbien","s":"englisch","g":"Klasse 5 bis 8","gr":[5,6,7,8],"se":"Millbrook","su":"Du beschreibst und vergleichst Personen, Dinge und Handlungen. Blaue Anhänger zeigen Adjektive, orange Anhänger zeigen Adverbien. Du lernst die …","k":"Adjektive Adverbien Steigerung Vergleich than as … as","c":[["Stellung der Adjektive",0,0],["Steigerung der Adjektive",0,0],["Vergleiche: than, as … as",0,0],["Adverbien der Art und Weise",0,0],["Adjektiv oder Adverb",0,0],["Steigerung der Adverbien",0,0],["Adjektive nach Sinnesverben",0,1],["Stellung der Adverbien",0,1],["Gradadverbien",0,1],["Stützwort one",0,1],["Substantivierte Adjektive",0,1]],"u":false},{"id":"englisch-alltag","t":"Alltag: Ich, meine Familie, mein Zuhause","s":"englisch","g":"Klasse 5 bis 6","gr":[5,6],"se":"Millbrook","su":"Du beschreibst auf Englisch dich, deine Familie, dein Zuhause, deinen Tag und deine Freizeit. Du schreibst eine Nachricht, eine Einladung und eine …","k":"Familie Zuhause Tagesablauf Hobbys Postkarte All about me","c":[["Familie und Personenbeschreibung",1,0],["Personen und Orte beschreiben",4,0],["Gefühle und Freundschaft",1,0],["Körper und Gesundheit",1,0],["Wohnen und Zuhause",1,0],["Tagesablauf",1,0],["Essen und Trinken",1,0],["Alltag in Großbritannien",3,0],["Freizeit und Hobbys",1,0],["Kurznachricht und Einladung",4,0],["Persönliche E-Mail und Postkarte",4,0]],"u":true},{"id":"englisch-dinge-mengen-orte","t":"Dinge, Mengen und Orte","s":"englisch","g":"Klasse 5 bis 8","gr":[5,6,7,8],"se":"Millbrook","su":"Du hilfst, einen Lagerraum zu ordnen. Dabei lernst du, Dinge zu benennen und Mengen anzugeben. Du übst a, an und the, den Plural, much und many, …","k":"Artikel Plural much many there is there are in on at","c":[["Artikel a, an, the",0,0],["Plural der Nomen",0,0],["S-Genitiv und of",0,0],["Demonstrativbegleiter",0,0],["Much, many, a lot of",0,0],["Mengenangaben mit of",0,0],["Some, any und no",0,0],["Zusammensetzungen mit some und any",0,0],["Präpositionen des Ortes",0,0],["There is und there are",0,0],["Präpositionen der Zeit",0,0],["Gebrauch des bestimmten Artikels",0,1],["Kongruenz bei news und police",0,1]],"u":false},{"id":"englisch-geschichten","t":"Geschichten lesen, erzählen und weiterschreiben","s":"englisch","g":"Klasse 5 bis 8","gr":[5,6,7,8],"se":"Millbrook","su":"Du liest kurze englische Geschichten und findest heraus: Wer? Wo? Wann? Was? Du erzählst sie nach, beschreibst Bilder und schreibst eigene …","k":"Geschichten Lesen Nacherzählen Schreiben story map Tagebuch","c":[["Figuren, Ort und Handlung",4,0],["Zusammenfassung",4,0],["Nacherzählung",4,0],["Verbindungswörter beim Erzählen",1,0],["Bildbeschreibung",4,0],["Bildergeschichte",4,0],["Geschichte schreiben",4,0],["Geschichte fortsetzen",4,0],["Tagebucheintrag",4,0],["Dialog schreiben",4,0],["Reime, Lieder und Gedichte",4,0],["Perspektivwechsel",4,1],["Setting und Atmosphäre",4,1]],"u":true},{"id":"englisch-grossbritannien","t":"Großbritannien: Stadt, Inseln, London","s":"englisch","g":"Klasse 5 bis 8","gr":[5,6,7,8],"se":"Millbrook","su":"Du findest dich mit Sophie in einer britischen Stadt zurecht. Du fragst nach dem Weg, liest Schilder und kaufst ein. Dann lernst du die Britischen …","k":"Großbritannien London Stadtplan Weg beschreiben Landeskunde","c":[["Stadt und Wegbeschreibung",1,0],["Alltagstexte verstehen",4,0],["Kleidung und Einkaufen",1,0],["Die Britischen Inseln",3,0],["Regionen Großbritanniens",3,0],["Stadt und Land in Großbritannien",3,0],["Römer in Britannien",3,0],["Sehenswürdigkeiten Londons",3,0],["Kulturelle Vielfalt in Großbritannien",3,0],["Reisen und Verkehr",1,1],["London heute",3,1],["Stereotype und Vorurteile",3,1],["Normannische Eroberung 1066",3,1],["Die Tudors",3,1],["Politisches System Großbritanniens",3,1]],"u":true},{"id":"englisch-klang-schrift","t":"Klang und Schrift","s":"englisch","g":"Klasse 5 bis 8","gr":[5,6,7,8],"se":"Millbrook","su":"Du hörst und sprichst englische Laute. Du lernst die Lautschrift lesen, ähnliche Laute zu unterscheiden und -s und -ed richtig zu sprechen und zu …","k":"Aussprache Lautschrift th -ed Kurzformen Satzmelodie","c":[["Lautschrift",2,0],["Vokale",2,0],["Konsonanten th, w, v, r",2,0],["Stimmhafte Auslaute",2,0],["Stumme Buchstaben",2,0],["Aussprache von -s und -ed",2,0],["Schreibung vor Endungen",2,0],["Kurzformen",2,0],["Satzmelodie",2,0],["Laut und Buchstabe",2,1],["Kommasetzung",2,1],["Wortbetonung",2,1],["Bindungen beim Sprechen",2,1],["Schwache Formen",2,1],["Satzbetonung und Rhythmus",2,1],["Satzmelodie bei question tags",2,1]],"u":false},{"id":"englisch-literatur-film","t":"Literatur und Film untersuchen","s":"englisch","g":"Klasse 9 bis 10","gr":[9,10],"se":"Millbrook","su":"Du untersuchst Kurzgeschichten, Gedichte, Szenen und einen Film mit einem Werkzeugkasten aus Fachbegriffen. Du bestimmst Erzähler und Figuren, …","k":"Literatur Kurzgeschichte Gedicht Film Stilmittel Englisch","c":[["Fachbegriffe der Textarbeit",1,2],["Kurzgeschichte",4,2],["Erzählperspektive",4,2],["Charakterisierung",4,2],["Inhaltsangabe",4,2],["Stilmittel",4,2],["Gedichtanalyse",4,2],["Dramenszene",4,2],["Filmanalyse",4,2]],"u":true},{"id":"englisch-meinung","t":"Meinung sagen und begründen","s":"englisch","g":"Klasse 7 bis 10","gr":[7,8,9,10],"se":"Millbrook","su":"Du sagst auf Englisch deine Meinung und begründest sie mit dem Argument-Burger. Du verbindest Argumente, schreibst einen Leserbrief und wägst in …","k":"Meinung Argumente Leserbrief Kommentar Pro und Contra Englisch","c":[["Redemittel für die Meinung",1,1],["Meinung begründen",4,1],["Sport, Musik und Fernsehen",1,1],["Medien und soziale Netzwerke",1,1],["Verbindungswörter beim Argumentieren",1,1],["Umwelt und Nachhaltigkeit",1,1],["Technik und Fortschritt",1,1],["Leserbrief",4,1],["Konsum und Werbung",1,2],["Jugendkulturen",3,2],["Argumentativer Text",4,2],["Werbung analysieren",4,2]],"u":true},{"id":"englisch-pronomen","t":"Pronomen: I, me, my","s":"englisch","g":"Klasse 5 bis 8","gr":[5,6,7,8],"se":"Millbrook","su":"Du hilfst Sophie, das richtige Pronomen zu finden. Du fragst: Wer tut es? Wen trifft es? Wem gehört es? Dabei füllst du Schritt für Schritt eine …","k":"Pronomen I me my Possessivbegleiter Englisch Grammatik he she it","c":[["Personalpronomen",0,0],["Possessivbegleiter",0,0],["Possessivpronomen",0,1],["Reflexivpronomen",0,1],["Each other",0,1]],"u":false},{"id":"englisch-saetze-bauen","t":"Sätze bauen","s":"englisch","g":"Klasse 5 bis 10","gr":[5,6,9,10],"se":"Millbrook","su":"Du legst englische Sätze mit Satzkarten. Du lernst die Reihenfolge im Satz. Du fragst und verneinst mit do, does und did, antwortest kurz und hängst …","k":"Satzbau Wortstellung Fragen Verneinung do does did question tags","c":[["Wortstellung im Aussagesatz",0,0],["Imperativ",0,0],["Simple present: Fragen und Verneinung",0,0],["Kurzantworten",0,0],["Fragewörter",0,0],["Subjekt- und Objektfragen",0,0],["Fragen mit Präposition am Ende",0,0],["Simple past: Fragen und Verneinung",0,0],["Question tags",0,0],["Betonung mit do",0,2],["Inversion",0,2]],"u":false},{"id":"englisch-saetze-verbinden","t":"Sätze verbinden mit Satzstreifen","s":"englisch","g":"Klasse 5 bis 10","gr":[5,6,7,8,9,10],"se":"Millbrook","su":"Du verbindest kurze englische Sätze mit Satzstreifen und Verbindungskarten. Du übst and, but, or, because, so und when, dazu Sätze mit that, who, …","k":"Satzverbindung Konjunktionen because Relativsätze if-Sätze","c":[["Konjunktionen and, but, because",0,0],["That-Sätze",0,0],["Notwendige Relativsätze",0,0],["If-Sätze Typ 1",0,0],["Contact clauses",0,1],["Nicht notwendige Relativsätze",0,1],["Konjunktionen although und whereas",0,1],["If-Sätze Typ 2",0,1],["If-Sätze Typ 3",0,1],["Wünsche mit I wish",0,1],["Indirekte Rede ohne Zeitverschiebung",0,1],["Indirekte Rede mit Zeitverschiebung",0,1],["Indirekte Aufforderungen",0,1],["Indirekte Fragen",0,2],["Satzbezogenes which",0,2],["Cleft sentences",0,2],["Partizip statt Relativsatz",0,2],["Partizipialsätze",0,2],["Formen auf -ing unterscheiden",0,2]],"u":false},{"id":"englisch-schreibwerkstatt","t":"Schreibwerkstatt: Sachtexte nach Bauplan","s":"englisch","g":"Klasse 7 bis 10","gr":[7,8,9,10],"se":"Millbrook","su":"Du schreibst englische Sachtexte nach einem Bauplan: Bericht, Interview, Blog und Bewerbung. Du stellst den Ton zwischen informell und formell ein …","k":"Schreiben Bericht Bewerbung Zeitung formell informell Englisch","c":[["Texte gliedern",4,1],["Formelle und informelle Sprache",1,1],["Präsentation",4,1],["Blogbeitrag",4,1],["Bericht und Artikel",4,1],["Interview",4,1],["Sachtext und fiktionaler Text",4,1],["Textsorte umwandeln",4,1],["Aufbau eines Zeitungsartikels",4,2],["Information und Meinung",4,2],["Diagramme beschreiben",4,2],["Berufe und Arbeitswelt",1,2],["Schulsysteme in UK und USA",3,2],["Formelle E-Mail und Brief",4,2],["Lebenslauf (CV)",4,2],["Bewerbungsschreiben",4,2],["Vorstellungsgespräch",4,2]],"u":true},{"id":"englisch-verbketten","t":"Verbketten","s":"englisch","g":"Klasse 5 bis 8","gr":[5,6,7,8],"se":"Millbrook","su":"Du lernst, wie ein Verb hinter einem anderen Verb steht. Das Bild der Verbkette hilft dir: Lok, Kupplung, Wagen. So sagst du, was jemand kann, muss, …","k":"Modalverben can must should Verbkette","c":[["Can, must und needn’t",0,0],["Modalverben could, might, should",0,0],["Höfliche Wünsche mit would like",0,0],["Ersatzformen der Modalverben",0,1],["Infinitivkonstruktionen",0,1],["Gerundium",0,1],["Gerundium nach Präpositionen",0,1],["Gerundium oder Infinitiv",0,1],["Passiv: simple present und past",0,1],["Passiv in weiteren Zeiten",0,1],["Passiv mit zwei Objekten",0,1]],"u":false},{"id":"englisch-welt","t":"Englisch in der Welt: USA, Kanada und Australien","s":"englisch","g":"Klasse 7 bis 10","gr":[7,8,9,10],"se":"Millbrook","su":"Du reist mit Sophie durch die englischsprachige Welt. Du lernst die USA, Kanada und Australien kennen, hörst britisches und amerikanisches Englisch …","k":"USA Kanada Australien britisches Englisch amerikanisches Englisch Landeskunde","c":[["Die USA im Überblick",3,1],["New York und Washington D.C.",3,1],["Kanada",3,1],["Jugendliche in den USA",3,1],["High School in den USA",3,1],["Feste in den USA",3,1],["Britischer und amerikanischer Wortschatz",1,1],["Britische und amerikanische Aussprache",2,1],["Britische und amerikanische Schreibung",2,1],["Pilgerväter und Mayflower",3,1],["Einwanderung in die USA",3,1],["Unabhängigkeit der USA",3,1],["Besiedlung des Westens",3,1],["Politisches System der USA",3,1],["Sklaverei und Bürgerkrieg",3,2],["Gesellschaft und Politik",1,2],["Bürgerrechtsbewegung in den USA",3,2],["Migration und Minderheiten heute",3,2],["Australien",3,2],["Weitere Varietäten des Englischen",2,2],["Kulturelle Umgangsformen",3,2]],"u":true},{"id":"englisch-woerter-werkzeuge","t":"Werkzeuge für Wörter","s":"englisch","g":"Klasse 7 bis 10","gr":[7,8,9,10],"se":"Millbrook","su":"Du lernst, was du tun kannst, wenn dir ein englisches Wort fehlt: umschreiben und Wortfamilien nutzen. Dann vergleichst du Englisch und Deutsch und …","k":"Wortschatz phrasal verbs false friends Wortfamilien Englisch","c":[["Wörter umschreiben",1,1],["Wortfamilien und Wortbildung",1,1],["Phrasal verbs",1,2],["False friends",1,2],["Sprachvergleich Deutsch–Englisch",1,2]],"u":false},{"id":"englisch-zeiten","t":"Zeiten auf dem Zeitstrahl","s":"englisch","g":"Klasse 5 bis 10","gr":[5,6,7,8,9,10],"se":"Millbrook","su":"Du hängst englische Zeitformen auf einen Zeitstrahl. Jede Zeitform hat ein Zeichen und ein Signalwort. Du lernst, wann du simple present, present …","k":"Zeitformen simple present simple past present perfect Zeitstrahl unregelmäßige Verben","c":[["Verb to be",0,0],["Have got und has got",0,0],["Simple present",0,0],["Häufigkeitsadverbien",0,0],["Present progressive",0,0],["Simple present oder present progressive",0,0],["Simple past: regelmäßige Verben",0,0],["Unregelmäßige Verben",0,0],["Present perfect",0,0],["Will-future",0,0],["Going-to-future",0,0],["Will oder going to",0,0],["Past progressive",0,1],["Past perfect",0,1],["Zeitenfolge in Temporalsätzen",0,1],["Present perfect oder simple past",0,1],["Since und for",0,1],["Present perfect progressive",0,1],["Zustandsverben",0,1],["Present tenses für die Zukunft",0,1],["Future progressive und future perfect",0,1],["Past perfect progressive",0,2],["Used to und would",0,2],["Zeitformen im Überblick",0,2]],"u":false},{"id":"geo-quizzer","t":"Geo Quizzer","s":"erdkunde","g":"Klasse 5 bis 6","gr":[5,6],"se":"","su":"Du übst auf einer Karte von Europa, wie in einem Spiel: Länder, Hauptstädte, Flüsse, Gebirge, Seen, Meere und Teile Europas. Erst wählst du Namen …","k":"Europa Hauptstädte Länder Karte Topographie Erdkunde Geographie","c":[["Topographie Europas",0,0]],"u":false},{"id":"hello-millbrook","t":"Hello, Millbrook!","s":"englisch","g":"Klasse 5 bis 6","gr":[5,6],"se":"Millbrook","su":"Sophie aus Deutschland geht ein Jahr an eine englische Schule. Du erlebst ihre ersten Tage mit. Du übst Begrüßen, Nachfragen im Unterricht, Zahlen, …","k":"Englisch Klasse 5 Begrüßung Uhrzeit Datum Schule in Großbritannien","c":[["Begrüßung und Höflichkeit",3,0],["Classroom phrases",1,0],["Grammatische Fachbegriffe",1,0],["Zahlen und Preise",1,0],["Uhrzeit",1,0],["Wochentage, Monate und Datum",1,0],["Großschreibung",2,0],["Schule und Schulalltag",1,0],["Feste in Großbritannien",3,0],["Schule in Großbritannien",3,0]],"u":true},{"id":"informatik-algorithmen","t":"Algorithmen und Programme","s":"informatik","g":"Klasse 7 bis 10","gr":[7,8,9,10],"se":"","su":"Die Klasse 7b steuert Kiko, einen kleinen Roboter, über ein Spielfeld: erst ohne Computer mit Befehlskarten, dann mit Blöcken in der …","k":"Algorithmus Eigenschaften von Algorithmen Sequenz Verzweigung Schleife Zählschleife bedingte Wiederholung Blockprogrammierung Befehlskarten unplugged Struktogramm Pseudocode Python Variable","c":[["Algorithmusbegriff",1,1],["Eigenschaften von Algorithmen",1,1],["Sequenz",1,1],["Blockbasierte Programmierung",1,1],["Verzweigung",1,1],["Zählschleife",1,1],["Bedingte Wiederholung",1,1],["Struktogramm",1,2],["Programmablaufplan",1,2],["Pseudocode",1,2],["Darstellungen von Algorithmen überführen",1,2],["Textbasierte Programmierung",1,2],["Algorithmus von Hand ausführen",1,2],["Quelltext lesen und ändern",1,2],["Programme testen",1,2],["Variablen und Wertzuweisung",1,2],["Unterprogramme",1,2],["Parameter",1,2]],"u":false},{"id":"informatik-automaten","t":"Automaten und Zustände","s":"informatik","g":"Klasse 5 bis 10","gr":[5,6,9,10],"se":"","su":"Du spielst mit der Klasse 6b einen Saftautomaten aus einem Karton und findest heraus, warum derselbe Knopf einmal einen Saft bringt und einmal …","k":"Automat Zustand Übergang Zustandsdiagramm Startzustand Eingabe und Ausgabe Getränkeautomat Automaten-Simulator","c":[["Automaten im Alltag",2,0],["Zustandsdiagramm",2,0],["Automaten entwerfen",2,2]],"u":false},{"id":"informatik-computer","t":"Wie ein Computer arbeitet","s":"informatik","g":"Klasse 5 bis 6","gr":[5,6],"se":"","su":"Du gehst mit Jona und Selin durch die Ausstellung „Der gläserne Computer“. Du findest Informatiksysteme in deinem Alltag, unterscheidest Hardware …","k":"EVA-Prinzip Eingabe Verarbeitung Ausgabe Hardware und Software Bestandteile eines Computers Prozessor Arbeitsspeicher Informatiksysteme Kopieren und Einfügen","c":[["Informatiksysteme im Alltag",3,0],["Hardware und Software",3,0],["Programme bedienen",3,0],["Bestandteile eines Computers",3,0],["EVA-Prinzip",3,0],["Geräte und Programme auswählen",3,0]],"u":false},{"id":"informatik-dateien","t":"Meine Dateien: ordnen, speichern, schützen","s":"informatik","g":"Klasse 5 bis 8","gr":[5,6,7,8],"se":"","su":"Du hilfst Mia, ihr Tablet aufzuräumen: Du legst Dateien in Ordner, baust den Ordnerbaum in einem Dateimanager nach und findest Dateien über ihren …","k":"Ordner und Dateien Dateipfad Dateimanager Dateiendung Speicherorte Cloud-Speicher USB-Stick Ordnerstruktur Datensicherung sicheres Passwort Schadsoftware","c":[["Ordner und Dateien",3,0],["Dateipfad",3,0],["Speicherorte vergleichen",3,0],["Datensicherung",3,1],["Sichere Passwörter",3,1],["Schadsoftware",3,1],["Schutzsoftware und Updates",3,1]],"u":false},{"id":"informatik-daten-codieren","t":"Daten darstellen und codieren","s":"informatik","g":"Klasse 5 bis 8","gr":[5,6,7,8],"se":"","su":"Du begleitest die Klasse 6b auf ihrer Klassenfahrt und stellst dieselbe Information immer wieder neu dar: als Tabelle, Diagramm und Baum, als Zahl …","k":"Binärzahlen Binärsystem Bit und Byte Information und Daten Codierung Morsecode Baum als Datenstruktur Pixelgrafik Vektorgrafik Verschlüsselung Caesar-Verschlüsselung Skytale Zeichencodierung ASCII Unicode analog und digital Abtasten","c":[["Information und Daten",0,0],["Daten interpretieren",0,0],["Darstellungsformen von Information",0,0],["Baum als Datenstruktur",0,0],["Codierung im Alltag",0,0],["Binärsystem",0,0],["Dezimal in binär umrechnen",0,0],["Bit und Byte",0,0],["Pixelgrafik",0,0],["Pixel- und Vektorgrafik",0,0],["Grundidee der Verschlüsselung",0,0],["Caesar-Verschlüsselung",0,2],["Sicherheit von Verschlüsselung",0,0],["Zeichencodierung",0,1],["Analog und digital",0,1]],"u":false},{"id":"informatik-datenbanken","t":"Daten speichern und finden: Datenbanken","s":"informatik","g":"Klasse 9 bis 10","gr":[9,10],"se":"","su":"Die Klasse 9b bringt die Schulbibliothek vom Karteikasten in eine Datenbank. Du planst das Datenmodell, leitest ein Tabellenschema mit …","k":"Datenbank SQL Abfrage Datenmodell Tabellenschema Primärschlüssel Fremdschlüssel Redundanz Schulbibliothek","c":[["Datenbanken im Alltag",0,2],["Datenmodellierung",0,2],["Tabellenschema",0,2],["Primärschlüssel",0,2],["Datenbanktabelle anlegen",0,2],["SQL-Abfragen",0,2],["Redundanz und Konsistenz",0,2],["Beziehungen und Fremdschlüssel",0,2]],"u":false},{"id":"informatik-datenstrukturen","t":"Netze und Reihen von Daten","s":"informatik","g":"Klasse 7 bis 10","gr":[7,8,9,10],"se":"","su":"Die Klasse 7b plant im Klassenchat den Weg zum Schwimmbad und einen Stadtführer zum Klicken. Dabei lernst du Netze aus Knoten und Kanten kennen: den …","k":"Graph Knoten und Kanten gerichteter Graph Hypertext Link Netz Datenstruktur Feld (Array) Index","c":[["Graph als Datenstruktur",0,1],["Hypertext",0,1],["Feld (Array)",0,2]],"u":false},{"id":"informatik-digitale-welt","t":"Leben in der digitalen Welt: Fälle und Urteile","s":"informatik","g":"Klasse 5 bis 10","gr":[5,6,7,8,9,10],"se":"","su":"Du erlebst mit der Klasse 6b drei Fälle aus der digitalen Welt: ein Foto aus dem Netz für ein Plakat, einen Berufsbesuch und eine KI bei den …","k":"Urheberrecht Creative Commons Quellenangabe Bilder aus dem Internet Informatik im Beruf KI bei Hausaufgaben Chancen und Risiken von KI Medienbildung urteilen und begründen personenbezogene Daten Recht am eigenen Bild Falschmeldungen prüfen DSGVO Big Data Lizenzmodelle","c":[["Urheberrecht",4,0],["Informatik in Alltag und Beruf",4,0],["Chancen und Risiken von KI",4,0],["Personenbezogene Daten",4,1],["Eigene Daten schützen",4,1],["Datenschutz und Datensicherheit",4,1],["Recht am eigenen Bild",4,1],["Digitale Kommunikation",4,1],["Gefahren im Netz",4,1],["Informationen im Netz bewerten",4,1],["Umweltbilanz digitaler Geräte",4,1],["Lizenzmodelle",4,2],["Datenschutzrecht",4,2],["Personendaten in Datenbanken",4,2],["Big Data",4,2]],"u":false},{"id":"informatik-html-css","t":"Sprachen für den Computer: HTML und CSS","s":"informatik","g":"Klasse 9 bis 10","gr":[9,10],"se":"","su":"Die Klasse 9b baut die Webseite für das Schulfest. Du unterscheidest Syntax und Semantik, findest Syntaxfehler im Quelltext, baust ein …","k":"HTML CSS Syntax und Semantik Syntaxfehler HTML-Grundgerüst Link und Bild Webseite bauen Quelltext Inhalt und Darstellung trennen","c":[["Syntax und Semantik",2,2],["Syntaxfehler finden",2,2],["HTML-Grundgerüst",2,2],["HTML-Attribute und Links",2,2],["CSS",2,2]],"u":false},{"id":"informatik-internet","t":"Wie das Internet funktioniert","s":"informatik","g":"Klasse 7 bis 8","gr":[7,8],"se":"","su":"Die Klasse 7b spielt das Internet. Im Netz-Simulator schickst du Päckchen über Router von Rechner zu Rechner, lernst Client und Server, IP-Adresse …","k":"Internet Router Client und Server IP-Adresse DNS URL Protokoll Webseite abrufen Rechnernetz","c":[["Aufbau des Internets",3,1],["Client und Server",3,1],["IP-Adresse und DNS",3,1],["Aufbau einer URL",3,1],["Internetdienste und Protokolle",3,1],["Abruf einer Webseite",3,1]],"u":false},{"id":"informatik-ki","t":"Wie Maschinen aus Daten lernen","s":"informatik","g":"Klasse 5 bis 10","gr":[5,6,9,10],"se":"","su":"Du findest künstliche Intelligenz in deinem Alltag und trainierst selbst eine Maschine: Erst suchst du mit Tierkarten eine Regel für Hund oder …","k":"künstliche Intelligenz KI maschinelles Lernen Trainingsdaten Klassifizierer nächster Nachbar Entscheidungsbaum KI unplugged Hund oder Katze","c":[["KI im Alltag",0,0],["Maschinelles Lernen",0,0],["Trainingsdaten und Verzerrung",0,2]],"u":false},{"id":"informatik-tabellen","t":"Rechnen mit Tabellen","s":"informatik","g":"Klasse 9 bis 10","gr":[9,10],"se":"","su":"Die Klasse 9b macht die Kasse des Schulfests. In einem Rechenblatt rechnest du mit Zahlen, Texten und Wahrheitswerten, schreibst Formeln mit …","k":"Tabellenkalkulation Formel Zellbezug absoluter Bezug WENN-Funktion Datentypen Wahrheitswert UND ODER NICHT Datenflussdiagramm","c":[["Datentypen",0,2],["Rechen- und Vergleichsoperatoren",0,2],["Logische Verknüpfungen",0,2],["Formeln in der Tabellenkalkulation",0,2],["Relative und absolute Zellbezüge",0,2],["Datenflussdiagramm",0,2],["Funktionen in der Tabellenkalkulation",0,2]],"u":false},{"id":"klima","t":"Klima in Europa","s":"erdkunde","g":"Klasse 6","gr":[6],"se":"","su":"Was ist Klima, und warum ist es im Westen Europas milder als im Osten? Die Lernenden lesen Klimadiagramme von Orten in Europa, zeichnen eigene und …","k":"Klimadiagramm Klima Europa Wetter Klimazonen Seeklima Landklima humid arid","c":[["Wetter und Klima",2,0],["Wetter messen",2,0],["Klimadiagramm lesen",2,1],["Klimadiagramm zeichnen",2,1],["Seeklima und Landklima",2,1],["Klima- und Vegetationszonen Europas",2,1]],"u":false},{"id":"kniffel-trainer","t":"Kniffel-Trainer","s":"mathematik","g":"Klasse 7 bis 8","gr":[7,8],"se":"","su":"Du spielst Kniffel und lernst dabei, Chancen als Bruch und Prozent zu bestimmen. Im Erklärmodus zeigt dir ein Coach bei jedem Wurf die Chancen und …","k":"Wahrscheinlichkeit Würfel Kniffel Yahtzee Chancen Brüche Prozent Baumdiagramm","c":[],"u":false},{"id":"mathe-aehnlichkeit-pythagoras","t":"Ähnlichkeit, Pythagoras und Trigonometrie","s":"mathematik","g":"Klasse 9 bis 10","gr":[9,10],"se":"Mathekarte","su":"Du vergrößerst und verkleinerst Figuren mit der zentrischen Streckung und berechnest mit den Strahlensätzen Strecken, die du nicht messen kannst, …","k":"Zentrische Streckung Ähnlichkeit Strahlensätze Satz des Pythagoras Sinus Kosinus Tangens Sinussatz Kosinussatz","c":[["Ähnlichkeit",3,2],["Strahlensätze",3,2],["Satz des Pythagoras",3,2],["Trigonometrie im rechtwinkligen Dreieck",3,2],["Sinussatz und Kosinussatz",3,2]],"u":false},{"id":"mathe-algebra","t":"Mathe: Algebra – Terme und Gleichungen","s":"mathematik","g":"Klasse 5 bis 8","gr":[5,6,7,8],"se":"Mathekarte","su":"Von Zahlenrätseln mit Platzhaltern über Terme und binomische Formeln bis zu linearen Gleichungen, Ungleichungen und Bruchtermen: Jede Seite erklärt …","k":"Gleichungen Terme Variable Platzhalter Äquivalenzumformung Waage Ungleichungen Bruchterme Bruchgleichungen Formeln umstellen binomische Formeln Termumformung Klammern Algebra","c":[["Einfache Gleichungen",2,0],["Terme mit Variablen",2,1],["Terme umformen",2,1],["Klammern und binomische Formeln",2,1],["Lineare Gleichungen",2,1],["Gleichungen aufstellen",2,1],["Formeln umstellen",2,1],["Lineare Ungleichungen",2,1],["Bruchterme",2,1],["Bruchgleichungen",2,1]],"u":false},{"id":"mathe-arithmetik","t":"Mathe: Arithmetik – Prozent- und Zinsrechnung","s":"mathematik","g":"Klasse 7 bis 8","gr":[7,8],"se":"Mathekarte","su":"Prozent- und Zinsrechnung am Prozentstreifen: Grundwert, Prozentwert und Prozentsatz erkennen und berechnen, Anteile vergleichen, Sachaufgaben …","k":"Prozentrechnung Prozent Prozentstreifen Grundwert Prozentwert Prozentsatz Prozentpunkte Rabatt Zinsen Zinsrechnung Dreisatz Zunahme Abnahme","c":[["Prozentrechnung: Grundbegriffe",0,0],["Prozentwert berechnen",0,1],["Prozentsatz berechnen",0,1],["Grundwert berechnen",0,1],["Prozentualer Vergleich",0,1],["Sachaufgaben zur Prozentrechnung",0,1],["Prozentuale Zu- und Abnahme",0,1],["Prozentpunkte und mehrfache Änderungen",0,1],["Zinsrechnung",0,1]],"u":false},{"id":"mathe-brueche-dezimal","t":"Brüche und Dezimalzahlen","s":"mathematik","g":"Klasse 5 bis 6","gr":[5,6],"se":"Mathekarte","su":"Du erkundest Brüche mit Kreis, Streifen, Plättchen und Zahlenstrahl und verschiebst die Modelle selbst. Du kürzt und erweiterst, rechnest mit …","k":"Bruchrechnung Brüche kürzen und erweitern Dezimalzahlen Prozent Primfaktoren ggT und kgV Zahlenstrahl","c":[["Bruchbegriff",0,0],["Teiler, Vielfache und Teilbarkeit",0,0],["Primfaktoren, ggT und kgV",0,0],["Brüche kürzen und erweitern",0,0],["Bruchteile und Anteile",0,0],["Bruchrechnung: Addition und Subtraktion",0,0],["Bruchrechnung: Multiplikation und Division",0,0],["Dezimalbrüche und Periode",0,0],["Prozentrechnung: Grundbegriffe",0,0],["Rechnen mit Dezimalbrüchen",0,0]],"u":false},{"id":"mathe-daten","t":"Daten erheben und auswerten","s":"mathematik","g":"Klasse 5 bis 10","gr":[5,6,7,8,9,10],"se":"Mathekarte","su":"Du begleitest eine Klassenumfrage vom Zählen mit der Strichliste bis zur Frage, ob eine Stichprobe für alle spricht. Du stellst Daten in Tabellen …","k":"Statistik Daten auswerten Diagramme Häufigkeit Mittelwert Median Boxplot Stichprobe Umfrage","c":[["Daten darstellen",4,0],["Absolute und relative Häufigkeit",4,0],["Umfragen durchführen",4,0],["Arithmetisches Mittel",4,0],["Diagramme kritisch lesen",4,0],["Median, Spannweite und Quartile",4,1],["Boxplot",4,1],["Stichproben und Erhebungen",4,2]],"u":false},{"id":"mathe-figuren-abbilden","t":"Figuren zeichnen und abbilden","s":"mathematik","g":"Klasse 5 bis 6","gr":[5,6],"se":"Mathekarte","su":"Du zeichnest mit Geodreieck und Zirkel, misst Winkel und findest Symmetrien. Auf einem Spielbrett spiegelst, verschiebst und drehst du Punkte. Eine …","k":"Geometrie Koordinatensystem Winkel Vierecke Symmetrie Spiegeln Verschieben Drehen Zirkel Geodreieck Konstruieren","c":[["Geometrische Grundbegriffe",3,0],["Parallelen, Senkrechten und Abstand",3,0],["Koordinatensystem",3,0],["Ebene Grundfiguren",3,0],["Winkel messen und zeichnen",3,0],["Besondere Vierecke",3,0],["Zeichnen und Konstruieren",3,0],["Symmetrie",3,0],["Spiegeln, Verschieben, Drehen",3,0]],"u":false},{"id":"mathe-funktionsfamilien","t":"Funktionsfamilien mit Schiebereglern","s":"mathematik","g":"Klasse 9 bis 10","gr":[9,10],"se":"Mathekarte","su":"Parabeln, Wachstum und Sinuskurven mit Reglern verschieben, strecken und spiegeln. Quadratische Gleichungen am Graphen, mit Tabelle und durch …","k":"Funktionsfamilien Parabel quadratische Gleichungen Zinseszins Exponentialfunktion Logarithmus Sinusfunktion","c":[["Quadratische Funktionen",2,2],["Potenz- und Wurzelfunktionen",2,2],["Einfache quadratische Gleichungen",2,2],["Quadratische Gleichungen",2,2],["Quadratische Funktionen anwenden",2,2],["Zinseszins",2,1],["Exponentialfunktionen",2,2],["Logarithmen",2,2],["Sinus- und Kosinusfunktion",2,2],["Periodische Vorgänge beschreiben",2,2]],"u":false},{"id":"mathe-grosse-zahlen","t":"Große Zahlen und Rechnen","s":"mathematik","g":"Klasse 5 bis 6","gr":[5,6],"se":"Mathekarte","su":"Du legst Zahlen in die Stellenwerttafel, bündelst Plättchen und liest große Zahlen bis zu den Milliarden. Am Zahlenstrahl mit Lupe ordnest und …","k":"Stellenwerttafel Zahlenstrahl große Zahlen Runden schriftlich rechnen Überschlag Rechengesetze Klammern Punkt vor Strich","c":[["Natürliche Zahlen im Stellenwertsystem",0,0],["Zahlen vergleichen und ordnen",0,0],["Runden",0,0],["Schriftliche Rechenverfahren",0,0],["Vorrangregeln und Rechengesetze",0,0],["Überschlagsrechnung",0,0]],"u":false},{"id":"mathe-koerper-bauen","t":"Körper bauen, aufklappen und zeichnen","s":"mathematik","g":"Klasse 5 bis 10","gr":[5,6,7,8,9,10],"se":"Mathekarte","su":"Körper als Gebilde aus Flächen: Lernende drehen und klappen Quader und Würfel im Baukasten auf, prüfen Netze und zeichnen Schrägbilder auf …","k":"Körper Quader Würfel Prisma Zylinder Pyramide Kegel Kugel Netz Schrägbild","c":[["Quader und Würfel",3,0],["Netze und Schrägbilder: Quader, Würfel",3,0],["Prisma und Zylinder",3,1],["Netze und Schrägbilder: Prisma, Zylinder",3,1],["Pyramide, Kegel und Kugel",3,2],["Netze und Schrägbilder: Pyramide, Kegel",3,2]],"u":false},{"id":"mathe-kreis-koerper","t":"Kreis und Körper berechnen","s":"mathematik","g":"Klasse 9 bis 10","gr":[9,10],"se":"Mathekarte","su":"Du näherst dich der Zahl π mit Vielecken, berechnest Umfang und Fläche des Kreises und misst Winkel im Bogenmaß. Dann rechnest du Volumen und …","k":"Kreis Kreisumfang Kreisfläche Pi Bogenmaß Zylinder Kegel Kugel Pyramide Volumen Oberfläche Trigonometrie","c":[["Kreisumfang und Kreisfläche",1,2],["Bogenmaß",1,2],["Volumen und Oberfläche: Zylinder",1,2],["Volumen und Oberfläche: Pyramide, Kegel, Kugel",1,2],["Berechnungen an Dreiecken und Vielecken",1,2]],"u":false},{"id":"mathe-messen","t":"Messen: Längen, Flächen, Volumen","s":"mathematik","g":"Klasse 5 bis 8","gr":[5,6,7,8],"se":"Mathekarte","su":"Messen heißt zählen, wie oft eine Einheit hineinpasst. Du schätzt Größen, rechnest Einheiten um und bestimmst Flächen und Volumen durch Auslegen, …","k":"Messen Größen Umrechnen Einheiten Länge Fläche Volumen Umfang Flächeninhalt Oberfläche Rauminhalt Prisma","c":[["Größen schätzen",1,0],["Länge, Masse, Geld und Zeit",1,0],["Einheiten umrechnen",1,0],["Flächen- und Volumeneinheiten",1,0],["Fläche und Umfang: Rechteck, Quadrat",1,0],["Zusammengesetzte Figuren",1,0],["Volumen und Oberfläche: Quader, Würfel",1,0],["Fläche und Umfang: Dreieck, Viereck",1,1],["Volumen und Oberfläche: Prisma",1,1]],"u":false},{"id":"mathe-muster-zaehlen","t":"Muster und Zählen","s":"mathematik","g":"Klasse 5 bis 6","gr":[5,6],"se":"Mathekarte","su":"Du legst Muster aus Plättchen, setzt sie fort und beschreibst ihre Regel. Du liest Potenzen als wiederholtes Malnehmen, von Quadrat- und Kubikzahlen …","k":"Zahlenfolgen Muster Potenzen Zehnerpotenzen Quadratzahlen Kubikzahlen Zählprinzip Baumdiagramm","c":[["Zahlenfolgen und Muster",0,0],["Potenzen und Zehnerpotenzen",0,0],["Zählprinzip",0,0]],"u":false},{"id":"mathe-saetze-entdecken","t":"Sätze entdecken und begründen: Vierecke, Winkel, Dreiecke und Kreise","s":"mathematik","g":"Klasse 7 bis 8","gr":[7,8],"se":"Mathekarte","su":"Du ziehst an Figuren und beobachtest, was gleich bleibt: im Haus der Vierecke, an Parallelen, am Halbkreis des Thales und im Dreieck. Aus deiner …","k":"Satz des Thales Winkelsumme im Dreieck Haus der Vierecke Kongruenzsätze Dreieckskonstruktion Mittelsenkrechte Umkreis und Inkreis Tangente","c":[["Haus der Vierecke",3,1],["Winkelsätze",3,1],["Sehne, Sekante und Tangente",3,1],["Satz des Thales",3,1],["Dreieckskonstruktion",3,1],["Kongruenz",3,1],["Besondere Linien im Dreieck",3,1]],"u":false},{"id":"mathe-stochastik","t":"Mathe: Stochastik – Wahrscheinlichkeit","s":"mathematik","g":"Klasse 7 bis 10","gr":[7,8,9,10],"se":"Mathekarte","su":"Zufall und Wahrscheinlichkeit von Klasse 7 bis 10: Zufallsversuche mit der Zufallsmaschine, relative Häufigkeit als Schätzwert, Simulationen, die …","k":"Wahrscheinlichkeit Stochastik Zufall Würfel Zufallsmaschine relative Häufigkeit Simulation Baumdiagramm Laplace Pfadregel Vierfeldertafel bedingte Wahrscheinlichkeit","c":[["Zufallsversuche",4,1],["Relative Häufigkeit als Schätzwert",4,1],["Wahrscheinlichkeitsbegriff",4,1],["Simulationen",4,1],["Laplace-Formel",4,1],["Mehrstufige Zufallsexperimente",4,1],["Erste Pfadregel (Produktregel)",4,1],["Gegenereignis",4,1],["Ziehen mit und ohne Zurücklegen",4,1],["Zweite Pfadregel (Summenregel)",4,1],["Darstellung von Wahrscheinlichkeiten",4,1],["Ereignisse im Baumdiagramm",4,1],["Vierfeldertafel",4,2],["Bedingte Wahrscheinlichkeit",4,2]],"u":false},{"id":"mathe-wb8-geometrie","t":"Mathe-Wettbewerb 8: Geometrie","s":"mathematik","g":"Klasse 8","gr":[8],"se":"","su":"Vorbereitung auf den Mathematik-Wettbewerb in Hessen, Klasse 8: Flächen und Körper, Winkel, Symmetrie und die Wahlaufgabe W2 …","k":"Mathewettbewerb Mathe-Wettbewerb Hessen Wettbewerb Klasse 8 Flächeninhalt Volumen Winkel Symmetrie Konstruktion Kongruenzsätze","c":[],"u":false},{"id":"mathe-wb8-prozent","t":"Mathe-Wettbewerb 8: Zuordnungen und Prozent","s":"mathematik","g":"Klasse 8","gr":[8],"se":"","su":"Vorbereitung auf den Mathematik-Wettbewerb in Hessen, Klasse 8: Zuordnungen, Prozentrechnung und die Wahlaufgabe W3 (Prozent in mehreren Schritten). …","k":"Mathewettbewerb Mathe-Wettbewerb Hessen Wettbewerb Klasse 8 Zuordnung proportional antiproportional Prozent Prozentrechnung Grundwert","c":[],"u":false},{"id":"mathe-wb8-terme","t":"Mathe-Wettbewerb 8: Brüche, Terme und Gleichungen","s":"mathematik","g":"Klasse 8","gr":[8],"se":"","su":"Vorbereitung auf den Mathematik-Wettbewerb in Hessen, Klasse 8: Bruchrechnung, Terme und die Wahlaufgabe W1 (Gleichungen und Ungleichungen). Jede …","k":"Mathewettbewerb Mathe-Wettbewerb Hessen Wettbewerb Klasse 8 Brüche Bruchrechnung Terme Gleichungen Ungleichungen Lösungsmenge","c":[],"u":false},{"id":"mathe-wb8-zufall","t":"Mathe-Wettbewerb 8: Wahrscheinlichkeit","s":"mathematik","g":"Klasse 8","gr":[8],"se":"","su":"Vorbereitung auf den Mathematik-Wettbewerb in Hessen, Klasse 8: Wahrscheinlichkeit und die Wahlaufgabe W4 (zweistufige Zufallsversuche). Jede Seite …","k":"Mathewettbewerb Mathe-Wettbewerb Hessen Wettbewerb Klasse 8 Wahrscheinlichkeit Baumdiagramm Pfadregeln Gegenereignis Zufall","c":[],"u":false},{"id":"mathe-wurzeln-potenzgesetze","t":"Wurzeln, reelle Zahlen und Potenzgesetze","s":"mathematik","g":"Klasse 9 bis 10","gr":[9,10],"se":"Mathekarte","su":"Du bestimmst Quadratwurzeln und schließt sie mit einer Lupe auf der Zahlengerade ein. Du erkennst, welche Zahlen sich nicht als Bruch schreiben …","k":"Quadratwurzel irrationale Zahlen reelle Zahlen Wurzelgesetze Potenzgesetze negative Exponenten n-te Wurzel wissenschaftliche Schreibweise Zehnerpotenz","c":[["Quadratwurzeln",0,2],["Reelle Zahlen",0,2],["Wurzelgesetze",0,2],["Potenzgesetze",0,2],["Negative Exponenten",0,2],["N-te Wurzeln",0,2]],"u":false},{"id":"mathe-zahlen-unter-null","t":"Zahlen unter null","s":"mathematik","g":"Klasse 7 bis 8","gr":[7,8],"se":"Mathekarte","su":"Die Zahlengerade wächst über die Null nach links. Du liest negative Zahlen ab, ordnest sie, gibst Gegenzahl und Betrag an und rechnest mit ihnen, …","k":"negative Zahlen Zahlengerade Betrag Gegenzahl Vorzeichen rationale Zahlen Minus","c":[["Negative Zahlen und Betrag",0,0],["Rechnen mit negativen Zahlen",0,1]],"u":false},{"id":"mathe-zuordnungen-funktionen","t":"Zuordnungen und lineare Funktionen","s":"mathematik","g":"Klasse 5 bis 8","gr":[5,6,7,8],"se":"Mathekarte","su":"Du stellst Zuordnungen als Term, Tabelle und Graph dar und siehst mit Schiebereglern, wie sich alle drei zugleich ändern. Du erkennst proportionale …","k":"Dreisatz Maßstab proportional antiproportional Funktion lineare Funktion Steigung Geradengleichung Gleichungssystem Schnittpunkt","c":[["Dreisatz",2,0],["Maßstab",2,0],["Zuordnungen",2,1],["Proportionale Zuordnungen",2,1],["Antiproportionale Zuordnungen",2,1],["Funktionsbegriff",2,1],["Darstellungen von Funktionen",2,1],["Lineare Funktionen",2,1],["Geradengleichungen",2,1],["Lineare Gleichungssysteme: grafisch",2,1],["Lineare Gleichungssysteme: rechnerisch",2,1]],"u":false},{"id":"musik-rhythmus-takt","t":"Notation: Notenwerte, Pausen, Takt","s":"musik","g":"Klasse 8","gr":[8],"se":"","su":"Du erkennst Notenwerte und Pausen von der ganzen bis zur Sechzehntel, rechnest mit Punkten und Triolen und füllst und gliederst Takte, auch im …","k":"Notenwerte üben Pausen Noten punktierte Noten berechnen Taktarten 6/8 Triolen Notation Klasse 8","c":[["Notenwerte",2,0],["Pausenzeichen",2,0],["Punktierte Noten",2,0],["Notenwerte im Takt",2,0],["Zusammengesetzte Taktarten",2,0],["Triole",2,0]],"u":false},{"id":"musik-tonhoehe-harmonik","t":"Musiklehre: Töne, Intervalle, Dreiklänge","s":"musik","g":"Klasse 8","gr":[8],"se":"","su":"Du liest und schreibst Töne im Violin- und Bassschlüssel, bestimmst Intervalle grob und fein und baust Dur- und Moll-Dreiklänge. Jede Aufgabe zieht …","k":"Intervalle bestimmen Bassschlüssel üben Dreiklänge Dur Moll Noten lesen Klasse 8 Musiktheorie Lernkontrolle","c":[["Notensystem und Violinschlüssel",3,0],["Oktave",3,0],["Notennamen",3,0],["Bassschlüssel",3,0],["Halbtonschritte abzählen",3,0],["Versetzungszeichen",3,0],["Intervalle benennen",3,0],["Reine, große und kleine Intervalle",3,0],["Dreiklang",3,0],["Dur- und Moll-Dreiklang",3,0]],"u":false},{"id":"musik","t":"Musik erleben","s":"musik","g":"Klasse 5 bis 7","gr":[5,6,7],"se":"","su":"Hören, klatschen, singen und vergleichen: Die Kinder lernen Töne, Rhythmen und Noten kennen und erfinden eigene kleine Stücke. Alle Klänge entstehen …","k":"Noten lesen Rhythmus klatschen Tonleiter Intervalle Klaviatur Instrumente Takt Dur und Moll","c":[],"u":false},{"id":"naturwunder-quiz","t":"Naturwunder-Quiz","s":"erdkunde","g":"Klasse 5 bis 10","gr":[5,6,7,8,9,10],"se":"","su":"Im Quiz beantworten Schülerinnen und Schüler Fragen zu Naturwundern der Erde: Gebirge und Vulkane, Wasserfälle, Wüsten, Höhlen, Küsten und Riffe auf …","k":"Naturwunder Geografie Erdkunde Quiz Kontinente Welterbe Vulkane Wüsten Wasserfälle","c":[],"u":false},{"id":"textcheck","t":"Textcheck","s":"deutsch","g":"Klasse 3 bis 13","gr":[3,4,5,6,7,8,9,10,11,12,13],"se":"","su":"Genau lesen üben, auf zwei Arten: Fehler in einem Text finden, von der Rechtschreibung bis zum Widerspruch, oder eine Wiedergabe mit ihrer Quelle …","k":"Lesen Textverständnis Fehlersuche Korrekturlesen Lesekompetenz genau lesen","c":[],"u":false},{"id":"typonaut","t":"Typonaut","s":"informatik","g":"Klasse 3 bis 13","gr":[3,4,5,6,7,8,9,10,11,12,13],"se":"","su":"Lerne das Zehnfingersystem auf einer Reise durch den Weltraum. Wörter fliegen in einem Bogen über den Bildschirm; tippst du sie richtig ab, …","k":"Zehnfingersystem Tastaturschreiben Tippen lernen Schreibtraining Tastatur Spiel","c":[],"u":false}]}</script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById("p-data").textContent);
+  var BL = ["5/6", "7/8", "9/10"];
+  var state = { view: "start", subject: null, q: "", band: -1, series: "" };
+  var head = document.getElementById("p-head"), body = document.getElementById("p-body"), addr = document.getElementById("p-addr");
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function norm(s) { return s.toLowerCase(); }
+  function subj(id) { return D.subjects.filter(function (s) { return s.id === id; })[0]; }
+  function matches(app, q) {
+    if (!q) return { ok: true, comps: [] };
+    var n = norm(q);
+    var comps = app.c.filter(function (c) { return norm(c[0]).indexOf(n) >= 0; }).map(function (c) { return c[0]; });
+    var ok = comps.length > 0 || norm(app.t + " " + app.su + " " + app.k + " " + app.se).indexOf(n) >= 0;
+    return { ok: ok, comps: comps };
+  }
+  function locator(app, s) {
+    if (!app.c.length) return "";
+    var cells = "";
+    for (var r = 0; r < s.st.length; r++) for (var b = 0; b < 3; b++) {
+      var n = app.c.filter(function (c) { return c[1] === r && c[2] === b; }).length;
+      cells += "<i" + (n ? ' class="' + (n >= 4 ? "b" : "a") + '"' : "") + "></i>";
+    }
+    return '<div class="loc-wrap" aria-hidden="true"><div class="loc-head"><span>5/6</span><span>7/8</span><span>9/10</span></div><div class="loc">' + cells + "</div></div>";
+  }
+  function card(app, s, opt) {
+    var list = app.c.filter(function (c) { return state.band < 0 || c[2] === state.band; });
+    var line = "";
+    if (opt.hit && opt.hit.length) line = "Passt zur Suche: <b>" + opt.hit.slice(0, 4).map(esc).join(", ") + "</b>" + (opt.hit.length > 4 ? " und " + (opt.hit.length - 4) + " weitere" : "");
+    else if (list.length) line = list.length + (list.length === 1 ? " Baustein" : " Bausteine") + (state.band >= 0 ? " in Klasse " + BL[state.band] : "") + ": " + list.slice(0, 3).map(function (c) { return esc(c[0]); }).join(", ") + (list.length > 3 ? ' <span class="lnk">und ' + (list.length - 3) + " weitere</span>" : "");
+    if (opt.strands && app.u) {
+      var names = []; app.c.forEach(function (c) { if (names.indexOf(s.st[c[1]]) < 0) names.push(s.st[c[1]]); });
+      line += (line ? "<br>" : "") + "Bereiche: " + names.map(esc).join(" · ");
+    }
+    return '<div class="card"><div class="withloc"><div><p class="meta">' + (opt.subject ? esc(s.n) + " · " : "") + esc(app.g) + (app.se ? " · <b>" + esc(app.se) + "</b>" : "") + "</p><h4>" + esc(app.t) + "</h4>" +
+      (opt.summary ? "<p>" + esc(app.su) + "</p>" : "") + "</div>" + locator(app, s) + "</div>" +
+      (line ? '<p class="small">' + line + "</p>" : "") +
+      '<div class="row"><span class="btn">Loslegen →</span><span class="lnk small">Details, Eignung &amp; QR-Code</span></div></div>';
+  }
+  function searchField(placeholder) {
+    return '<label class="sr" for="p-q">' + esc(placeholder) + '</label><input id="p-q" class="pick" type="search" autocomplete="off" placeholder="' + esc(placeholder) + '" value="' + esc(state.q) + '">';
+  }
+  function renderStart() {
+    addr.textContent = "/apps/" + (state.q ? "?thema=" + state.q : "");
+    head.innerHTML = "<h4>Eine Lern-App für deine nächste Stunde</h4><span>Kostenlos, ohne Anmeldung, sofort startklar.</span>" + searchField("Thema suchen, z. B. Prozent oder Baumdiagramm");
+    var html = "";
+    if (state.q.length >= 2) {
+      var total = 0;
+      D.subjects.forEach(function (s) {
+        var hits = D.apps.filter(function (a) { return a.s === s.id; }).map(function (a) { return { a: a, m: matches(a, state.q) }; }).filter(function (x) { return x.m.ok; });
+        if (!hits.length) return;
+        total += hits.length;
+        html += '<div class="group-h"><h5>' + esc(s.n) + '</h5><span class="small">' + hits.length + (hits.length === 1 ? " Treffer" : " Treffer") + ' · <button type="button" class="linkbtn" data-subject="' + s.id + '">zur Fachseite →</button></span></div>';
+        hits.slice(0, 4).forEach(function (x) { html += card(x.a, s, { hit: x.m.comps }); });
+        if (hits.length > 4) html += '<p class="small"><button type="button" class="linkbtn" data-subject="' + s.id + '" data-keep="1">' + (hits.length - 4) + " weitere Treffer in " + esc(s.n) + " →</button></p>";
+      });
+      html = '<p class="small" style="font-weight:600">' + (total ? total + (total === 1 ? " App" : " Apps") + " zu „" + esc(state.q) + "“" : "Zu „" + esc(state.q) + "“ gibt es noch keine App.") + "</p>" + html;
+      if (!total) html += '<div class="ghost">Hier steht wie heute die Einladung, die App selbst zu bauen.</div>';
+    } else {
+      var withApps = D.subjects.filter(function (s) { return s.apps; }).sort(function (a, b) { return b.apps - a.apps; });
+      html += '<h5>Oder wähle ein Fach</h5><div class="subj subj-wide">' + withApps.map(function (s) {
+        return '<button type="button" data-subject="' + s.id + '"><strong>' + esc(s.n) + "</strong><small>" + s.apps + (s.apps === 1 ? " App" : " Apps") + "</small></button>";
+      }).join("") + '<span class="build-tile"><strong>Für andere Fächer bauen</strong><small>Dein Fach fehlt? Bau die erste App.</small></span></div>';
+    }
+    body.innerHTML = html;
+  }
+  function renderSubject() {
+    var s = subj(state.subject);
+    addr.textContent = "/apps/subject/" + s.id + "/" + (state.band >= 0 ? " · Klasse " + BL[state.band] : "") + (state.q ? " · Suche: " + state.q : "");
+    head.innerHTML = '<span><button type="button" class="linkbtn light" data-home="1">← Alle Fächer</button></span><h4>' + esc(s.n) + "</h4><span>Was du in " + esc(s.n) + " lernst und welche App dabei hilft.</span>" + searchField("In " + s.n + " suchen");
+    var all = D.apps.filter(function (a) { return a.s === s.id; });
+    var series = []; all.forEach(function (a) { if (a.se && series.indexOf(a.se) < 0) series.push(a.se); });
+    var shown = all.map(function (a) { return { a: a, m: matches(a, state.q.length >= 2 ? state.q : "") }; }).filter(function (x) {
+      if (!x.m.ok) return false;
+      if (state.series && x.a.se !== state.series) return false;
+      if (state.band < 0) return true;
+      if (x.a.c.length) return x.a.c.some(function (c) { return c[2] === state.band; });
+      var lo = [5, 7, 9][state.band], hi = [6, 8, 10][state.band];
+      return x.a.gr.some(function (g) { return g >= lo && g <= hi; });
+    });
+    var html = '<div class="tabs" role="group" aria-label="Klasse">' + [-1, 0, 1, 2].map(function (b) {
+      return '<button type="button" data-band="' + b + '" class="' + (state.band === b ? "on" : "") + '" aria-pressed="' + (state.band === b) + '">' + (b < 0 ? "Alle Klassen" : "Klasse " + BL[b]) + "</button>";
+    }).join("") + "</div>";
+    if (series.length) {
+      html += '<h5>Reihen in ' + esc(s.n) + "</h5>";
+      series.forEach(function (name) {
+        var n = all.filter(function (a) { return a.se === name; }).length, on = state.series === name;
+        html += '<div class="rowapp" style="border-color:#93b4f5;background:#eff6ff"><div><strong>' + esc(name) + '</strong><span class="small">' + n + ' Apps, der Reihe nach · <span class="lnk">Seite der Reihe</span></span></div><button type="button" class="linkbtn" data-series="' + esc(on ? "" : name) + '">' + (on ? "Alle Apps zeigen" : "Nur diese Reihe") + "</button></div>";
+      });
+    }
+    html += '<p class="small" style="font-weight:600">' + shown.length + " von " + all.length + " Apps</p>";
+    var groups = [];
+    var units = shown.filter(function (x) { return x.a.u; });
+    if (units.length) groups.push({ n: "Themen-Einheiten über mehrere Bereiche", list: units, strands: true });
+    s.st.forEach(function (name, i) {
+      var list = shown.filter(function (x) { return !x.a.u && x.a.c.length && x.a.c[0][1] === i; });
+      if (list.length) groups.push({ n: name, list: list });
+    });
+    var none = shown.filter(function (x) { return !x.a.c.length; });
+    if (none.length) groups.push({ n: "Ohne Platz auf der Lernlandkarte", list: none });
+    groups.forEach(function (g) {
+      html += '<div class="group-h"><h5>' + esc(g.n) + '</h5><span class="small">' + g.list.length + (g.list.length === 1 ? " App" : " Apps") + "</span></div>";
+      g.list.forEach(function (x) { html += card(x.a, s, { hit: x.m.comps, strands: g.strands, summary: false }); });
+    });
+    if (!shown.length) html += '<div class="ghost">Keine App passt. Hier steht die Einladung, eine zu bauen.</div>';
+    html += '<p class="small"><span class="lnk">Alle ' + s.tot + " Bausteine von " + esc(s.n) + " auf der Lernlandkarte</span> – was zum Fach gehört, was worauf aufbaut und wo noch eine App fehlt. Für Lehrkräfte und alle, die Apps bauen.</p>";
+    body.innerHTML = html;
+  }
+  function render(keepFocus) {
+    if (state.view === "start") renderStart(); else renderSubject();
+    var q = document.getElementById("p-q");
+    q.addEventListener("input", function () { state.q = q.value; render(true); });
+    if (keepFocus) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); }
+  }
+  document.getElementById("proto").addEventListener("click", function (e) {
+    var t = e.target.closest("button"); if (!t) return;
+    if (t.dataset.subject) { state.view = "subject"; state.subject = t.dataset.subject; state.band = -1; state.series = ""; if (!t.dataset.keep) state.q = ""; }
+    else if (t.dataset.home) { state.view = "start"; state.q = ""; }
+    else if (t.dataset.band !== undefined) state.band = Number(t.dataset.band);
+    else if (t.dataset.series !== undefined) state.series = t.dataset.series;
+    else return;
+    render(false);
+  });
+  render(false);
+})();
+</script>
+</body>
+</html>

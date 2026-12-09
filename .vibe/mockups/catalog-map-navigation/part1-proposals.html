@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explainer im Katalog wiederfinden</title>
+<meta name="claude:search" content="Zwei Vorschläge mit Mock-ups, wie der App-Katalog von lernapps.net Reihen von Explainer-Apps und ihre Lage auf der Lernlandkarte zeigt. Vergleicht eine redaktionell gepflegte Reihe mit einem aus der Karte abgeleiteten Lageplan und nennt je die Änderungen am Datenmodell. Ein Konzeptpapier mit Bildschirmskizzen, Tabellen und einer Empfehlung.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Layout: one reading column (max 46rem) for text; mock-ups break out to 64rem. Mock frames keep the product's own light look. */
+  --bg: #f6f7f9; --surface: #ffffff; --ink: #141a26; --muted: #556072; --line: #d9dee6;
+  --accent: #1d4ed8; --note: #8a4b00; --note-bg: #fff4d6;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { color-scheme: dark; --bg: #10141c; --surface: #181e29; --ink: #e8ecf3; --muted: #9aa6b8; --line: #2c3545; --accent: #8fb0ff; --note: #ffd58a; --note-bg: #3a2c0c; }
+}
+:root[data-theme="dark"] { color-scheme: dark; --bg: #10141c; --surface: #181e29; --ink: #e8ecf3; --muted: #9aa6b8; --line: #2c3545; --accent: #8fb0ff; --note: #ffd58a; --note-bg: #3a2c0c; }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 1rem; line-height: 1.55; }
+main { max-width: 64rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; display: flex; flex-direction: column; gap: 3rem; }
+section { display: flex; flex-direction: column; gap: 1.25rem; }
+.text { max-width: 46rem; display: flex; flex-direction: column; gap: .75rem; }
+h1, h2, h3, h4 { margin: 0; line-height: 1.2; text-wrap: balance; }
+h1 { font-size: clamp(1.75rem, 4.5vw, 2.5rem); font-weight: 700; letter-spacing: -.015em; }
+h2 { font-size: 1.5rem; font-weight: 700; padding-top: 1.5rem; border-top: 2px solid var(--ink); }
+h3 { font-size: 1.0625rem; font-weight: 600; }
+p, ul, ol { margin: 0; }
+ul, ol { padding-left: 1.25rem; display: flex; flex-direction: column; gap: .35rem; }
+a { color: var(--accent); }
+code { font-family: var(--mono); font-size: .875em; background: color-mix(in srgb, var(--line) 55%, transparent); padding: .05em .3em; border-radius: .25rem; }
+pre { margin: 0; font-family: var(--mono); font-size: .8125rem; line-height: 1.5; background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; padding: .875rem 1rem; overflow-x: auto; }
+.lead { font-size: 1.125rem; color: var(--muted); }
+.tag { font-family: var(--mono); font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.summary { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: .5rem; padding: 1rem 1.25rem; }
+.facts { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); gap: .75rem; }
+.facts li { background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; padding: .875rem 1rem; display: flex; flex-direction: column; gap: .25rem; }
+.facts b { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.facts span { color: var(--muted); font-size: .9375rem; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: .5rem; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: .9375rem; min-width: 34rem; }
+th, td { text-align: left; vertical-align: top; padding: .6rem .8rem; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+th { font-weight: 600; color: var(--muted); font-size: .8125rem; }
+.figs { display: grid; gap: 1.5rem; }
+figure { margin: 0; display: flex; flex-direction: column; gap: .6rem; min-width: 0; }
+figcaption { font-size: .9375rem; color: var(--muted); max-width: 46rem; }
+figcaption b { color: var(--ink); font-weight: 600; }
+.callout { background: var(--note-bg); color: var(--note); border-radius: .5rem; padding: .7rem .9rem; font-size: .9375rem; max-width: 46rem; }
+
+/* ── Mock frames: the product's light look, fixed in both themes ── */
+.mock { --m-ink: #0f172a; --m-text: #334155; --m-muted: #64748b; --m-line: #e2e8f0; --m-blue: #1d4ed8; --m-bg: #f8fafc;
+  color-scheme: light; background: var(--m-bg); color: var(--m-text); border: 1px solid #cbd5e1; border-radius: .75rem; overflow: hidden;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .9375rem; line-height: 1.45; }
+.mock-bar { background: #e2e8f0; color: #475569; font-family: var(--mono); font-size: .75rem; padding: .35rem .75rem; overflow-wrap: anywhere; }
+.mock-body { padding: 1rem; display: flex; flex-direction: column; gap: .875rem; }
+.mock-dark { background: #0f172a; color: #cbd5e1; padding: 1rem; display: flex; flex-direction: column; gap: .35rem; }
+.mock .mock-dark h4 { color: #fff; font-size: 1.375rem; font-weight: 800; }
+.mock h4 { color: var(--m-ink); font-size: 1.125rem; font-weight: 700; }
+.mock h5 { margin: 0; color: var(--m-ink); font-size: 1rem; font-weight: 700; }
+.mock a, .mock .lnk { color: var(--m-blue); text-decoration: underline; text-underline-offset: 2px; }
+.card { background: #fff; border: 1px solid var(--m-line); border-radius: .75rem; padding: 1rem 1.125rem; display: flex; flex-direction: column; gap: .5rem; box-shadow: 0 1px 2px rgb(15 23 42 / .05); }
+.meta { color: var(--m-muted); font-size: .8125rem; }
+.meta b { color: #1e40af; font-weight: 600; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.btn { display: inline-block; background: #2563eb; color: #fff; font-weight: 600; padding: .45rem .9rem; border-radius: .5rem; font-size: .875rem; white-space: nowrap; }
+.btn-2 { background: #fff; color: var(--m-ink); border: 1px solid #cbd5e1; }
+.small { font-size: .8125rem; color: var(--m-muted); }
+.oldbar { position: relative; height: .75rem; border-radius: 999px; background: #e2e8f0; overflow: hidden; }
+.oldbar i { position: absolute; top: 0; bottom: 0; background: #1d4ed8; border-radius: 999px; }
+.oldbar u { position: absolute; top: 0; bottom: 0; width: 2px; background: #fff; z-index: 1; }
+.pin { display: inline-block; background: #fde68a; color: #713f12; font-size: .75rem; font-weight: 700; border-radius: 999px; padding: 0 .45rem; margin-right: .25rem; font-family: var(--mono); }
+
+/* A: series */
+.stages { list-style: none; padding: 0; display: flex; flex-direction: column; gap: .75rem; counter-reset: st; }
+.stages > li { position: relative; padding-left: 2.5rem; counter-increment: st; display: flex; flex-direction: column; gap: .4rem; }
+.stages > li::before { content: counter(st); position: absolute; left: 0; top: 0; width: 1.75rem; height: 1.75rem; border-radius: 999px; border: 2px solid #2563eb; color: #1d4ed8; font-weight: 700; display: grid; place-items: center; background: #fff; font-size: .875rem; }
+.stages > li:not(:last-child)::after { content: ""; position: absolute; left: calc(.875rem - 1px); top: 1.75rem; bottom: -.75rem; width: 2px; background: #cbd5e1; }
+.applist { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .4rem; }
+.applist li { background: #fff; border: 1px solid var(--m-line); border-radius: .5rem; padding: .45rem .6rem; display: flex; flex-direction: column; }
+.applist li.here { border: 2px solid #1d4ed8; background: #eff6ff; }
+.applist strong { color: var(--m-ink); font-weight: 600; font-size: .875rem; }
+.steps { display: flex; gap: .25rem; align-items: center; }
+.steps i { width: 1.75rem; height: .375rem; border-radius: 999px; background: #cbd5e1; }
+.steps i.on { background: #1d4ed8; }
+.nav2 { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.nav2 > div { background: #fff; border: 1px solid var(--m-line); border-radius: .5rem; padding: .6rem .75rem; display: flex; flex-direction: column; gap: .15rem; min-width: 0; }
+.nav2 > div:last-child { text-align: right; }
+
+/* B: locator grid (strands × grade bands) */
+.loc { display: grid; grid-template-columns: repeat(3, 1.375rem); grid-auto-rows: .625rem; gap: 2px; flex: none; }
+.loc i { background: #e2e8f0; border-radius: 2px; }
+.loc i.a { background: #93b4f5; } .loc i.b { background: #1d4ed8; }
+.loc-wrap { display: flex; flex-direction: column; gap: .2rem; align-items: flex-start; flex: none; }
+.loc-head { display: grid; grid-template-columns: repeat(3, 1.375rem); gap: 2px; font-size: .625rem; color: var(--m-muted); text-align: center; font-variant-numeric: tabular-nums; }
+.withloc { display: flex; gap: 1rem; align-items: flex-start; }
+.withloc > div:first-child { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .5rem; }
+.grid { display: grid; grid-template-columns: minmax(8.5rem, 11rem) repeat(3, minmax(9.5rem, 1fr)); gap: 4px; min-width: 42rem; }
+.gscroll { overflow-x: auto; }
+.gh { font-weight: 700; color: var(--m-ink); font-size: .8125rem; padding: .3rem .4rem; border-bottom: 2px solid var(--m-ink); }
+.gs { font-weight: 600; color: var(--m-ink); font-size: .8125rem; padding: .4rem .4rem .4rem 0; border-top: 1px solid var(--m-line); line-height: 1.25; }
+.gs small { display: block; font-weight: 400; color: var(--m-muted); }
+.lane { grid-column: 2 / 5; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; border-top: 1px solid var(--m-line); padding: .3rem 0; align-content: start; }
+.tile { background: #0f172a; color: #fff; border-radius: .375rem; padding: .3rem .5rem; font-size: .8125rem; font-weight: 600; line-height: 1.25; display: flex; justify-content: space-between; gap: .5rem; align-items: baseline; }
+.tile small { font-weight: 400; color: #cbd5e1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tile.here { background: #1d4ed8; outline: 3px solid #93b4f5; }
+.tile.pre { background: #fff; color: var(--m-ink); border: 2px solid #0f172a; } .tile.pre small { color: var(--m-muted); }
+.tile.post { background: #fff; color: #1e40af; border: 2px dashed #1d4ed8; } .tile.post small { color: #1e40af; }
+.tile.dim { background: #e2e8f0; color: #475569; } .tile.dim small { color: #64748b; }
+.c1 { grid-column: 1; } .c2 { grid-column: 2; } .c3 { grid-column: 3; } .c12 { grid-column: 1 / 3; } .c23 { grid-column: 2 / 4; } .c13 { grid-column: 1 / 4; }
+.legend { display: flex; flex-wrap: wrap; gap: .4rem 1rem; font-size: .8125rem; color: var(--m-muted); align-items: center; }
+.legend .tile { padding: .1rem .45rem; font-size: .75rem; }
+dl.where { margin: 0; display: grid; grid-template-columns: 8.5rem 1fr; gap: .45rem .75rem; }
+dl.where dt { color: var(--m-muted); font-size: .8125rem; padding-top: .1rem; }
+dl.where dd { margin: 0; color: var(--m-ink); }
+@media (max-width: 30rem) { dl.where { grid-template-columns: 1fr; gap: .1rem; } dl.where dd { margin-bottom: .4rem; } .nav2 { grid-template-columns: 1fr; } .nav2 > div:last-child { text-align: left; } }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.5rem; align-items: start; }
+</style>
+</head>
+<body>
+<main>
+
+<header class="text">
+  <p class="tag">lernapps.net · Katalog und Lernlandkarte · Konzept, 9. Dezember 2026</p>
+  <h1>Explainer im Katalog wiederfinden</h1>
+  <p class="lead">Lehrkräfte und Eltern sollen sehen, wo eine App im Fach steht, und von einer App zur nächsten kommen. Zwei Vorschläge mit Mock-ups und den Änderungen am Modell.</p>
+  <div class="summary">
+    <p><strong>Empfehlung:</strong> Vorschlag B als Grundlage, denn er braucht keine neue Pflege und gilt für jede App auf der Karte, auch ohne Reihe. Dazu aus Vorschlag A nur die Seite der Reihe mit fester Reihenfolge, damit es einen eindeutigen Knopf „Weiter“ gibt. Der Balken entfällt in beiden Fällen.</p>
+  </div>
+</header>
+
+<section>
+  <h2>Was heute ist</h2>
+  <ul class="facts">
+    <li><b>68</b><span>Apps in einer flachen Liste, sortiert nach Fach und Reihe. Es gibt keine Gruppe und keine Seite je Reihe.</span></li>
+    <li><b>2 × 17</b><span>Apps in den Reihen Mathekarte und Millbrook. Bis zu 7 Apps teilen sich eine Teil-Nummer. „2/3“ nennt also eine Etappe, keinen Platz.</span></li>
+    <li><b>0</b><span>Links von einer App zur nächsten. Die App-Seite kennt ihre Reihe nicht, die Karte im Katalog verlinkt die Lernlandkarte nicht.</span></li>
+    <li><b>25</b><span>weitere Apps stehen auf der Karte, haben aber keine Reihe: 13 in Informatik, 5 in Deutsch als Fremdsprache, 7 in anderen Fächern.</span></li>
+  </ul>
+  <div class="two">
+    <figure>
+      <div class="mock">
+        <div class="mock-bar">/apps/ · Karte heute</div>
+        <div class="mock-body">
+          <div class="card">
+            <p class="meta">Mathematik · Klasse 5 bis 8 · <b>Mathekarte 2/3</b></p>
+            <h4>Mathe: Algebra – Terme und Gleichungen</h4>
+            <p>Von Zahlenrätseln mit Platzhaltern über Terme und binomische Formeln bis zu linearen Gleichungen …</p>
+            <div class="oldbar"><u style="left:36.4%"></u><u style="left:72.7%"></u><i style="left:13.6%;width:50%"></i></div>
+            <div class="row"><span class="btn">Loslegen →</span><span class="lnk small">Details, Eignung &amp; QR-Code</span></div>
+          </div>
+        </div>
+      </div>
+      <figcaption><b>Der Balken</b> zeigt die Schritte 4 bis 14 von 22 der Kette des Fachs. Er hat keine sichtbare Beschriftung und keinen Link.</figcaption>
+    </figure>
+    <div class="text">
+      <h3>Warum der Balken wenig hilft</h3>
+      <ul>
+        <li>Er misst Schritte der Kette über alle Stränge. Den Strang, also das Thema im Lehrplan, zeigt er nicht.</li>
+        <li>Viele Apps reichen über fast die ganze Kette: „Daten erheben und auswerten“ von Schritt 3 bis 17, „Informatik: Digitale Welt“ von 1 bis 14. Die Balken sehen dann gleich aus.</li>
+        <li>Er belegt je Karte eine eigene Zeile über die volle Breite.</li>
+      </ul>
+      <h3>Was die Daten schon hergeben</h3>
+      <ul>
+        <li>Jede Seite eines Explainers nennt ihre Bausteine. Daraus folgt je App: Strang, Klassenstufen, Anteil am Strang.</li>
+        <li>Aus <code>requires</code> der Bausteine folgt, welche App auf welche aufbaut. Beispiel: 8 Bausteine von „Sätze entdecken“ bauen auf „Figuren zeichnen und abbilden“ auf.</li>
+        <li>Diese Folge widerspricht teils der Nummer der Reihe: „Zuordnungen und lineare Funktionen“ ist Teil 3, gehört aber zu Klasse 5 bis 8 und baut direkt auf Teil 2 „Algebra“ auf.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="text">
+    <p class="tag">Vorschlag A</p>
+    <h2>Die Reihe als Lernweg</h2>
+    <p>Die Reihe wird ein eigenes Objekt mit eigener Seite. Wer sie betreut, legt Etappen und Reihenfolge fest. Der Katalog zeigt eine Reihe als eine Karte, die App-Seite bekommt „Zurück“ und „Weiter“.</p>
+  </div>
+  <div class="figs">
+    <div class="two">
+      <figure>
+        <div class="mock">
+          <div class="mock-bar">/apps/ · eine Karte je Reihe</div>
+          <div class="mock-body">
+            <div class="card">
+              <p class="meta">Reihe · Mathematik · Klasse 5 bis 10</p>
+              <h4>Mathekarte</h4>
+              <p>17 Apps in 3 Etappen. Zusammen erklären sie alle 129 Bausteine des Fachs.</p>
+              <p class="small">Etappe 1: 6 Apps · Etappe 2: 6 Apps · Etappe 3: 5 Apps</p>
+              <div class="row"><span class="btn">Mit Etappe 1 beginnen →</span><span class="lnk small">Alle 17 Apps der Reihe</span></div>
+            </div>
+            <p class="small">Mit einer Suche, etwa „Gleichungen“, erscheinen wieder die einzelnen Apps.</p>
+          </div>
+        </div>
+        <figcaption><b>A1 · Katalog.</b> Ohne Suche stehen 2 Reihen-Karten statt 34 Karten in der Liste.</figcaption>
+      </figure>
+      <figure>
+        <div class="mock">
+          <div class="mock-bar">/apps/mathe-algebra/ · Leiste der Reihe</div>
+          <div class="mock-dark">
+            <span class="small" style="color:#94a3b8">Mathematik · Klasse 5 bis 8</span>
+            <h4>Mathe: Algebra – Terme und Gleichungen</h4>
+          </div>
+          <div class="mock-body">
+            <div class="row" style="justify-content:space-between">
+              <span><span class="lnk" style="font-weight:600">Mathekarte</span> · Etappe 2 von 3 · App 8 von 17</span>
+              <span class="steps" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>
+            </div>
+            <div class="nav2">
+              <div><span class="small">← Zurück</span><span class="lnk">Zahlen unter null</span></div>
+              <div><span class="small">Weiter →</span><span class="lnk">Mathe: Arithmetik – Prozent- und Zinsrechnung</span></div>
+            </div>
+            <p class="small">Lernlandkarte: <span class="lnk">Mathematik › Strukturen und funktionaler Zusammenhang</span> · 10 von 31 Bausteinen</p>
+          </div>
+        </div>
+        <figcaption><b>A2 · App-Seite.</b> Die Leiste steht direkt unter dem Kopf. Eine Textzeile mit Link ersetzt den Balken.</figcaption>
+      </figure>
+    </div>
+    <figure>
+      <div class="mock">
+        <div class="mock-bar">/apps/reihe/mathekarte/ · neue Seite</div>
+        <div class="mock-dark">
+          <span class="small" style="color:#94a3b8">Reihe · Mathematik · Klasse 5 bis 10</span>
+          <h4>Mathekarte</h4>
+          <span>17 Apps in 3 Etappen. Apps einer Etappe kannst du in beliebiger Folge nutzen.</span>
+        </div>
+        <div class="mock-body">
+          <ol class="stages">
+            <li><h5>Etappe 1 · Grundlagen, Klasse 5/6</h5>
+              <ul class="applist">
+                <li><strong>Große Zahlen und Rechnen</strong><span class="small">Zahl und Operation</span></li>
+                <li><strong>Muster und Zählen</strong><span class="small">Zahl und Operation</span></li>
+                <li><strong>Brüche und Dezimalzahlen</strong><span class="small">Zahl und Operation</span></li>
+                <li><strong>Figuren zeichnen und abbilden</strong><span class="small">Raum und Form</span></li>
+                <li><strong>Körper bauen, aufklappen und zeichnen</strong><span class="small">Raum und Form</span></li>
+                <li><strong>Sätze entdecken und begründen</strong><span class="small">Raum und Form</span></li>
+              </ul></li>
+            <li><h5>Etappe 2 · Klasse 7/8</h5>
+              <ul class="applist">
+                <li><strong>Zahlen unter null</strong><span class="small">Zahl und Operation</span></li>
+                <li class="here"><strong>Algebra – Terme und Gleichungen</strong><span class="small">Strukturen und funktionaler Zusammenhang</span></li>
+                <li><strong>Arithmetik – Prozent- und Zinsrechnung</strong><span class="small">Zahl und Operation</span></li>
+                <li><strong>Messen: Längen, Flächen, Volumen</strong><span class="small">Größen und Messen</span></li>
+                <li><strong>Daten erheben und auswerten</strong><span class="small">Daten und Zufall</span></li>
+                <li><strong>Stochastik – Wahrscheinlichkeit</strong><span class="small">Daten und Zufall</span></li>
+              </ul></li>
+            <li><h5>Etappe 3 · Klasse 9/10</h5>
+              <ul class="applist">
+                <li><strong>Zuordnungen und lineare Funktionen</strong><span class="small">Strukturen und funktionaler Zusammenhang</span></li>
+                <li><strong>Wurzeln, reelle Zahlen und Potenzgesetze</strong><span class="small">Zahl und Operation</span></li>
+                <li><strong>Funktionsfamilien mit Schiebereglern</strong><span class="small">Strukturen und funktionaler Zusammenhang</span></li>
+                <li><strong>Ähnlichkeit, Pythagoras und Trigonometrie</strong><span class="small">Raum und Form</span></li>
+                <li><strong>Kreis und Körper berechnen</strong><span class="small">Größen und Messen</span></li>
+              </ul></li>
+          </ol>
+        </div>
+      </div>
+      <figcaption><b>A3 · Seite der Reihe.</b> Die Etappen stehen als nummerierter Weg, jede App mit ihrem Strang. Die App, von der man kommt, ist markiert.</figcaption>
+    </figure>
+  </div>
+
+  <div class="text">
+    <h3>Änderungen am Modell</h3>
+  </div>
+  <div class="tablewrap"><table>
+    <tr><th>Was</th><th>Heute</th><th>Mit Vorschlag A</th></tr>
+    <tr><td>Reihe</td><td>Kein eigenes Objekt. Titel und <code>of</code> stehen in jedem der 17 Einträge, ein Test prüft, dass sie gleich sind.</td><td>Neue Datei <code>series/&lt;id&gt;.yaml</code>: Titel, Fach, Kurztext, Etappen mit Titel und geordneter Liste der Apps. Neues Schema <code>series.v1</code>.</td></tr>
+    <tr><td>Eintrag der App</td><td><code>series: { title, part, of }</code></td><td>Das Feld entfällt. Die Reihe nennt ihre Apps, nicht umgekehrt. Für eine Übergangszeit liest der Katalog beide Formen.</td></tr>
+    <tr><td>Reihenfolge</td><td><code>part</code>, mehrfach vergeben; danach alphabetisch.</td><td>Die Liste in der Datei. „Zurück“ und „Weiter“ sind die Nachbarn in dieser Liste.</td></tr>
+    <tr><td>Abgeleitet</td><td><code>positionOf</code> für den Balken</td><td>Entfällt. Neu: je App <code>series: { id, stage, index, previous, next }</code>.</td></tr>
+    <tr><td>Seiten</td><td>–</td><td><code>/apps/reihe/&lt;id&gt;/</code>, deutsch und englisch. <code>reihe</code> und <code>series</code> werden reservierte Ids.</td></tr>
+    <tr><td>Andere Repositorys</td><td>–</td><td>Skill <code>lernapps-listing</code> (tooling) und <code>llms.txt</code>: Das Feld <code>series</code> des Eintrags fällt weg. Skill <code>lernlandkarte-epic</code>: Die Orchestrator-Session legt die Datei der Reihe an.</td></tr>
+  </table></div>
+<pre># series/mathekarte.yaml
+title: Mathekarte
+subject: mathematik
+summary: 17 Apps erklären alle Bausteine des Fachs von Klasse 5 bis 10.
+stages:
+  - title: Grundlagen, Klasse 5/6
+    apps: [mathe-grosse-zahlen, mathe-muster-zaehlen, mathe-brueche-dezimal, …]
+  - title: Klasse 7/8
+    apps: [mathe-zahlen-unter-null, mathe-algebra, mathe-arithmetik, …]</pre>
+  <div class="text">
+    <ul>
+      <li><strong>Gewinn:</strong> ein eindeutiger Weg mit „Weiter“. Gilt auch für Apps ohne Platz auf der Karte, etwa die 4 Apps zum Mathe-Wettbewerb 8.</li>
+      <li><strong>Preis:</strong> Jemand pflegt die Reihenfolge von Hand, und sie kann der Karte widersprechen. Die 25 Apps auf der Karte ohne Reihe gewinnen nichts, bis jemand eine Reihe anlegt. Die Lage im Lehrplan bleibt eine Textzeile.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="text">
+    <p class="tag">Vorschlag B</p>
+    <h2>Die Karte als Wegweiser</h2>
+    <p>Nichts wird neu gepflegt. Der Katalog leitet aus den Bausteinen jeder App ab, wo sie steht und welche Apps davor und danach passen. Ein kleiner Lageplan aus Strängen und Klassenstufen ersetzt den Balken, und jedes Fach bekommt eine Übersicht seiner Apps.</p>
+  </div>
+  <div class="figs">
+    <div class="two">
+      <figure>
+        <div class="mock">
+          <div class="mock-bar">/apps/ · Karte mit Lageplan</div>
+          <div class="mock-body">
+            <div class="card">
+              <div class="withloc">
+                <div>
+                  <p class="meta">Mathematik · Klasse 5 bis 8 · <b>Mathekarte</b></p>
+                  <h4>Mathe: Algebra – Terme und Gleichungen</h4>
+                  <p>Von Zahlenrätseln mit Platzhaltern über Terme und binomische Formeln bis zu linearen Gleichungen …</p>
+                </div>
+                <div class="loc-wrap" role="img" aria-label="Strang Strukturen und funktionaler Zusammenhang, Klasse 5 bis 8">
+                  <div class="loc-head"><span>5/6</span><span>7/8</span><span>9/10</span></div>
+                  <div class="loc"><i></i><i></i><i></i><i></i><i></i><i></i><i class="a"></i><i class="b"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+              </div>
+              <p class="small"><span class="lnk">Strukturen und funktionaler Zusammenhang</span> · 10 von 31 Bausteinen</p>
+              <div class="row"><span class="btn">Loslegen →</span><span class="lnk small">Details, Eignung &amp; QR-Code</span></div>
+            </div>
+          </div>
+        </div>
+        <figcaption><b>B1 · Katalog.</b> Der Lageplan steht neben dem Text und braucht keine eigene Zeile: 5 Zeilen für die Stränge, 3 Spalten für die Klassenstufen. Darunter steht der Strang als Link zur Karte.</figcaption>
+      </figure>
+      <figure>
+        <div class="mock">
+          <div class="mock-bar">/apps/mathe-algebra/ · „Wo die App steht“</div>
+          <div class="mock-body">
+            <div class="card">
+              <h5>Wo die App steht</h5>
+              <dl class="where">
+                <dt>Lernlandkarte</dt><dd><span class="lnk">Mathematik</span> › <span class="lnk">Strukturen und funktionaler Zusammenhang</span><br><span class="small">10 von 31 Bausteinen · <span class="lnk">alle 10 zeigen</span></span></dd>
+                <dt>Im Lehrplan</dt><dd>Hessen, Gymnasium (G9): Klasse 5 und 7 bis 9<br><span class="small">Einheiten 5.1, 7.2, 8.1, 9.3</span></dd>
+                <dt>Baut auf</dt><dd><span class="lnk">Große Zahlen und Rechnen</span> · <span class="lnk">Zahlen unter null</span></dd>
+                <dt>Danach passt</dt><dd><span class="lnk">Funktionsfamilien mit Schiebereglern</span> · <span class="lnk">Zuordnungen und lineare Funktionen</span><br><span class="small">und 2 weitere · <span class="lnk">im Fach ansehen</span></span></dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+        <figcaption><b>B2 · App-Seite.</b> Der Abschnitt ersetzt die heutige Liste der Bausteine. „Baut auf“ und „Danach passt“ folgen aus <code>requires</code>, die Klassen aus dem erfassten Lehrplan.</figcaption>
+      </figure>
+    </div>
+    <figure>
+      <div class="mock">
+        <div class="mock-bar">/apps/map/mathematik/apps/ · neue Ansicht „Apps im Fach“, von B1 und B2 aus mit markierter App</div>
+        <div class="mock-body">
+          <div class="row" style="justify-content:space-between">
+            <h5>Mathematik: 17 Apps auf der Karte</h5>
+            <span class="row" style="gap:.4rem"><span class="btn btn-2">Nach Klasse</span><span class="btn btn-2">Nach Schritten</span><span class="btn">Apps</span></span>
+          </div>
+          <div class="legend"><span class="tile here">gewählte App</span><span class="tile pre">baut darauf auf</span><span class="tile post">passt danach</span><span>Zahl: Bausteine der App</span></div>
+          <div class="gscroll"><div class="grid">
+            <span></span><span class="gh">Klasse 5/6</span><span class="gh">Klasse 7/8</span><span class="gh">Klasse 9/10</span>
+
+            <span class="gs">Zahl und Operation<small>35 Bausteine</small></span>
+            <div class="lane">
+              <span class="tile pre c1">Große Zahlen und Rechnen <small>6</small></span>
+              <span class="tile dim c1">Muster und Zählen <small>3</small></span>
+              <span class="tile dim c1">Brüche und Dezimalzahlen <small>10</small></span>
+              <span class="tile pre c12">Zahlen unter null <small>2</small></span>
+              <span class="tile dim c12">Arithmetik – Prozent- und Zinsrechnung <small>9</small></span>
+              <span class="tile post c3">Wurzeln, reelle Zahlen, Potenzgesetze <small>6</small></span>
+            </div>
+
+            <span class="gs">Größen und Messen<small>14 Bausteine</small></span>
+            <div class="lane">
+              <span class="tile dim c12">Messen: Längen, Flächen, Volumen <small>9</small></span>
+              <span class="tile dim c3">Kreis und Körper berechnen <small>5</small></span>
+            </div>
+
+            <span class="gs">Strukturen und funktionaler Zusammenhang<small>31 Bausteine</small></span>
+            <div class="lane">
+              <span class="tile here c12">Algebra – Terme und Gleichungen <small>10</small></span>
+              <span class="tile post c12">Zuordnungen und lineare Funktionen <small>11</small></span>
+              <span class="tile post c23">Funktionsfamilien mit Schiebereglern <small>10</small></span>
+            </div>
+
+            <span class="gs">Raum und Form<small>27 Bausteine</small></span>
+            <div class="lane">
+              <span class="tile dim c1">Figuren zeichnen und abbilden <small>9</small></span>
+              <span class="tile dim c13">Körper bauen, aufklappen und zeichnen <small>6</small></span>
+              <span class="tile dim c2">Sätze entdecken und begründen <small>7</small></span>
+              <span class="tile post c3">Ähnlichkeit, Pythagoras, Trigonometrie <small>5</small></span>
+            </div>
+
+            <span class="gs">Daten und Zufall<small>22 Bausteine</small></span>
+            <div class="lane">
+              <span class="tile dim c13">Daten erheben und auswerten <small>8</small></span>
+              <span class="tile dim c23">Stochastik – Wahrscheinlichkeit <small>14</small></span>
+            </div>
+          </div></div>
+          <p class="small">Mit einem gewählten Lehrplan, etwa Hessen Gymnasium, werden die Spalten zu den Klassen dieses Lehrplans.</p>
+        </div>
+      </div>
+      <figcaption><b>B3 · Apps im Fach.</b> Die Balken der heutigen Strang-Seite, für alle 5 Stränge auf einer Seite. Jede Kachel führt zur App. Ohne gewählte App sind alle Kacheln gleich dunkel. Die Daten im Bild sind echt.</figcaption>
+    </figure>
+  </div>
+
+  <div class="text">
+    <h3>Änderungen am Modell</h3>
+  </div>
+  <div class="tablewrap"><table>
+    <tr><th>Was</th><th>Heute</th><th>Mit Vorschlag B</th></tr>
+    <tr><td>Dateien der Einträge und der Karte</td><td>–</td><td>Keine Änderung. Kein neues Feld, kein neues Schema.</td></tr>
+    <tr><td>Abgeleitet je App (<code>lib/map.js</code>)</td><td><code>position: { from, to, cuts, first, last }</code> für den Balken</td><td>Ersetzt durch <code>place</code>: je Strang und Klassenstufe die Zahl der Bausteine der App und des Strangs. Neu <code>neighbours: { before, after }</code>: Apps, deren Bausteine über <code>requires</code> verbunden sind, mit der Zahl der Verbindungen, die stärksten zuerst. Neu <code>curricula</code>: je erfasstem Lehrplan die Klassen und Einheiten.</td></tr>
+    <tr><td>Reihe im Eintrag</td><td><code>series: { title, part, of }</code></td><td>Bleibt als Name und Suchwort. <code>part</code> und <code>of</code> werden nicht mehr angezeigt und können später entfallen.</td></tr>
+    <tr><td>Seiten</td><td>Balken je Strang auf <code>/map/&lt;fach&gt;/&lt;strang&gt;/</code></td><td>Neue Ansicht <code>/map/&lt;fach&gt;/apps/</code> als dritte Ordnung neben „Nach Klasse“ und „Nach Schritten“. <code>apps</code> wird als Id eines Strangs gesperrt, wie heute <code>c</code>.</td></tr>
+    <tr><td>Vertrag der Karte</td><td><code>/map/&lt;fach&gt;.json</code> nennt je Baustein die Apps</td><td>Zusätzlich ein Abschnitt <code>apps</code> mit <code>place</code> und <code>neighbours</code>, damit ein Explainer an seinem Ende „Danach passt“ zeigen kann (Änderung in <code>docs/learning-map-contract.md</code>, Abschnitt 5).</td></tr>
+  </table></div>
+  <div class="text">
+    <ul>
+      <li><strong>Gewinn:</strong> gilt sofort für alle 59 Apps mit Bausteinen, auch für Informatik und Deutsch als Fremdsprache. Keine Pflege, kein Widerspruch zur Karte. Die Lage im Lehrplan wird sichtbar: Strang, Klassen, Einheiten.</li>
+      <li><strong>Preis:</strong> „Danach passt“ nennt mehrere Apps und keinen einen Weg. Die Karten der meisten Fächer sind Entwürfe, ein Fehler in <code>requires</code> zeigt sich dann auch hier. Apps können wechselseitig aufeinander aufbauen (heute „Coding“ und „Informatik: Algorithmen“), dafür braucht es eine Regel. 9 Apps ohne Bausteine bekommen keinen Lageplan.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="text">
+    <h2>Vergleich und Empfehlung</h2>
+  </div>
+  <div class="tablewrap"><table>
+    <tr><th>Frage</th><th>A · Reihe als Lernweg</th><th>B · Karte als Wegweiser</th></tr>
+    <tr><td>Verknüpfung Katalog und Lernlandkarte</td><td>Eine Textzeile mit Link</td><td>Lageplan, Abschnitt „Wo die App steht“, Ansicht „Apps im Fach“</td></tr>
+    <tr><td>Von App zu App</td><td>Ein fester Weg: „Zurück“ und „Weiter“</td><td>Mehrere Wege: „Baut auf“ und „Danach passt“</td></tr>
+    <tr><td>Platz auf der Karte im Katalog</td><td>Eine Zeile weniger</td><td>Eine Zeile weniger; Lageplan etwa 70 × 60 Pixel neben dem Text</td></tr>
+    <tr><td>Lage im Lehrplan</td><td>Nur der Name des Strangs</td><td>Strang, Klassenstufen, Klassen und Einheiten des Lehrplans</td></tr>
+    <tr><td>Pflege</td><td>Eine Datei je Reihe, von Hand</td><td>Keine</td></tr>
+    <tr><td>Änderung am Format</td><td>Neues Schema, Einträge ändern sich, zwei Skills</td><td>Nur Abgeleitetes und ein Zusatz im JSON der Karte</td></tr>
+    <tr><td>Reichweite heute</td><td>34 Apps in 2 Reihen</td><td>59 Apps mit Bausteinen</td></tr>
+  </table></div>
+  <div class="text">
+    <h3>Empfohlene Folge</h3>
+    <ol>
+      <li><strong>B1 und B2:</strong> Balken durch Lageplan und Strang-Link ersetzen, Abschnitt „Wo die App steht“ mit Nachbarn. Kleinster Schritt, größte Wirkung.</li>
+      <li><strong>B3:</strong> Ansicht „Apps im Fach“. Sie ersetzt die Balken der Strang-Seiten.</li>
+      <li><strong>A3 und A2, schlank:</strong> Seite der Reihe und „Weiter“. Die Reihenfolge innerhalb einer Etappe kann der Katalog aus der Karte vorschlagen; die Datei der Reihe legt nur fest, was davon abweicht.</li>
+    </ol>
+    <p>Es gibt einen einfacheren Weg, wenn nur wenig Zeit ist: nur Schritt 1, ohne neue Seite.</p>
+    <h3>Offene Fragen an dich</h3>
+    <ul>
+      <li>Soll „Weiter“ auch im Explainer selbst stehen, am Ende der letzten Seite? Das betrifft <code>lernapps/app-templates</code>.</li>
+      <li>Ist eine Reihe für dich ein redaktioneller Weg (A) oder nur ein Name für die Apps eines Epics (dann reicht B)?</li>
+      <li>Der Eintrag nennt Klassen von Hand (<code>grades</code>), die Karte leitet andere ab: „Rhythmus und Takt“ sagt Klasse 8, seine Bausteine liegen in 5/6. Soll die Karte gewinnen?</li>
+    </ul>
+    <p class="callout">Nicht geprüft: das Plattform-Design und die Architektur in <code>lernapps/docs</code>. Das Repository ist in dieser Sitzung nicht erreichbar. Die Einordnung dort steht vor der Umsetzung noch aus.</p>
+  </div>
+</section>
+
+</main>
+</body>
+</html>
