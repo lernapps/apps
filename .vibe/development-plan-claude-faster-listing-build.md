@@ -48,14 +48,18 @@ Vorschlag (Ersparnis geschätzt): A) changes ohne vollen Klon (-200 bis 240 s); 
 Zwei Repositories, je ein Zweig, je eine eigene Plan-Datei (AGENTS.md beider Repos).
 
 **lernapps/tooling** (Zweig `feat/changes-shallow-entries`, eigener `.vibe`-Plan)
-- [ ] A1 `changes/changes.ts`: Rückfall `unshallow` ersetzen durch ein gezieltes Nachladen. Push: `git fetch --no-tags --depth=1 origin <before> <after>` genügt (Diff der beiden Bäume). Pull Request: `--depth=100`, dann `--depth=1000`, zuletzt `--unshallow` jeweils nur mit den beiden Commits, nie mit allen Zweigen. Ist `before` nicht mehr da (Force-Push), bleibt das Ergebnis `all`.
-- [ ] A2 `.github/workflows/changes.yml`: `fetch-depth: 0` auf `1`; Kommentar anpassen.
-- [ ] A3 `test/changes.test.ts`: flacher Klon mit zweitem Zweig; nach der Einstufung fehlen dessen Objekte (es wurde nur nachgeladen, was der Diff braucht); Push, Pull Request mit weitem Merge-Base, fehlender Commit.
-- [ ] B1 `changes/changes.ts`: `Scope` um `entries`; `Rules.entries` (Voreinstellung leer), Konfigschlüssel `entries` in `lernapps.changes`; `classify`: alle Dateien in none, docs oder entries und mindestens eine in entries ergibt `entries`; `runs("entries", kind)` ergibt code=false, site=true (nur wo das Repo eine Site prüft).
-- [ ] B2 `changes/site-pre-push.ts`: Schritte für `entries` wie für `docs` (Bau und Prüfung, ohne Tests vor dem Push).
-- [ ] B3 `src/usage.ts` (CHANGES_USAGE), Kopfkommentare in `changes.ts` und `changes.yml`, die Beschreibungen der Ausgabe `scope` in `app-check`, `app-publish`, `app-preview` ("none, docs, entries oder all"; nur `all` prüft die App).
-- [ ] B4 Tests in `test/changes.test.ts` und `test/changes.e2e.test.ts`: reiner Eintrag, Eintrag mit Docs, Eintrag mit Code (all), unbekannter Schlüssel, App-Art (nichts läuft).
-- [ ] T Tooling-Prüfungen laufen lassen (`npm test`, `npm run check`), Zweig pushen; Pull Request nur auf Wunsch des Owners.
+- [x] A1 `changes/changes.ts`: Rückfall `unshallow` ersetzen durch ein gezieltes Nachladen. Push: `git fetch --no-tags --depth=1 origin <before> <after>` genügt (Diff der beiden Bäume). Pull Request: `--depth=100`, dann `--depth=1000`, zuletzt `--unshallow` jeweils nur mit den beiden Commits, nie mit allen Zweigen. Ist `before` nicht mehr da (Force-Push), bleibt das Ergebnis `all`.
+- [x] A2 `.github/workflows/changes.yml`: `fetch-depth: 0` auf `1`; Kommentar anpassen.
+- [x] A3 `test/changes.test.ts`: flacher Klon mit zweitem Zweig; nach der Einstufung fehlen dessen Objekte (es wurde nur nachgeladen, was der Diff braucht); Push, Pull Request mit weitem Merge-Base, fehlender Commit.
+- [x] B1 `changes/changes.ts`: `Scope` um `entries`; `Rules.entries` (Voreinstellung leer), Konfigschlüssel `entries` in `lernapps.changes`; `classify`: alle Dateien in none, docs oder entries und mindestens eine in entries ergibt `entries`; `runs("entries", kind)` ergibt code=false, site=true (nur wo das Repo eine Site prüft).
+- [x] B2 `changes/site-pre-push.ts`: Schritte für `entries` wie für `docs` (Bau und Prüfung, ohne Tests vor dem Push).
+- [x] B3 `src/usage.ts` (CHANGES_USAGE), Kopfkommentare in `changes.ts` und `changes.yml`, die Beschreibungen der Ausgabe `scope` in `app-check`, `app-publish`, `app-preview` ("none, docs, entries oder all"; nur `all` prüft die App).
+- [x] B4 Tests in `test/changes.test.ts` und `test/changes.e2e.test.ts`: reiner Eintrag, Eintrag mit Docs, Eintrag mit Code (all), unbekannter Schlüssel, App-Art (nichts läuft).
+- [x] T Tooling-Prüfungen laufen lassen (`npm test`, `npm run check`), Zweig pushen; Pull Request nur auf Wunsch des Owners.
+
+Stand 9.12.: Tooling umgesetzt auf Zweig `feat/changes-shallow-entries` (Commit cf97e9c, gepusht, 54 Testdateien und 749 Tests grün, `vp check` ohne Fehler; die neuen Tests für A schlagen mit dem alten Code fehl). Kein Pull Request.
+
+Reihenfolge für apps: Zuerst muss der Tooling-Zweig auf `main` von lernapps/tooling (nach Pull Request und Merge), dann der Pin. C1 und C2 gehören in einen Commit: Das alte Tooling lehnt den unbekannten Schlüssel `entries` in `lernapps.changes` mit einem Fehler ab.
 
 **lernapps/apps** (Zweig `claude/faster-listing-build`, nach dem Tooling-Commit)
 - [ ] C1 `package.json`: `lernapps.changes` mit `entries: ["entries/*.yaml"]` und `all: ["entries/mathe-arithmetik.yaml", "entries/typonaut.yaml"]`.
