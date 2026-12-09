@@ -16,7 +16,10 @@ Startseite: {{ site.origin }}{{ '/' | url }}
 
 ## Apps finden
 
-Den Katalog mit Suche nach Fach und Klasse gibt es auf der [Startseite]({{ site.origin }}{{ '/' | url }}).
+Der Katalog hat auf der [Startseite]({{ site.origin }}{{ '/' | url }}) eine Suche über alle Fächer (sie findet auch Bausteine der Lernlandkarte,
+mit `?thema=<Suchwort>`) und eine Kachel je Fach, das Apps hat. Jedes Fach hat eine eigene Seite unter
+`{{ site.origin }}{{ '/subject/' | url }}<fach>/` (zum Beispiel `mathematik`): Die Apps stehen dort in der Reihenfolge der Lernlandkarte, nach Strängen,
+mit Suche, Klassenstufe und Reihe als Filter.
 Jede App hat eine eigene Seite mit Beschreibung, Themen und Link zur App unter `{{ site.origin }}{{ '/' | url }}<id>/`.
 Die englische Fassung liegt unter [{{ site.origin }}{{ '/en/' | url }}]({{ site.origin }}{{ '/en/' | url }}).
 

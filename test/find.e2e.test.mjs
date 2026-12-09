@@ -87,54 +87,174 @@ async function open(path, width = 1280) {
   return page;
 }
 
-describe("the find page invites to build", () => {
-  test("without a search there is no hint line, the box under the results is there", async () => {
+async function openWithoutScript(path) {
+  const context = await browser.newContext({ javaScriptEnabled: false, locale: path.startsWith("en/") ? "en-US" : "de-DE", viewport: { width: 360, height: 800 } });
+  const page = await context.newPage();
+  await page.goto(base + path);
+  return page;
+}
+
+describe("the start of the catalog", () => {
+  test("shows the search and a tile per subject with apps, then the dashed tile; no selects", async () => {
     const page = await open("");
+    assert.equal(await page.locator("select").count(), 0, "the subject and grade selects are gone");
+    assert.equal(await page.locator("[data-tile]").count(), 9);
+    const counts = await page.$$eval("[data-tile]", (tiles) => tiles.map((t) => Number(t.dataset.subjectCount)));
+    assert.deepEqual(counts, [...counts].sort((a, b) => b - a), "most apps first");
+    assert.equal(new URL(await page.getAttribute("[data-tile] a", "href"), base).pathname, "/apps/subject/mathematik/");
+    assert.equal(await page.locator(".tile-build").count(), 1);
+    assert.equal(new URL(await page.getAttribute(".tile-build", "href"), base).pathname, "/apps/build/");
+    assert.equal(await page.isVisible("[data-all]"), false, "the list of all apps is the source of the results");
     assert.equal(await page.isVisible("[data-hint]"), false);
     assert.equal(await page.isVisible("[data-empty]"), false);
-    assert.equal(await page.isVisible("[data-build]"), true);
     await page.close();
   });
 
-  test("every grade can be chosen", async () => {
+  test("without JavaScript the subjects and below them all apps are there", async () => {
+    const page = await openWithoutScript("");
+    assert.equal(await page.locator("[data-tile]:visible").count(), 9);
+    assert.equal(await page.locator("[data-all] [data-app]:visible").count(), await page.locator("[data-app]").count());
+    assert.ok((await page.locator("[data-app]").count()) >= 60);
+    await page.context().close();
+  });
+
+  test("a query of two letters gives way to the results by subject: 'gleichung' finds 5 apps in 2 subjects and says why", async () => {
     const page = await open("");
-    const grades = await page.$$eval("#klasse option", (options) => options.map((o) => o.value).filter(Boolean));
-    assert.deepEqual(grades, Array.from({ length: 13 }, (_, i) => String(i + 1)));
+    await page.fill("#thema", "gleichung");
+    assert.equal(await page.isVisible("[data-tiles]"), false);
+    assert.equal(await page.textContent("[data-count]"), "5 Apps in 2 Fächern");
+    assert.equal(await page.getAttribute("[data-count]", "aria-live"), "polite");
+    assert.equal(await page.locator("[data-grouped] [data-app]").count(), 5);
+    assert.equal(await page.locator("[data-grouped] section").count(), 2);
+    const zuordnungen = page.locator('[data-grouped] [data-id="mathe-zuordnungen-funktionen"]');
+    assert.match(await zuordnungen.locator("[data-hit]").textContent(), /^Passt zur Suche: .*Geradengleichungen/);
+    const link = page.locator("[data-grouped] section h2 + p a").first();
+    assert.equal(new URL(await link.getAttribute("href"), base).searchParams.get("thema"), "gleichung");
+    await page.fill("#thema", "g");
+    assert.equal(await page.isVisible("[data-tiles]"), true, "one letter is no query");
     await page.close();
   });
 
-  test("with a search and matches: one line on the first screen, its link carries the search", async () => {
+  test("shows at most four cards per subject, then a link to the subject page with the query", async () => {
+    const page = await open("?thema=und");
+    for (const section of await page.locator("[data-grouped] section").all()) {
+      assert.ok((await section.locator("[data-app]").count()) <= 4);
+    }
+    const more = page.locator("[data-grouped] section > p a").first();
+    assert.match(await more.textContent(), /^\d+ weitere Treffer in /);
+    const url = new URL(await more.getAttribute("href"), base);
+    assert.match(url.pathname, /^\/apps\/subject\//);
+    assert.equal(url.searchParams.get("thema"), "und");
+    await page.close();
+  });
+
+  test("an old link with ?fach= leads to the subject page, the query along", async () => {
+    const page = await open("?fach=Mathematik&thema=Prozent");
+    await page.waitForURL(/\/apps\/subject\/mathematik\//);
+    assert.equal(new URL(page.url()).searchParams.get("thema"), "Prozent");
+    await page.close();
+  });
+
+  test("a search with matches: one line on the first screen, its link carries the search", async () => {
     const page = await open("", 360);
-    await page.selectOption("#klasse", "6");
+    await page.fill("#thema", "gleichung");
     assert.equal(await page.isVisible("[data-hint]"), true);
     assert.equal(await page.isVisible("[data-empty]"), false);
     const box = await page.locator("[data-hint]").boundingBox();
     assert.ok(box.y + box.height <= 800, `the line is on the first screen (bottom at ${box.y + box.height}px)`);
     const href = await page.getAttribute("[data-hint] a", "href");
     assert.equal(new URL(href).pathname, "/apps/build/");
-    assert.equal(new URL(href).searchParams.get("klasse"), "6");
+    assert.equal(new URL(href).searchParams.get("thema"), "gleichung");
     await page.close();
   });
 
-  test("without a match: the honest box with the search in its headline, links to build", async () => {
-    const page = await open("?thema=Bruchrechnung&klasse=3");
+  test("without a match: the honest box with the search in its headline, links to build and to the maps", async () => {
+    const page = await open("?thema=xylophon");
     assert.equal(await page.isVisible("[data-empty]"), true);
     assert.equal(await page.isVisible("[data-hint]"), false);
     assert.equal(await page.isVisible("[data-build]"), false);
-    assert.equal(
-      await page.textContent("[data-empty-headline]"),
-      "Zu „Bruchrechnung“ für Klasse 3 gibt es noch keine App. Noch nicht.",
-    );
+    assert.equal(await page.textContent("[data-empty-headline]"), "Zu „xylophon“ gibt es noch keine App. Noch nicht.");
     const href = await page.getAttribute("[data-empty] a[data-build-link]", "href");
-    assert.equal(new URL(href).searchParams.get("thema"), "Bruchrechnung");
+    assert.equal(new URL(href).searchParams.get("thema"), "xylophon");
     assert.equal(await page.locator('[data-empty] a[href="/practice/"]').count(), 1, "points to practising with one's own material");
     assert.equal(await page.locator('[data-empty] a[href$="/enter/"]').count(), 0, "no listing link: building is the way");
+    assert.equal(new URL(await page.getAttribute('[data-empty] a[href$="/map/"]', "href"), base).pathname, "/apps/map/", "leads to the overview of the maps");
     await page.close();
   });
 
   test("the English page words the search in English", async () => {
-    const page = await open("en/?thema=fractions&klasse=3");
-    assert.equal(await page.textContent("[data-empty-headline]"), "There is no app on “fractions” for grade 3 yet. Not yet.");
+    const page = await open("en/?thema=xylophone");
+    assert.equal(await page.textContent("[data-empty-headline]"), "There is no app on “xylophone” yet. Not yet.");
+    await page.close();
+  });
+});
+
+describe("a subject page", () => {
+  test("mathematics: 22 apps in five strand groups and the apps without a place; its way to the map", async () => {
+    const page = await open("subject/mathematik/");
+    assert.equal(await page.locator("[data-app]:visible").count(), 22);
+    const groups = await page.locator("[data-group] > h2").allTextContents();
+    assert.equal(groups.length, 6);
+    assert.match(groups[5], /^Ohne Platz auf der Lernlandkarte · 5 Apps$/);
+    assert.equal(await page.locator("[data-group]").first().locator("h2 a").count(), 1, "the heading of a strand leads to the strand on the map");
+    assert.equal(new URL(await page.locator("[data-group] h2 a").first().getAttribute("href"), base).pathname.startsWith("/apps/map/mathematik/"), true);
+    assert.equal(await page.locator("[data-app] p", { hasText: /^Details|Hello/ }).count(), 0);
+    assert.equal(new URL(await page.getAttribute('nav[aria-label="Ansicht"] a:not([aria-current])', "href"), base).pathname, "/apps/map/mathematik/");
+    await page.close();
+  });
+
+  test("English: the grade band 5/6 shows 12 of 17 apps, the unit apps in a group of their own first", async () => {
+    const page = await open("subject/englisch/");
+    assert.match(await page.locator("[data-group] > h2").first().textContent(), /^Themen-Einheiten über mehrere Bereiche/);
+    await page.getByRole("button", { name: "Klasse 5/6" }).click();
+    assert.equal(await page.locator("[data-app]:visible").count(), 12);
+    assert.equal(await page.textContent("[data-count]"), "12 von 17 Apps");
+    assert.match(await page.locator("[data-group]:visible [data-line]").first().textContent(), /Bausteine in Klasse 5\/6:/);
+    await page.close();
+  });
+
+  test("search, tabs and series filter work with the keyboard; the count is announced", async () => {
+    const page = await open("subject/englisch/");
+    assert.equal(await page.getAttribute("[data-count]", "aria-live"), "polite");
+    await page.focus("#thema");
+    await page.keyboard.type("pronomen");
+    assert.ok((await page.locator("[data-app]:visible").count()) >= 1);
+    assert.match(await page.textContent("[data-count]"), /^\d+ von 17 Apps$/);
+    await page.fill("#thema", "");
+    await page.focus('[data-band-tabs] button[data-band="2"]');
+    await page.keyboard.press("Enter");
+    assert.equal(await page.getAttribute('[data-band-tabs] button[data-band="2"]', "aria-pressed"), "true");
+    await page.focus("[data-series-filter]");
+    await page.keyboard.press("Enter");
+    assert.equal(await page.getAttribute("[data-series-filter]", "aria-pressed"), "true");
+    assert.equal(new URL(page.url()).searchParams.get("reihe"), "Millbrook");
+    await page.keyboard.press("Enter");
+    assert.equal(await page.getAttribute("[data-series-filter]", "aria-pressed"), "false");
+    await page.close();
+  });
+
+  test("a query from the start is kept; a search without a match carries the subject to /build/", async () => {
+    const page = await open("subject/mathematik/?thema=xylophon");
+    assert.equal(await page.inputValue("#thema"), "xylophon");
+    assert.equal(await page.isVisible("[data-empty]"), true);
+    const href = await page.getAttribute("[data-empty] a[data-build-link]", "href");
+    assert.equal(new URL(href).searchParams.get("fach"), "Mathematik");
+    await page.close();
+  });
+
+  test("without JavaScript every app is listed in its group, search and filters are not shown", async () => {
+    const page = await openWithoutScript("subject/mathematik/");
+    assert.equal(await page.locator("[data-app]:visible").count(), 22);
+    assert.equal(await page.locator("form:visible").count(), 0);
+    assert.equal(await page.locator("[data-band-tabs]:visible").count(), 0);
+    await page.context().close();
+  });
+
+  test("the English page is in English and usable at 360 px", async () => {
+    const page = await open("en/subject/mathematik/", 360);
+    assert.match(await page.textContent("h1"), /^Mathematics$/);
+    assert.match(await page.locator("[data-group] > h2").first().textContent(), /Number and operation/);
+    assert.ok((await page.evaluate(() => document.documentElement.scrollWidth)) <= 360, "no horizontal scroll");
     await page.close();
   });
 });

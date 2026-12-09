@@ -296,6 +296,13 @@ app's strand (KD-19), or, for a unit app, the subject allows several strands; an
 given, equals the one in `lernapps-pages.json`, and its `subject` there equals the entry's. Then the pages, as section 1
 says under "The focus of a subject".
 
+### Where the catalog shows an app of a subject (lernapps/apps#1298)
+
+The page `/apps/subject/<subject>/` groups the apps of a subject by what they practise, derived and written nowhere
+(`groupApps` in `lib/map.js`): an app with a strand stands in that strand's group; an app without a strand that practises
+competencies of the subject is a unit app (several strands, see `explainerFocus`) and stands in the first group; an app
+that practises none stands under "without a place on the learning map". The strands follow the order of the map.
+
 ## 5. The map as data: `/apps/map/<subject>.json` (lernapps/apps)
 
 For assistants and the tooling: the subject as in its YAML (with `explainerFocus`, always given), plus `curricula` (id, land, schoolType, version, placements)

@@ -1,6 +1,6 @@
 // The learning map for the pages: the subjects of map/ (checked by lib/map.js; a broken file fails the build), which
 // apps of the catalog practise which competency, and one entry per page the map has (src/map-*.njk paginate over them).
-import { loadMap, checkApp, recapsOf, coverage, rows, placedCount, ancestors, descendants, byStep, stepRows, place, neighbours, curricula } from "../../lib/map.js";
+import { loadMap, checkApp, recapsOf, coverage, rows, placedCount, ancestors, descendants, byStep, stepRows, place, neighbours, curricula, groupApps } from "../../lib/map.js";
 import { LANDS, GRADE_BANDS } from "../../schemas/map.js";
 import catalog from "./catalog.js";
 import languages from "./languages.js";
@@ -196,7 +196,40 @@ export default async function () {
     }
   }
 
-  return { subjects: views, subjectPages, strandPages, competencyPages, stepsPages, vocabularyPages, json, termsPages: languages, byApp };
+  // The subjects that have apps, for the start of the catalog and the subject pages (lernapps/apps#1298): the apps in
+  // groups (lib/map.js groupApps), the series the entries name, the grade bands of the subject, the competencies
+  // without an app. Most apps first, then by name.
+  const catalogSubjects = views
+    .map((s) => {
+      const appsOf = apps.filter((a) => a.subjectId === s.id);
+      const subject = subjects.find((x) => x.id === s.id);
+      const byIdApp = new Map(appsOf.map((a) => [a.id, a]));
+      const groups = groupApps(subject, appsOf.map((a) => ({ id: a.id, strand: byApp[a.id]?.strand, competencies: byApp[a.id]?.competencies ?? [] })));
+      const pick = (ids) => ids.map((id) => byIdApp.get(id));
+      const series = [];
+      for (const a of appsOf) {
+        if (!a.series) continue;
+        const title = typeof a.series.title === "string" ? a.series.title : a.series.title.de;
+        const found = series.find((x) => x.key === title);
+        if (found) found.count++;
+        else series.push({ key: title, title: a.series.title, count: 1 });
+      }
+      return {
+        subject: s,
+        apps: appsOf,
+        units: pick(groups.units),
+        strands: groups.strands.map((g) => ({ strand: s.strands.find((st) => st.id === g.id), apps: pick(g.apps) })),
+        unplaced: pick(groups.none),
+        series,
+        bands: GRADE_BANDS.filter((b) => s.competencies.some((c) => c.gradeBand === b)),
+        gaps: s.competencies.length - s.covered,
+      };
+    })
+    .filter((c) => c.apps.length)
+    .sort((a, b) => b.apps.length - a.apps.length || a.subject.id.localeCompare(b.subject.id));
+  const catalogPages = each(catalogSubjects.map((c) => ({ catalog: c })));
+
+  return { subjects: views, catalogSubjects, catalogPages, subjectPages, strandPages, competencyPages, stepsPages, vocabularyPages, json, termsPages: languages, byApp };
 }
 
 /** The chain of a competency for its page and the grid by steps. */

@@ -12,7 +12,8 @@ first-draft MVP (D8 `mvp-first-draft`):
 
 | Page | Experience and steps (D7) | Channel (D5) |
 |---|---|---|
-| `/apps/` find; with a search, an invitation to build what is missing (and, without a match, why so much is missing: people, not a company, build the apps) | `x-app-in-minutes`, `x-child-struggles`: `s-finding`, `t-find-app` | `ch-app-overview` |
+| `/apps/` find: the search across all subjects (it also matches the names of the competencies an app practises, with `?thema=`; an old `?fach=<name>` leads to the subject page), a tile per subject with apps, one dashed tile "build for other subjects"; with a search, the results by subject and an invitation to build what is missing (and, without a match, why so much is missing: people, not a company, build the apps; the overview of the maps) | `x-app-in-minutes`, `x-child-struggles`: `s-finding`, `t-find-app` | `ch-app-overview` |
+| `/apps/subject/<subject>/` (and `/apps/en/subject/<subject>/`) one page per subject of the map that has an app: its apps in groups (unit apps over several strands, one group per strand in the order of the map, apps without a place), a search in the subject, tabs for the grade band, a filter for a series, the ways to the learning map (apps \| map, the gaps, an invitation to teachers for a draft map) | `x-app-in-minutes`, `x-child-struggles`: `s-finding` | `ch-app-overview` |
 | `/apps/<id>/` app page | `x-app-in-minutes`: `s-fitness-clarity`, `t-confirm-fitness`, `t-bring-app`, `s-giving-back`, `t-thank-creator-adult`, `t-give-feedback`, referral code (`?welle=`) in the e-mails | `ch-fitness-signal`, `ch-collections`, `ch-feedback` (prepared e-mails for now) |
 | `/apps/build/` build an app with an AI assistant: the creator's entry point; takes the search from `/apps/` into the task | `x-list-and-hear-back`: `s-listing-help` | `ch-listing` |
 | `/apps/enter/` list a published app: the creator's assistant with the skill `lernapps-listing`, the issue form without one, e-mail as the fallback | `x-list-and-hear-back`: `s-listing-help`, `t-list-app`, `s-use-insight` | `ch-listing` |
@@ -46,6 +47,12 @@ first-draft MVP (D8 `mvp-first-draft`):
   competency ids; A is before B when more competencies of B require A's than the other way round, equal counts list
   neither); `curricula(subject, ids)` → `[{ curriculum, land, schoolType, grades, units, placed }]`. `src/_data/map.js`
   offers them as `map.byApp[<id>]`; the card (locator, `appCard`) and the app page ("Wo die App steht") draw them.
+- Subject pages (lernapps/apps#1298): `groupApps(subject, apps)` in `lib/map.js` (pure, tested) puts the apps of a subject in the
+  groups of its page: `{ units, strands, none }` (apps without a strand that practise competencies of several strands; the
+  strands that have an app, in the order of the map; apps without a place), each ordered by the earliest grade band.
+  `src/_data/map.js` offers the result as `map.catalogSubjects` (the tiles of `/apps/`, most apps first) and
+  `map.catalogPages` (`src/subject.njk` paginates over it). `assets/finden.js` searches on both pages; the ids `map` and
+  `subject` are reserved (`schemas/reserved.js`).
 - Schema: `schemas/entry.js` (Zod) is the single source of the entry format. `npm run schema` writes
   `schemas/entry.v1.schema.json`, published at <https://lernapps.net/apps/schemas/entry.v1.schema.json>
   for editors and agents; `npm run check` fails if it is out of date.
