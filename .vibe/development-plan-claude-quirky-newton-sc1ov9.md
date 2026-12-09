@@ -93,6 +93,15 @@ Stand 2026-12-09, 12:50 UTC: Der Owner hat alle drei PRs freigegeben („Passt a
 #1301 mitgeschlossen und wieder geöffnet, weil Teil B (Laufzeit in app-templates) und das Issue in tooling offen sind.
 Nach dem Squash von #1300 hatten #1301 und #1302 Konflikte mit `main`; beide Sessions haben `main` eingemergt, #1302
 dabei mit den Reihen abgeglichen (Titel und Kurztext aus der Datei der Reihe, Link zur Seite der Reihe).
+Stand 2026-12-09, 16:20 UTC:
+- KD-13 (Owner): Im Deutschen heißt eine Serie von Apps „Serie“, nicht „Reihe“ („Reihe“ hat andere Bedeutungen und
+  liegt weiter vom Feldnamen `series`). Nur Texte; Feldnamen, Schema und Adressen bleiben. Filter `?serie=`.
+- KD-14 (Owner): Die 12 Apps `informatik-*` und `coding` bilden die Serie „Lernlandkarte Informatik“
+  (`series/lernlandkarte-informatik.yaml`), Konzept aus #509. Abgeleitete Folge: Computer, Daten codieren, KI,
+  Dateien, Automaten, Internet, coding, Tabellen, Algorithmen, Datenstrukturen, HTML/CSS, Datenbanken, Digitale Welt.
+- PR #1307 (beides) vom Owner selbst gemergt: Squash 42a44cb. Ohne Vorschau, weil die Pages-Verteilung fehlschlug.
+- GitHub Pages: Der Schritt „Deploy to GitHub Pages“ läuft wiederholt in den Timeout (600 s): 12:57 (zwei Versuche),
+  15:33. #1302 kam erst mit der Verteilung von 13:43 live. An die Session zur Bauzeit weitergegeben.
 - #1299 Teil B und das Issue in lernapps/tooling: blockiert. `add_repo` mit Schreibzugriff auf lernapps/tooling
   wurde in der Session und in dieser Session abgelehnt (Berechtigungsprüfung). Entscheidung des Owners nötig.
 
