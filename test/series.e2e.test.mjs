@@ -49,6 +49,23 @@ describe("series on real data", { skip: !online && "lernapps.net is not reachabl
     assert.deepEqual(mathe.filter((app) => json(app).next.length === 0).includes("mathe-stochastik"), true);
   });
 
+  test("the series Lernlandkarte Informatik has the 12 apps informatik-*, in an order that only its own apps decide", () => {
+    const apps = listed(read("series/lernlandkarte-informatik/index.html"));
+    assert.equal(apps.length, 12);
+    assert.deepEqual(listed(read("en/series/lernlandkarte-informatik/index.html")), apps);
+    assert.ok(apps.every((app) => app.startsWith("informatik-")));
+    // coding builds on informatik-algorithmen and the other way round, but it is not in the series: it does not count
+    for (const app of ["coding", "typonaut"]) assert.equal("series" in json(app), false, app);
+    apps.forEach((app, i) => {
+      assert.equal(json(app).series.index, i + 1, app);
+      assert.equal(json(app).series.of, 12, app);
+      assert.ok(json(app).next.every((n) => /\/informatik-/.test(n.url)), `${app}: only apps of the series come next`);
+    });
+    assert.equal(apps[0], "informatik-computer");
+    assert.deepEqual(apps.filter((app) => json(app).next.length === 0), ["informatik-automaten", "informatik-html-css", "informatik-digitale-welt"]);
+    assert.match(read("series/lernlandkarte-informatik/index.html"), /Informatik lernt man am besten, indem man <strong>selbst ausprobiert<\/strong>/);
+  });
+
   test("the file of an app names its successors, the first to preselect, and what it builds on", () => {
     const algebra = json("mathe-algebra");
     assert.equal(algebra.format, 1);
