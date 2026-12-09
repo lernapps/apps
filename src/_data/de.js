@@ -43,7 +43,7 @@ const de = {
       queryPlaceholder: "z. B. Prozent oder Baumdiagramm",
     },
     count: { none: "Keine App gefunden", one: "1 App", many: (n) => `${n} Apps` },
-    matched: "Passt zu deiner Suche:",
+    matched: "Passende Seiten:",
     // The start (lernapps/apps#1298): a tile per subject with apps, then the shared tile for the others. Without JS all apps
     // follow under "all".
     subjects: {
@@ -58,7 +58,7 @@ const de = {
       hits: (n) => (n === 1 ? "1 Treffer" : `${n} Treffer`),
       toSubject: (subject) => `Alle Apps in ${subject}`,
       more: (n, subject) => `${n} weitere Treffer in ${subject}`,
-      matchedBlocks: "Passt zur Suche:",
+      matchedBlocks: "Passende Bausteine:",
       and: (n) => `und ${n} weitere`,
     },
     // What was searched, in words, for the box without a match and the page /build/. Filled in by the scripts

@@ -41,7 +41,7 @@ const en = {
       queryPlaceholder: "e.g. percent or tree diagram",
     },
     count: { none: "No app found", one: "1 app", many: (n) => `${n} apps` },
-    matched: "Matches your search:",
+    matched: "Matching pages:",
     subjects: {
       headline: "Or choose a subject",
       apps: (n) => (n === 1 ? "1 app" : `${n} apps`),
@@ -53,7 +53,7 @@ const en = {
       hits: (n) => (n === 1 ? "1 match" : `${n} matches`),
       toSubject: (subject) => `All apps in ${subject}`,
       more: (n, subject) => `${n} more ${n === 1 ? "match" : "matches"} in ${subject}`,
-      matchedBlocks: "Matches your search:",
+      matchedBlocks: "Matching building blocks:",
       and: (n) => `and ${n} more`,
     },
     searched: { topic: "on “{v}”", subject: "in {v}", grade: "for grade {v}" },

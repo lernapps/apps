@@ -127,7 +127,7 @@ describe("the start of the catalog", () => {
     assert.equal(await page.locator("[data-grouped] [data-app]").count(), 5);
     assert.equal(await page.locator("[data-grouped] section").count(), 2);
     const zuordnungen = page.locator('[data-grouped] [data-id="mathe-zuordnungen-funktionen"]');
-    assert.match(await zuordnungen.locator("[data-hit]").textContent(), /^Passt zur Suche: .*Geradengleichungen/);
+    assert.match(await zuordnungen.locator("[data-hit]").textContent(), /^Passende Bausteine: .*Geradengleichungen/);
     const link = page.locator("[data-grouped] section h2 + p a").first();
     assert.equal(new URL(await link.getAttribute("href"), base).searchParams.get("thema"), "gleichung");
     await page.fill("#thema", "g");
@@ -198,7 +198,8 @@ describe("a subject page", () => {
     assert.match(groups[5], /^Ohne Platz auf der Lernlandkarte · 5 Apps$/);
     assert.equal(await page.locator("[data-group]").first().locator("h2 a").count(), 1, "the heading of a strand leads to the strand on the map");
     assert.equal(new URL(await page.locator("[data-group] h2 a").first().getAttribute("href"), base).pathname.startsWith("/apps/map/mathematik/"), true);
-    assert.equal(await page.locator("[data-app] p", { hasText: /^Details|Hello/ }).count(), 0);
+    const first = await page.locator("[data-group]").first().locator("h3").allTextContents();
+    assert.ok(first.indexOf("Große Zahlen und Rechnen") < first.indexOf("Brüche und Dezimalzahlen"), `the order of the map, not the alphabet: ${first}`);
     assert.equal(new URL(await page.getAttribute('nav[aria-label="Ansicht"] a:not([aria-current])', "href"), base).pathname, "/apps/map/mathematik/");
     await page.close();
   });

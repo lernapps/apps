@@ -317,3 +317,16 @@ test("a strand without an app has no group, a subject without apps no group at a
   assert.deepEqual(groupApps(subject, [{ id: "x", strand: "beta", competencies: ["b1"] }]).strands.map((g) => g.id), ["beta"]);
   assert.deepEqual(groupApps(subject, []), { units: [], strands: [], none: [] });
 });
+
+test("within a group the apps follow the map: earliest band, then the mean step of their competencies, then the title", () => {
+  const apps = [
+    { id: "y", title: "Alpha", strand: "alpha", competencies: ["a1", "a2"] }, // band 5-6, mean step above a1's
+    { id: "x", title: "Zeta", strand: "alpha", competencies: ["a1"] },
+    { id: "w", title: "Beta", strand: "alpha", competencies: ["a1"] }, // same as x: by title
+  ];
+  assert.ok(subject.steps.get("a2") > subject.steps.get("a1"));
+  assert.deepEqual(groupApps(subject, apps).strands[0].apps, ["w", "x", "y"]);
+  // without a competency of the subject: by title
+  const bare = [{ id: "2", title: "Zebra", competencies: [] }, { id: "1", title: "Affe", competencies: [] }];
+  assert.deepEqual(groupApps(subject, bare).none, ["1", "2"]);
+});

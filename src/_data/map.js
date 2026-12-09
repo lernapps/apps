@@ -204,7 +204,7 @@ export default async function () {
       const appsOf = apps.filter((a) => a.subjectId === s.id);
       const subject = subjects.find((x) => x.id === s.id);
       const byIdApp = new Map(appsOf.map((a) => [a.id, a]));
-      const groups = groupApps(subject, appsOf.map((a) => ({ id: a.id, strand: byApp[a.id]?.strand, competencies: byApp[a.id]?.competencies ?? [] })));
+      const groups = groupApps(subject, appsOf.map((a) => ({ id: a.id, title: typeof a.title === "string" ? a.title : a.title.de, strand: byApp[a.id]?.strand, competencies: byApp[a.id]?.competencies ?? [] })));
       const pick = (ids) => ids.map((id) => byIdApp.get(id));
       const series = [];
       for (const a of appsOf) {

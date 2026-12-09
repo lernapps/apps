@@ -33,7 +33,7 @@ function match(card, words) {
   return { ok: words.every((w) => text.includes(w)), hits, topics: matchingTopics };
 }
 
-/** Shows the topics that match and, for the competencies, the line "Passt zur Suche: …" (the labels are on `labels`). */
+/** Shows the topics that match and, for the competencies, the line "Passende Bausteine: …" (the labels are on `labels`). */
 function showMatch(card, result, labels) {
   const topics = [...card.querySelectorAll("[data-topic]")];
   topics.forEach((t, i) => (t.hidden = !result.topics.includes(i)));
