@@ -7,7 +7,8 @@ name: Update
 # merge publishes the new copy (publish.yml).
 #
 # An update is merged without a review when what changed is no more than what `lernapps update` makes of the entry's
-# commit, plus versions of existing npm dependencies and text (*.md outside src/ and public/): scripts/update-replay.mjs
+# commit, plus versions of existing npm dependencies, text (*.md outside src/ and public/) and the pin of a workflow or
+# action of lernapps in a workflow of the app moved to another commit (scripts/update-kind.mjs): scripts/update-replay.mjs
 # replays the update with the tooling the new commit pins and compares. The pull request then gets auto-merge, which
 # merges once the required checks pass. Anything else gets the label `review` and a comment naming what changed; a
 # person reviews and merges it.
@@ -148,7 +149,7 @@ jobs:
             if [ "$kind" = auto ]; then
               body="Updates **$id** to \`$to\` ([changes]($source/compare/$from...$to)).
 
-          No more changed than what \`lernapps update\` makes of the old commit, versions of npm dependencies and text: merged automatically once the checks pass."
+          No more changed than what \`lernapps update\` makes of the old commit, versions of npm dependencies, text and pins of lernapps workflows: merged automatically once the checks pass."
             else
               body="Updates **$id** to \`$to\` ([changes]($source/compare/$from...$to)).
 

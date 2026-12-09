@@ -4,7 +4,15 @@
 //   - the version of an npm dependency that already exists in a package.json, with the lock file moved with it to
 //     packages from the npm registry;
 //   - in a workflow, the comment at the end of a line that pins lernapps/tooling (Renovate's `# v0.12.1`), and a commit
-//     of lernapps/tooling where the other side has the tag of that commit (Renovate pins a tag to it); any other pin stays.
+//     of lernapps/tooling where the other side has the tag of that commit (Renovate pins a tag to it);
+//   - in a workflow, the reference to a workflow or action of lernapps moved to a commit: a line
+//     `uses: lernapps/<repo>/<path>@<40 hex digits>` (a `# comment` at its end may change with it) whose new side is such
+//     a pin and whose old side is the same `uses` line with another pin or with a release tag (`@v0.24.0`, as
+//     `lernapps update` writes it; Renovate then pins the new version to its commit). Nothing else in the file may
+//     differ: not another line, not the repo or the path, not a line added or removed, not a source other than
+//     lernapps/, not a new reference that is no commit (a tag, a branch). The line count stays, the lines are compared
+//     one to one. What this allows on purpose: the CI of the app runs new code of lernapps, with the rights of its
+//     workflow (decided by the owner: no review for it). What it does not: anything of another owner, or a file of the app.
 // The base is the entry's commit, or the tree `lernapps update` makes of it (scripts/update-replay.mjs): then what the
 // update did is no difference either. Anything else needs a review: any other file, an added or removed dependency,
 // scripts, the licence. Reads files with git only; runs no code of the app.
@@ -84,6 +92,32 @@ export function normalizePins(text, aliases = {}) {
     .join("\n");
 }
 
+/**
+ * Whether the line `before` becomes the line `after` by moving a reference to lernapps to a commit: both are
+ * `uses: lernapps/<repo>/<path>@<ref>` with the same head (indentation, `-`, repo, path), the new ref is a commit (40 hex
+ * digits), the old one a commit or a release tag (`v0.24.0`); the comment at the end of the line may differ.
+ */
+export function isPinBump(before, after) {
+  const line = /^([ \t]*(?:-[ \t]+)?uses:[ \t]*lernapps\/[\w.-]+\/[\w./-]+@)([^\s#]+)(?:[ \t]+#.*)?$/;
+  const was = line.exec(before);
+  const now = line.exec(after);
+  return was !== null && now !== null && was[1] === now[1] && /^[0-9a-f]{40}$/.test(now[2]) && /^(?:[0-9a-f]{40}|v\d+(?:\.\d+){0,2})$/.test(was[2]);
+}
+
+/**
+ * Whether two workflows differ only as normalizePins and isPinBump allow: the same lines, each equal after
+ * normalizePins or a bump of a reference to lernapps.
+ */
+export function sameWorkflow(before, after, aliases = {}) {
+  if (normalizePins(before, aliases) === normalizePins(after, aliases)) return true;
+  const rawBefore = before.split("\n");
+  const rawAfter = after.split("\n");
+  if (rawBefore.length !== rawAfter.length) return false;
+  const normBefore = normalizePins(before, aliases).split("\n");
+  const normAfter = normalizePins(after, aliases).split("\n");
+  return rawBefore.every((line, i) => normBefore[i] === normAfter[i] || isPinBump(line, rawAfter[i]));
+}
+
 /** Whether a file is text the app does not ship: Markdown outside src/ and public/. */
 export const isText = (file) => file.endsWith(".md") && !/^(src|public)\//.test(file);
 
@@ -112,7 +146,7 @@ export function updateKind(dir, older, newer, { aliases = {} } = {}) {
     if (status === "M" && isWorkflow(file)) {
       const before = git("show", `${older}:${file}`);
       const after = git("show", `${newer}:${file}`);
-      if (before.status === 0 && after.status === 0 && normalizePins(before.stdout, aliases) === normalizePins(after.stdout, aliases)) continue;
+      if (before.status === 0 && after.status === 0 && sameWorkflow(before.stdout, after.stdout, aliases)) continue;
     }
     if (status !== "M" || (name !== "package.json" && name !== "package-lock.json")) {
       reasons.push(`${file}: ${{ A: "added", D: "deleted" }[status] ?? "changed"}`);
