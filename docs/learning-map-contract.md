@@ -285,11 +285,14 @@ pages practise (or its entry names; a recap page does not count). Three pure fun
 - `curricula(subject, ids)` → `[{ curriculum, land, schoolType, grades, units, placed }]`, one per captured curriculum
   that places a competency of the app: the grades (ascending) and units of those placements.
 
-`src/_data/map.js` puts the three into `map.byApp[<id>]`. The card in the search draws `place` as the **locator**: one
-row per strand of the subject, one column per grade band, a cell empty, light (1 to 3 competencies) or strong (4 or
-more), with a text alternative that names strands and grades; below the summary a line says "10 von 31 Bausteinen im
-Strang …" with the first three names, or, for a unit app, the strands with their counts. The app page shows the same
-under "Wo die App steht", with `curricula` and `neighbours`. An app without competencies has neither.
+`src/_data/map.js` puts the three into `map.byApp[<id>]`. The card in the search draws `place` as the **locator**, a small
+picture of the subject's map: one column per strand in the order of the map, one row per grade band, the earliest on
+top (as on `/map/<subject>/`: grades down, strands across); the bands stand as labels left of the rows. A cell is
+empty, light (1 to 3 competencies) or strong (4 or more); the cells get narrower with many strands. It has a text
+alternative that names strands and grades, which does not depend on the direction. Below the summary a line says
+"10 von 31 Bausteinen im Strang …" with the first three names, or, for a unit app, the strands with their counts.
+The app page shows the same, bigger and as a link to the map of the subject, under "Wo die App steht", with
+`curricula` and `neighbours`. An app without competencies has neither.
 
 Checks of the listing (rule `entry-learning-map`, an error): every id exists; every competency of an app belongs to the
 app's strand (KD-19), or, for a unit app, the subject allows several strands; an explainer's `strand` in the entry, if

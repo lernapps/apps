@@ -75,28 +75,36 @@
 {%- endif %}
 {% endmacro %}
 
-{#- The locator of an app (lib/map.js place): one row per strand of the subject, one column per grade band; a cell is
-    empty, light (1 to 3 building blocks of the app) or strong (4 or more). A picture: the text alternative names the
-    strands and grades. With names (the app page) the strands' names stand beside the rows. onMap: map.byApp[id]. -#}
-{% macro locator(onMap, names=false) %}
+{#- The locator of an app (lib/map.js place), a small picture of the subject's map: one column per strand in the order of the
+    map, one row per grade band (the earliest on top), as on /map/<subject>/ ("Klasse ↓, Strang →"). A cell is empty,
+    light (1 to 3 building blocks of the app) or strong (4 or more). The text alternative names strands and grades. The
+    grade bands stand as labels left of the rows. wide (the app page): bigger, and the picture is a link to the map of the
+    subject. The cells get narrower with many strands (--n). onMap: map.byApp[id]. -#}
+{% macro locator(onMap, wide=false) %}
 {%- set subject = map.subjects | byId(onMap.subject) %}
+{%- set strands = onMap.place.strands %}
 {%- set parts = [] %}
-{%- for st in onMap.place.strands %}{% if st.practised %}
+{%- for st in strands %}{% if st.practised %}
   {%- set bands = [] %}
   {%- for b in st.bands %}{% if b.practised %}{% set _ = bands.push(t.find.place.altBand(b.band | bandLabel(subject, lang), b.practised)) %}{% endif %}{% endfor %}
   {%- set strandOf = subject.strands | byId(st.id) %}
   {%- set _ = parts.push(t.find.place.altStrand(strandOf.name | tx(lang), bands)) %}
 {%- endif %}{% endfor %}
-<div class="loc-wrap{{ ' loc-wide' if names else '' }}" role="img" aria-label="{{ t.find.place.alt(parts) }}">
+{%- set alt = t.find.place.alt(parts) %}
+{%- set grid %}
   <div class="loc-grid" aria-hidden="true">
-    {%- if names %}<span></span>{% endif %}
-    {%- for b in onMap.place.strands[0].bands %}<span class="loc-h">{{ b.band | bandShort(subject, lang) }}</span>{% endfor %}
-    {%- for st in onMap.place.strands %}
-    {%- if names %}<span class="loc-name{{ ' loc-name-on' if st.practised else '' }}"{{ (subject.strands | byId(st.id)).name | fallbackLang(lang) | safe }}>{{ (subject.strands | byId(st.id)).name | tx(lang) }}</span>{% endif %}
-    {%- for b in st.bands %}<i class="{{ 'loc-strong' if b.practised >= 4 else ('loc-light' if b.practised else ('loc-none' if b.total else 'loc-off')) }}"></i>{% endfor %}
+    {%- for row in strands[0].bands %}
+    {%- set bi = loop.index0 %}
+    <span class="loc-band">{{ row.band | bandShort(subject, lang) }}</span>
+    {%- for st in strands %}{% set b = st.bands[bi] %}<i class="{{ 'loc-strong' if b.practised >= 4 else ('loc-light' if b.practised else ('loc-none' if b.total else 'loc-off')) }}"></i>{% endfor %}
     {%- endfor %}
   </div>
-</div>
+{%- endset %}
+{%- if wide %}
+<a class="loc-wrap loc-wide loc-link" style="--n: {{ strands.length }}" href="{{ ('/map/' + subject.id + '/') | inLang(lang) | url }}" aria-label="{{ t.find.place.linkLabel(alt) }}">{{ grid | safe }}</a>
+{%- else %}
+<div class="loc-wrap" role="img" style="--n: {{ strands.length }}" aria-label="{{ alt }}">{{ grid | safe }}</div>
+{%- endif %}
 {% endmacro %}
 
 {#- The line below the summary of a card: how many building blocks of its strand the app practises, with the first

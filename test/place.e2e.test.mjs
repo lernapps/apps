@@ -1,6 +1,7 @@
 // Where an app stands on the learning map (lernapps/apps#1297), in a browser, on the site built from this repo with the
 // page lists of test/fixtures/map/pages/ (four apps of Mathematik and elektrizitaet of Physik):
-//   - a card of an app with building blocks has the locator (role img, its text alternative names strands and grades)
+//   - a card of an app with building blocks has the locator (role img, its text alternative names strands and grades;
+//     one column per strand, one row per grade band as on the map of the subject)
 //     and the line with the count and the link to the strand; a strand app of Physik works the same;
 //   - the locator stands beside the title, not beside the summary: the summary is as wide as the card at 360 px;
 //   - the app page says "Wo die App steht" with the strand, "Baut auf" and "Danach passt" as links to the apps;
@@ -65,6 +66,30 @@ describe("the card in the catalog", () => {
     await page.context().close();
   });
 
+  test("the locator is turned like the map: a column per strand, a row per grade band, the earliest on top", async () => {
+    const page = await open("");
+    const locator = card(page, "mathe-algebra").getByRole("img");
+    // mathematik has 5 strands; mathe-algebra practises one block in 5/6 and nine in 7/8 of its strand (the third).
+    const cells = await locator.locator("i").evaluateAll((list) => list.map((e) => ({ cls: e.className, ...e.getBoundingClientRect().toJSON() })));
+    assert.equal(cells.length, 15);
+    const light = cells.find((c) => c.cls === "loc-light");
+    const strong = cells.find((c) => c.cls === "loc-strong");
+    assert.equal(light.x, strong.x, "the same strand, the same column");
+    assert.ok(light.y < strong.y, "5/6 above 7/8");
+    const columns = [...new Set(cells.map((c) => c.x))].sort((a, b) => a - b);
+    assert.equal(columns.length, 5);
+    assert.equal(columns.indexOf(light.x), 2, "the third strand of the subject");
+    assert.deepEqual(await locator.locator(".loc-band").allInnerTexts(), ["5/6", "7/8", "9/10"]);
+    await page.context().close();
+  });
+
+  test("the locators stay within the page at 320 px (the fixtures have subjects of up to 5 strands; 11 is checked by hand)", async () => {
+    const page = await open("", { viewport: { width: 320, height: 800 } });
+    const widest = await page.locator(".loc-wrap").evaluateAll((list) => Math.max(...list.map((e) => e.getBoundingClientRect().right)));
+    assert.ok(widest <= 320, `a locator reaches ${widest} px`);
+    await page.context().close();
+  });
+
   test("a strand app of another subject has them too", async () => {
     const page = await open("", { javaScriptEnabled: false });
     const electricity = card(page, "elektrizitaet");
@@ -111,8 +136,12 @@ describe("the app page", () => {
     assert.deepEqual(links.slice(0, 2).sort(), ["/apps/mathe-grosse-zahlen/", "/apps/mathe-zahlen-unter-null/"]);
     const next = section.locator("div", { has: page.locator("dt", { hasText: "Danach passt" }) }).last();
     assert.equal(await next.locator("a").first().getAttribute("href"), "/apps/mathe-zuordnungen-funktionen/");
-    assert.equal(await section.getByRole("img").count(), 1);
-    assert.match(await section.getByRole("img").getAttribute("aria-label"), /Strukturen und funktionaler Zusammenhang/);
+    // The big locator is a link to the map of the subject; its name is the text alternative and "Zur Lernlandkarte".
+    const locator = section.locator("a.loc-link");
+    assert.equal(await locator.count(), 1);
+    assert.match(await locator.getAttribute("href"), /\/map\/mathematik\/$/);
+    assert.match(await locator.getAttribute("aria-label"), /Strukturen und funktionaler Zusammenhang, Klasse 5\/6: 1 Baustein.*Zur Lernlandkarte$/);
+    assert.equal(await section.locator(".loc-name").count(), 0);
     const details = section.locator("details");
     assert.equal(await details.evaluate((d) => d.open), false);
     await details.locator("summary").click();
@@ -128,14 +157,10 @@ describe("the app page", () => {
       const page = await open("mathe-algebra/", { viewport: { width, height: 900 } });
       const list = await page.locator(".where-list").boundingBox();
       const locator = await page.locator(".loc-wrap").boundingBox();
+      assert.ok(locator.x + locator.width <= width + 0.5, `${width} px: the locator leaves the page`);
       const apart = list.x + list.width <= locator.x + 0.5 || locator.x + locator.width <= list.x + 0.5 || list.y + list.height <= locator.y + 0.5;
       assert.ok(apart, `${width} px: the rectangles overlap: ${JSON.stringify([list, locator])}`);
       assert.ok(list.width >= 240, `${width} px: the list is ${list.width} px wide`);
-      // The strands' names stay in their own column.
-      for (const name of await page.locator(".loc-name").all()) {
-        const box = await name.boundingBox();
-        assert.ok(box.x >= locator.x - 1 && box.x + box.width <= locator.x + locator.width + 1, `${width} px: a name leaves the locator`);
-      }
       await page.context().close();
     }
   });

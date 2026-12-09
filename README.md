@@ -46,10 +46,11 @@ first-draft MVP (D8 `mvp-first-draft`):
   `neighbours(subject, apps, id)` → `{ before, after }`, lists of `{ app, links, band }` (`apps`: `Map` of app id →
   competency ids; A is before B when more competencies of B require A's than the other way round, equal counts list
   neither); `curricula(subject, ids)` → `[{ curriculum, land, schoolType, grades, units, placed }]`. `src/_data/map.js`
-  offers them as `map.byApp[<id>]`; the card (locator, `appCard`) and the app page ("Wo die App steht") draw them.
+  offers them as `map.byApp[<id>]`; the card (locator, `appCard`) and the app page ("Wo die App steht") draw them; the locator is turned like the map of
+  the subject, a column per strand and a row per grade band (decision of the owner, 2026-12-09).
 - Subject pages (lernapps/apps#1298): `groupApps(subject, apps)` in `lib/map.js` (pure, tested) puts the apps of a subject in the
   groups of its page: `{ units, strands, none }` (apps without a strand that practise competencies of several strands; the
-  strands that have an app, in the order of the map; apps without a place), each ordered by the earliest grade band.
+  strands that have an app, in the order of the map; apps without a place), each ordered as the map orders them (earliest grade band, mean step, title).
   `src/_data/map.js` offers the result as `map.catalogSubjects` (the tiles of `/apps/`, most apps first) and
   `map.catalogPages` (`src/subject.njk` paginates over it). `assets/finden.js` searches on both pages; the ids `map` and
   `subject` are reserved (`schemas/reserved.js`).

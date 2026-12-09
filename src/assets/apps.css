@@ -17,17 +17,17 @@
 .where-list { flex: 1 1 20rem; margin: 0; display: grid; gap: .75rem; min-width: 0; }
 .where-list dt { font-size: .875rem; font-weight: 600; color: var(--la-muted, #475569); }
 .where-list dd { margin: 0; }
-.loc-wrap { flex: none; margin-top: .25rem; }
-.loc-grid { display: grid; grid-template-columns: repeat(3, 1.375rem); grid-template-rows: auto; grid-auto-rows: .625rem; gap: 2px; align-items: stretch; }
-/* List and locator stand side by side only where the list keeps 20rem; else the locator wraps below, by the room of the section. */
-.loc-wide { flex: 1 1 16rem; max-width: 24rem; min-width: 0; }
-.loc-wide .loc-grid { grid-template-columns: minmax(0, 1fr) repeat(3, 2.25rem); grid-template-rows: auto; grid-auto-rows: minmax(.875rem, auto); gap: 3px; align-items: stretch; }
-.loc-grid .loc-h { font-size: .625rem; white-space: nowrap; line-height: 1; text-align: center; color: var(--la-muted, #475569); font-variant-numeric: tabular-nums; margin-bottom: 1px; }
-.loc-wide .loc-h { font-size: .75rem; }
-.loc-name { align-self: center; overflow-wrap: anywhere; font-size: .75rem; line-height: 1.1; color: var(--la-muted, #475569); padding-right: .5rem; }
-.loc-name-on { font-weight: 600; color: var(--la-text, #0f172a); }
-.loc-grid i { border-radius: 2px; box-sizing: border-box; min-height: .625rem; }
-.loc-wide .loc-grid i { min-height: .875rem; }
+.loc-wrap { flex: none; margin-top: .25rem; display: block; }
+/* A column per strand (--n), a row per grade band; the cells narrow with many strands so that 11 columns fit. */
+.loc-grid { --cw: min(.75rem, calc(5.5rem / var(--n))); display: grid; grid-template-columns: auto repeat(var(--n), var(--cw)); grid-auto-rows: .625rem; gap: 2px; align-items: stretch; }
+.loc-band { align-self: center; padding-right: .25rem; font-size: .625rem; line-height: 1; white-space: nowrap; text-align: right; color: var(--la-muted, #475569); font-variant-numeric: tabular-nums; }
+.loc-grid i { border-radius: 2px; box-sizing: border-box; }
+/* The big one on the app page: a link to the map of the subject. */
+.loc-wide { width: min(100%, 24rem, calc(var(--n) * 2.25rem + 4rem)); }
+.loc-wide .loc-grid { grid-template-columns: auto repeat(var(--n), minmax(0, 1fr)); grid-auto-rows: 1.25rem; gap: 3px; }
+.loc-wide .loc-band { font-size: .75rem; padding-right: .5rem; }
+.loc-link { padding: .5rem; margin: -.25rem -.5rem; border-radius: .5rem; text-decoration: none; }
+.loc-link:hover { background: var(--la-surface, #f1f5f9); outline: 1px solid var(--la-border, #cbd5e1); }
 .loc-none { background: #e2e8f0; }
 .loc-off { background: repeating-linear-gradient(135deg, #e2e8f0 0 2px, transparent 2px 4px); }
 .loc-light { background: #bfd4fb; border: 2px solid #2f6fdc; }
