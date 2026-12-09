@@ -10,6 +10,7 @@ Decisions of the owner: see the epic and `.vibe/development-plan-claude-quirky-n
 ## Key Decisions
 - Links of `neighbours` = number of competencies of the dependent app that require something of the other app (not edges); direction by the larger count; equal → neither.
 - Locator cells: empty / light (1–3, outlined, 4.7:1 against white) / strong (4+). Strand line uses the strand when the app touches one strand, else the unit line.
+- Locator turned: a column per strand, a row per grade band, as the map of the subject (Lageplan gedreht, Owner 2026-12-09). Mock-ups in `.vibe/mockups/` still show the old direction and are not changed. The big locator on the app page has no strand names and is a link to `/map/<subject>/`.
 - The catalog link to the subject's map is a hidden `<p data-map-link>` per subject, shown by `finden.js`.
 
 ## Notes

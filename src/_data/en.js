@@ -88,7 +88,8 @@ const en = {
       unit: (n, strands) => `${n} building ${n === 1 ? "block" : "blocks"} in ${strands} strands:`,
       more: (n) => `and ${n} more`,
       and: "and",
-      legend: "Grade bands from left to right, strands from top to bottom. Light: 1 to 3 building blocks of the app, dark: 4 or more.",
+      legend: "As on the learning map: strands from left to right, grades from top to bottom. Light: 1 to 3 building blocks of the app, dark: 4 or more.",
+      linkLabel: (alt) => `${alt}. To the learning map`,
     },
     // The link to the learning map above the results when a subject is chosen.
     mapLink: (subject) => `See ${subject} on the learning map`,
