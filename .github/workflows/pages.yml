@@ -6,7 +6,9 @@ name: Pages
 # the previews). Renovate bumps the pinned commits.
 #
 # The change scope (lernapps/tooling changes.yml) gates the jobs: a change of only the plan (.vibe/**) runs nothing,
-# one of only docs (docs/**/*.md) runs only the site's build, check and deployment, anything else runs everything.
+# one of only docs (docs/**/*.md) or of only entries (entries/*.yaml, package.json lernapps.changes.entries: a listing)
+# runs only the site's build, check and deployment, anything else runs everything. The check holds the schema check of
+# the entries; the listing pull request is checked by listing.yml.
 # The job `site` always runs and reports the result: the required check, which never stays "Pending".
 on:
   push:
@@ -23,16 +25,16 @@ concurrency:
 
 jobs:
   changes:
-    uses: lernapps/tooling/.github/workflows/changes.yml@f312b4d3114a8fc7cef75dcc991b5650be2b824b # main
+    uses: lernapps/tooling/.github/workflows/changes.yml@79e24d3994749aa6fd471ed429e946b4f95bdcb1 # main
     with:
-      tooling-ref: f312b4d3114a8fc7cef75dcc991b5650be2b824b # the commit of @lernapps/tooling in package.json, and TOOLING_REF of the pre-push hook
+      tooling-ref: 79e24d3994749aa6fd471ed429e946b4f95bdcb1 # the commit of @lernapps/tooling in package.json, and TOOLING_REF of the pre-push hook
 
   build: # builds and checks the site
     needs: changes
     if: needs.changes.outputs.site == 'true'
     runs-on: ubuntu-latest
     steps:
-      - uses: lernapps/tooling/actions/site-check@f312b4d3114a8fc7cef75dcc991b5650be2b824b # main
+      - uses: lernapps/tooling/actions/site-check@79e24d3994749aa6fd471ed429e946b4f95bdcb1 # main
 
   # The end-to-end tests (npm test): the listing validation on fixture entries against a fixture app, and the
   # creator's entry point (its links resolve, its command to start an app gives an app that passes lernapps check).
@@ -61,7 +63,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: lernapps/tooling/actions/site-deploy@f312b4d3114a8fc7cef75dcc991b5650be2b824b # main
+      - uses: lernapps/tooling/actions/site-deploy@79e24d3994749aa6fd471ed429e946b4f95bdcb1 # main
         with:
           keep: start/ # the copies of the listed apps (publish.yml)
 
