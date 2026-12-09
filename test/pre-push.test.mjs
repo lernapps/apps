@@ -49,3 +49,36 @@ test("a push of only the plan checks nothing", { timeout: 120_000 }, () => {
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test("a push of 300,000 files, as the gh-pages branch is, is classified: all, not a crash", { timeout: 300_000 }, () => {
+  const dir = mkdtempSync(join(tmpdir(), "lernapps-pre-push-"));
+  try {
+    const git = (...args) => spawnSync("git", ["-c", "user.name=t", "-c", "user.email=t@example.org", ...args], { cwd: dir, encoding: "utf8" });
+    git("init", "--quiet");
+    copyFileSync(join(repo, "package.json"), join(dir, "package.json"));
+    git("add", ".");
+    git("commit", "--quiet", "-m", "base");
+    const base = git("rev-parse", "HEAD").stdout.trim();
+    // 300,000 paths do not fit in the argument list of a process (about 2 MB): the classifier is given the refs instead
+    const lines = ["commit refs/heads/x", "committer t <t@example.org> 0 +0000", "data 1", "m", `from ${base}`];
+    for (let i = 0; i < 300_000; i++) lines.push(`M 100644 inline pr-preview/pr-1/page-${i}.html`, "data 1", "x");
+    const imported = spawnSync("git", ["fast-import", "--quiet"], { cwd: dir, input: `${lines.join("\n")}\n`, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
+    assert.equal(imported.status, 0, imported.stderr);
+    const head = git("rev-parse", "x").stdout.trim();
+    let output = "";
+    const ran = [];
+    const code = prePush(`refs/heads/x ${head} refs/heads/x ${base}\n`, {
+      cwd: dir,
+      write: (text) => (output += text),
+      run: (steps) => {
+        ran.push(...steps.map(([name]) => name));
+        return undefined;
+      },
+    });
+    assert.equal(code, 0, output);
+    assert.match(output, /scope all/);
+    assert.ok(ran.length > 0, "everything runs for a change that is neither plan nor docs");
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
