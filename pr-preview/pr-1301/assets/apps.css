@@ -12,16 +12,17 @@
 /* The locator of an app (strands × grade bands, role="img"): where the app stands in its subject. Empty, light (1 to 3
    building blocks) and strong (4 or more) differ in fill; the light cell has an outline of 4.7:1 against white. */
 .with-loc { display: flex; gap: 1rem; align-items: flex-start; }
-.with-loc > :first-child { flex: 1 1 0; }
+.app-card .with-loc > :first-child { flex: 1 1 0; overflow-wrap: anywhere; }
 .where { flex-wrap: wrap; }
-.where-list { flex: 1 1 18rem; margin: 0; display: grid; gap: .75rem; min-width: 0; }
+.where-list { flex: 1 1 20rem; margin: 0; display: grid; gap: .75rem; min-width: 0; }
 .where-list dt { font-size: .875rem; font-weight: 600; color: var(--la-muted, #475569); }
 .where-list dd { margin: 0; }
 .loc-wrap { flex: none; margin-top: .25rem; }
 .loc-grid { display: grid; grid-template-columns: repeat(3, 1.375rem); grid-template-rows: auto; grid-auto-rows: .625rem; gap: 2px; align-items: stretch; }
-.loc-wide { flex: 1 1 18rem; max-width: 24rem; min-width: 0; }
+/* List and locator stand side by side only where the list keeps 20rem; else the locator wraps below, by the room of the section. */
+.loc-wide { flex: 1 1 16rem; max-width: 24rem; min-width: 0; }
 .loc-wide .loc-grid { grid-template-columns: minmax(0, 1fr) repeat(3, 2.25rem); grid-template-rows: auto; grid-auto-rows: minmax(.875rem, auto); gap: 3px; align-items: stretch; }
-.loc-grid .loc-h { font-size: .6875rem; line-height: 1; text-align: center; color: var(--la-muted, #475569); font-variant-numeric: tabular-nums; margin-bottom: 1px; }
+.loc-grid .loc-h { font-size: .625rem; white-space: nowrap; line-height: 1; text-align: center; color: var(--la-muted, #475569); font-variant-numeric: tabular-nums; margin-bottom: 1px; }
 .loc-wide .loc-h { font-size: .75rem; }
 .loc-name { align-self: center; overflow-wrap: anywhere; font-size: .75rem; line-height: 1.1; color: var(--la-muted, #475569); padding-right: .5rem; }
 .loc-name-on { font-weight: 600; color: var(--la-text, #0f172a); }
