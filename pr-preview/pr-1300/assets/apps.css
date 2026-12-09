@@ -12,14 +12,14 @@
 /* The locator of an app (strands × grade bands, role="img"): where the app stands in its subject. Empty, light (1 to 3
    building blocks) and strong (4 or more) differ in fill; the light cell has an outline of 4.7:1 against white. */
 .with-loc { display: flex; gap: 1rem; align-items: flex-start; }
-.app-card .with-loc > :first-child { flex: 1 1 0; overflow-wrap: anywhere; hyphens: auto; }
+.app-card .with-loc > :first-child { flex: 1 1 0; overflow-wrap: anywhere; }
 .where { flex-wrap: wrap; }
 .where-list { flex: 1 1 20rem; margin: 0; display: grid; gap: .75rem; min-width: 0; }
 .where-list dt { font-size: .875rem; font-weight: 600; color: var(--la-muted, #475569); }
 .where-list dd { margin: 0; }
 .loc-wrap { flex: none; margin-top: .25rem; display: block; }
 /* A column per strand (--n), a row per grade band; the cells narrow with many strands so that 11 columns fit. */
-.loc-grid { --cw: min(1.375rem, calc(5.5rem / var(--n))); display: grid; grid-template-columns: auto repeat(var(--n), var(--cw)); grid-auto-rows: .625rem; gap: 2px; align-items: stretch; }
+.loc-grid { --cw: min(.75rem, calc(5.5rem / var(--n))); display: grid; grid-template-columns: auto repeat(var(--n), var(--cw)); grid-auto-rows: .625rem; gap: 2px; align-items: stretch; }
 .loc-band { align-self: center; padding-right: .25rem; font-size: .625rem; line-height: 1; white-space: nowrap; text-align: right; color: var(--la-muted, #475569); font-variant-numeric: tabular-nums; }
 .loc-grid i { border-radius: 2px; box-sizing: border-box; }
 /* The big one on the app page: a link to the map of the subject. */
