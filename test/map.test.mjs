@@ -4,7 +4,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { fileURLToPath } from "node:url";
-import { loadMap, checkApp, checkPages, recapsOf, coverage, rows, placedCount, ancestors, descendants, byStep, stepRows, place, neighbours, curricula } from "../lib/map.js";
+import { loadMap, checkApp, checkPages, recapsOf, coverage, rows, placedCount, ancestors, descendants, byStep, stepRows, place, neighbours, curricula, groupApps } from "../lib/map.js";
 
 const fixture = (name) => fileURLToPath(new URL(`fixtures/map/${name}`, import.meta.url));
 const [subject] = loadMap(fixture("ok"));
@@ -295,4 +295,38 @@ test("bandLabels and English-only competency name/iCan are accepted and validate
     ],
   });
   assert.equal(badICan.success, false);
+});
+
+test("the apps of a subject in groups: unit apps first, then strands in the order of the map, then apps without a place", () => {
+  const apps = [
+    { id: "late", strand: "alpha", competencies: ["a2"] },
+    { id: "early", strand: "alpha", competencies: ["a1"] },
+    { id: "unit", competencies: ["a1", "b1"] },
+    { id: "other", strand: "beta", competencies: ["b1"] },
+    { id: "bare", competencies: [] },
+    { id: "stray", competencies: ["gibt-es-nicht"] },
+  ];
+  const groups = groupApps(subject, apps);
+  assert.deepEqual(groups.units, ["unit"]);
+  // by the earliest grade band, not by the order of the catalog
+  assert.deepEqual(groups.strands, [{ id: "alpha", apps: ["early", "late"] }, { id: "beta", apps: ["other"] }]);
+  assert.deepEqual(groups.none, ["bare", "stray"]);
+});
+
+test("a strand without an app has no group, a subject without apps no group at all", () => {
+  assert.deepEqual(groupApps(subject, [{ id: "x", strand: "beta", competencies: ["b1"] }]).strands.map((g) => g.id), ["beta"]);
+  assert.deepEqual(groupApps(subject, []), { units: [], strands: [], none: [] });
+});
+
+test("within a group the apps follow the map: earliest band, then the mean step of their competencies, then the title", () => {
+  const apps = [
+    { id: "y", title: "Alpha", strand: "alpha", competencies: ["a1", "a2"] }, // band 5-6, mean step above a1's
+    { id: "x", title: "Zeta", strand: "alpha", competencies: ["a1"] },
+    { id: "w", title: "Beta", strand: "alpha", competencies: ["a1"] }, // same as x: by title
+  ];
+  assert.ok(subject.steps.get("a2") > subject.steps.get("a1"));
+  assert.deepEqual(groupApps(subject, apps).strands[0].apps, ["w", "x", "y"]);
+  // without a competency of the subject: by title
+  const bare = [{ id: "2", title: "Zebra", competencies: [] }, { id: "1", title: "Affe", competencies: [] }];
+  assert.deepEqual(groupApps(subject, bare).none, ["1", "2"]);
 });

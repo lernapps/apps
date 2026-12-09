@@ -7,6 +7,7 @@
 //   - the app page says "Wo die App steht" with the strand, "Baut auf" and "Danach passt" as links to the apps;
 //   - the line "Im Lehrplan" is left out for a subject without a captured curriculum (Physik);
 //   - the same in English; no strip any more.
+// The cards are read without JavaScript: with it the start shows the results by subject instead (find.e2e.test.mjs).
 // Offline; needs Chromium (test/browser.mjs).
 import { spawnSync } from "node:child_process";
 import { mkdtempSync, rmSync } from "node:fs";
@@ -49,7 +50,7 @@ const card = (page, id) => page.locator(`[data-app]:has(a[href$="/${id}/"])`).fi
 
 describe("the card in the catalog", () => {
   test("the locator names strands and grades, the line below names the strand and links it", async () => {
-    const page = await open("");
+    const page = await open("", { javaScriptEnabled: false });
     const algebra = card(page, "mathe-algebra");
     const locator = algebra.getByRole("img");
     const label = await locator.getAttribute("aria-label");
@@ -66,7 +67,7 @@ describe("the card in the catalog", () => {
   });
 
   test("the locator is turned like the map: a column per strand, a row per grade band, the earliest on top", async () => {
-    const page = await open("");
+    const page = await open("", { javaScriptEnabled: false });
     const locator = card(page, "mathe-algebra").getByRole("img");
     // mathematik has 5 strands; mathe-algebra practises one block in 5/6 and nine in 7/8 of its strand (the third).
     const cells = await locator.locator("i").evaluateAll((list) => list.map((e) => ({ cls: e.className, ...e.getBoundingClientRect().toJSON() })));
@@ -83,14 +84,14 @@ describe("the card in the catalog", () => {
   });
 
   test("the locators stay within the page at 320 px (the fixtures have subjects of up to 5 strands; 11 is checked by hand)", async () => {
-    const page = await open("", { viewport: { width: 320, height: 800 } });
+    const page = await open("", { javaScriptEnabled: false, viewport: { width: 320, height: 800 } });
     const widest = await page.locator(".loc-wrap").evaluateAll((list) => Math.max(...list.map((e) => e.getBoundingClientRect().right)));
     assert.ok(widest <= 320, `a locator reaches ${widest} px`);
     await page.context().close();
   });
 
   test("a strand app of another subject has them too", async () => {
-    const page = await open("");
+    const page = await open("", { javaScriptEnabled: false });
     const electricity = card(page, "elektrizitaet");
     assert.match(await electricity.getByRole("img").getAttribute("aria-label"), /Lage im Fach/);
     assert.match(await electricity.locator("a[href$='/map/physik/elektrizitaetslehre/']").innerText(), /\S/);
@@ -98,11 +99,11 @@ describe("the card in the catalog", () => {
   });
 
   test("the locator stands beside the title; the summary below has the full width at 360 px", async () => {
-    const page = await open("", { viewport: { width: 360, height: 800 } });
+    const page = await open("", { javaScriptEnabled: false, viewport: { width: 360, height: 800 } });
     const algebra = card(page, "mathe-algebra");
     const box = async (locator) => locator.boundingBox();
     const locator = await box(algebra.getByRole("img"));
-    const title = await box(algebra.locator("h2"));
+    const title = await box(algebra.locator("h3"));
     const summary = await box(algebra.locator("p", { hasText: "Von Zahlenrätseln" }));
     const whole = await box(algebra);
     assert.ok(locator.y < title.y + title.height, "beside the title");
@@ -112,17 +113,8 @@ describe("the card in the catalog", () => {
     await page.context().close();
   });
 
-  test("with a subject chosen, the link to its learning map stands above the results", async () => {
-    const page = await open("?fach=Mathematik");
-    const link = page.locator("[data-map-link]:not([hidden]) a");
-    assert.match(await link.innerText(), /Mathematik auf der Lernlandkarte ansehen/);
-    assert.match(await link.getAttribute("href"), /\/map\/mathematik\/$/);
-    assert.equal(await page.locator("[data-map-link]:not([hidden])").count(), 1);
-    await page.context().close();
-  });
-
   test("the English card says the same in English", async () => {
-    const page = await open("en/", { locale: "en-US" });
+    const page = await open("en/", { locale: "en-US", javaScriptEnabled: false });
     const algebra = card(page, "mathe-algebra");
     assert.match(await algebra.getByRole("img").getAttribute("aria-label"), /Place in the subject: .*Grade 5\/6: 1 building block/);
     assert.match(await algebra.innerText(), /10 of 31 building blocks in the strand/);

@@ -51,6 +51,10 @@ if (filter) {
       apply();
     });
   }
+  // #luecken (the link "see the gaps" of a subject page of the catalog) starts with the filter on the gaps.
+  if (location.hash === "#luecken") {
+    only = "gap";
+  }
   apply();
 }
 

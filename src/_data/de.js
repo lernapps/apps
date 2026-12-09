@@ -35,19 +35,32 @@ const de = {
     description:
       "Finde eine Lern-App für deine nächste Stunde oder für heute Abend: kostenlos, ohne Anmeldung, sofort startklar.",
     headline: "Eine Lern-App für deine nächste Stunde",
-    lead: "Kostenlos, ohne Anmeldung, sofort startklar. Such nach Thema und Klasse.",
+    lead: "Kostenlos, ohne Anmeldung, sofort startklar. Such nach einem Thema oder wähle ein Fach.",
     parents: "Morgen ist eine Arbeit? Dein Kind kann heute Abend am Küchentisch sofort loslegen.",
     form: {
       label: "Suche",
       query: "Thema",
       queryPlaceholder: "z. B. Prozent oder Baumdiagramm",
-      subject: "Fach",
-      allSubjects: "Alle Fächer",
-      grade: "Klasse",
-      allGrades: "Alle Klassen",
     },
     count: { none: "Keine App gefunden", one: "1 App", many: (n) => `${n} Apps` },
-    matched: "Passt zu deiner Suche:",
+    matched: "Passende Seiten:",
+    // The start (lernapps/apps#1298): a tile per subject with apps, then the shared tile for the others. Without JS all apps
+    // follow under "all".
+    subjects: {
+      headline: "Oder wähle ein Fach",
+      apps: (n) => (n === 1 ? "1 App" : `${n} Apps`),
+      buildTile: { title: "Für andere Fächer bauen", body: "Dein Fach fehlt? Bau die erste App." },
+      all: (n) => `Alle ${n} Apps`,
+    },
+    // With a search (two letters or more) the tiles give way to the results by subject (assets/finden.js).
+    results: {
+      count: (n, subjects) => `${n === 1 ? "1 App" : `${n} Apps`} in ${subjects === 1 ? "1 Fach" : `${subjects} Fächern`}`,
+      hits: (n) => (n === 1 ? "1 Treffer" : `${n} Treffer`),
+      toSubject: (subject) => `Alle Apps in ${subject}`,
+      more: (n, subject) => `${n} weitere Treffer in ${subject}`,
+      matchedBlocks: "Passende Bausteine:",
+      and: (n) => `und ${n} weitere`,
+    },
     // What was searched, in words, for the box without a match and the page /build/. Filled in by the scripts
     // (assets/finden.js, assets/bauen.js); {v} is the value. Parts that are not set are left out.
     searched: { topic: "zu „{v}“", subject: "in {v}", grade: "für Klasse {v}" },
@@ -60,6 +73,9 @@ const de = {
         "Das Gute daran: Den Stoff kennt dein KI-Assistent schon. Du weißt, was Lernende in dieser Klasse brauchen. Zusammen baut ihr die App, und dann findet sie hier jede und jeder. Programmieren musst du dafür nicht.",
       ],
       build: "Selbst eine App bauen",
+      // A search without a match also leads to the learning map: what a subject holds and where an app is still missing.
+      maps: "Auf der Lernlandkarte siehst du, was zu einem Fach gehört und wo noch eine App fehlt.",
+      mapsLink: "Zur Lernlandkarte",
     },
     // Building is for the catalog; whoever only wants to practise for a test with their own material goes to /practice/.
     practice: "Du willst nur für eine Arbeit mit deinem eigenen Material üben?",
@@ -101,6 +117,46 @@ const de = {
     },
     // The link to the learning map above the results when a subject is chosen.
     mapLink: (subject) => `${subject} auf der Lernlandkarte ansehen`,
+  },
+
+  // ── Fachseite (lernapps/apps#1298): /subject/<id>/ ─────────────────────────────────
+  subject: {
+    title: (subject) => `${subject}: Lern-Apps · lernapps.net`,
+    description: (subject) => `Lern-Apps für ${subject}, geordnet nach den Bereichen der Lernlandkarte: kostenlos, ohne Anmeldung, sofort startklar.`,
+    back: "Alle Fächer",
+    lead: (subject) => `Was du in ${subject} lernst und welche App dabei hilft.`,
+    searchLabel: (subject) => `In ${subject} suchen`,
+    searchPlaceholder: "z. B. Gleichung",
+    view: { label: "Ansicht", apps: "Apps", map: "Lernlandkarte" },
+    bands: { label: "Klasse", all: "Alle Klassen" },
+    series: {
+      headline: (subject) => `Reihen in ${subject}`,
+      apps: (n) => `${n} Apps`,
+      only: "Nur diese Reihe",
+      all: "Alle Apps zeigen",
+    },
+    count: { none: "Keine App gefunden", many: (n, total) => `${n} von ${total} Apps` },
+    groups: {
+      units: "Themen-Einheiten über mehrere Bereiche",
+      unitsStrands: "Bereiche:",
+      none: "Ohne Platz auf der Lernlandkarte",
+      apps: (n) => (n === 1 ? "1 App" : `${n} Apps`),
+      strandMap: (strand) => `${strand} auf der Lernlandkarte`,
+    },
+    // The line on a card: "5 Bausteine in Klasse 5/6: a, b, c und 2 weitere"; without a band chosen the line of the page.
+    inBand: {
+      one: "1 Baustein in {band}:",
+      many: "{n} Bausteine in {band}:",
+      blocks: (n) => (n === 1 ? "1 Baustein:" : `${n} Bausteine:`),
+    },
+    map: {
+      gaps: (n) => (n === 1 ? "Für 1 Baustein des Fachs gibt es noch keine App." : `Für ${n} Bausteine des Fachs gibt es noch keine App.`),
+      gapsLink: "Lücken auf der Lernlandkarte ansehen",
+      draft: (subject) => `Die Lernlandkarte für ${subject} ist ein Entwurf. Du unterrichtest das Fach? Sieh sie durch und sag uns, was fehlt oder falsch ist.`,
+      draftLink: "Zur Lernlandkarte",
+      all: (n, subject) => `Alle ${n} Bausteine von ${subject} auf der Lernlandkarte: was zum Fach gehört, was worauf aufbaut und wo noch eine App fehlt. Für Lehrkräfte und alle, die Apps bauen.`,
+      allLink: "Zur Lernlandkarte",
+    },
   },
 
   // ── App-Seite (x-app-in-minutes: s-fitness-clarity … t-thank-creator-adult, t-give-feedback) ──
@@ -256,6 +312,12 @@ const de = {
         { who: "ki", title: "Die KI bringt mit", body: "Das Fachwissen und das Programmieren. Sie plant mit dir, baut die App und prüft sie." },
         { who: "la", title: "lernapps.net bringt mit", body: "Vorlagen, Regeln und Prüfungen, damit die App gut wird. Und den Weg, sie mit anderen zu teilen." },
       ],
+    },
+    // Step before building: look for a gap on the learning map (lernapps/apps#1298).
+    gap: {
+      headline: "Finde eine Lücke",
+      body: "Auf der Lernlandkarte siehst du, welche Bausteine eines Fachs noch keine App üben. Such dir einen aus, den du bauen willst, und sag ihn deinem Assistenten.",
+      link: "Lernlandkarte ansehen",
     },
     haveApp: "Du hast schon eine App?",
     haveAppLink: "Direkt zum Eintragen",

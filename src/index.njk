@@ -27,46 +27,50 @@ eleventyComputed:
     <p class="m-0 mt-3 text-lg text-slate-300">{{ F.lead }}</p>
     <p class="m-0 mt-1 text-slate-400">{{ F.parents }}</p>
 
-    <form class="mt-8 grid gap-3 sm:grid-cols-[1fr_auto_auto] items-end" role="search" aria-label="{{ F.form.label }}" data-search-form hidden>
-      <div>
-        <label for="thema" class="block text-sm font-semibold text-slate-300">{{ F.form.query }}</label>
-        <input id="thema" name="thema" type="search" autocomplete="off" placeholder="{{ F.form.queryPlaceholder }}" class="field field-dark mt-1 w-full">
-      </div>
-      <div>
-        <label for="fach" class="block text-sm font-semibold text-slate-300">{{ F.form.subject }}</label>
-        <select id="fach" name="fach" class="field field-dark mt-1 w-full">
-          <option value="">{{ F.form.allSubjects }}</option>
-          {%- for s in catalog.subjects %}<option value="{{ s | tx("de") }}"{{ s | fallbackLang(lang) | safe }}>{{ s | tx(lang) }}</option>{% endfor %}
-        </select>
-      </div>
-      <div>
-        <label for="klasse" class="block text-sm font-semibold text-slate-300">{{ F.form.grade }}</label>
-        <select id="klasse" name="klasse" class="field field-dark mt-1 w-full">
-          <option value="">{{ F.form.allGrades }}</option>
-          {%- for g in catalog.grades %}<option value="{{ g }}">{{ g }}</option>{% endfor %}
-        </select>
-      </div>
+    <form class="mt-8" role="search" aria-label="{{ F.form.label }}" data-search-form hidden>
+      <label for="thema" class="block text-sm font-semibold text-slate-300">{{ F.form.query }}</label>
+      <input id="thema" name="thema" type="search" autocomplete="off" placeholder="{{ F.form.queryPlaceholder }}" class="field field-dark mt-1 w-full">
     </form>
   </div>
 </section>
 
 <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-8">
+
+  {#- Tiles of the subjects with apps (lernapps/apps#1298), most apps first; one shared dashed tile for the others. The script
+      replaces them by the results while there is a query. -#}
+  <section class="mt-2" aria-labelledby="faecher" data-tiles>
+    <h2 id="faecher" class="m-0 text-lg font-bold text-slate-900">{{ F.subjects.headline }}</h2>
+    <ul class="list-none p-0 m-0 mt-3 grid gap-3 grid-cols-1 min-[420px]:grid-cols-2 sm:grid-cols-3">
+      {%- for item in map.catalogSubjects %}
+      {%- set name = item.subject.name | tx(lang) %}
+      <li data-tile data-subject-id="{{ item.subject.id }}" data-subject-name="{{ name }}" data-subject-de="{{ item.subject.name | tx("de") }}" data-subject-count="{{ item.apps.length }}">
+        <a href="{{ ('/subject/' + item.subject.id + '/') | inLang(lang) | url }}" class="tile"><strong{{ item.subject.name | fallbackLang(lang) | safe }}>{{ name }}</strong><span class="text-sm text-slate-600">{{ F.subjects.apps(item.apps.length) }}</span></a>
+      </li>
+      {%- endfor %}
+      <li><a href="{{ '/build/' | inLang(lang) | url }}" class="tile tile-build" data-build-link><strong>{{ F.subjects.buildTile.title }}</strong><span class="text-sm text-slate-600">{{ F.subjects.buildTile.body }}</span></a></li>
+    </ul>
+  </section>
+
   <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm">
     <p class="m-0 font-semibold text-slate-600" aria-live="polite" data-count
-       data-none="{{ F.count["none"] }}" data-one="{{ F.count.one }}" data-many="{{ F.count.many('{n}') }}">{{ F.count.many(catalog.apps.length) }}</p>
-    <p class="m-0 text-slate-600" data-hint hidden>{{ F.hint.text }} <a href="{{ '/build/' | inLang(lang) | url }}" class="font-semibold text-blue-700 underline underline-offset-2 whitespace-nowrap" data-build-link>{{ F.hint.link }} <span aria-hidden="true">→</span></a></p>
+       data-none="{{ F.count["none"] }}" data-one="{{ F.count.one }}" data-many="{{ F.count.many('{n}') }}" data-results-many="{{ F.results.count('{n}', '{k}') }}" data-results-one="{{ F.results.count(1, 1) }}"></p>
+    <p class="m-0 text-slate-600" data-hint hidden>{{ F.hint.text }} <a href="{{ '/build/' | inLang(lang) | url }}" class="font-semibold text-blue-700 underline underline-offset-2" data-build-link>{{ F.hint.link }} <span aria-hidden="true">→</span></a></p>
   </div>
 
-  {#- With a subject chosen, the way to its learning map stands above the results (lernapps/apps#1297); finden.js shows the one that fits. -#}
-  {%- for subject in map.subjects %}
-  <p class="m-0 mt-2" data-map-link="{{ subject.name | tx("de") }}" hidden><a href="{{ ('/map/' + subject.id + '/') | inLang(lang) | url }}" class="font-semibold text-blue-700 underline underline-offset-2">{{ F.mapLink(subject.name | tx(lang)) }} <span aria-hidden="true">→</span></a></p>
-  {%- endfor %}
+  {#- The results for a query: filled in by the script, grouped by subject (a copy of the cards below). -#}
+  <div data-grouped hidden
+       data-hits-many="{{ F.results.hits('{n}') }}" data-more="{{ F.results.more('{n}', '{subject}') }}" data-to-subject="{{ F.results.toSubject('{subject}') }}"
+       data-hit-label="{{ F.results.matchedBlocks }}" data-hit-more="{{ F.results.and('{n}') }}"></div>
 
-  <ul class="list-none p-0 m-0 mt-3 grid gap-4" data-results>
-    {%- for app in catalog.apps %}
-    {{ c.appCard(app) }}
-    {%- endfor %}
-  </ul>
+  {#- Without JS all apps follow the subjects; with JS this list is the source of the results and stays hidden. -#}
+  <section class="mt-10" aria-labelledby="alle" data-all>
+    <h2 id="alle" class="m-0 text-lg font-bold text-slate-900">{{ F.subjects.all(catalog.apps.length) }}</h2>
+    <ul class="list-none p-0 m-0 mt-3 grid gap-4" data-results>
+      {%- for app in catalog.apps %}
+      {{ c.appCard(app) }}
+      {%- endfor %}
+    </ul>
+  </section>
 
   <div class="mt-4 p-5 rounded-xl border border-dashed border-slate-300 grid gap-2" data-empty hidden>
     <h2 class="m-0 text-lg font-bold text-slate-900" data-empty-headline data-searched="{{ F.empty.headlineSearched }}"
@@ -74,6 +78,7 @@ eleventyComputed:
     {%- for paragraph in F.empty.body %}
     <p class="m-0 text-slate-700">{{ paragraph }}</p>
     {%- endfor %}
+    <p class="m-0 text-slate-700">{{ F.empty.maps }} <a href="{{ '/map/' | inLang(lang) | url }}" class="font-semibold text-blue-700 underline underline-offset-2">{{ F.empty.mapsLink }} <span aria-hidden="true">→</span></a></p>
     <div class="mt-2 flex flex-wrap items-center gap-x-5 gap-y-3">
       <a href="{{ '/build/' | inLang(lang) | url }}" class="btn btn-primary" data-build-link>{{ F.empty.build }}</a>
     </div>

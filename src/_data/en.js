@@ -33,19 +33,29 @@ const en = {
     description:
       "Find a learning app for your next lesson or for tonight: free, no sign-up, ready right away.",
     headline: "A learning app for your next lesson",
-    lead: "Free, no sign-up, ready right away. Search by topic and grade.",
+    lead: "Free, no sign-up, ready right away. Search for a topic or choose a subject.",
     parents: "A test tomorrow? Your child can start tonight at the kitchen table.",
     form: {
       label: "Search",
       query: "Topic",
       queryPlaceholder: "e.g. percent or tree diagram",
-      subject: "Subject",
-      allSubjects: "All subjects",
-      grade: "Grade",
-      allGrades: "All grades",
     },
     count: { none: "No app found", one: "1 app", many: (n) => `${n} apps` },
-    matched: "Matches your search:",
+    matched: "Matching pages:",
+    subjects: {
+      headline: "Or choose a subject",
+      apps: (n) => (n === 1 ? "1 app" : `${n} apps`),
+      buildTile: { title: "Build for other subjects", body: "Your subject is missing? Build the first app." },
+      all: (n) => `All ${n} apps`,
+    },
+    results: {
+      count: (n, subjects) => `${n === 1 ? "1 app" : `${n} apps`} in ${subjects === 1 ? "1 subject" : `${subjects} subjects`}`,
+      hits: (n) => (n === 1 ? "1 match" : `${n} matches`),
+      toSubject: (subject) => `All apps in ${subject}`,
+      more: (n, subject) => `${n} more ${n === 1 ? "match" : "matches"} in ${subject}`,
+      matchedBlocks: "Matching building blocks:",
+      and: (n) => `and ${n} more`,
+    },
     searched: { topic: "on “{v}”", subject: "in {v}", grade: "for grade {v}" },
     empty: {
       headline: "There is no app for this yet. Not yet.",
@@ -55,6 +65,8 @@ const en = {
         "The good news: your AI assistant already knows the subject matter. You know what learners in this grade need. Together you build the app, and then everyone finds it here. You don't have to program.",
       ],
       build: "Build an app yourself",
+      maps: "The learning map shows what a subject holds and where an app is still missing.",
+      mapsLink: "To the learning map",
     },
     practice: "Only want to practise for a test with your own material?",
     practiceLink: "Then have a look at Practise",
@@ -93,6 +105,45 @@ const en = {
     },
     // The link to the learning map above the results when a subject is chosen.
     mapLink: (subject) => `See ${subject} on the learning map`,
+  },
+
+  // ── Subject page (lernapps/apps#1298): /en/subject/<id>/ ───────────────────────────
+  subject: {
+    title: (subject) => `${subject}: learning apps · lernapps.net`,
+    description: (subject) => `Learning apps for ${subject}, ordered by the strands of the learning map: free, no sign-up, ready right away.`,
+    back: "All subjects",
+    lead: (subject) => `What you learn in ${subject} and which app helps.`,
+    searchLabel: (subject) => `Search in ${subject}`,
+    searchPlaceholder: "e.g. equation",
+    view: { label: "View", apps: "Apps", map: "Learning map" },
+    bands: { label: "Grade", all: "All grades" },
+    series: {
+      headline: (subject) => `Series in ${subject}`,
+      apps: (n) => `${n} apps`,
+      only: "Only this series",
+      all: "Show all apps",
+    },
+    count: { none: "No app found", many: (n, total) => `${n} of ${total} apps` },
+    groups: {
+      units: "Units across several strands",
+      unitsStrands: "Strands:",
+      none: "Without a place on the learning map",
+      apps: (n) => (n === 1 ? "1 app" : `${n} apps`),
+      strandMap: (strand) => `${strand} on the learning map`,
+    },
+    inBand: {
+      one: "1 building block in {band}:",
+      many: "{n} building blocks in {band}:",
+      blocks: (n) => (n === 1 ? "1 building block:" : `${n} building blocks:`),
+    },
+    map: {
+      gaps: (n) => (n === 1 ? "1 building block of the subject has no app yet." : `${n} building blocks of the subject have no app yet.`),
+      gapsLink: "See the gaps on the learning map",
+      draft: (subject) => `The learning map for ${subject} is a draft. Do you teach the subject? Look through it and tell us what is missing or wrong.`,
+      draftLink: "To the learning map",
+      all: (n, subject) => `All ${n} building blocks of ${subject} on the learning map: what belongs to the subject, what builds on what and where an app is still missing. For teachers and everyone who builds apps.`,
+      allLink: "To the learning map",
+    },
   },
 
   // ── App page ─────────────────────────────────────────────────────────────────────────
@@ -239,6 +290,11 @@ const en = {
         { who: "ki", title: "The AI brings", body: "The subject knowledge and the programming. It plans with you, builds the app and checks it." },
         { who: "la", title: "lernapps.net brings", body: "Templates, rules and checks, so that the app turns out well. And the way to share it with others." },
       ],
+    },
+    gap: {
+      headline: "Find a gap",
+      body: "The learning map shows which building blocks of a subject no app practises yet. Pick one you want to build and tell your assistant.",
+      link: "See the learning map",
     },
     haveApp: "Already have an app?",
     haveAppLink: "Go straight to listing it",

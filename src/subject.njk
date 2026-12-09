@@ -1,0 +1,136 @@
+---
+pagination:
+  data: map.catalogPages
+  size: 1
+  alias: view
+permalink: "/{{ view.l.root }}subject/{{ view.catalog.subject.id }}/index.html"
+layout: base.njk
+scripts: [finden.js]
+eleventyComputed:
+  title: "{{ t.subject.title(view.catalog.subject.name | tx(lang)) }}"
+  description: "{{ t.subject.description(view.catalog.subject.name | tx(lang)) }}"
+---
+{#-
+  The page of a subject (lernapps/apps#1298): its apps in the order of the learning map: unit apps over several strands
+  first, then one group per strand, then the apps without a place on the map. Cards are compact (no summary).
+  Without JS every app is listed in its group. With JS (assets/finden.js): a search in the subject, tabs for the grade
+  band, a filter for a series. The search of the start comes along (?thema=). The ways to the learning map: the pair of
+  links at the top, the line about the gaps, a line for a draft map.
+-#}
+{%- set V = t.subject %}
+{%- set F = t.find %}
+{%- set catalog = view.catalog %}
+{%- set subject = catalog.subject %}
+{%- set name = subject.name | tx(lang) %}
+{%- import "components.njk" as c with context %}
+<section class="bg-slate-900 text-white">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-6 pb-10">
+    <a href="{{ '/' | inLang(lang) | url }}" class="text-sm text-slate-300 hover:text-white">← {{ V.back }}</a>
+    <h1 class="m-0 mt-3 font-extrabold leading-tight tracking-tight" style="font-size: clamp(1.75rem, 5vw, 2.75rem);"{{ subject.name | fallbackLang(lang) | safe }}>{{ name }}</h1>
+    <p class="m-0 mt-2 text-lg text-slate-300">{{ V.lead(name) }}</p>
+    <nav class="mt-4" aria-label="{{ V.view.label }}">
+      <ul class="list-none p-0 m-0 flex flex-wrap gap-2">
+        <li><a href="{{ ('/subject/' + subject.id + '/') | inLang(lang) | url }}" class="btn btn-primary" aria-current="page">{{ V.view.apps }}</a></li>
+        <li><a href="{{ ('/map/' + subject.id + '/') | inLang(lang) | url }}" class="btn btn-secondary">{{ V.view.map }}</a></li>
+      </ul>
+    </nav>
+    <form class="mt-6" role="search" aria-label="{{ F.form.label }}" data-search-form hidden>
+      <label for="thema" class="block text-sm font-semibold text-slate-300">{{ V.searchLabel(name) }}</label>
+      <input id="thema" name="thema" type="search" autocomplete="off" placeholder="{{ V.searchPlaceholder }}" class="field field-dark mt-1 w-full">
+    </form>
+  </div>
+</section>
+
+<div class="max-w-4xl mx-auto px-4 sm:px-6 pt-6 pb-4" data-subject-page="{{ subject.id }}" data-subject-name="{{ name }}"
+     data-bands="{{ catalog.bands | join(' ') }}"
+     data-apps-one="{{ V.groups.apps(1) }}" data-apps-many="{{ V.groups.apps('{n}') }}"
+     data-in-one="{{ V.inBand.one }}" data-in-many="{{ V.inBand.many }}" data-more="{{ F.place.more('{n}') }}"
+     data-hit-label="{{ F.results.matchedBlocks }}" data-hit-more="{{ F.results.and('{n}') }}">
+  {#- The ways to the learning map: gaps and, for a draft, the invitation to teachers. -#}
+  {%- if catalog.gaps or subject.status == "draft" %}
+  <div class="grid gap-1 text-sm text-slate-700">
+    {%- if catalog.gaps %}
+    <p class="m-0">{{ V.map.gaps(catalog.gaps) }} <a href="{{ ('/map/' + subject.id + '/#luecken') | inLang(lang) | url }}" class="font-semibold text-blue-700 underline underline-offset-2">{{ V.map.gapsLink }} <span aria-hidden="true">→</span></a></p>
+    {%- endif %}
+    {%- if subject.status == "draft" %}
+    <p class="m-0">{{ V.map.draft(name) }} <a href="{{ ('/map/' + subject.id + '/') | inLang(lang) | url }}" class="font-semibold text-blue-700 underline underline-offset-2">{{ V.map.draftLink }} <span aria-hidden="true">→</span></a></p>
+    {%- endif %}
+  </div>
+  {%- endif %}
+
+  {%- if catalog.bands.length > 1 %}
+  <div class="mt-4 flex flex-wrap gap-2" role="group" aria-label="{{ V.bands.label }}" data-band-tabs hidden>
+    <button type="button" class="btn btn-secondary" data-band="" aria-pressed="true">{{ V.bands.all }}</button>
+    {%- for band in catalog.bands %}
+    <button type="button" class="btn btn-secondary" data-band="{{ ['5-6', '7-8', '9-10'].indexOf(band) }}" aria-pressed="false">{{ band | bandLabel(subject, lang) }}</button>
+    {%- endfor %}
+  </div>
+  {%- endif %}
+
+  {%- if catalog.series.length %}
+  <section class="mt-6" aria-labelledby="reihen">
+    <h2 id="reihen" class="m-0 text-lg font-bold text-slate-900">{{ V.series.headline(name) }}</h2>
+    <ul class="list-none p-0 m-0 mt-2 grid gap-2">
+      {%- for s in catalog.series %}
+      <li class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 p-3 rounded-xl border border-blue-200 bg-blue-50" data-series-row="{{ s.id }}">
+        <div class="min-w-0">
+          <p class="m-0"><a href="{{ ('/series/' + s.id + '/') | inLang(lang) | url }}" class="font-bold text-slate-900 underline underline-offset-2"{{ s.title | fallbackLang(lang) | safe }}>{{ s.title | tx(lang) }}</a> <span class="text-sm text-slate-600">· {{ V.series.apps(s.count) }}</span></p>
+          {%- if s.summary %}
+          <p class="m-0 mt-1 text-sm text-slate-700"{{ s.summary | fallbackLang(lang) | safe }}>{{ s.summary | tx(lang) }}</p>
+          {%- endif %}
+        </div>
+        <button type="button" class="btn btn-secondary" data-series-filter="{{ s.id }}" data-only="{{ V.series.only }}" data-all="{{ V.series.all }}" aria-pressed="false" hidden>{{ V.series.only }}</button>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+
+  <p class="m-0 mt-6 text-sm font-semibold text-slate-600" aria-live="polite" data-count
+     data-none="{{ V.count["none"] }}" data-many="{{ V.count.many('{n}', '{total}') }}" data-total="{{ catalog.apps.length }}">{{ V.count.many(catalog.apps.length, catalog.apps.length) }}</p>
+
+
+  {%- if catalog.units.length %}
+  <section class="mt-6" data-group aria-labelledby="g-units">
+    <h2 id="g-units" class="m-0 text-xl font-bold text-slate-900">{{ V.groups.units }} <span class="text-sm font-normal text-slate-600" data-group-count>· {{ V.groups.apps(catalog.units.length) }}</span></h2>
+    <ul class="list-none p-0 m-0 mt-3 grid gap-4">
+      {%- for app in catalog.units %}{{ c.appCard(app, true) }}{% endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+  {%- for g in catalog.strands %}
+  <section class="mt-6" data-group aria-labelledby="g-{{ g.strand.id }}">
+    <h2 id="g-{{ g.strand.id }}" class="m-0 text-xl font-bold text-slate-900"><a href="{{ ('/map/' + subject.id + '/' + g.strand.id + '/') | inLang(lang) | url }}" class="text-inherit underline underline-offset-2 hover:text-blue-700" title="{{ V.groups.strandMap(g.strand.name | tx(lang)) }}"{{ g.strand.name | fallbackLang(lang) | safe }}>{{ g.strand.name | tx(lang) }}</a> <span class="text-sm font-normal text-slate-600" data-group-count>· {{ V.groups.apps(g.apps.length) }}</span></h2>
+    <ul class="list-none p-0 m-0 mt-3 grid gap-4">
+      {%- for app in g.apps %}{{ c.appCard(app, true) }}{% endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+  {%- if catalog.unplaced.length %}
+  <section class="mt-6" data-group aria-labelledby="g-none">
+    <h2 id="g-none" class="m-0 text-xl font-bold text-slate-900">{{ V.groups["none"] }} <span class="text-sm font-normal text-slate-600" data-group-count>· {{ V.groups.apps(catalog.unplaced.length) }}</span></h2>
+    <ul class="list-none p-0 m-0 mt-3 grid gap-4">
+      {%- for app in catalog.unplaced %}{{ c.appCard(app, true) }}{% endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+
+  <div class="mt-4 p-5 rounded-xl border border-dashed border-slate-300 grid gap-2" data-empty hidden>
+    <h2 class="m-0 text-lg font-bold text-slate-900" data-empty-headline data-searched="{{ F.empty.headlineSearched }}"
+        data-topic="{{ F.searched.topic }}" data-subject="{{ F.searched.subject }}" data-grade="{{ F.searched.grade }}">{{ F.empty.headline }}</h2>
+    {%- for paragraph in F.empty.body %}
+    <p class="m-0 text-slate-700">{{ paragraph }}</p>
+    {%- endfor %}
+    <p class="m-0 text-slate-700">{{ F.empty.maps }} <a href="{{ ('/map/' + subject.id + '/') | inLang(lang) | url }}" class="font-semibold text-blue-700 underline underline-offset-2">{{ F.empty.mapsLink }} <span aria-hidden="true">→</span></a></p>
+    <div class="mt-2 flex flex-wrap items-center gap-x-5 gap-y-3">
+      <a href="{{ '/build/' | inLang(lang) | url }}" class="btn btn-primary" data-build-link>{{ F.empty.build }}</a>
+    </div>
+  </div>
+
+  <p class="m-0 mt-8 text-slate-700">{{ V.map.all(subject.competencies.length, name) }} <a href="{{ ('/map/' + subject.id + '/') | inLang(lang) | url }}" class="font-semibold text-blue-700 underline underline-offset-2">{{ V.map.allLink }} <span aria-hidden="true">→</span></a></p>
+
+  <div class="mt-8 p-5 rounded-xl border border-slate-200 bg-white flex flex-wrap items-center gap-x-6 gap-y-3" data-build>
+    <p class="m-0 text-slate-700 flex-1 min-w-0 basis-80"><strong class="text-slate-900">{{ F.build.headline }}</strong> {{ F.build.body }}</p>
+    <a href="{{ '/build/' | inLang(lang) | url }}" class="btn btn-primary" data-build-link>{{ F.build.link }}</a>
+  </div>
+</div>
