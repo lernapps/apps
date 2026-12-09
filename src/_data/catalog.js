@@ -87,7 +87,7 @@ async function build() {
   // The subject of an entry is a subject of the learning map, by its id; the catalog shows its name from the map.
   const subjectNames = new Map(loadMap().map((s) => [s.id, s.name]));
   // The series of the entries (series/<id>.yaml); an entry names its series by id.
-  const allSeries = loadSeries();
+  const allSeries = loadSeries(process.env.LERNAPPS_SERIES ?? "series"); // LERNAPPS_SERIES: another folder (the tests)
   for (const file of readdirSync(DIR).filter((f) => f.endsWith(".yaml")).sort()) {
     const id = file.replace(/\.yaml$/, "");
     const entry = check(id, load(readFileSync(join(DIR, file), "utf8")));

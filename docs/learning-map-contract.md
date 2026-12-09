@@ -294,7 +294,7 @@ has no edges and comes last, by title. With `order`, that list is the order and 
 
 **The series page** is `/apps/series/<id>/` (`/apps/en/series/<id>/`): the apps as a numbered list in this order, in groups
 by earliest grade band, each with a start link; `?from=<app id>` marks the app the learner comes from (a script reads
-the address; nothing is stored; the page is complete without it); the concept below, collapsed. Cards, app pages and
+the address; nothing is stored; the page is complete without it); below it a collapsed part for teachers and parents: the `concept` when there is one, and always a fixed text on how the order comes about (or that the series set it itself). Cards, app pages and
 this page's list link to it.
 
 **The file an explainer reads** is `/apps/next/<id>.json`, one per listed app, written with every build:

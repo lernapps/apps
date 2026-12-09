@@ -30,7 +30,7 @@ eleventyComputed:
 
   <section aria-labelledby="apps" class="flex flex-col gap-4">
     <h2 id="apps" class="m-0 text-xl font-bold text-slate-900">{{ S.listHeadline }}</h2>
-    <p class="m-0 text-sm text-slate-600">{{ S.count(item.count) }}. {{ S.orderNote if not item.order else "" }}</p>
+    <p class="m-0 text-slate-700">{{ S.intro }}</p>
     {%- for group in item.groups %}
     <div class="flex flex-col gap-2">
       <h3 class="m-0 text-base font-semibold text-slate-700">{{ (group.band | bandLabel(mapSubject, lang)) if group.band else S.noBand }}</h3>
@@ -55,10 +55,11 @@ eleventyComputed:
     {%- endfor %}
   </section>
 
-  {%- if item.hasConcept %}
   <details class="panel">
-    <summary class="cursor-pointer font-semibold text-slate-800">{{ S.conceptSummary }}</summary>
+    <summary class="cursor-pointer font-semibold text-slate-800">{{ S.conceptSummary if item.hasConcept else S.orderSummary }}</summary>
+    {%- if item.hasConcept %}
     <div class="prose mt-3 max-w-none"{{ item.conceptLang[lang] | safe }}>{{ item.concept[lang] | safe }}</div>
+    {%- endif %}
+    <p class="m-0 mt-3 text-sm text-slate-700">{{ S.orderFixed if item.order else S.orderExplain }}</p>
   </details>
-  {%- endif %}
 </div>

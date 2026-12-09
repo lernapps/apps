@@ -222,15 +222,18 @@ const de = {
     appLine: (index, of) => `App ${index} von ${of}`,
     linkLabel: (title) => `Reihe ${title}`,
     listHeadline: "Die Apps der Reihe",
-    count: (n) => `${n} Apps, in der Reihenfolge, in der sie aufeinander aufbauen`,
-    orderNote:
+    intro: "Die Apps bauen aufeinander auf. Apps derselben Klasse kannst du auch in anderer Reihenfolge machen.",
+    // The fixed text for teachers and parents: how the order comes about (always shown, with or without a concept).
+    orderExplain:
       "Die Reihenfolge ergibt sich aus der Lernlandkarte: Eine App steht vor einer anderen, wenn mehr Bausteine der anderen auf ihr aufbauen als umgekehrt. Manche Apps sind voneinander unabhängig. Dann ist die Zahl nur ein Vorschlag.",
+    orderFixed: "Die Reihenfolge hat die Reihe selbst festgelegt; sie ergibt sich nicht aus der Lernlandkarte.",
     noBand: "Ohne Klassenstufe",
     start: "Loslegen",
     details: "Details",
     from: "Von hier kommst du",
     fromHint: "Die markierte App hast du gerade abgeschlossen.",
-    conceptSummary: "Für Lehrkräfte und Eltern: das Konzept der Reihe",
+    conceptSummary: "Für Lehrkräfte und Eltern: das Konzept der Reihe und ihre Reihenfolge",
+    orderSummary: "Für Lehrkräfte und Eltern: wie die Reihenfolge entsteht",
     appLabel: (title) => `Mehr zu ${title}`,
   },
   build: {

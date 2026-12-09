@@ -207,15 +207,18 @@ const en = {
     appLine: (index, of) => `App ${index} of ${of}`,
     linkLabel: (title) => `Series ${title}`,
     listHeadline: "The apps of the series",
-    count: (n) => `${n} apps, in the order in which they build on each other`,
-    orderNote:
+    intro: "The apps build on each other. You can do apps of the same grade in a different order.",
+    // The fixed text for teachers and parents: how the order comes about (always shown, with or without a concept).
+    orderExplain:
       "The order comes from the learning map: an app comes before another when more building blocks of the other build on it than the other way round. Some apps do not depend on each other. Then the number is only a suggestion.",
+    orderFixed: "The series sets the order itself; it does not come from the learning map.",
     noBand: "No grade band",
     start: "Start",
     details: "Details",
     from: "You come from here",
     fromHint: "You have just finished the marked app.",
-    conceptSummary: "For teachers and parents: the concept of the series",
+    conceptSummary: "For teachers and parents: the concept of the series and its order",
+    orderSummary: "For teachers and parents: how the order comes about",
     appLabel: (title) => `More about ${title}`,
   },
   build: {
