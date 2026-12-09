@@ -11,7 +11,30 @@ Die Übersicht über die Explainer im Katalog verbessern (Auftrag Owner, 2026-12
 Erster Schritt: mindestens zwei Vorschläge mit Mock-up und den nötigen Änderungen am Modell. Noch keine Umsetzung.
 
 ## Key Decisions
-*Noch keine. Der Owner wählt zwischen den Vorschlägen.*
+Aus den Kommentaren des Owners am Konzept Teil 2 (2026-12-09). Die Wahl des Gesamtwegs steht noch aus.
+
+### KD-01: Die Folge einer Reihe kommt aus der Karte (Vorschlag Owner, geprüft)
+App A steht vor App B, wenn mehr Bausteine von B auf A aufbauen als umgekehrt; nur Apps derselben Reihe zählen.
+Geprüft an Mathekarte und Millbrook: je 15 von 17 Apps haben eine Nachfolgerin, kein Kreis, 2 fachliche Enden je
+Reihe. Keine von Hand gepflegte Reihenfolge; `series.part` und `series.of` können entfallen.
+
+### KD-02: „Weiter“ ist eine Auswahl aller Nachfolgerinnen (Owner)
+Am Ende des Explainers: Auswahl mit allen Nachfolgerinnen der Reihe, die früheste Klassenstufe vorgewählt, bei
+Gleichstand die mit den meisten Verbindungen. Meine Festlegung, noch nicht bestätigt: eine Nachfolgerin → direkt im
+Knopf; keine → nur der Link zur Reihe.
+
+### KD-03: Mit „Karten“ sind die Lernlandkarten gemeint (Owner)
+
+### Vorschläge, noch nicht entschieden
+- Der Explainer liest seine Nachbarn zur Laufzeit aus `/apps/next/<id>.json`, die der Katalog bei jedem Bau schreibt
+  (gleiche Herkunft wie die Kopie). Alternative: beim Bau der Kopie mitgeben und betroffene Kopien neu bauen.
+- Die Seite der Reihe bekommt ein kleines Schema `series.v1` (`title`, `subject`, `summary`), ohne Liste der Apps;
+  der Eintrag nennt `series: <id>`.
+- Fach-Fokus (Wunsch Owner): Start des Katalogs zeigt Suche und Fächer; die Fachseite ist Katalog und Karte des Fachs
+  in einem (Suche im Fach, Klasse, Apps nach Strang, Reihe als Einstieg). Offen: Adresse (`/apps/map/<fach>/` oder
+  neu) und ob Fächer ohne App auf dem Start stehen.
+- Fächer mit `explainerFocus: competency` (Englisch, DaF …) gruppieren nach Klassenstufe statt nach Strang, weil
+  8 von 17 Millbrook-Apps und 2 von 5 DaF-Apps keinen einzelnen Strang haben.
 
 ## Notes
 - Mock-ups und Vergleich: https://claude.ai/artifact/2mgshwm4ybhvDVfNMwzEKM (Vorschlag A „Reihe als Lernweg“,
