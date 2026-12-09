@@ -120,6 +120,26 @@ describe("the app page", () => {
     await page.context().close();
   });
 
+  test("list and locator never overlap, and the list keeps 240 px, between 320 and 1100 px", async () => {
+    // The built folder has no uno.css, so the gutters of the page are missing and the section is wider than on the site;
+    // the rule under test (.where, .where-list, .loc-wide in apps.css) does not use utilities. It must stack the locator
+    // below the list wherever the list would stay narrower than 20rem.
+    for (const width of [320, 393, 430, 600, 768, 1100]) {
+      const page = await open("mathe-algebra/", { viewport: { width, height: 900 } });
+      const list = await page.locator(".where-list").boundingBox();
+      const locator = await page.locator(".loc-wrap").boundingBox();
+      const apart = list.x + list.width <= locator.x + 0.5 || locator.x + locator.width <= list.x + 0.5 || list.y + list.height <= locator.y + 0.5;
+      assert.ok(apart, `${width} px: the rectangles overlap: ${JSON.stringify([list, locator])}`);
+      assert.ok(list.width >= 240, `${width} px: the list is ${list.width} px wide`);
+      // The strands' names stay in their own column.
+      for (const name of await page.locator(".loc-name").all()) {
+        const box = await name.boundingBox();
+        assert.ok(box.x >= locator.x - 1 && box.x + box.width <= locator.x + locator.width + 1, `${width} px: a name leaves the locator`);
+      }
+      await page.context().close();
+    }
+  });
+
   test("it comes right after the header, before the fitness", async () => {
     const page = await open("mathe-algebra/");
     const karte = await page.locator("#karte").boundingBox();
