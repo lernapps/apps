@@ -88,6 +88,11 @@ Stand 2026-12-09, 12:00 UTC: alle drei PRs beim Owner zum Review, CI grün, an d
   weitergegeben. Für Reviews: `last-modified` der Vorschau prüfen, bevor man ihr glaubt.
 - Offen beim Owner: Zugriff auf lernapps/app-templates und lernapps/tooling (Teil B von #1299); eigenes Issue für
   den Überlauf der App-Seite bei 320 px (12 px, Ursache ungeklärt: Link-Feld oder Abschnitt „Wo die App steht“).
+Stand 2026-12-09, 12:50 UTC: Der Owner hat alle drei PRs freigegeben („Passt alles. PRs mergen“). Gemergt per Squash:
+#1300 → 142e15a, #1301 → f6850fe, #1302 → 1abd001. #1297 und #1298 sind geschlossen. #1299 wurde beim Merge von
+#1301 mitgeschlossen und wieder geöffnet, weil Teil B (Laufzeit in app-templates) und das Issue in tooling offen sind.
+Nach dem Squash von #1300 hatten #1301 und #1302 Konflikte mit `main`; beide Sessions haben `main` eingemergt, #1302
+dabei mit den Reihen abgeglichen (Titel und Kurztext aus der Datei der Reihe, Link zur Seite der Reihe).
 - #1299 Teil B und das Issue in lernapps/tooling: blockiert. `add_repo` mit Schreibzugriff auf lernapps/tooling
   wurde in der Session und in dieser Session abgelehnt (Berechtigungsprüfung). Entscheidung des Owners nötig.
 
