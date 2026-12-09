@@ -40,6 +40,16 @@ Bausteine haben; eine App gehört zu höchstens einer Reihe.
 Der Owner hat dafür eine eigene Session starten lassen (Sonnet): session_016NmpwdX3LHVdnUiFZ7f3Vh. Messung eines
 Laufs von `pages.yml`: 10 min 43 s, davon Bau und Prüfung der Seite 1 min 5 s. Nicht Teil dieses Vorhabens.
 
+### KD-07: Die Lernlandkarte bleibt unter `/apps/map/`; die Fachseite bekommt eine eigene Adresse (Owner, 2026-12-09)
+Hauptadressaten der Karte sind Lehrkräfte und Creators (Owner). Die Karte wird nicht umgebaut und nicht umgezogen
+(Adressen stehen in Explainern, `llms.txt`, JSON; GitHub Pages hat keine Weiterleitung). Neu ist eine Fachseite für
+Suchende, `/apps/fach/<fach>/` (offen: `fach` oder englisch `subject`), und bessere Wege zur Karte: Reiter auf der
+Fachseite, „Wo die App steht“, Schritt „Finde eine Lücke“ auf `/apps/build/`, Suche ohne Treffer.
+
+### KD-08: Start des Katalogs: Suche und Fächer mit Apps (Owner)
+Fächer ohne App stehen nicht einzeln da, sondern als eine gemeinsame gestrichelte Kachel „Für andere Fächer bauen“.
+Bedienbares Mock-up mit echten Daten im Konzept Teil 2, Abschnitt „Mock-up: Suche und Fach-Fokus“.
+
 ### Vorschläge, noch nicht entschieden
 - Fach-Fokus (Wunsch Owner): Start des Katalogs zeigt Suche und Fächer; die Fachseite ist Katalog und Karte des Fachs
   in einem (Suche im Fach, Klasse, Apps nach Strang, Reihe als Einstieg). Offen: Adresse (`/apps/map/<fach>/` oder
@@ -76,6 +86,9 @@ Laufs von `pages.yml`: 10 min 43 s, davon Bau und Prüfung der Seite 1 min 5 s. 
     Ansicht; Reiter „Nach Fach und Klasse stöbern“ im Kopf des Katalogs.
   - Annahme: Mit „Karten“ meint der Owner die Lernlandkarten. Vorgeschlagene Folge: 1 einfacher Weg, 2 Karte zuerst
     mit Apps, 3 Reihe für Lernende (betrifft app-templates und die Einträge).
+- Nebenbefund: `map` fehlt in `SITE_PATHS` (`schemas/reserved.js`); ein Eintrag mit der Id `map` würde mit der Karte
+  kollidieren. Mit `fach`/`subject`, `reihe`/`series` und `next` zusammen ergänzen.
+- lernapps/docs, lernapps/app-templates und lernapps/tooling lassen sich mit `add_repo` anhängen (list_repos).
 - Offen: Einordnung in Plattform-Design und Architektur (lernapps/docs, Skill pdt) – das Repository ist in dieser
   Sitzung nicht erreichbar. Vor der Umsetzung nachholen.
 - Lokal bauen ohne Netz zu lernapps.net: Seitenlisten aus `gh-pages` holen und `LERNAPPS_PAGES=<dir> npm run build`.
