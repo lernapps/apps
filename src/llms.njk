@@ -19,7 +19,7 @@ Startseite: {{ site.origin }}{{ '/' | url }}
 Der Katalog hat auf der [Startseite]({{ site.origin }}{{ '/' | url }}) eine Suche über alle Fächer (sie findet auch Bausteine der Lernlandkarte,
 mit `?thema=<Suchwort>`) und eine Kachel je Fach, das Apps hat. Jedes Fach hat eine eigene Seite unter
 `{{ site.origin }}{{ '/subject/' | url }}<fach>/` (zum Beispiel `mathematik`): Die Apps stehen dort in der Reihenfolge der Lernlandkarte, nach Strängen,
-mit Suche, Klassenstufe und Reihe als Filter.
+mit Suche, Klassenstufe und Serie als Filter.
 Jede App hat eine eigene Seite mit Beschreibung, Themen und Link zur App unter `{{ site.origin }}{{ '/' | url }}<id>/`.
 Die englische Fassung liegt unter [{{ site.origin }}{{ '/en/' | url }}]({{ site.origin }}{{ '/en/' | url }}).
 
@@ -36,19 +36,19 @@ mit ihren Einordnungen):
 Die Karte im Katalog und die Seite einer App zeigen, wo die App steht: je Strang und Richtstufe, wie viele Bausteine sie übt,
 dazu die Apps, auf denen sie aufbaut und die danach passen. Das folgt aus den Bausteinen, die ihre Seiten nennen; im Eintrag steht davon nichts.
 
-## Reihen
+## Serien
 
-Apps, die zusammengehören, bilden eine Reihe (z. B. Mathekarte, Millbrook). Eine Reihe ist eine Datei `series/<id>.yaml`
+Apps, die zusammengehören, bilden eine Serie (z. B. Mathekarte, Millbrook). Eine Serie ist eine Datei `series/<id>.yaml`
 im [Katalog]({{ site.repo }}) (Schema `series.v1`: `title`, `subject`, `summary`, optional `concept` als Markdown und
-`order`); ein Eintrag nennt sie mit `series: <id>`, eine App gehört zu höchstens einer Reihe. Die Reihenfolge steht
+`order`); ein Eintrag nennt sie mit `series: <id>`, eine App gehört zu höchstens einer Serie. Die Reihenfolge steht
 nirgends: Sie folgt aus der Lernlandkarte (App A steht vor App B, wenn mehr Bausteine von B auf A aufbauen als umgekehrt).
 {%- for s in series.list %}
 - [{{ s.title | tx("de") }}]({{ site.origin }}{{ ('/series/' + s.id + '/') | url }}): {{ s.count }} Apps in dieser Reihenfolge
 {%- endfor %}
 
 Eine Lern-App, die als Kopie unter `{{ site.origin }}{{ '/start/<id>/' | url }}` läuft, liest
-`{{ site.origin }}{{ '/next/<id>.json' | url }}`: die Reihe mit Platz der App, die Apps, die danach kommen (`next`, die erste ist
-vorgewählt), und die, auf denen sie aufbaut (`before`). Ohne Reihe stehen dort die Nachbarn im Fach.
+`{{ site.origin }}{{ '/next/<id>.json' | url }}`: die Serie mit Platz der App, die Apps, die danach kommen (`next`, die erste ist
+vorgewählt), und die, auf denen sie aufbaut (`before`). Ohne Serie stehen dort die Nachbarn im Fach.
 Das Format beschreibt der [Vertrag]({{ site.repo }}/blob/main/docs/learning-map-contract.md).
 
 Plant jemand mit dir eine App, wähle einen Strang und Bausteine daraus; eine App bleibt in einem Strang.

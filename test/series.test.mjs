@@ -18,10 +18,10 @@ function seriesDir(files) {
   for (const [name, text] of Object.entries(files)) writeFileSync(join(dir, name), text);
   return dir;
 }
-const ok = "title: S\nsubject: fach\nsummary: Eine Reihe.\n";
+const ok = "title: S\nsubject: fach\nsummary: Eine Serie.\n";
 
 test("a series file is read by its id; title and summary may be a text per language", () => {
-  const dir = seriesDir({ "s.yaml": "title: { de: Reihe, en: Series }\nsubject: fach\nsummary: Kurz.\nconcept: |\n  Ein *Konzept*.\n" });
+  const dir = seriesDir({ "s.yaml": "title: { de: Serie, en: Series }\nsubject: fach\nsummary: Kurz.\nconcept: |\n  Ein *Konzept*.\n" });
   try {
     const all = loadSeries(dir);
     assert.deepEqual([...all.keys()], ["s"]);

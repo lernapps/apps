@@ -228,7 +228,7 @@ describe("a subject page", () => {
     await page.focus("[data-series-filter]");
     await page.keyboard.press("Enter");
     assert.equal(await page.getAttribute("[data-series-filter]", "aria-pressed"), "true");
-    assert.equal(new URL(page.url()).searchParams.get("reihe"), "millbrook");
+    assert.equal(new URL(page.url()).searchParams.get("serie"), "millbrook");
     await page.keyboard.press("Enter");
     assert.equal(await page.getAttribute("[data-series-filter]", "aria-pressed"), "false");
     await page.close();

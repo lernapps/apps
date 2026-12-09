@@ -49,6 +49,29 @@ describe("series on real data", { skip: !online && "lernapps.net is not reachabl
     assert.deepEqual(mathe.filter((app) => json(app).next.length === 0).includes("mathe-stochastik"), true);
   });
 
+  test("the series Lernlandkarte Informatik has coding and the 12 apps informatik-*, ordered by the map", () => {
+    const apps = listed(read("series/lernlandkarte-informatik/index.html"));
+    assert.equal(apps.length, 13);
+    assert.deepEqual(listed(read("en/series/lernlandkarte-informatik/index.html")), apps);
+    assert.deepEqual(apps.filter((app) => !app.startsWith("informatik-")), ["coding"]);
+    assert.equal(apps.filter((app) => app.startsWith("informatik-")).length, 12);
+    assert.equal("series" in json("typonaut"), false, "typonaut is no member");
+    apps.forEach((app, i) => {
+      assert.equal(json(app).series.index, i + 1, app);
+      assert.equal(json(app).series.of, 13, app);
+      assert.ok(json(app).next.every((n) => apps.some((a) => n.url.endsWith(`/${a}/`))), `${app}: only apps of the series come next`);
+    });
+    assert.equal(apps[0], "informatik-computer");
+    // coding and informatik-algorithmen practise the same six building blocks, but more of algorithmen's build on coding's
+    // (13) than the other way round (6): coding comes first, with no circle and nothing set by hand
+    assert.ok(apps.indexOf("coding") < apps.indexOf("informatik-algorithmen"));
+    assert.deepEqual(json("coding").next.map((n) => n.url.split("/").at(-2)), ["informatik-algorithmen"]);
+    assert.ok(json("informatik-algorithmen").before.some((n) => n.url.endsWith("/coding/")));
+    assert.deepEqual(apps.filter((app) => json(app).next.length === 0), ["informatik-automaten", "informatik-html-css", "informatik-digitale-welt"]);
+    assert.match(read("series/lernlandkarte-informatik/index.html"), /Informatik lernt man am besten, indem man <strong>selbst ausprobiert<\/strong>/);
+    assert.match(read("series/lernlandkarte-informatik/index.html"), /13 Apps für Informatik von Klasse 5 bis 10/);
+  });
+
   test("the file of an app names its successors, the first to preselect, and what it builds on", () => {
     const algebra = json("mathe-algebra");
     assert.equal(algebra.format, 1);
@@ -72,7 +95,7 @@ describe("series on real data", { skip: !online && "lernapps.net is not reachabl
   test("the cards and the app page link the series", () => {
     assert.match(read("index.html"), /href="\/apps\/series\/mathekarte\/"[^>]*>[^]*?Mathekarte \d+\/17/);
     assert.match(read("en/index.html"), /href="\/apps\/en\/series\/millbrook\/"/);
-    assert.match(read("mathe-algebra/index.html"), /href="\/apps\/series\/mathekarte\/"[^>]*>Reihe Mathekarte<\/a> · App 10 von 17/);
+    assert.match(read("mathe-algebra/index.html"), /href="\/apps\/series\/mathekarte\/"[^>]*>Serie Mathekarte<\/a> · App 10 von 17/);
     assert.match(read("en/mathe-algebra/index.html"), /Series Mathekarte<\/a> · App 10 of 17/);
   });
 
