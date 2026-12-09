@@ -68,8 +68,8 @@ eleventyComputed:
   {%- endif %}
 
   {%- if catalog.series.length %}
-  <section class="mt-6" aria-labelledby="reihen">
-    <h2 id="reihen" class="m-0 text-lg font-bold text-slate-900">{{ V.series.headline(name) }}</h2>
+  <section class="mt-6" aria-labelledby="serien">
+    <h2 id="serien" class="m-0 text-lg font-bold text-slate-900">{{ V.series.headline(name) }}</h2>
     <ul class="list-none p-0 m-0 mt-2 grid gap-2">
       {%- for s in catalog.series %}
       <li class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 p-3 rounded-xl border border-blue-200 bg-blue-50" data-series-row="{{ s.id }}">

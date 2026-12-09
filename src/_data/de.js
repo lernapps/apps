@@ -99,9 +99,9 @@ const de = {
     cardLink: (title) => `Mehr zu ${title}`,
     start: "Loslegen",
     details: "Details, Eignung & QR-Code",
-    // The series of an app (entry field series): "Millbrook 2/6", spoken "Reihe Millbrook, App 2 von 6".
+    // The series of an app (entry field series): "Millbrook 2/6", spoken "Serie Millbrook, App 2 von 6".
     seriesMark: (index, of) => `${index}/${of}`,
-    seriesSpoken: (title, index, of) => `Reihe ${title}, App ${index} von ${of}`,
+    seriesSpoken: (title, index, of) => `Serie ${title}, App ${index} von ${of}`,
     // Where an app stands in its subject (lernapps/apps#1297): the locator (strands × grade bands) and the line below the
     // summary. A cell is light for 1 to 3 building blocks of the app, strong for 4 or more.
     place: {
@@ -130,9 +130,9 @@ const de = {
     view: { label: "Ansicht", apps: "Apps", map: "Lernlandkarte" },
     bands: { label: "Klasse", all: "Alle Klassen" },
     series: {
-      headline: (subject) => `Reihen in ${subject}`,
+      headline: (subject) => `Serien in ${subject}`,
       apps: (n) => `${n} Apps`,
-      only: "Nur diese Reihe",
+      only: "Nur diese Serie",
       all: "Alle Apps zeigen",
     },
     count: { none: "Keine App gefunden", many: (n, total) => `${n} von ${total} Apps` },
@@ -273,17 +273,17 @@ const de = {
   // ── Bauen: the creator's entry point to building an app with the tooling (site.tooling) ──────
   // A series of apps (lernapps/apps#1299): its page /series/<id>/ and the line on an app's page.
   series: {
-    title: (name) => `Reihe ${name}`,
-    description: (name, count) => `Die ${count} Apps der Reihe ${name} in der Reihenfolge, in der sie aufeinander aufbauen.`,
+    title: (name) => `Serie ${name}`,
+    description: (name, count) => `Die ${count} Apps der Serie ${name} in der Reihenfolge, in der sie aufeinander aufbauen.`,
     back: "Alle Apps",
     appLine: (index, of) => `App ${index} von ${of}`,
-    linkLabel: (title) => `Reihe ${title}`,
-    listHeadline: "Die Apps der Reihe",
+    linkLabel: (title) => `Serie ${title}`,
+    listHeadline: "Die Apps der Serie",
     intro: "Die Apps bauen aufeinander auf. Apps derselben Klasse kannst du auch in anderer Reihenfolge machen.",
     // The fixed text for teachers and parents: how the order comes about (always shown, with or without a concept).
     orderExplain:
       "Die Reihenfolge ergibt sich aus der Lernlandkarte: Eine App steht vor einer anderen, wenn mehr Bausteine der anderen auf ihr aufbauen als umgekehrt. Manche Apps sind voneinander unabhängig. Dann ist die Zahl nur ein Vorschlag.",
-    orderFixed: "Die Reihenfolge hat die Reihe selbst festgelegt; sie ergibt sich nicht aus der Lernlandkarte.",
+    orderFixed: "Die Reihenfolge hat die Serie selbst festgelegt; sie ergibt sich nicht aus der Lernlandkarte.",
     filterLabel: "Nach Klasse filtern",
     allGrades: "Alle Klassen",
     shown: (shown, all) => `${shown} von ${all} Apps`,
@@ -291,7 +291,7 @@ const de = {
     details: "Details",
     from: "Von hier kommst du",
     fromHint: "Die markierte App hast du gerade abgeschlossen.",
-    conceptSummary: "Für Lehrkräfte und Eltern: das Konzept der Reihe und ihre Reihenfolge",
+    conceptSummary: "Für Lehrkräfte und Eltern: das Konzept der Serie und ihre Reihenfolge",
     orderSummary: "Für Lehrkräfte und Eltern: wie die Reihenfolge entsteht",
     appLabel: (title) => `Mehr zu ${title}`,
   },

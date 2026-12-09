@@ -60,7 +60,7 @@ test("HTML in a concept is shown as text, not as an element; an image is not ren
 });
 
 test("the part for teachers and parents is there with and without a concept, with the fixed text on the order", () => {
-  assert.match(read("series/millbrook/index.html"), /Für Lehrkräfte und Eltern: das Konzept der Reihe und ihre Reihenfolge[^]*Die Reihenfolge ergibt sich aus der Lernlandkarte/);
+  assert.match(read("series/millbrook/index.html"), /Für Lehrkräfte und Eltern: das Konzept der Serie und ihre Reihenfolge[^]*Die Reihenfolge ergibt sich aus der Lernlandkarte/);
   const without = read("series/mathekarte/index.html");
   assert.match(without, /Für Lehrkräfte und Eltern: wie die Reihenfolge entsteht[^]*Die Reihenfolge ergibt sich aus der Lernlandkarte/);
   assert.doesNotMatch(without, /class="prose/);

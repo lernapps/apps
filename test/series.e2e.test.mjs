@@ -72,7 +72,7 @@ describe("series on real data", { skip: !online && "lernapps.net is not reachabl
   test("the cards and the app page link the series", () => {
     assert.match(read("index.html"), /href="\/apps\/series\/mathekarte\/"[^>]*>[^]*?Mathekarte \d+\/17/);
     assert.match(read("en/index.html"), /href="\/apps\/en\/series\/millbrook\/"/);
-    assert.match(read("mathe-algebra/index.html"), /href="\/apps\/series\/mathekarte\/"[^>]*>Reihe Mathekarte<\/a> · App 10 von 17/);
+    assert.match(read("mathe-algebra/index.html"), /href="\/apps\/series\/mathekarte\/"[^>]*>Serie Mathekarte<\/a> · App 10 von 17/);
     assert.match(read("en/mathe-algebra/index.html"), /Series Mathekarte<\/a> · App 10 of 17/);
   });
 
