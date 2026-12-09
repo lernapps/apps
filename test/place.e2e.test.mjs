@@ -67,7 +67,7 @@ describe("the card in the catalog", () => {
   });
 
   test("the locator is turned like the map: a column per strand, a row per grade band, the earliest on top", async () => {
-    const page = await open("");
+    const page = await open("", { javaScriptEnabled: false });
     const locator = card(page, "mathe-algebra").getByRole("img");
     // mathematik has 5 strands; mathe-algebra practises one block in 5/6 and nine in 7/8 of its strand (the third).
     const cells = await locator.locator("i").evaluateAll((list) => list.map((e) => ({ cls: e.className, ...e.getBoundingClientRect().toJSON() })));
@@ -84,7 +84,7 @@ describe("the card in the catalog", () => {
   });
 
   test("the locators stay within the page at 320 px (the fixtures have subjects of up to 5 strands; 11 is checked by hand)", async () => {
-    const page = await open("", { viewport: { width: 320, height: 800 } });
+    const page = await open("", { javaScriptEnabled: false, viewport: { width: 320, height: 800 } });
     const widest = await page.locator(".loc-wrap").evaluateAll((list) => Math.max(...list.map((e) => e.getBoundingClientRect().right)));
     assert.ok(widest <= 320, `a locator reaches ${widest} px`);
     await page.context().close();
