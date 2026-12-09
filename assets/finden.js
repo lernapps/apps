@@ -180,7 +180,7 @@ function subjectPage() {
   const seriesButtons = [...document.querySelectorAll("[data-series-filter]")];
   const groups = [...document.querySelectorAll("[data-group]")];
   let band = params.get("band") ?? "";
-  let series = params.get("reihe") ?? "";
+  let series = params.get("serie") ?? "";
   if (!bandButtons.some((b) => b.dataset.band === band)) band = "";
   if (!seriesButtons.some((b) => b.dataset.seriesFilter === series)) series = "";
 
@@ -244,7 +244,7 @@ function subjectPage() {
     const next = new URLSearchParams();
     if (query) next.set("thema", query);
     if (band !== "") next.set("band", band);
-    if (series) next.set("reihe", series);
+    if (series) next.set("serie", series);
     history.replaceState(null, "", next.size ? `?${next}` : location.pathname);
     carryToBuild(query, d.subjectName);
   };
