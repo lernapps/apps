@@ -31,28 +31,33 @@ eleventyComputed:
   <section aria-labelledby="apps" class="flex flex-col gap-4">
     <h2 id="apps" class="m-0 text-xl font-bold text-slate-900">{{ S.listHeadline }}</h2>
     <p class="m-0 text-slate-700">{{ S.intro }}</p>
-    {%- for group in item.groups %}
-    <div class="flex flex-col gap-2">
-      <h3 class="m-0 text-base font-semibold text-slate-700">{{ (group.band | bandLabel(mapSubject, lang)) if group.band else S.noBand }}</h3>
-      <ol class="list-none p-0 m-0 flex flex-col gap-3" start="{{ group.items[0].index }}">
-        {%- for entry in group.items %}{% set app = entry.app %}
-        <li class="series-app bg-white rounded-xl border border-slate-200 shadow-sm p-4" value="{{ entry.index }}" data-series-app="{{ app.id }}">
-          <p class="series-from m-0 mb-2 text-sm font-semibold text-blue-800" hidden>{{ S.from }}. {{ S.fromHint }}</p>
-          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <span class="font-bold text-slate-500" aria-hidden="true">{{ entry.index }}.</span>
-            <h4 class="m-0 text-lg font-bold text-slate-900"{{ app.title | fallbackLang(lang) | safe }}><a href="{{ ('/' + app.id + '/') | inLang(lang) | url }}" class="no-underline text-inherit hover:underline underline-offset-2" aria-label="{{ S.appLabel(app.title | tx(lang)) }}"><span class="sr-only">{{ entry.index }}. </span>{{ app.title | tx(lang) }}</a></h4>
-            <span class="text-sm text-slate-600">{{ app.grades | gradeLabel(lang) }}</span>
-          </div>
-          <p class="m-0 mt-1 text-slate-700"{{ app.summary | fallbackLang(lang) | safe }}>{{ app.summary | tx(lang) }}</p>
-          <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
-            <a href="{{ app.startUrl | tx(lang) }}" target="_blank" rel="noopener" class="btn btn-primary" data-la-count="app/{{ app.id }}">{{ S.start }} <span aria-hidden="true">→</span></a>
-            <a href="{{ ('/' + app.id + '/') | inLang(lang) | url }}" class="text-sm font-medium text-slate-600 hover:text-slate-900 underline underline-offset-2">{{ S.details }}</a>
-          </div>
-        </li>
+    {#- The filter by grade needs JavaScript (assets/series.js shows it); without, the whole list stands. -#}
+    <div class="series-filter flex flex-col gap-2" data-series-filter hidden data-count-text="{{ S.shown('%1', '%2') }}">
+      <div role="group" aria-label="{{ S.filterLabel }}" class="flex flex-wrap gap-2">
+        <button type="button" class="map-filter" data-band="" aria-pressed="true">{{ S.allGrades }}</button>
+        {%- for band in item.bands %}
+        <button type="button" class="map-filter" data-band="{{ band }}" aria-pressed="false">{{ band | bandLabel(mapSubject, lang) }}</button>
         {%- endfor %}
-      </ol>
+      </div>
+      <p class="m-0 text-sm text-slate-600" role="status" aria-live="polite" data-series-count></p>
     </div>
-    {%- endfor %}
+    <ol class="list-none p-0 m-0 flex flex-col gap-3">
+      {%- for entry in item.ordered %}{% set app = entry.app %}
+      <li class="series-app bg-white rounded-xl border border-slate-200 shadow-sm p-4" value="{{ entry.index }}" data-series-app="{{ app.id }}" data-bands="{{ entry.bands | join(' ') }}">
+        <p class="series-from m-0 mb-2 text-sm font-semibold text-blue-800" hidden>{{ S.from }}. {{ S.fromHint }}</p>
+        <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+          <span class="font-bold text-slate-500" aria-hidden="true">{{ entry.index }}.</span>
+          <h3 class="m-0 text-lg font-bold text-slate-900"{{ app.title | fallbackLang(lang) | safe }}><a href="{{ ('/' + app.id + '/') | inLang(lang) | url }}" class="no-underline text-inherit hover:underline underline-offset-2" aria-label="{{ S.appLabel(app.title | tx(lang)) }}"><span class="sr-only">{{ entry.index }}. </span>{{ app.title | tx(lang) }}</a></h3>
+          <span class="text-sm text-slate-600">{{ app.grades | gradeLabel(lang) }}</span>
+        </div>
+        <p class="m-0 mt-1 text-slate-700"{{ app.summary | fallbackLang(lang) | safe }}>{{ app.summary | tx(lang) }}</p>
+        <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <a href="{{ app.startUrl | tx(lang) }}" target="_blank" rel="noopener" class="btn btn-primary" data-la-count="app/{{ app.id }}">{{ S.start }} <span aria-hidden="true">→</span></a>
+          <a href="{{ ('/' + app.id + '/') | inLang(lang) | url }}" class="text-sm font-medium text-slate-600 hover:text-slate-900 underline underline-offset-2">{{ S.details }}</a>
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
   </section>
 
   <details class="panel">

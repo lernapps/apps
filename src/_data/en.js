@@ -212,7 +212,9 @@ const en = {
     orderExplain:
       "The order comes from the learning map: an app comes before another when more building blocks of the other build on it than the other way round. Some apps do not depend on each other. Then the number is only a suggestion.",
     orderFixed: "The series sets the order itself; it does not come from the learning map.",
-    noBand: "No grade band",
+    filterLabel: "Filter by grade",
+    allGrades: "All grades",
+    shown: (shown, all) => `${shown} of ${all} apps`,
     start: "Start",
     details: "Details",
     from: "You come from here",

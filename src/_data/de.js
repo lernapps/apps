@@ -227,7 +227,9 @@ const de = {
     orderExplain:
       "Die Reihenfolge ergibt sich aus der Lernlandkarte: Eine App steht vor einer anderen, wenn mehr Bausteine der anderen auf ihr aufbauen als umgekehrt. Manche Apps sind voneinander unabhängig. Dann ist die Zahl nur ein Vorschlag.",
     orderFixed: "Die Reihenfolge hat die Reihe selbst festgelegt; sie ergibt sich nicht aus der Lernlandkarte.",
-    noBand: "Ohne Klassenstufe",
+    filterLabel: "Nach Klasse filtern",
+    allGrades: "Alle Klassen",
+    shown: (shown, all) => `${shown} von ${all} Apps`,
     start: "Loslegen",
     details: "Details",
     from: "Von hier kommst du",

@@ -1,13 +1,15 @@
 // The concept of a series (series/<id>.yaml, field concept) on its page: Markdown is rendered, HTML is not (html: false),
 // its headings stand one level below the page's, and the part for teachers and parents is there without a concept too.
+// The filter by grade on the page is tested in the browser here too.
 // Built offline from this repo with a series folder of its own (LERNAPPS_SERIES) and the page lists of test/fixtures/map/pages/.
 import { spawnSync } from "node:child_process";
 import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { after, before, test } from "node:test";
+import { after, before, describe, test } from "node:test";
 import assert from "node:assert/strict";
+import { launch, serve } from "./browser.mjs";
 
 const repo = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const temp = mkdtempSync(join(tmpdir(), "lernapps-concept-"));
@@ -70,4 +72,73 @@ test("a learner's page says in one sentence how the apps relate, without the rul
   const learners = html.slice(0, html.indexOf('<details class="panel">'));
   assert.match(learners, /Die Apps bauen aufeinander auf\. Apps derselben Klasse kannst du auch in anderer Reihenfolge machen\./);
   assert.doesNotMatch(learners, /mehr Bausteine der anderen/);
+});
+
+describe("the filter by grade, in the browser", () => {
+  let site;
+  let browser;
+  before(async () => {
+    site = await serve(out);
+    browser = await launch();
+  });
+  after(async () => {
+    await browser?.close();
+    await site?.close();
+  });
+  const open = async (path, options = {}) => {
+    const context = await browser.newContext({ locale: "de-DE", ...options });
+    const page = await context.newPage();
+    await page.goto(site.url + path);
+    return page;
+  };
+  const visible = (page) => page.locator("[data-series-app]:not([hidden])");
+
+  test("without JavaScript there is no filter and the whole list stands, with no grade headings", async () => {
+    const page = await open("series/millbrook/", { javaScriptEnabled: false });
+    assert.equal(await page.locator("[data-series-filter]").isVisible(), false);
+    assert.equal(await visible(page).count(), 17);
+    assert.equal(await page.locator("#apps ~ div h3, #apps ~ h3").count(), 0);
+    await page.context().close();
+  });
+
+  test("a grade shows the apps whose grades touch it; the numbers stay; the count is announced", async () => {
+    const page = await open("series/millbrook/");
+    const group = page.getByRole("group", { name: "Nach Klasse filtern" });
+    assert.deepEqual(await group.getByRole("button").allInnerTexts(), ["Alle Klassen", "Klasse 5/6", "Klasse 7/8", "Klasse 9/10"]);
+    assert.equal(await group.getByRole("button", { name: "Alle Klassen" }).getAttribute("aria-pressed"), "true");
+    await group.getByRole("button", { name: "Klasse 9/10" }).click();
+    const shown = await visible(page).count();
+    assert.ok(shown > 0 && shown < 17, `${shown} of 17`);
+    for (const item of await visible(page).all()) assert.match(await item.getAttribute("data-bands"), /9-10/);
+    // the number of an app is its place in the series, not in the filtered list
+    for (const item of await visible(page).all()) {
+      const id = await item.getAttribute("data-series-app");
+      const all = await page.locator("[data-series-app]").evaluateAll((list) => list.map((e) => e.getAttribute("data-series-app")));
+      assert.equal(await item.getAttribute("value"), String(all.indexOf(id) + 1));
+      assert.match(await item.locator("span[aria-hidden]").first().innerText(), new RegExp(`^${all.indexOf(id) + 1}\\.$`));
+    }
+    assert.equal(await group.getByRole("button", { name: "Klasse 9/10" }).getAttribute("aria-pressed"), "true");
+    assert.equal(await group.getByRole("button", { name: "Alle Klassen" }).getAttribute("aria-pressed"), "false");
+    assert.equal(await page.getByRole("status").innerText(), `${shown} von 17 Apps`);
+    await group.getByRole("button", { name: "Alle Klassen" }).click();
+    assert.equal(await visible(page).count(), 17);
+    await page.context().close();
+  });
+
+  test("the filter works by keyboard", async () => {
+    const page = await open("series/millbrook/");
+    await page.getByRole("button", { name: "Klasse 7/8" }).focus();
+    await page.keyboard.press("Enter");
+    assert.equal(await page.getByRole("button", { name: "Klasse 7/8" }).getAttribute("aria-pressed"), "true");
+    assert.ok((await visible(page).count()) < 17);
+    await page.context().close();
+  });
+
+  test("the app the learner comes from stays visible under any filter", async () => {
+    // hello-millbrook is for grades 5 and 6 only
+    const page = await open("series/millbrook/?from=hello-millbrook");
+    await page.getByRole("button", { name: "Klasse 9/10" }).click();
+    assert.equal(await page.locator('[data-series-app="hello-millbrook"]').isVisible(), true);
+    await page.context().close();
+  });
 });

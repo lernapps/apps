@@ -59,14 +59,13 @@ export default async function () {
       const app = byId.get(id);
       const own = competenciesOf(app).filter((c) => subject.competencies.has(c));
       const band = own.length ? GRADE_BANDS[Math.min(...own.map((c) => GRADE_BANDS.indexOf(subject.competencies.get(c).gradeBand)))] : undefined;
-      return { app, index: arranged.index.get(id), band };
+      // The grade bands the entry's grades touch (for the filter by grade on the page).
+      const bands = GRADE_BANDS.filter((b) => {
+        const [from, to] = b.split("-").map(Number);
+        return app.grades.some((g) => g >= from && g <= to);
+      });
+      return { app, index: arranged.index.get(id), band, bands };
     });
-    // The list by grade band: a run of apps with the same earliest band is a group, the order stays the derived one.
-    const groups = [];
-    for (const item of ordered) {
-      if (!groups.length || groups[groups.length - 1].band !== item.band) groups.push({ band: item.band, items: [] });
-      groups[groups.length - 1].items.push(item);
-    }
     // The concept per language as HTML, and the lang attribute of a text that falls back to another language.
     const concept = {};
     const conceptLang = {};
@@ -77,7 +76,7 @@ export default async function () {
         conceptLang[l.code] = own ? "" : ` lang="${typeof s.concept === "string" || s.concept.de !== undefined ? "de" : "en"}"`;
       }
     }
-    list.push({ ...s, subjectId: s.subject, count: ordered.length, ordered, groups, concept, conceptLang, hasConcept: Boolean(s.concept) });
+    list.push({ ...s, subjectId: s.subject, count: ordered.length, ordered, bands: GRADE_BANDS.filter((b) => ordered.some((o) => o.bands.includes(b))), concept, conceptLang, hasConcept: Boolean(s.concept) });
     for (const item of ordered) {
       const successors = arranged.next.get(item.app.id);
       byApp[item.app.id] = {
