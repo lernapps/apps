@@ -25,9 +25,9 @@ concurrency:
 
 jobs:
   changes:
-    uses: lernapps/tooling/.github/workflows/changes.yml@f312b4d3114a8fc7cef75dcc991b5650be2b824b # main
+    uses: lernapps/tooling/.github/workflows/changes.yml@79e24d3994749aa6fd471ed429e946b4f95bdcb1 # main
     with:
-      tooling-ref: f312b4d3114a8fc7cef75dcc991b5650be2b824b # the commit of @lernapps/tooling in package.json, and TOOLING_REF of the pre-push hook
+      tooling-ref: 79e24d3994749aa6fd471ed429e946b4f95bdcb1 # the commit of @lernapps/tooling in package.json, and TOOLING_REF of the pre-push hook
     permissions:
       contents: read
 
@@ -43,7 +43,7 @@ jobs:
       !(github.event.pull_request.user.login == 'lernapps-publisher[bot]' &&
       startsWith(github.event.pull_request.head.ref, 'update/'))))
     steps:
-      - uses: lernapps/tooling/actions/site-preview@f312b4d3114a8fc7cef75dcc991b5650be2b824b # main
+      - uses: lernapps/tooling/actions/site-preview@79e24d3994749aa6fd471ed429e946b4f95bdcb1 # main
         with:
           site: /apps/
 
