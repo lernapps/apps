@@ -13,6 +13,15 @@
 //     lernapps/, not a new reference that is no commit (a tag, a branch). The line count stays, the lines are compared
 //     one to one. What this allows on purpose: the CI of the app runs new code of lernapps, with the rights of its
 //     workflow (decided by the owner: no review for it). What it does not: anything of another owner, or a file of the app.
+//   - in a workflow, the value of `tooling-ref: "<tag>"` (preview-cleanup.yml: `"v0.22.0"` becomes `"v0.23.3"`): only
+//     when that value is all that differs in the line (same indentation, same quotes, same comment), the new value is a
+//     release tag `vX.Y.Z` (no commit, branch or other text) and the old one a release tag or a commit;
+//   - in .devcontainer/devcontainer.json, the digest of the image: `"image": "ghcr.io/lernapps/devcontainer:<tag>@sha256:<64
+//     hex digits>"` where only the digest differs (same image, same tag, an old side with a digest too). Nothing else in
+//     the file may differ: not `postCreateCommand`, `features`, `customizations`, not a line added or removed;
+//   - in skills-lock.json, the `computedHash` (64 hex digits) and the `version` (`X.Y.Z`) of skills that exist on both
+//     sides. Nothing else: the same skills (none added or removed), the same `source`, `sourceType` and `skillPath` (a
+//     skill that moves in its package needs a look), the same other fields, the same top level (`version`).
 // The base is the entry's commit, or the tree `lernapps update` makes of it (scripts/update-replay.mjs): then what the
 // update did is no difference either. Anything else needs a review: any other file, an added or removed dependency,
 // scripts, the licence. Reads files with git only; runs no code of the app.
@@ -105,8 +114,19 @@ export function isPinBump(before, after) {
 }
 
 /**
+ * Whether the line `before` becomes the line `after` by moving `tooling-ref: "<tag>"` to another release tag: the same
+ * line (indentation, quotes, comment) except the value; the new value is `vX.Y.Z`, the old one `vX.Y.Z` or a commit.
+ */
+export function isToolingRefBump(before, after) {
+  const line = /^([ \t]*tooling-ref:[ \t]*)(["']?)(v\d+\.\d+\.\d+|[0-9a-f]{40})\2([ \t]+#.*)?$/;
+  const was = line.exec(before);
+  const now = line.exec(after);
+  return was !== null && now !== null && was[1] === now[1] && was[2] === now[2] && (was[4] ?? "") === (now[4] ?? "") && /^v\d+\.\d+\.\d+$/.test(now[3]);
+}
+
+/**
  * Whether two workflows differ only as normalizePins and isPinBump allow: the same lines, each equal after
- * normalizePins or a bump of a reference to lernapps.
+ * normalizePins, a bump of a reference to lernapps or a bump of `tooling-ref`.
  */
 export function sameWorkflow(before, after, aliases = {}) {
   if (normalizePins(before, aliases) === normalizePins(after, aliases)) return true;
@@ -115,7 +135,57 @@ export function sameWorkflow(before, after, aliases = {}) {
   if (rawBefore.length !== rawAfter.length) return false;
   const normBefore = normalizePins(before, aliases).split("\n");
   const normAfter = normalizePins(after, aliases).split("\n");
-  return rawBefore.every((line, i) => normBefore[i] === normAfter[i] || isPinBump(line, rawAfter[i]));
+  return rawBefore.every((line, i) => normBefore[i] === normAfter[i] || isPinBump(line, rawAfter[i]) || isToolingRefBump(line, rawAfter[i]));
+}
+
+/**
+ * Whether two devcontainer.json files differ only in the digest of the image: the same lines, and each line that differs
+ * is `"image": "ghcr.io/lernapps/devcontainer:<tag>@sha256:<digest>"` on both sides with the same tag.
+ */
+export function devcontainerBump(before, after) {
+  const image = /^([ \t]*"image":[ \t]*"ghcr\.io\/lernapps\/devcontainer:[\w.-]+@sha256:)[0-9a-f]{64}(",?[ \t]*)$/;
+  const rawBefore = before.split("\n");
+  const rawAfter = after.split("\n");
+  if (rawBefore.length !== rawAfter.length) return false;
+  return rawBefore.every((line, i) => {
+    if (line === rawAfter[i]) return true;
+    const was = image.exec(line);
+    const now = image.exec(rawAfter[i]);
+    return was !== null && now !== null && was[1] === now[1] && was[2] === now[2];
+  });
+}
+
+/**
+ * What differs between two skills-lock.json files beyond the `computedHash` and the `version` of skills that exist on
+ * both sides.
+ */
+export function skillsLockChanges(file, before, after) {
+  const reasons = [];
+  const isObject = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
+  if (!isObject(before.skills) || !isObject(after.skills)) return [`${file}: no "skills" object`];
+  for (const key of new Set([...keys(before), ...keys(after)])) {
+    if (key !== "skills" && !same(before[key], after[key])) reasons.push(`${file}: "${key}" changed`);
+  }
+  for (const name of new Set([...keys(before.skills), ...keys(after.skills)])) {
+    const old = before.skills[name];
+    const now = after.skills[name];
+    if (old === undefined || now === undefined) {
+      reasons.push(`${file}: skill ${name} was ${old === undefined ? "added" : "removed"}`);
+      continue;
+    }
+    if (!isObject(old) || !isObject(now)) {
+      reasons.push(`${file}: skill ${name} changed`);
+      continue;
+    }
+    for (const field of new Set([...keys(old), ...keys(now)])) {
+      if (same(old[field], now[field])) continue;
+      const bump = field === "computedHash" ? /^[0-9a-f]{64}$/ : field === "version" ? /^\d+\.\d+\.\d+$/ : null;
+      if (!bump || typeof old[field] !== "string" || typeof now[field] !== "string" || !bump.test(old[field]) || !bump.test(now[field])) {
+        reasons.push(`${file}: skill ${name}: "${field}" changed`);
+      }
+    }
+  }
+  return reasons;
 }
 
 /** Whether a file is text the app does not ship: Markdown outside src/ and public/. */
@@ -147,6 +217,21 @@ export function updateKind(dir, older, newer, { aliases = {} } = {}) {
       const before = git("show", `${older}:${file}`);
       const after = git("show", `${newer}:${file}`);
       if (before.status === 0 && after.status === 0 && sameWorkflow(before.stdout, after.stdout, aliases)) continue;
+    }
+    if (status === "M" && file === ".devcontainer/devcontainer.json") {
+      const before = git("show", `${older}:${file}`);
+      const after = git("show", `${newer}:${file}`);
+      if (before.status === 0 && after.status === 0 && devcontainerBump(before.stdout, after.stdout)) continue;
+    }
+    if (status === "M" && file === "skills-lock.json") {
+      const before = json(older, file);
+      const after = json(newer, file);
+      if (!before || !after) {
+        reasons.push(`${file}: not valid JSON`);
+      } else {
+        reasons.push(...skillsLockChanges(file, before, after));
+      }
+      continue;
     }
     if (status !== "M" || (name !== "package.json" && name !== "package-lock.json")) {
       reasons.push(`${file}: ${{ A: "added", D: "deleted" }[status] ?? "changed"}`);
