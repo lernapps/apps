@@ -30,6 +30,8 @@ Belege (Lauf 48240185420, Logs):
 
 Hinweis der Session zum Epic #1296 (nachgeprüft mit `gh api .../actions/runs?branch=gh-pages`, 9.12.2026): Jeder Push auf gh-pages startet "pages build and deployment"; ein neuer Lauf bricht den laufenden ab. Von 11:14 bis 11:35 UTC wurden 6 Läufe in Folge abgebrochen, der letzte erfolgreiche war von 10:44; erfolgreiche Läufe dauern 4 bis 11 min. Folge: Vorschauen und Katalog hängen hinter gh-pages her. Bei A und B nicht gelöst: weniger Pushes auf gh-pages (Zusammenfassen von Vorschau- und Deploy-Pushes) wäre eine eigene Maßnahme. Zweiter Befund: `listing` am Pull Request mit vielen Einträgen (#1301: 34) liefert vereinzelt 503; Wiederholen bei 503 in lernapps/tooling.
 
+Zweiter Hinweis der Epic-Session (9.12., 13:27 UTC, nachgeprüft): Der Pages-Lauf 48306992132 (12:57, Stand nach Merge von #1302) ist nach zwei Versuchen fehlgeschlagen ("Timeout reached" im Schritt Deploy nach 600 s); das Artefakt `github-pages` ist 333.640.209 Bytes groß. Live ist der Stand von 12:37 (Lauf 48303569557). Das ist ein anderer Engpass als die Bauzeit: Die Größe von gh-pages (Vorschauen 248k Dateien, Kopien unter start/) entscheidet über die Verteilung. A und B lösen das nicht; als eigene Maßnahme zu klären: Vorschauen und/oder Kopien aus dem Pages-Artefakt nehmen, Pushes auf gh-pages bündeln.
+
 Vorschlag (Ersparnis geschätzt): A) changes ohne vollen Klon (-200 bis 240 s); B) Umfang "entries" ohne `npm test`, `npm run check` (schema) und `listing.yml` bleiben (-210 s); C) Deploy mit Sparse-Checkout ohne pr-preview/ und start/ oder eigenem Schritt (-80 bis 110 s). Alle drei Änderungen liegen in lernapps/tooling (gilt für alle Sites), danach Pin in apps anheben.
 
 ## Explore
