@@ -141,4 +141,66 @@ describe("the filter by grade, in the browser", () => {
     assert.equal(await page.locator('[data-series-app="hello-millbrook"]').isVisible(), true);
     await page.context().close();
   });
+
+  test("?from= scrolls to the marked app, with the app before it in view; the focus stays at the top", async () => {
+    const last = await (async () => {
+      const page = await open("series/mathekarte/");
+      const id = await page.locator("[data-series-app]").last().getAttribute("data-series-app");
+      await page.context().close();
+      return id;
+    })();
+    for (const [width, height] of [[393, 800], [1100, 800]]) {
+      const page = await open(`series/mathekarte/?from=${last}`, { viewport: { width, height } });
+      const inView = () => page.evaluate((id) => {
+        const rect = document.querySelector(`[data-series-app="${id}"]`).getBoundingClientRect();
+        return rect.top >= 0 && rect.bottom <= window.innerHeight;
+      }, last);
+      await page.waitForFunction(() => window.scrollY > 0);
+      await page.waitForFunction((id) => {
+        const rect = document.querySelector(`[data-series-app="${id}"]`).getBoundingClientRect();
+        return rect.top >= 0 && rect.bottom <= window.innerHeight;
+      }, last);
+      assert.equal(await inView(), true, `${width} px`);
+      // the app before it is in view too (the mark sits in the middle, not at the edge)
+      assert.equal(await page.evaluate((id) => document.querySelector(`[data-series-app="${id}"]`).previousElementSibling?.getBoundingClientRect().bottom > 0, last), true, `${width} px`);
+      assert.equal(await page.evaluate(() => document.activeElement === document.body), true, "the focus stays");
+      await page.context().close();
+    }
+  });
+
+  test("with reduced motion the page scrolls without animation", async () => {
+    const page = await open("series/mathekarte/?from=mathe-algebra", { reducedMotion: "reduce", viewport: { width: 393, height: 800 } });
+    const y = await page.evaluate(() => window.scrollY);
+    assert.ok(y > 0, `scrollY ${y}`);
+    assert.equal(await page.evaluate(() => window.matchMedia("(prefers-reduced-motion: reduce)").matches), true);
+    await page.context().close();
+  });
+
+  test("without from, or with an id that is no app of the series, the page stays at the top", async () => {
+    for (const path of ["series/mathekarte/", "series/mathekarte/?from=gibt-es-nicht", "series/mathekarte/?from=hello-millbrook"]) {
+      const page = await open(path, { viewport: { width: 393, height: 800 } });
+      await page.waitForTimeout(400);
+      assert.equal(await page.evaluate(() => window.scrollY), 0, path);
+      await page.context().close();
+    }
+  });
+
+  test("the filter does not scroll: the page scrolls once, to the app, and not again when a grade is chosen", async () => {
+    const context = await browser.newContext({ locale: "de-DE", viewport: { width: 393, height: 800 } });
+    await context.addInitScript(() => {
+      window.__scrolls = 0;
+      const original = Element.prototype.scrollIntoView;
+      Element.prototype.scrollIntoView = function (...args) {
+        window.__scrolls++;
+        return original.apply(this, args);
+      };
+    });
+    const page = await context.newPage();
+    await page.goto(`${site.url}series/millbrook/?from=hello-millbrook`);
+    assert.equal(await page.evaluate(() => window.__scrolls), 1);
+    // a click from the script, so that the browser does not scroll the button into view itself
+    await page.evaluate(() => document.querySelector('[data-band="9-10"]').click());
+    assert.equal(await page.evaluate(() => window.__scrolls), 1);
+    await context.close();
+  });
 });
