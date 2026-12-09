@@ -90,6 +90,12 @@ Geprüft vor dem Epic: Die Laufzeit der Explainer (lernapps/app-templates) lädt
 lernapps.net gleicher Herkunft (`read-aloud.ts`, `PIPER_BASE_URL`); der Abruf von `/apps/next/<id>.json` folgt diesem
 Muster. In lernapps/docs kommt „series“ bisher nicht vor (Glossar, Bausteine): Nachtrag nach den Sub-Issues.
 
+### KD-12: Der Lageplan ist ein verkleinertes Bild der Fach-Karte (Owner, 2026-12-09)
+Stränge als Spalten in der Folge der Karte, Klassenstufen als Zeilen, wie `/map/<fach>/` („Klasse ↓ · Strang →“).
+Die Skizzen zeigten es umgekehrt; das war ein Fehler der Skizzen. Auf der App-Seite entfallen die Namen der Stränge
+am Raster, der Lageplan verlinkt die Fach-Karte. Umsetzung in #1300; #1301 und #1302 mergen es ein. Die Mock-ups in
+`.vibe/mockups/` zeigen noch die alte Richtung.
+
 ### Vorschläge, noch nicht entschieden
 - Fach-Fokus (Wunsch Owner): Start des Katalogs zeigt Suche und Fächer; die Fachseite ist Katalog und Karte des Fachs
   in einem (Suche im Fach, Klasse, Apps nach Strang, Reihe als Einstieg). Offen: Adresse (`/apps/map/<fach>/` oder
