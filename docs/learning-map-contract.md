@@ -292,10 +292,12 @@ topological order; of the apps that may come next, the one with the earliest gra
 step in the chain, then the title, so the numbers do not change for unchanged data. An app with no competency on the map
 has no edges and comes last, by title. With `order`, that list is the order and the successor is the next one in it.
 
-**The series page** is `/apps/series/<id>/` (`/apps/en/series/<id>/`): the apps as a numbered list in this order, in groups
-by earliest grade band, each with a start link; `?from=<app id>` marks the app the learner comes from (a script reads
-the address; nothing is stored; the page is complete without it); below it a collapsed part for teachers and parents: the `concept` when there is one, and always a fixed text on how the order comes about (or that the series set it itself). Cards, app pages and
-this page's list link to it.
+**The series page** is `/apps/series/<id>/` (`/apps/en/series/<id>/`): the apps as one numbered list in this order, each
+with its grades from the entry and a start link. With JavaScript a filter by grade (all, 5/6, 7/8, 9/10) shows the apps whose
+grades touch the band and keeps their numbers. `?from=<app id>` marks the app the learner comes from and scrolls to it (a
+script reads the address; nothing is stored; the focus does not move; without the script the page is complete and starts at
+the top). Below the list a collapsed part for teachers and parents: the `concept` when there is one, and always a fixed text
+on how the order comes about (or that the series set it itself). Cards, app pages and this page's list link to it.
 
 **The file an explainer reads** is `/apps/next/<id>.json`, one per listed app, written with every build:
 
