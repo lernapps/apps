@@ -27,6 +27,20 @@ Erster Schritt: mindestens zwei Vorschläge mit Mock-up und den nötigen Änderu
     wechselseitigen Fall (coding und informatik-algorithmen) und Widersprüche zu `series.part`
     (mathe-zuordnungen-funktionen ist Teil 3, baut aber direkt auf Teil 2 mathe-algebra auf, Klasse 5–8).
   - `grades` des Eintrags weicht teils von den Klassenstufen der Bausteine ab (musik-rhythmus-takt: 8 statt 5/6).
+- Teil 2 (Rückfragen des Owners, 2026-12-09): https://claude.ai/artifact/RSACF43uKEjXy5kvUzECD9
+  - Einfacher Weg ausgearbeitet: Lageplan auf der Karte, Gruppen nach Strang bei gewähltem Fach, Link zur Karte über
+    den Treffern, „Wo die App steht“ direkt unter dem Kopf der App-Seite.
+  - Lernende: Der Explainer endet heute ohne „Weiter“ (gesehen an der Kopie `start/mathe-algebra/`, letzte Seite:
+    nur „Zurück“ und Fußzeile). Vorschlag: Der Katalog schreibt beim Veröffentlichen `lernapps-next.json` neben die
+    Kopie; die Laufzeit (lernapps/app-templates, nicht geprüft) zeigt „Weiter“ am Ende und die Reihe am Anfang.
+  - Geprüft: Eine Regel für genau eine nächste App aus `requires` (Nachfolger mit späterem mittlerem Schritt,
+    frühester zuerst) ergibt keinen Weg durch die Reihe: 3 von 17 Apps der Mathekarte und 4 von 17 in Millbrook
+    haben keinen Nachfolger. Ein Weg für Lernende braucht eine von Hand festgelegte Reihenfolge (`series/<id>.yaml`).
+  - Lernlandkarte: nur über einen Satz am Ende des Katalogs erreichbar; die Fachseite spricht zu Menschen, die bauen
+    (abgedeckt, Lücke). Vorschlag: Startansicht je Fach zeigt Apps nach Klasse und Strang, Bausteine als zweite
+    Ansicht; Reiter „Nach Fach und Klasse stöbern“ im Kopf des Katalogs.
+  - Annahme: Mit „Karten“ meint der Owner die Lernlandkarten. Vorgeschlagene Folge: 1 einfacher Weg, 2 Karte zuerst
+    mit Apps, 3 Reihe für Lernende (betrifft app-templates und die Einträge).
 - Offen: Einordnung in Plattform-Design und Architektur (lernapps/docs, Skill pdt) – das Repository ist in dieser
   Sitzung nicht erreichbar. Vor der Umsetzung nachholen.
 - Lokal bauen ohne Netz zu lernapps.net: Seitenlisten aus `gh-pages` holen und `LERNAPPS_PAGES=<dir> npm run build`.
