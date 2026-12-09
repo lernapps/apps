@@ -66,6 +66,14 @@ bauen auf seinem Zweig auf. Diese Session führt das Epic und baut nicht selbst.
 - #1299: session_016Nmpwbcp3MSKuzAvAyh8aK, Zweig `feat/series-for-learners` auf `feat/app-place-on-map`, gestartet;
   Teil B (app-templates) erst nach Teil A.
 Die Sessions melden sich mit `send_message`; die PRs für #1298 und #1299 öffnet diese Session.
+Stand 2026-12-09, 10:25 UTC:
+- #1300: Vier Review-Punkte erledigt (9ffa1a4), CI grün, war bereit für den Owner. Dann Fund des Owners am iPhone:
+  „Wo die App steht“ überlappt zwischen etwa 380 und 700 px (nachgestellt bei 393, 430, 600 px). Zurück auf Entwurf,
+  Korrektur bei der Session. Lehre für alle Reviews: acht Breiten ansehen (320, 360, 375, 393, 430, 600, 768, 1100).
+- #1299 Teil A: gepusht (58c749f), Entwurfs-PR #1301, gestapelt auf `feat/app-place-on-map`. Review: Aufbau und
+  Daten in Ordnung; Texte für Lernende zurückgegeben (`summary`, Absatz über der Liste), dazu ein Test mit `concept`.
+- #1299 Teil B und das Issue in lernapps/tooling: blockiert. `add_repo` mit Schreibzugriff auf lernapps/tooling
+  wurde in der Session und in dieser Session abgelehnt (Berechtigungsprüfung). Entscheidung des Owners nötig.
 
 ### KD-11: Pull Requests und Review (Owner, 2026-12-09)
 Jede Session öffnet einen Pull Request, sobald ihr Stand reviewbar ist. Das erste Review macht diese Session auf
