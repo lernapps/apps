@@ -12,7 +12,8 @@ first-draft MVP (D8 `mvp-first-draft`):
 
 | Page | Experience and steps (D7) | Channel (D5) |
 |---|---|---|
-| `/apps/` find; with a search, an invitation to build what is missing (and, without a match, why so much is missing: people, not a company, build the apps) | `x-app-in-minutes`, `x-child-struggles`: `s-finding`, `t-find-app` | `ch-app-overview` |
+| `/apps/` find: the search across all subjects (it also matches the names of the competencies an app practises, with `?thema=`; an old `?fach=<name>` leads to the subject page), a tile per subject with apps, one dashed tile "build for other subjects"; with a search, the results by subject and an invitation to build what is missing (and, without a match, why so much is missing: people, not a company, build the apps; the overview of the maps) | `x-app-in-minutes`, `x-child-struggles`: `s-finding`, `t-find-app` | `ch-app-overview` |
+| `/apps/subject/<subject>/` (and `/apps/en/subject/<subject>/`) one page per subject of the map that has an app: its apps in groups (unit apps over several strands, one group per strand in the order of the map, apps without a place), a search in the subject, tabs for the grade band, a filter for a series, the ways to the learning map (apps \| map, the gaps, an invitation to teachers for a draft map) | `x-app-in-minutes`, `x-child-struggles`: `s-finding` | `ch-app-overview` |
 | `/apps/<id>/` app page | `x-app-in-minutes`: `s-fitness-clarity`, `t-confirm-fitness`, `t-bring-app`, `s-giving-back`, `t-thank-creator-adult`, `t-give-feedback`, referral code (`?welle=`) in the e-mails | `ch-fitness-signal`, `ch-collections`, `ch-feedback` (prepared e-mails for now) |
 | `/apps/build/` build an app with an AI assistant: the creator's entry point; takes the search from `/apps/` into the task | `x-list-and-hear-back`: `s-listing-help` | `ch-listing` |
 | `/apps/enter/` list a published app: the creator's assistant with the skill `lernapps-listing`, the issue form without one, e-mail as the fallback | `x-list-and-hear-back`: `s-listing-help`, `t-list-app`, `s-use-insight` | `ch-listing` |
@@ -39,9 +40,28 @@ first-draft MVP (D8 `mvp-first-draft`):
   required. An English page shows the German text, marked `lang="de"`, where there is no translation. `subject` is the id
   of a subject of the learning map (`map/<subject>.yaml`); the catalog shows its name from the map. `src/_data/catalog.js` reads them and checks them against
   the schema; a broken entry fails the build. It also renders the QR code of each app at build time.
-- Schema: `schemas/entry.js` (Zod) is the single source of the entry format. `npm run schema` writes
-  `schemas/entry.v1.schema.json`, published at <https://lernapps.net/apps/schemas/entry.v1.schema.json>
-  for editors and agents; `npm run check` fails if it is out of date.
+- Place of an app on the learning map: `lib/map.js` derives it from the competencies the app's pages practise, written
+  nowhere (details in `docs/learning-map-contract.md`). The functions are pure and tested (`test/map.test.mjs`):
+  `place(subject, ids)` → `{ practised, total, strands: [{ id, practised, total, bands: [{ band, practised, total }] }] }`;
+  `neighbours(subject, apps, id)` → `{ before, after }`, lists of `{ app, links, band }` (`apps`: `Map` of app id →
+  competency ids; A is before B when more competencies of B require A's than the other way round, equal counts list
+  neither); `curricula(subject, ids)` → `[{ curriculum, land, schoolType, grades, units, placed }]`. `src/_data/map.js`
+  offers them as `map.byApp[<id>]`; the card (locator, `appCard`) and the app page ("Wo die App steht") draw them; the locator is turned like the map of
+  the subject, a column per strand and a row per grade band (decision of the owner, 2026-12-09).
+- Series: `series/<id>.yaml` (schema `schemas/series.js`, `series.v1`: `title`, `subject`, `summary`, optional `concept`
+  and `order`); an entry names its series with `series: <id>`. `lib/series.js` derives the order of a series from the
+  learning map (`arrange`, built on the rule of `neighbours`); `src/_data/series.js` offers it. The catalog writes the
+  page `/apps/series/<id>/` and, per app, `/apps/next/<id>.json` for the explainer's runtime (contract:
+  `docs/learning-map-contract.md`).
+- Subject pages (lernapps/apps#1298): `groupApps(subject, apps)` in `lib/map.js` (pure, tested) puts the apps of a subject in the
+  groups of its page: `{ units, strands, none }` (apps without a strand that practise competencies of several strands; the
+  strands that have an app, in the order of the map; apps without a place), each ordered as the map orders them (earliest grade band, mean step, title).
+  `src/_data/map.js` offers the result as `map.catalogSubjects` (the tiles of `/apps/`, most apps first) and
+  `map.catalogPages` (`src/subject.njk` paginates over it). `assets/finden.js` searches on both pages; the ids `map` and
+  `subject` are reserved (`schemas/reserved.js`).
+- Schema: `schemas/entry.js` (Zod) is the single source of the entry format, `schemas/series.js` of a series. `npm run schema`
+  writes `schemas/entry.v1.schema.json` and `schemas/series.v1.schema.json`, published at
+  <https://lernapps.net/apps/schemas/entry.v1.schema.json> for editors and agents; `npm run check` fails if one is out of date.
 - `npm run check` runs `lernapps-check` from the same package on the output: no external resources, no
   broken links, privacy notice and imprint linked on every page.
 
@@ -107,7 +127,7 @@ names (`source`, `commit`; lernapps/docs KD-21, plan [`.vibe/development-plan-fe
   tooling: it runs `lernapps update` on the app's `main` and opens the pull request `lernapps/update` in the app with the
   GitHub App `lernapps-updater`; the workflow waits for the app's own check and merges when it is green. An app without the updater installed
   is skipped and listed in the issue "Listed apps the updater cannot move". The owner installs the App on the app's repo.
-- An id may not be another path of the catalog, e.g. `start` or `en` ([`schemas/reserved.js`](schemas/reserved.js)).
+- An id may not be another path of the catalog, e.g. `start`, `series` or `en` ([`schemas/reserved.js`](schemas/reserved.js)).
 
 ## Deploy and previews
 
@@ -120,6 +140,9 @@ GitHub Pages serves the `gh-pages` branch (Settings → Pages → Deploy from a 
   `https://lernapps.net/apps/pr-preview/pr-<number>/`, linked in a comment on the pull request,
   updated on every push and removed when the pull request closes. Previews are built with
   `SITE_PATH_PREFIX=/apps/pr-preview/pr-<number>/` and `SITE_PREVIEW=1` (banner, `noindex`).
+  Except the update pull requests of the publisher (`update/<id>`, opened by `lernapps-publisher[bot]`): they change one
+  entry file, and each preview is a copy of the whole site on `gh-pages`. Closing such a pull request still removes a
+  preview it has; `pages.yml` and its required check `site` run on it as on every pull request.
 
 ## Develop
 

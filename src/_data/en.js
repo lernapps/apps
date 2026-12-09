@@ -2,6 +2,19 @@
 // sentences, active voice, no jargon, friendly "you". Templates contain no copy of their own.
 import { addMails } from "./de.js";
 
+// Grades as people write them: runs of three or more as a range, the rest listed; [5, 7, 8, 9] → "5 und 7 bis 9".
+function gradeList(grades, to, and) {
+  const parts = [];
+  for (let i = 0; i < grades.length; ) {
+    let j = i;
+    while (j + 1 < grades.length && grades[j + 1] === grades[j] + 1) j++;
+    if (j - i >= 2) parts.push(`${grades[i]} ${to} ${grades[j]}`);
+    else for (let k = i; k <= j; k++) parts.push(String(grades[k]));
+    i = j + 1;
+  }
+  return parts.length > 1 ? `${parts.slice(0, -1).join(", ")} ${and} ${parts.at(-1)}` : parts[0];
+}
+
 const en = {
   meta: {
     siteName: "lernapps.net",
@@ -20,19 +33,29 @@ const en = {
     description:
       "Find a learning app for your next lesson or for tonight: free, no sign-up, ready right away.",
     headline: "A learning app for your next lesson",
-    lead: "Free, no sign-up, ready right away. Search by topic and grade.",
+    lead: "Free, no sign-up, ready right away. Search for a topic or choose a subject.",
     parents: "A test tomorrow? Your child can start tonight at the kitchen table.",
     form: {
       label: "Search",
       query: "Topic",
       queryPlaceholder: "e.g. percent or tree diagram",
-      subject: "Subject",
-      allSubjects: "All subjects",
-      grade: "Grade",
-      allGrades: "All grades",
     },
     count: { none: "No app found", one: "1 app", many: (n) => `${n} apps` },
-    matched: "Matches your search:",
+    matched: "Matching pages:",
+    subjects: {
+      headline: "Or choose a subject",
+      apps: (n) => (n === 1 ? "1 app" : `${n} apps`),
+      buildTile: { title: "Build for other subjects", body: "Your subject is missing? Build the first app." },
+      all: (n) => `All ${n} apps`,
+    },
+    results: {
+      count: (n, subjects) => `${n === 1 ? "1 app" : `${n} apps`} in ${subjects === 1 ? "1 subject" : `${subjects} subjects`}`,
+      hits: (n) => (n === 1 ? "1 match" : `${n} matches`),
+      toSubject: (subject) => `All apps in ${subject}`,
+      more: (n, subject) => `${n} more ${n === 1 ? "match" : "matches"} in ${subject}`,
+      matchedBlocks: "Matching building blocks:",
+      and: (n) => `and ${n} more`,
+    },
     searched: { topic: "on “{v}”", subject: "in {v}", grade: "for grade {v}" },
     empty: {
       headline: "There is no app for this yet. Not yet.",
@@ -42,6 +65,8 @@ const en = {
         "The good news: your AI assistant already knows the subject matter. You know what learners in this grade need. Together you build the app, and then everyone finds it here. You don't have to program.",
       ],
       build: "Build an app yourself",
+      maps: "The learning map shows what a subject holds and where an app is still missing.",
+      mapsLink: "To the learning map",
     },
     practice: "Only want to practise for a test with your own material?",
     practiceLink: "Then have a look at Practise",
@@ -62,15 +87,62 @@ const en = {
     cardLink: (title) => `More about ${title}`,
     start: "Start",
     details: "Details, fitness & QR code",
-    // The series of an app (entry field series): "Millbrook 2/6", spoken "Series Millbrook, part 2 of 6".
-    seriesMark: (part, of) => (of ? `${part}/${of}` : `Part ${part}`),
-    seriesSpoken: (title, part, of) => `Series ${title}, part ${part}${of ? ` of ${of}` : ""}`,
-    // Where an app stands in the learning path of its subject (the strip on the card has no visible text): the three
-    // grade bands of the map, without numbers, because a language may be learnt as first, second or third foreign language.
-    position: {
-      names: ["the start", "the middle", "later"],
-      one: (name) => `Learning path: ${name}`,
-      range: (from, to) => `Learning path: from ${from} to ${to}`,
+    // The series of an app (entry field series): "Millbrook 2/6", spoken "Series Millbrook, app 2 of 6".
+    seriesMark: (index, of) => `${index}/${of}`,
+    seriesSpoken: (title, index, of) => `Series ${title}, app ${index} of ${of}`,
+    // Where an app stands in its subject (lernapps/apps#1297): the locator (strands × grade bands) and the line below the
+    // summary. A cell is light for 1 to 3 building blocks of the app, strong for 4 or more.
+    place: {
+      alt: (parts) => `Place in the subject: ${parts.join("; ")}`,
+      altStrand: (strand, bands) => `${strand}, ${bands.join(", ")}`,
+      altBand: (band, n) => `${band}: ${n === 1 ? "1 building block" : `${n} building blocks`}`,
+      count: (n, total) => `${n} of ${total} building blocks in the strand`,
+      unit: (n, strands) => `${n} building ${n === 1 ? "block" : "blocks"} in ${strands} strands:`,
+      more: (n) => `and ${n} more`,
+      and: "and",
+      legend: "As on the learning map: strands from left to right, grades from top to bottom. Light: 1 to 3 building blocks of the app, dark: 4 or more.",
+      linkLabel: (alt) => `${alt}. To the learning map`,
+    },
+    // The link to the learning map above the results when a subject is chosen.
+    mapLink: (subject) => `See ${subject} on the learning map`,
+  },
+
+  // ── Subject page (lernapps/apps#1298): /en/subject/<id>/ ───────────────────────────
+  subject: {
+    title: (subject) => `${subject}: learning apps · lernapps.net`,
+    description: (subject) => `Learning apps for ${subject}, ordered by the strands of the learning map: free, no sign-up, ready right away.`,
+    back: "All subjects",
+    lead: (subject) => `What you learn in ${subject} and which app helps.`,
+    searchLabel: (subject) => `Search in ${subject}`,
+    searchPlaceholder: "e.g. equation",
+    view: { label: "View", apps: "Apps", map: "Learning map" },
+    bands: { label: "Grade", all: "All grades" },
+    series: {
+      headline: (subject) => `Series in ${subject}`,
+      apps: (n) => `${n} apps`,
+      only: "Only this series",
+      all: "Show all apps",
+    },
+    count: { none: "No app found", many: (n, total) => `${n} of ${total} apps` },
+    groups: {
+      units: "Units across several strands",
+      unitsStrands: "Strands:",
+      none: "Without a place on the learning map",
+      apps: (n) => (n === 1 ? "1 app" : `${n} apps`),
+      strandMap: (strand) => `${strand} on the learning map`,
+    },
+    inBand: {
+      one: "1 building block in {band}:",
+      many: "{n} building blocks in {band}:",
+      blocks: (n) => (n === 1 ? "1 building block:" : `${n} building blocks:`),
+    },
+    map: {
+      gaps: (n) => (n === 1 ? "1 building block of the subject has no app yet." : `${n} building blocks of the subject have no app yet.`),
+      gapsLink: "See the gaps on the learning map",
+      draft: (subject) => `The learning map for ${subject} is a draft. Do you teach the subject? Look through it and tell us what is missing or wrong.`,
+      draftLink: "To the learning map",
+      all: (n, subject) => `All ${n} building blocks of ${subject} on the learning map: what belongs to the subject, what builds on what and where an app is still missing. For teachers and everyone who builds apps.`,
+      allLink: "To the learning map",
     },
   },
 
@@ -179,6 +251,30 @@ const en = {
   },
 
   // ── Build ────────────────────────────────────────────────────────────────────────────
+  // A series of apps (lernapps/apps#1299): its page /series/<id>/ and the line on an app's page.
+  series: {
+    title: (name) => `Series ${name}`,
+    description: (name, count) => `The ${count} apps of the series ${name}, in the order in which they build on each other.`,
+    back: "All apps",
+    appLine: (index, of) => `App ${index} of ${of}`,
+    linkLabel: (title) => `Series ${title}`,
+    listHeadline: "The apps of the series",
+    intro: "The apps build on each other. You can do apps of the same grade in a different order.",
+    // The fixed text for teachers and parents: how the order comes about (always shown, with or without a concept).
+    orderExplain:
+      "The order comes from the learning map: an app comes before another when more building blocks of the other build on it than the other way round. Some apps do not depend on each other. Then the number is only a suggestion.",
+    orderFixed: "The series sets the order itself; it does not come from the learning map.",
+    filterLabel: "Filter by grade",
+    allGrades: "All grades",
+    shown: (shown, all) => `${shown} of ${all} apps`,
+    start: "Start",
+    details: "Details",
+    from: "You come from here",
+    fromHint: "You have just finished the marked app.",
+    conceptSummary: "For teachers and parents: the concept of the series and its order",
+    orderSummary: "For teachers and parents: how the order comes about",
+    appLabel: (title) => `More about ${title}`,
+  },
   build: {
     title: "Build an app · lernapps.net",
     description:
@@ -194,6 +290,11 @@ const en = {
         { who: "ki", title: "The AI brings", body: "The subject knowledge and the programming. It plans with you, builds the app and checks it." },
         { who: "la", title: "lernapps.net brings", body: "Templates, rules and checks, so that the app turns out well. And the way to share it with others." },
       ],
+    },
+    gap: {
+      headline: "Find a gap",
+      body: "The learning map shows which building blocks of a subject no app practises yet. Pick one you want to build and tell your assistant.",
+      link: "See the learning map",
     },
     haveApp: "Already have an app?",
     haveAppLink: "Go straight to listing it",
@@ -448,12 +549,26 @@ const en = {
       text: "What is there to learn in your subject, and which app already practises it?",
       link: "To the learning map",
     },
+    // "Where the app stands" on the app page (lernapps/apps#1297)
     app: {
-      headline: "On the learning map",
-      strand: (strand, subject) => `This app stays in the strand ${strand} of ${subject}.`,
-      unit: (subject) => `This app practises building blocks of several strands of ${subject}:`,
-      strandLink: (strand) => `To the strand ${strand}`,
-      practises: "It practises these building blocks:",
+      headline: "Where the app stands",
+      strand: "Strand",
+      strands: "Strands",
+      strandCount: (n, total) => `${n} of the ${total} building blocks of this strand`,
+      unitCount: (n) => `${n} building blocks from several strands of the subject`,
+      curricula: "In the curriculum",
+      curriculumNone: "Not yet placed in a captured curriculum.",
+      curriculum: (land, schoolType) => `${land}, ${schoolType}`,
+      grades: (list) => `${list.length === 1 ? "Grade" : "Grades"} ${gradeList(list, "to", "and")}`,
+      units: (units) => `${units.length === 1 ? "Unit" : "Units"} ${units.join(", ")}`,
+      before: "Builds on",
+      after: "Fits next",
+      beforeNone: "No other app of the subject that it builds on.",
+      afterNone: "No app yet that builds on it.",
+      more: (n) => `and ${n} more`,
+      practises: (n) => `Show all ${n} building blocks`,
+      competenciesHint: "Each building block leads to its page on the learning map.",
+      subjectMap: (subject) => `${subject} on the learning map`,
     },
     status: {
       label: { draft: "Draft", checked: "Checked", reviewed: "Reviewed" },

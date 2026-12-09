@@ -5,7 +5,12 @@ name: Preview
 # Banner and noindex; links stay inside the preview. Shared action in lernapps/tooling.
 # The change scope (lernapps/tooling changes.yml) gates it: no preview for a change of only the plan (.vibe/**);
 # closing a pull request always removes its preview. The job `preview` always runs and reports the result, the
-# check that never stays "Pending".
+# check that never stays "Pending" (the required check `site` is the job of pages.yml, which this file does not touch).
+# No preview for the update pull requests of the publisher (update.yml): opened by the GitHub App lernapps-publisher on
+# the branch `update/<id>`. Author and branch are known when the workflow starts; the label `review` is set only after
+# the pull request is opened (a filter on it would race). An update changes one entry file; the preview is a copy of the
+# whole site (about 6,500 files on gh-pages per open pull request). A preview such an update already has stays as it
+# is while the pull request is open (no push updates it) and is removed on closing, as for every pull request.
 on:
   pull_request:
     types: [opened, reopened, synchronize, closed]
@@ -20,21 +25,25 @@ concurrency:
 
 jobs:
   changes:
-    uses: lernapps/tooling/.github/workflows/changes.yml@555dc8e25a59b0ea42741a67952cc6f10bb3f3c1 # main
+    uses: lernapps/tooling/.github/workflows/changes.yml@f312b4d3114a8fc7cef75dcc991b5650be2b824b # main
     with:
-      tooling-ref: 555dc8e25a59b0ea42741a67952cc6f10bb3f3c1 # the commit of @lernapps/tooling in package.json, and TOOLING_REF of the pre-push hook
+      tooling-ref: f312b4d3114a8fc7cef75dcc991b5650be2b824b # the commit of @lernapps/tooling in package.json, and TOOLING_REF of the pre-push hook
     permissions:
       contents: read
 
   build:
     needs: changes
     runs-on: ubuntu-latest
-    # Pull requests from forks get a read-only token and cannot push to gh-pages.
+    # Pull requests from forks get a read-only token and cannot push to gh-pages. No new preview of an update pull
+    # request of the publisher; closing still runs, to remove one that exists.
     if: >-
       github.event.pull_request.head.repo.full_name == github.repository &&
-      (github.event.action == 'closed' || needs.changes.outputs.site == 'true')
+      (github.event.action == 'closed' ||
+      (needs.changes.outputs.site == 'true' &&
+      !(github.event.pull_request.user.login == 'lernapps-publisher[bot]' &&
+      startsWith(github.event.pull_request.head.ref, 'update/'))))
     steps:
-      - uses: lernapps/tooling/actions/site-preview@555dc8e25a59b0ea42741a67952cc6f10bb3f3c1 # main
+      - uses: lernapps/tooling/actions/site-preview@f312b4d3114a8fc7cef75dcc991b5650be2b824b # main
         with:
           site: /apps/
 

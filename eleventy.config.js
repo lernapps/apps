@@ -13,6 +13,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPlugin(siteFrame, { site: "/apps/", source: "https://github.com/lernapps/apps" });
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "schemas/entry.v1.schema.json": "schemas/entry.v1.schema.json" });
+  eleventyConfig.addPassthroughCopy({ "schemas/series.v1.schema.json": "schemas/series.v1.schema.json" });
   eleventyConfig.addPassthroughCopy({ "schemas/subject.v1.schema.json": "schemas/subject.v1.schema.json" });
   eleventyConfig.addPassthroughCopy({ "schemas/curriculum.v1.schema.json": "schemas/curriculum.v1.schema.json" });
   // Without .nojekyll at the root of gh-pages, Pages runs Jekyll over the whole branch, the copies in start/ too: a
@@ -20,6 +21,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/.nojekyll": ".nojekyll" });
   eleventyConfig.addWatchTarget("schemas/");
   eleventyConfig.addWatchTarget("entries/");
+  eleventyConfig.addWatchTarget("series/");
   eleventyConfig.addWatchTarget("map/");
   eleventyConfig.addWatchTarget("lib/");
   eleventyConfig.setServerOptions({ watch: ["_site/uno.css"] });

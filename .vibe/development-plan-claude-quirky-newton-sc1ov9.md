@@ -1,0 +1,150 @@
+# Development Plan: apps (claude/quirky-newton-sc1ov9 branch)
+
+*Generated on 2026-12-09 by Vibe Feature MCP*
+*Workflow: [epcc](https://codemcp.github.io/workflows/workflows/epcc)*
+
+## Goal
+Die Übersicht über die Explainer im Katalog verbessern (Auftrag Owner, 2026-12-09):
+- Die Verknüpfung zwischen Katalog und Lernlandkarte ist dünn.
+- Innerhalb einer Reihe kommt man nicht von einer App zur nächsten.
+- Der Balken auf der Karte im Katalog braucht viel Platz und zeigt nicht, wo die App im Lehrplan steht.
+Erster Schritt: mindestens zwei Vorschläge mit Mock-up und den nötigen Änderungen am Modell. Noch keine Umsetzung.
+
+## Key Decisions
+Aus den Kommentaren des Owners am Konzept Teil 2 (2026-12-09). Die Wahl des Gesamtwegs steht noch aus.
+
+### KD-01: Die Folge einer Reihe kommt aus der Karte (Vorschlag Owner, geprüft)
+App A steht vor App B, wenn mehr Bausteine von B auf A aufbauen als umgekehrt; nur Apps derselben Reihe zählen.
+Geprüft an Mathekarte und Millbrook: je 15 von 17 Apps haben eine Nachfolgerin, kein Kreis, 2 fachliche Enden je
+Reihe. Keine von Hand gepflegte Reihenfolge; `series.part` und `series.of` können entfallen.
+
+### KD-02: „Weiter“ ist eine Auswahl aller Nachfolgerinnen (Owner)
+Am Ende des Explainers: Auswahl mit allen Nachfolgerinnen der Reihe, die früheste Klassenstufe vorgewählt, bei
+Gleichstand die mit den meisten Verbindungen. Meine Festlegung, noch nicht bestätigt: eine Nachfolgerin → direkt im
+Knopf; keine → nur der Link zur Reihe.
+
+### KD-03: Mit „Karten“ sind die Lernlandkarten gemeint (Owner)
+
+### KD-04: Der Explainer liest seine Nachbarn aus einer Datei des Katalogs (Owner: „das passt so“)
+Der Katalog schreibt bei jedem Bau je App `/apps/next/<id>.json`; die Laufzeit des Explainers liest sie, wenn die App
+als Kopie unter `/apps/start/<id>/` läuft (gleiche Herkunft). Kein neuer Bau der Kopien. Die Laufzeit liegt in
+lernapps/app-templates (anhängbar mit `add_repo`, noch nicht gelesen).
+
+### KD-05: Die Reihe hat eine eigene Datei mit kleinem Schema (Owner)
+`series/<id>.yaml`, Schema `series.v1`: `title`, `subject`, `summary` (kurzer Text für Lernende), `concept`
+(Markdown, pädagogisches Konzept für Lehrkräfte und Eltern; kein HTML, keine fremden Bilder). Keine Liste der Apps;
+der Eintrag nennt `series: <id>`. Mein Zusatz, noch nicht bestätigt: optionales `order` für Reihen, deren Apps keine
+Bausteine haben. Vom Owner bestätigt: Eine App gehört zu höchstens einer Reihe.
+
+### KD-06: Bauzeit ist ein eigenes Thema (Owner)
+Der Owner hat dafür eine eigene Session starten lassen (Sonnet): session_016NmpwdX3LHVdnUiFZ7f3Vh. Messung eines
+Laufs von `pages.yml`: 10 min 43 s, davon Bau und Prüfung der Seite 1 min 5 s. Nicht Teil dieses Vorhabens.
+
+### KD-07: Die Lernlandkarte bleibt unter `/apps/map/`; die Fachseite bekommt eine eigene Adresse (Owner, 2026-12-09)
+Hauptadressaten der Karte sind Lehrkräfte und Creators (Owner). Die Karte wird nicht umgebaut und nicht umgezogen
+(Adressen stehen in Explainern, `llms.txt`, JSON; GitHub Pages hat keine Weiterleitung). Neu ist eine Fachseite für
+Suchende, `/apps/subject/<fach>/`, und bessere Wege zur Karte: Reiter auf der
+Fachseite, „Wo die App steht“, Schritt „Finde eine Lücke“ auf `/apps/build/`, Suche ohne Treffer.
+
+### KD-09: Pfade sind englisch (Owner, 2026-12-09)
+`/apps/subject/<fach>/`, `/apps/series/<id>/`, `/apps/next/<id>.json`. `subject`, `series`, `next` und `map` kommen in
+`SITE_PATHS`.
+
+### KD-08: Start des Katalogs: Suche und Fächer mit Apps (Owner)
+Fächer ohne App stehen nicht einzeln da, sondern als eine gemeinsame gestrichelte Kachel „Für andere Fächer bauen“.
+Bedienbares Mock-up mit echten Daten im Konzept Teil 2, Abschnitt „Mock-up: Suche und Fach-Fokus“.
+
+### Vorschläge, noch nicht entschieden
+- Fach-Fokus (Wunsch Owner): Start des Katalogs zeigt Suche und Fächer; die Fachseite ist Katalog und Karte des Fachs
+  in einem (Suche im Fach, Klasse, Apps nach Strang, Reihe als Einstieg). Offen: Adresse (`/apps/map/<fach>/` oder
+  neu) und ob Fächer ohne App auf dem Start stehen.
+  Mehrere Reihen je Fach: Abschnitt „Reihen in <Fach>“, Marke je App, Filter je Reihe.
+- Fächer mit `explainerFocus: competency` (Englisch, DaF …) gruppieren nach Klassenstufe statt nach Strang, weil
+  8 von 17 Millbrook-Apps und 2 von 5 DaF-Apps keinen einzelnen Strang haben.
+
+## Notes
+- Mock-ups und Vergleich: https://claude.ai/artifact/2mgshwm4ybhvDVfNMwzEKM (Vorschlag A „Reihe als Lernweg“,
+  Vorschlag B „Karte als Wegweiser“, Empfehlung: B als Grundlage, aus A die Seite der Reihe mit „Weiter“).
+- Befund (Stand main 229fbe8, Seitenlisten aus `gh-pages:start/<id>/lernapps-pages.json`):
+  - 68 Apps, flache Liste. 2 Reihen (Mathekarte, Millbrook) mit je 17 Apps; `series.part` ist eine Etappe (bis zu
+    7 Apps je Nummer), kein Platz. Millbrook sagt `of: 6`, hat aber nur Teile 1 bis 5.
+  - 59 Apps haben Bausteine, 25 davon keine Reihe (Informatik 13, DaF 5, andere 7). 9 Apps haben keine Bausteine.
+  - Keine Seite je Reihe, kein Link App zu App, die Karte im Katalog verlinkt die Lernlandkarte nicht.
+  - Balken (`positionOf`, `lib/map.js`): Spanne der Schritte über alle Stränge, ohne sichtbare Beschriftung; bei
+    Apps über viele Schritte ohne Aussage (z. B. mathe-daten 3–17 von 22).
+  - Aus `requires` lässt sich „App baut auf App auf“ ableiten (Zahl der Kanten als Gewicht). Es gibt einen
+    wechselseitigen Fall (coding und informatik-algorithmen) und Widersprüche zu `series.part`
+    (mathe-zuordnungen-funktionen ist Teil 3, baut aber direkt auf Teil 2 mathe-algebra auf, Klasse 5–8).
+  - `grades` des Eintrags weicht teils von den Klassenstufen der Bausteine ab (musik-rhythmus-takt: 8 statt 5/6).
+- Teil 2 (Rückfragen des Owners, 2026-12-09): https://claude.ai/artifact/RSACF43uKEjXy5kvUzECD9
+  - Einfacher Weg ausgearbeitet: Lageplan auf der Karte, Gruppen nach Strang bei gewähltem Fach, Link zur Karte über
+    den Treffern, „Wo die App steht“ direkt unter dem Kopf der App-Seite.
+  - Lernende: Der Explainer endet heute ohne „Weiter“ (gesehen an der Kopie `start/mathe-algebra/`, letzte Seite:
+    nur „Zurück“ und Fußzeile). Vorschlag: Der Katalog schreibt beim Veröffentlichen `lernapps-next.json` neben die
+    Kopie; die Laufzeit (lernapps/app-templates, nicht geprüft) zeigt „Weiter“ am Ende und die Reihe am Anfang.
+  - Geprüft: Eine Regel für genau eine nächste App aus `requires` (Nachfolger mit späterem mittlerem Schritt,
+    frühester zuerst) ergibt keinen Weg durch die Reihe: 3 von 17 Apps der Mathekarte und 4 von 17 in Millbrook
+    haben keinen Nachfolger. Ein Weg für Lernende braucht eine von Hand festgelegte Reihenfolge (`series/<id>.yaml`).
+  - Lernlandkarte: nur über einen Satz am Ende des Katalogs erreichbar; die Fachseite spricht zu Menschen, die bauen
+    (abgedeckt, Lücke). Vorschlag: Startansicht je Fach zeigt Apps nach Klasse und Strang, Bausteine als zweite
+    Ansicht; Reiter „Nach Fach und Klasse stöbern“ im Kopf des Katalogs.
+  - Annahme: Mit „Karten“ meint der Owner die Lernlandkarten. Vorgeschlagene Folge: 1 einfacher Weg, 2 Karte zuerst
+    mit Apps, 3 Reihe für Lernende (betrifft app-templates und die Einträge).
+- Nebenbefund: `map` fehlt in `SITE_PATHS` (`schemas/reserved.js`); ein Eintrag mit der Id `map` würde mit der Karte
+  kollidieren. Mit `fach`/`subject`, `reihe`/`series` und `next` zusammen ergänzen.
+- lernapps/docs, lernapps/app-templates und lernapps/tooling lassen sich mit `add_repo` anhängen (list_repos).
+- Offen: Einordnung in Plattform-Design und Architektur (lernapps/docs, Skill pdt) – das Repository ist in dieser
+  Sitzung nicht erreichbar. Vor der Umsetzung nachholen.
+- Lokal bauen ohne Netz zu lernapps.net: Seitenlisten aus `gh-pages` holen und `LERNAPPS_PAGES=<dir> npm run build`.
+
+## Explore
+### Phase Entrance Criteria
+- [x] Auftrag des Owners liegt vor.
+
+### Tasks
+- [ ] Owner wählt Vorschlag (A, B oder die empfohlene Folge) und beantwortet die offenen Fragen
+- [ ] Einordnung in Plattform-Design und Architektur (pdt, arc42) nachholen
+
+### Completed
+- [x] Created development plan file
+- [x] Modell gelesen: `schemas/entry.js`, `lib/series.js`, `lib/map.js`, `docs/learning-map-contract.md`
+- [x] Ansichten gelesen und aufgenommen: Katalog, App-Seite, Fach, Strang, Baustein
+- [x] Echte Daten ausgewertet: Reihen, Bausteine je App, Nachbarn über `requires`
+- [x] Zwei Vorschläge mit Mock-ups und Modell-Änderungen veröffentlicht
+
+## Plan
+### Phase Entrance Criteria
+- [ ] Der Owner hat einen Vorschlag gewählt.
+- [ ] Die offenen Fragen sind beantwortet (Weiter im Explainer, Rolle der Reihe, `grades`).
+- [ ] Die Einordnung in Plattform-Design und Architektur ist geklärt.
+
+### Tasks
+- [ ] *To be added when this phase becomes active*
+
+### Completed
+*None yet*
+
+## Code
+### Phase Entrance Criteria
+- [ ] Der Plan steht und der Owner hat ihm zugestimmt.
+
+### Tasks
+- [ ] *To be added when this phase becomes active*
+
+### Completed
+*None yet*
+
+## Commit
+### Phase Entrance Criteria
+- [ ] `npm test`, `npm run build` und `npm run check` sind grün.
+
+### Tasks
+- [ ] *To be added when this phase becomes active*
+
+### Completed
+*None yet*
+
+
+
+---
+*This plan is maintained by the LLM. Tool responses provide guidance on which section to focus on and what tasks to work on.*

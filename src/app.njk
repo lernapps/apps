@@ -28,6 +28,10 @@ eleventyComputed:
   <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-6 pb-10">
     <a href="{{ '/' | inLang(lang) | url }}" class="text-sm text-slate-400 hover:text-white">← {{ A.back }}</a>
     <p class="m-0 mt-4 text-slate-400"><span{{ app.subject | fallbackLang(lang) | safe }}>{{ app.subject | tx(lang) }}</span> · {{ app.grades | gradeLabel(lang) }}</p>
+    {%- set inSeries = series.byApp[app.id] %}
+    {%- if inSeries %}
+    <p class="m-0 mt-1 text-slate-300"><a href="{{ ('/series/' + inSeries.series + '/') | inLang(lang) | url }}" class="text-white underline underline-offset-2"{{ inSeries.title | fallbackLang(lang) | safe }}>{{ t.series.linkLabel(inSeries.title | tx(lang)) }}</a> · {{ t.series.appLine(inSeries.index, inSeries.of) }}</p>
+    {%- endif %}
     <h1 class="m-0 mt-1 font-extrabold leading-tight tracking-tight" style="font-size: clamp(1.75rem, 5vw, 2.75rem);"{{ app.title | fallbackLang(lang) | safe }}>{{ app.title | tx(lang) }}</h1>
     <p class="m-0 mt-3 text-lg text-slate-200 max-w-2xl"{{ app.summary | fallbackLang(lang) | safe }}>{{ app.summary | tx(lang) }}</p>
     <p class="m-0 mt-2 text-sm text-slate-400">{{ A.by }} {{ app.creator.name }}</p>
@@ -39,6 +43,72 @@ eleventyComputed:
 </section>
 
 <div class="max-w-4xl mx-auto px-4 sm:px-6 grid gap-6 mt-8 md:grid-cols-2">
+
+  {# ── Where the app stands: strand, curricula, neighbours and the locator (lernapps/apps#1297) ── #}
+  {%- set onMap = map.byApp[app.id] %}
+  {%- if onMap and onMap.place %}
+  {%- set W = t.map.app %}
+  {%- set mapSubject = map.subjects | byId(onMap.subject) %}
+  {%- set mine = [] %}
+  {%- for st in onMap.place.strands %}{% if st.practised %}{% set _ = mine.push(st) %}{% endif %}{% endfor %}
+  <section class="panel md:col-span-2" aria-labelledby="karte">
+    <h2 id="karte" class="panel-title">{{ W.headline }}</h2>
+    <div class="with-loc where">
+      <dl class="where-list">
+        <div>
+          <dt>{{ W.strand if mine.length == 1 else W.strands }}</dt>
+          <dd>
+            {%- for st in mine %}{% set strand = mapSubject.strands | byId(st.id) %}
+            <a href="{{ ('/map/' + mapSubject.id + '/' + st.id + '/') | inLang(lang) | url }}" class="text-blue-700 underline underline-offset-2"{{ strand.name | fallbackLang(lang) | safe }}>{{ strand.name | tx(lang) }}</a>{% if mine.length > 1 %} ({{ st.practised }}){% endif %}{% if not loop.last %} · {% endif %}
+            {%- endfor %}
+            <br><span class="text-sm text-slate-600">{{ W.strandCount(mine[0].practised, mine[0].total) if mine.length == 1 else W.unitCount(onMap.place.practised) }}</span>
+          </dd>
+        </div>
+        {#- Only for a subject with a captured curriculum; where none places a competency of the app, the line says so. #}
+        {%- if mapSubject.curricula.length %}
+        <div>
+          <dt>{{ W.curricula }}</dt>
+          <dd>
+            {%- if onMap.curricula.length %}
+            <ul class="list-none p-0 m-0 flex flex-col gap-1">
+              {%- for cu in onMap.curricula %}
+              <li>{{ W.curriculum(t.map.lands[cu.land], cu.schoolType | tx(lang)) }}: {{ W.grades(cu.grades) }}
+                {%- if cu.units.length %}<br><span class="text-sm text-slate-600">{{ W.units(cu.units) }}</span>{% endif %}</li>
+              {%- endfor %}
+            </ul>
+            {%- else %}<span class="text-slate-600">{{ W.curriculumNone }}</span>{% endif %}
+          </dd>
+        </div>
+        {%- endif %}
+        {%- for side in [["before", W.before, W.beforeNone], ["after", W.after, W.afterNone]] %}
+        {%- set list = onMap.neighbours[side[0]] %}
+        <div>
+          <dt>{{ side[1] }}</dt>
+          <dd>
+            {%- if list.length %}
+            {%- for n in list.slice(0, 2) %}{% set other = catalog.apps | byId(n.app) %}<a href="{{ ('/' + n.app + '/') | inLang(lang) | url }}" class="text-blue-700 underline underline-offset-2"{{ other.title | fallbackLang(lang) | safe }}>{{ other.title | tx(lang) }}</a>{% if not loop.last %} · {% endif %}{% endfor %}
+            {%- if list.length > 2 %} <span class="text-sm text-slate-600">{{ W.more(list.length - 2) }}</span>{% endif %}
+            {%- else %}<span class="text-slate-600">{{ side[2] }}</span>{% endif %}
+          </dd>
+        </div>
+        {%- endfor %}
+      </dl>
+      {{ c.locator(onMap, true) }}
+    </div>
+    <p class="m-0 mt-3 text-sm text-slate-600">{{ t.find.place.legend }} <a href="{{ ('/map/' + mapSubject.id + '/') | inLang(lang) | url }}" class="text-blue-700 underline underline-offset-2">{{ W.subjectMap(mapSubject.name | tx(lang)) }}</a></p>
+    {%- if onMap.competencies.length %}
+    <details class="mt-3">
+      <summary class="cursor-pointer font-semibold text-slate-700">{{ W.practises(onMap.competencies.length) }}</summary>
+      <p class="m-0 mt-2 text-sm text-slate-600">{{ W.competenciesHint }}</p>
+      <ul class="list-none p-0 m-0 mt-2 grid gap-x-6 gap-y-2 sm:grid-cols-2">
+        {%- for id in onMap.competencies %}{% set comp = mapSubject.competencies | byId(id) %}
+        <li><a href="{{ ('/map/' + mapSubject.id + '/c/' + id + '/') | inLang(lang) | url }}" class="text-blue-700 underline underline-offset-2"{{ comp.name | fallbackLang(lang) | safe }}>{{ comp.name | tx(lang) }}</a></li>
+        {%- endfor %}
+      </ul>
+    </details>
+    {%- endif %}
+  </section>
+  {%- endif %}
 
   {# ── May I use it? ── #}
   <section class="panel" aria-labelledby="eignung">
@@ -69,34 +139,6 @@ eleventyComputed:
       <li><a href="{{ topic.url }}" target="_blank" rel="noopener" class="text-blue-700 underline underline-offset-2"{{ topic.title | fallbackLang(lang) | safe }}>{{ topic.title | tx(lang) }}</a></li>
       {%- endfor %}
     </ul>
-  </section>
-  {%- endif %}
-
-  {# ── On the learning map: the app's strand and the competencies it practises (feat/learning-map, B13) ── #}
-  {%- set onMap = map.byApp[app.id] %}
-  {%- if onMap %}
-  {%- set mapSubject = map.subjects | byId(onMap.subject) %}
-  <section class="panel md:col-span-2" aria-labelledby="karte">
-    <h2 id="karte" class="panel-title">{{ t.map.app.headline }}</h2>
-    {%- if onMap.strand %}
-    {%- set mapStrand = mapSubject.strands | byId(onMap.strand) %}
-    <p class="m-0 text-slate-700">{{ t.map.app.strand(mapStrand.name | tx(lang), mapSubject.name | tx(lang)) }}
-      <a href="{{ ('/map/' + mapSubject.id + '/' + mapStrand.id + '/') | inLang(lang) | url }}" class="text-blue-700 underline underline-offset-2">{{ t.map.app.strandLink(mapStrand.name | tx(lang)) }}</a></p>
-    {%- else %}
-    {# A unit app: competencies of several strands of a subject whose map allows it (lernapps/apps#226) #}
-    <p class="m-0 text-slate-700">{{ t.map.app.unit(mapSubject.name | tx(lang)) }}
-      {%- for id in onMap.strands %}{% set st = mapSubject.strands | byId(id) %}
-      <a href="{{ ('/map/' + mapSubject.id + '/' + st.id + '/') | inLang(lang) | url }}" class="text-blue-700 underline underline-offset-2">{{ st.name | tx(lang) }}</a>{% if not loop.last %},{% else %}.{% endif %}
-      {%- endfor %}</p>
-    {%- endif %}
-    {%- if onMap.competencies.length %}
-    <p class="m-0 mt-3 text-sm font-semibold text-slate-600">{{ t.map.app.practises }}</p>
-    <ul class="list-none p-0 m-0 mt-1 grid gap-x-6 gap-y-2 sm:grid-cols-2">
-      {%- for id in onMap.competencies %}{% set comp = mapSubject.competencies | byId(id) %}
-      <li><a href="{{ ('/map/' + mapSubject.id + '/c/' + id + '/') | inLang(lang) | url }}" class="text-blue-700 underline underline-offset-2"{{ comp.name | fallbackLang(lang) | safe }}>{{ comp.name | tx(lang) }}</a></li>
-      {%- endfor %}
-    </ul>
-    {%- endif %}
   </section>
   {%- endif %}
 

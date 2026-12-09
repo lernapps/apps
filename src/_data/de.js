@@ -4,6 +4,19 @@
 //   x-child-struggles     a parent whose child struggles with a topic: find, start right away, come back, thank
 //   x-list-and-hear-back  a creator: list the app in minutes, hear that it helped
 // Language: plain German (ISO 24495-1): short sentences, active voice, no jargon, "du".
+// Grades as people write them: runs of three or more as a range, the rest listed; [5, 7, 8, 9] → "5 und 7 bis 9".
+function gradeList(grades, to, and) {
+  const parts = [];
+  for (let i = 0; i < grades.length; ) {
+    let j = i;
+    while (j + 1 < grades.length && grades[j + 1] === grades[j] + 1) j++;
+    if (j - i >= 2) parts.push(`${grades[i]} ${to} ${grades[j]}`);
+    else for (let k = i; k <= j; k++) parts.push(String(grades[k]));
+    i = j + 1;
+  }
+  return parts.length > 1 ? `${parts.slice(0, -1).join(", ")} ${and} ${parts.at(-1)}` : parts[0];
+}
+
 const de = {
   meta: {
     siteName: "lernapps.net",
@@ -22,19 +35,32 @@ const de = {
     description:
       "Finde eine Lern-App für deine nächste Stunde oder für heute Abend: kostenlos, ohne Anmeldung, sofort startklar.",
     headline: "Eine Lern-App für deine nächste Stunde",
-    lead: "Kostenlos, ohne Anmeldung, sofort startklar. Such nach Thema und Klasse.",
+    lead: "Kostenlos, ohne Anmeldung, sofort startklar. Such nach einem Thema oder wähle ein Fach.",
     parents: "Morgen ist eine Arbeit? Dein Kind kann heute Abend am Küchentisch sofort loslegen.",
     form: {
       label: "Suche",
       query: "Thema",
       queryPlaceholder: "z. B. Prozent oder Baumdiagramm",
-      subject: "Fach",
-      allSubjects: "Alle Fächer",
-      grade: "Klasse",
-      allGrades: "Alle Klassen",
     },
     count: { none: "Keine App gefunden", one: "1 App", many: (n) => `${n} Apps` },
-    matched: "Passt zu deiner Suche:",
+    matched: "Passende Seiten:",
+    // The start (lernapps/apps#1298): a tile per subject with apps, then the shared tile for the others. Without JS all apps
+    // follow under "all".
+    subjects: {
+      headline: "Oder wähle ein Fach",
+      apps: (n) => (n === 1 ? "1 App" : `${n} Apps`),
+      buildTile: { title: "Für andere Fächer bauen", body: "Dein Fach fehlt? Bau die erste App." },
+      all: (n) => `Alle ${n} Apps`,
+    },
+    // With a search (two letters or more) the tiles give way to the results by subject (assets/finden.js).
+    results: {
+      count: (n, subjects) => `${n === 1 ? "1 App" : `${n} Apps`} in ${subjects === 1 ? "1 Fach" : `${subjects} Fächern`}`,
+      hits: (n) => (n === 1 ? "1 Treffer" : `${n} Treffer`),
+      toSubject: (subject) => `Alle Apps in ${subject}`,
+      more: (n, subject) => `${n} weitere Treffer in ${subject}`,
+      matchedBlocks: "Passende Bausteine:",
+      and: (n) => `und ${n} weitere`,
+    },
     // What was searched, in words, for the box without a match and the page /build/. Filled in by the scripts
     // (assets/finden.js, assets/bauen.js); {v} is the value. Parts that are not set are left out.
     searched: { topic: "zu „{v}“", subject: "in {v}", grade: "für Klasse {v}" },
@@ -47,6 +73,9 @@ const de = {
         "Das Gute daran: Den Stoff kennt dein KI-Assistent schon. Du weißt, was Lernende in dieser Klasse brauchen. Zusammen baut ihr die App, und dann findet sie hier jede und jeder. Programmieren musst du dafür nicht.",
       ],
       build: "Selbst eine App bauen",
+      // A search without a match also leads to the learning map: what a subject holds and where an app is still missing.
+      maps: "Auf der Lernlandkarte siehst du, was zu einem Fach gehört und wo noch eine App fehlt.",
+      mapsLink: "Zur Lernlandkarte",
     },
     // Building is for the catalog; whoever only wants to practise for a test with their own material goes to /practice/.
     practice: "Du willst nur für eine Arbeit mit deinem eigenen Material üben?",
@@ -70,15 +99,63 @@ const de = {
     cardLink: (title) => `Mehr zu ${title}`,
     start: "Loslegen",
     details: "Details, Eignung & QR-Code",
-    // The series of an app (entry field series): "Millbrook 2/6", spoken "Reihe Millbrook, Teil 2 von 6".
-    seriesMark: (part, of) => (of ? `${part}/${of}` : `Teil ${part}`),
-    seriesSpoken: (title, part, of) => `Reihe ${title}, Teil ${part}${of ? ` von ${of}` : ""}`,
-    // Where an app stands in the learning path of its subject (the strip on the card has no visible text): the three
-    // grade bands of the map, without numbers, because a language may be learnt as first, second or third foreign language.
-    position: {
-      names: ["Anfang", "Mitte", "später"],
-      one: (name) => `Lernweg: ${name}`,
-      range: (from, to) => `Lernweg: von ${from} bis ${to}`,
+    // The series of an app (entry field series): "Millbrook 2/6", spoken "Serie Millbrook, App 2 von 6".
+    seriesMark: (index, of) => `${index}/${of}`,
+    seriesSpoken: (title, index, of) => `Serie ${title}, App ${index} von ${of}`,
+    // Where an app stands in its subject (lernapps/apps#1297): the locator (strands × grade bands) and the line below the
+    // summary. A cell is light for 1 to 3 building blocks of the app, strong for 4 or more.
+    place: {
+      alt: (parts) => `Lage im Fach: ${parts.join("; ")}`,
+      altStrand: (strand, bands) => `${strand}, ${bands.join(", ")}`,
+      altBand: (band, n) => `${band}: ${n === 1 ? "1 Baustein" : `${n} Bausteine`}`,
+      count: (n, total) => `${n} von ${total} Bausteinen im Strang`,
+      unit: (n, strands) => `${n} ${n === 1 ? "Baustein" : "Bausteine"} in ${strands} Strängen:`,
+      more: (n) => `und ${n} weitere`,
+      and: "und",
+      legend: "Wie auf der Lernlandkarte: Stränge von links nach rechts, Klassen von oben nach unten. Hell: 1 bis 3 Bausteine der App, dunkel: 4 oder mehr.",
+      linkLabel: (alt) => `${alt}. Zur Lernlandkarte`,
+    },
+    // The link to the learning map above the results when a subject is chosen.
+    mapLink: (subject) => `${subject} auf der Lernlandkarte ansehen`,
+  },
+
+  // ── Fachseite (lernapps/apps#1298): /subject/<id>/ ─────────────────────────────────
+  subject: {
+    title: (subject) => `${subject}: Lern-Apps · lernapps.net`,
+    description: (subject) => `Lern-Apps für ${subject}, geordnet nach den Bereichen der Lernlandkarte: kostenlos, ohne Anmeldung, sofort startklar.`,
+    back: "Alle Fächer",
+    lead: (subject) => `Was du in ${subject} lernst und welche App dabei hilft.`,
+    searchLabel: (subject) => `In ${subject} suchen`,
+    searchPlaceholder: "z. B. Gleichung",
+    view: { label: "Ansicht", apps: "Apps", map: "Lernlandkarte" },
+    bands: { label: "Klasse", all: "Alle Klassen" },
+    series: {
+      headline: (subject) => `Serien in ${subject}`,
+      apps: (n) => `${n} Apps`,
+      only: "Nur diese Serie",
+      all: "Alle Apps zeigen",
+    },
+    count: { none: "Keine App gefunden", many: (n, total) => `${n} von ${total} Apps` },
+    groups: {
+      units: "Themen-Einheiten über mehrere Bereiche",
+      unitsStrands: "Bereiche:",
+      none: "Ohne Platz auf der Lernlandkarte",
+      apps: (n) => (n === 1 ? "1 App" : `${n} Apps`),
+      strandMap: (strand) => `${strand} auf der Lernlandkarte`,
+    },
+    // The line on a card: "5 Bausteine in Klasse 5/6: a, b, c und 2 weitere"; without a band chosen the line of the page.
+    inBand: {
+      one: "1 Baustein in {band}:",
+      many: "{n} Bausteine in {band}:",
+      blocks: (n) => (n === 1 ? "1 Baustein:" : `${n} Bausteine:`),
+    },
+    map: {
+      gaps: (n) => (n === 1 ? "Für 1 Baustein des Fachs gibt es noch keine App." : `Für ${n} Bausteine des Fachs gibt es noch keine App.`),
+      gapsLink: "Lücken auf der Lernlandkarte ansehen",
+      draft: (subject) => `Die Lernlandkarte für ${subject} ist ein Entwurf. Du unterrichtest das Fach? Sieh sie durch und sag uns, was fehlt oder falsch ist.`,
+      draftLink: "Zur Lernlandkarte",
+      all: (n, subject) => `Alle ${n} Bausteine von ${subject} auf der Lernlandkarte: was zum Fach gehört, was worauf aufbaut und wo noch eine App fehlt. Für Lehrkräfte und alle, die Apps bauen.`,
+      allLink: "Zur Lernlandkarte",
     },
   },
 
@@ -194,6 +271,30 @@ const de = {
   },
 
   // ── Bauen: the creator's entry point to building an app with the tooling (site.tooling) ──────
+  // A series of apps (lernapps/apps#1299): its page /series/<id>/ and the line on an app's page.
+  series: {
+    title: (name) => `Serie ${name}`,
+    description: (name, count) => `Die ${count} Apps der Serie ${name} in der Reihenfolge, in der sie aufeinander aufbauen.`,
+    back: "Alle Apps",
+    appLine: (index, of) => `App ${index} von ${of}`,
+    linkLabel: (title) => `Serie ${title}`,
+    listHeadline: "Die Apps der Serie",
+    intro: "Die Apps bauen aufeinander auf. Apps derselben Klasse kannst du auch in anderer Reihenfolge machen.",
+    // The fixed text for teachers and parents: how the order comes about (always shown, with or without a concept).
+    orderExplain:
+      "Die Reihenfolge ergibt sich aus der Lernlandkarte: Eine App steht vor einer anderen, wenn mehr Bausteine der anderen auf ihr aufbauen als umgekehrt. Manche Apps sind voneinander unabhängig. Dann ist die Zahl nur ein Vorschlag.",
+    orderFixed: "Die Reihenfolge hat die Serie selbst festgelegt; sie ergibt sich nicht aus der Lernlandkarte.",
+    filterLabel: "Nach Klasse filtern",
+    allGrades: "Alle Klassen",
+    shown: (shown, all) => `${shown} von ${all} Apps`,
+    start: "Loslegen",
+    details: "Details",
+    from: "Von hier kommst du",
+    fromHint: "Die markierte App hast du gerade abgeschlossen.",
+    conceptSummary: "Für Lehrkräfte und Eltern: das Konzept der Serie und ihre Reihenfolge",
+    orderSummary: "Für Lehrkräfte und Eltern: wie die Reihenfolge entsteht",
+    appLabel: (title) => `Mehr zu ${title}`,
+  },
   build: {
     title: "App bauen · lernapps.net",
     description:
@@ -211,6 +312,12 @@ const de = {
         { who: "ki", title: "Die KI bringt mit", body: "Das Fachwissen und das Programmieren. Sie plant mit dir, baut die App und prüft sie." },
         { who: "la", title: "lernapps.net bringt mit", body: "Vorlagen, Regeln und Prüfungen, damit die App gut wird. Und den Weg, sie mit anderen zu teilen." },
       ],
+    },
+    // Step before building: look for a gap on the learning map (lernapps/apps#1298).
+    gap: {
+      headline: "Finde eine Lücke",
+      body: "Auf der Lernlandkarte siehst du, welche Bausteine eines Fachs noch keine App üben. Such dir einen aus, den du bauen willst, und sag ihn deinem Assistenten.",
+      link: "Lernlandkarte ansehen",
     },
     haveApp: "Du hast schon eine App?",
     haveAppLink: "Direkt zum Eintragen",
@@ -475,13 +582,26 @@ const de = {
       text: "Was gibt es in deinem Fach zu lernen, und welche App übt es schon?",
       link: "Zur Lernlandkarte",
     },
-    // the app page, when the app has a strand
+    // "Wo die App steht" on the app page (lernapps/apps#1297)
     app: {
-      headline: "Auf der Lernlandkarte",
-      strand: (strand, subject) => `Diese App bleibt im Strang ${strand} des Fachs ${subject}.`,
-      unit: (subject) => `Diese App übt Bausteine aus mehreren Strängen des Fachs ${subject}:`,
-      strandLink: (strand) => `Zum Strang ${strand}`,
-      practises: "Sie übt diese Bausteine:",
+      headline: "Wo die App steht",
+      strand: "Strang",
+      strands: "Stränge",
+      strandCount: (n, total) => `${n} von ${total} Bausteinen dieses Strangs`,
+      unitCount: (n) => `${n} Bausteine aus mehreren Strängen des Fachs`,
+      curricula: "Im Lehrplan",
+      curriculumNone: "Noch in keinem erfassten Lehrplan eingeordnet.",
+      curriculum: (land, schoolType) => `${land}, ${schoolType}`,
+      grades: (list) => `Klasse ${gradeList(list, "bis", "und")}`,
+      units: (units) => `${units.length === 1 ? "Einheit" : "Einheiten"} ${units.join(", ")}`,
+      before: "Baut auf",
+      after: "Danach passt",
+      beforeNone: "Keine andere App des Fachs, auf der sie aufbaut.",
+      afterNone: "Noch keine App, die auf ihr aufbaut.",
+      more: (n) => `und ${n} weitere`,
+      practises: (n) => `Alle ${n} Bausteine ansehen`,
+      competenciesHint: "Jeder Baustein führt zu seiner Seite auf der Lernlandkarte.",
+      subjectMap: (subject) => `${subject} auf der Lernlandkarte`,
     },
     breadcrumb: "Brotkrumen",
     // how far teachers reviewed a subject's map (feat/map-status), on every page of the subject and on /map/
