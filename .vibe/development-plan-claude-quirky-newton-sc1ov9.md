@@ -1,0 +1,84 @@
+# Development Plan: apps (claude/quirky-newton-sc1ov9 branch)
+
+*Generated on 2026-12-09 by Vibe Feature MCP*
+*Workflow: [epcc](https://codemcp.github.io/workflows/workflows/epcc)*
+
+## Goal
+Die Übersicht über die Explainer im Katalog verbessern (Auftrag Owner, 2026-12-09):
+- Die Verknüpfung zwischen Katalog und Lernlandkarte ist dünn.
+- Innerhalb einer Reihe kommt man nicht von einer App zur nächsten.
+- Der Balken auf der Karte im Katalog braucht viel Platz und zeigt nicht, wo die App im Lehrplan steht.
+Erster Schritt: mindestens zwei Vorschläge mit Mock-up und den nötigen Änderungen am Modell. Noch keine Umsetzung.
+
+## Key Decisions
+*Noch keine. Der Owner wählt zwischen den Vorschlägen.*
+
+## Notes
+- Mock-ups und Vergleich: https://claude.ai/artifact/2mgshwm4ybhvDVfNMwzEKM (Vorschlag A „Reihe als Lernweg“,
+  Vorschlag B „Karte als Wegweiser“, Empfehlung: B als Grundlage, aus A die Seite der Reihe mit „Weiter“).
+- Befund (Stand main 229fbe8, Seitenlisten aus `gh-pages:start/<id>/lernapps-pages.json`):
+  - 68 Apps, flache Liste. 2 Reihen (Mathekarte, Millbrook) mit je 17 Apps; `series.part` ist eine Etappe (bis zu
+    7 Apps je Nummer), kein Platz. Millbrook sagt `of: 6`, hat aber nur Teile 1 bis 5.
+  - 59 Apps haben Bausteine, 25 davon keine Reihe (Informatik 13, DaF 5, andere 7). 9 Apps haben keine Bausteine.
+  - Keine Seite je Reihe, kein Link App zu App, die Karte im Katalog verlinkt die Lernlandkarte nicht.
+  - Balken (`positionOf`, `lib/map.js`): Spanne der Schritte über alle Stränge, ohne sichtbare Beschriftung; bei
+    Apps über viele Schritte ohne Aussage (z. B. mathe-daten 3–17 von 22).
+  - Aus `requires` lässt sich „App baut auf App auf“ ableiten (Zahl der Kanten als Gewicht). Es gibt einen
+    wechselseitigen Fall (coding und informatik-algorithmen) und Widersprüche zu `series.part`
+    (mathe-zuordnungen-funktionen ist Teil 3, baut aber direkt auf Teil 2 mathe-algebra auf, Klasse 5–8).
+  - `grades` des Eintrags weicht teils von den Klassenstufen der Bausteine ab (musik-rhythmus-takt: 8 statt 5/6).
+- Offen: Einordnung in Plattform-Design und Architektur (lernapps/docs, Skill pdt) – das Repository ist in dieser
+  Sitzung nicht erreichbar. Vor der Umsetzung nachholen.
+- Lokal bauen ohne Netz zu lernapps.net: Seitenlisten aus `gh-pages` holen und `LERNAPPS_PAGES=<dir> npm run build`.
+
+## Explore
+### Phase Entrance Criteria
+- [x] Auftrag des Owners liegt vor.
+
+### Tasks
+- [ ] Owner wählt Vorschlag (A, B oder die empfohlene Folge) und beantwortet die offenen Fragen
+- [ ] Einordnung in Plattform-Design und Architektur (pdt, arc42) nachholen
+
+### Completed
+- [x] Created development plan file
+- [x] Modell gelesen: `schemas/entry.js`, `lib/series.js`, `lib/map.js`, `docs/learning-map-contract.md`
+- [x] Ansichten gelesen und aufgenommen: Katalog, App-Seite, Fach, Strang, Baustein
+- [x] Echte Daten ausgewertet: Reihen, Bausteine je App, Nachbarn über `requires`
+- [x] Zwei Vorschläge mit Mock-ups und Modell-Änderungen veröffentlicht
+
+## Plan
+### Phase Entrance Criteria
+- [ ] Der Owner hat einen Vorschlag gewählt.
+- [ ] Die offenen Fragen sind beantwortet (Weiter im Explainer, Rolle der Reihe, `grades`).
+- [ ] Die Einordnung in Plattform-Design und Architektur ist geklärt.
+
+### Tasks
+- [ ] *To be added when this phase becomes active*
+
+### Completed
+*None yet*
+
+## Code
+### Phase Entrance Criteria
+- [ ] Der Plan steht und der Owner hat ihm zugestimmt.
+
+### Tasks
+- [ ] *To be added when this phase becomes active*
+
+### Completed
+*None yet*
+
+## Commit
+### Phase Entrance Criteria
+- [ ] `npm test`, `npm run build` und `npm run check` sind grün.
+
+### Tasks
+- [ ] *To be added when this phase becomes active*
+
+### Completed
+*None yet*
+
+
+
+---
+*This plan is maintained by the LLM. Tool responses provide guidance on which section to focus on and what tasks to work on.*
