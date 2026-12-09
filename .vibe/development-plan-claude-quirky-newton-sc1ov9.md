@@ -25,14 +25,26 @@ Knopf; keine → nur der Link zur Reihe.
 
 ### KD-03: Mit „Karten“ sind die Lernlandkarten gemeint (Owner)
 
+### KD-04: Der Explainer liest seine Nachbarn aus einer Datei des Katalogs (Owner: „das passt so“)
+Der Katalog schreibt bei jedem Bau je App `/apps/next/<id>.json`; die Laufzeit des Explainers liest sie, wenn die App
+als Kopie unter `/apps/start/<id>/` läuft (gleiche Herkunft). Kein neuer Bau der Kopien. Die Laufzeit liegt in
+lernapps/app-templates (anhängbar mit `add_repo`, noch nicht gelesen).
+
+### KD-05: Die Reihe hat eine eigene Datei mit kleinem Schema (Owner)
+`series/<id>.yaml`, Schema `series.v1`: `title`, `subject`, `summary` (kurzer Text für Lernende), `concept`
+(Markdown, pädagogisches Konzept für Lehrkräfte und Eltern; kein HTML, keine fremden Bilder). Keine Liste der Apps;
+der Eintrag nennt `series: <id>`. Mein Zusatz, noch nicht bestätigt: optionales `order` für Reihen, deren Apps keine
+Bausteine haben; eine App gehört zu höchstens einer Reihe.
+
+### KD-06: Bauzeit ist ein eigenes Thema (Owner)
+Der Owner hat dafür eine eigene Session starten lassen (Sonnet): session_016NmpwdX3LHVdnUiFZ7f3Vh. Messung eines
+Laufs von `pages.yml`: 10 min 43 s, davon Bau und Prüfung der Seite 1 min 5 s. Nicht Teil dieses Vorhabens.
+
 ### Vorschläge, noch nicht entschieden
-- Der Explainer liest seine Nachbarn zur Laufzeit aus `/apps/next/<id>.json`, die der Katalog bei jedem Bau schreibt
-  (gleiche Herkunft wie die Kopie). Alternative: beim Bau der Kopie mitgeben und betroffene Kopien neu bauen.
-- Die Seite der Reihe bekommt ein kleines Schema `series.v1` (`title`, `subject`, `summary`), ohne Liste der Apps;
-  der Eintrag nennt `series: <id>`.
 - Fach-Fokus (Wunsch Owner): Start des Katalogs zeigt Suche und Fächer; die Fachseite ist Katalog und Karte des Fachs
   in einem (Suche im Fach, Klasse, Apps nach Strang, Reihe als Einstieg). Offen: Adresse (`/apps/map/<fach>/` oder
   neu) und ob Fächer ohne App auf dem Start stehen.
+  Mehrere Reihen je Fach: Abschnitt „Reihen in <Fach>“, Marke je App, Filter je Reihe.
 - Fächer mit `explainerFocus: competency` (Englisch, DaF …) gruppieren nach Klassenstufe statt nach Strang, weil
   8 von 17 Millbrook-Apps und 2 von 5 DaF-Apps keinen einzelnen Strang haben.
 
