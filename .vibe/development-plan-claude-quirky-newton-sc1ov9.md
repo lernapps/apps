@@ -72,6 +72,13 @@ Stand 2026-12-09, 10:25 UTC:
   Korrektur bei der Session. Lehre für alle Reviews: acht Breiten ansehen (320, 360, 375, 393, 430, 600, 768, 1100).
 - #1299 Teil A: gepusht (58c749f), Entwurfs-PR #1301, gestapelt auf `feat/app-place-on-map`. Review: Aufbau und
   Daten in Ordnung; Texte für Lernende zurückgegeben (`summary`, Absatz über der Liste), dazu ein Test mit `concept`.
+Stand 2026-12-09, 11:00 UTC:
+- #1300: Korrektur 0452a61 an der Vorschau bei acht Breiten gemessen, CI grün, beim Owner zum Review.
+- #1302 (#1298, Fachseite): Entwurf eröffnet, vier Punkte zurück (Reihenfolge in der Gruppe nach der Karte, Namen der
+  Trefferzeilen, Überlauf bei 320 px, acht Breiten). Erledigt mit aa47ba4, an der Vorschau geprüft, beim Owner.
+- #1301 (#1299 Teil A): Texte für Lernende erledigt (e331f2a); dann Zwischenüberschriften nach Klasse durch eine
+  durchgehende Liste mit Filter ersetzt (531dded), weil die abgeleitete Folge nicht nach Klasse aufsteigt. Prüfung
+  `listing` einmal rot (zwei Audiodateien der Live-Apps mit 503, nicht von der Änderung), einmal neu gestartet.
 - #1299 Teil B und das Issue in lernapps/tooling: blockiert. `add_repo` mit Schreibzugriff auf lernapps/tooling
   wurde in der Session und in dieser Session abgelehnt (Berechtigungsprüfung). Entscheidung des Owners nötig.
 
