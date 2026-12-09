@@ -18,6 +18,8 @@ lernapps/app-templates) and the issue in lernapps/tooling follow once part A is 
 - Owner texts: `summary` factual; `concept` left out.
 
 ## Notes
+- Open: lernapps/tooling issue and Part B (lernapps/app-templates) wait on add_repo, which the permission check denied.
+- Observed, not from this change: at 360 px the catalog start page overflows by 4 px (a Chemie card, 364 px right edge).
 - Another session works on #1298 (feat/subject-pages) and touches de.js, en.js, reserved.js, components.njk: keep edits there small.
 - Build without network access uses LERNAPPS_PAGES (see plan of the epic).
 
@@ -42,10 +44,11 @@ lernapps/app-templates) and the issue in lernapps/tooling follow once part A is 
 
 ## Code
 ### Tasks
-- [ ] *To be added when this phase becomes active*
+- [x] Implemented as planned (see Plan); merge of feat/app-place-on-map resolved in components.njk
+- [x] Checked: npm test 157 pass / 1 skipped (Docker daemon) / 0 fail, build, check green; browser: series pages de/en 360 px and desktop, ?from=, no JS
 
 ### Completed
-*None yet*
+Part A done.
 
 ## Commit
 ### Tasks
