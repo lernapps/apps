@@ -64,6 +64,8 @@ eleventyComputed:
             <br><span class="text-sm text-slate-600">{{ W.strandCount(mine[0].practised, mine[0].total) if mine.length == 1 else W.unitCount(onMap.place.practised) }}</span>
           </dd>
         </div>
+        {#- Only for a subject with a captured curriculum; where none places a competency of the app, the line says so. #}
+        {%- if mapSubject.curricula.length %}
         <div>
           <dt>{{ W.curricula }}</dt>
           <dd>
@@ -77,6 +79,7 @@ eleventyComputed:
             {%- else %}<span class="text-slate-600">{{ W.curriculumNone }}</span>{% endif %}
           </dd>
         </div>
+        {%- endif %}
         {%- for side in [["before", W.before, W.beforeNone], ["after", W.after, W.afterNone]] %}
         {%- set list = onMap.neighbours[side[0]] %}
         <div>
