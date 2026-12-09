@@ -61,7 +61,11 @@ bauen auf seinem Zweig auf. Diese Session führt das Epic und baut nicht selbst.
 - #1297: session_016NmpwaA1DYnt6VsrUDG6mu, Zweig `feat/app-place-on-map`, gestartet 2026-12-09.
 - #1298: noch nicht gestartet, geplant Zweig `feat/subject-pages` auf `feat/app-place-on-map`.
 - #1299: noch nicht gestartet, geplant Zweig `feat/series-for-learners` auf `feat/app-place-on-map`.
-Offen beim Owner: Dürfen die Sessions Vorschau-PRs öffnen? Bis dahin pushen sie nur ihren Zweig.
+
+### KD-11: Pull Requests und Review (Owner, 2026-12-09)
+Jede Session öffnet einen Pull Request, sobald ihr Stand reviewbar ist. Das erste Review macht diese Session auf
+Basis der Vorschau (`https://lernapps.net/apps/pr-preview/pr-<n>/`). Erst wenn sie zufrieden ist, prüft der Owner;
+er entscheidet über den Merge. Die Umgebung „lernapps Plattform“ erreicht dafür jetzt `lernapps.net`.
 Geprüft vor dem Epic: Die Laufzeit der Explainer (lernapps/app-templates) lädt für das Vorlesen schon Dateien von
 lernapps.net gleicher Herkunft (`read-aloud.ts`, `PIPER_BASE_URL`); der Abruf von `/apps/next/<id>.json` folgt diesem
 Muster. In lernapps/docs kommt „series“ bisher nicht vor (Glossar, Bausteine): Nachtrag nach den Sub-Issues.
