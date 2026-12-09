@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-BMuk-3Yc.js"></script>
+    <script type="module" crossorigin src="../../assets/index-JVy8sf1F.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../assets/index-BdRwwL6M.css">
+    <link rel="stylesheet" crossorigin href="../../assets/index-CJiCCQOO.css">
     <title>Zahlen am Zahlenstrahl ordnen – Große Zahlen und Rechnen</title>
     <meta name="description" content="Natürliche Zahlen am Zahlenstrahl ablesen, vergleichen und der Größe nach ordnen." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -175,14 +175,15 @@ steht 0 gegen 7. Also gilt 4087 &lt; 4780 und am Zahlenstrahl liegt 4087 links v
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Ordne die Zahlen der Größe nach: von der kleinsten zur größten.</legend>
-<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
-<ul class="question-pairs">
-<li><label><span>999</span> <select name="frage-zahlen-ordnen-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>1900</span> <select name="frage-zahlen-ordnen-3" data-item="3"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>9100</span> <select name="frage-zahlen-ordnen-4" data-item="4"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>1090</span> <select name="frage-zahlen-ordnen-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>1009</span> <select name="frage-zahlen-ordnen-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-</ul>
+<p class="question-hint">Bringe die Einträge in die richtige Reihenfolge. <span class="question-order-how" hidden>Ziehe am Griff ⠿ oder nutze die Pfeile.</span></p>
+<ol class="question-order">
+<li data-item="0"><button type="button" class="question-handle" aria-label="999 verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">999</span><button type="button" class="question-move" data-move="-1" aria-label="999 nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="999 nach unten" hidden>▼</button></li>
+<li data-item="3"><button type="button" class="question-handle" aria-label="1900 verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">1900</span><button type="button" class="question-move" data-move="-1" aria-label="1900 nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="1900 nach unten" hidden>▼</button></li>
+<li data-item="4"><button type="button" class="question-handle" aria-label="9100 verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">9100</span><button type="button" class="question-move" data-move="-1" aria-label="9100 nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="9100 nach unten" hidden>▼</button></li>
+<li data-item="2"><button type="button" class="question-handle" aria-label="1090 verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">1090</span><button type="button" class="question-move" data-move="-1" aria-label="1090 nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="1090 nach unten" hidden>▼</button></li>
+<li data-item="1"><button type="button" class="question-handle" aria-label="1009 verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">1009</span><button type="button" class="question-move" data-move="-1" aria-label="1009 nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="1009 nach unten" hidden>▼</button></li>
+</ol>
+<p class="question-order-status question-sr" role="status"></p>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
@@ -241,7 +242,7 @@ steht 0 gegen 7. Also gilt 4087 &lt; 4780 und am Zahlenstrahl liegt 4087 links v
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"mathe-grosse-zahlen","app":"Große Zahlen und Rechnen","root":"../../","repository":"lernapps/mathe-grosse-zahlen","revision":"ed2ac31","page":{"title":"Zahlen am Zahlenstrahl ordnen","order":2}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"mathe-grosse-zahlen","app":"Große Zahlen und Rechnen","root":"../../","repository":"lernapps/mathe-grosse-zahlen","revision":"68345ae","page":{"title":"Zahlen am Zahlenstrahl ordnen","order":2}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

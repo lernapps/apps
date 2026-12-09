@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-DxvE5O-I.js"></script>
-    <link rel="stylesheet" crossorigin href="../../assets/index-BdRwwL6M.css">
+    <script type="module" crossorigin src="../../assets/index-Yx1ZIQnX.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/index-CJiCCQOO.css">
     <title>Pseudocode – Algorithmen und Programme</title>
     <meta name="description" content="Ein Programm als Zeilen mit festen Wörtern: Pseudocode lesen, mit WIEDERHOLE, SOLANGE und WENN." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -143,14 +143,15 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Kiko soll sich nach links drehen, dann bis zur Wand gehen und sich dort nach rechts drehen. Bring die Zeilen in die richtige Reihenfolge.</legend>
-<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
-<ul class="question-pairs">
-<li><label><span>drehe dich nach rechts</span> <select name="frage-zeilen-ordnen-4" data-item="4"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>drehe dich nach links</span> <select name="frage-zeilen-ordnen-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>ENDE SOLANGE</span> <select name="frage-zeilen-ordnen-3" data-item="3"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>SOLANGE nicht Wand voraus TUE</span> <select name="frage-zeilen-ordnen-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>gehe vorwärts</span> <select name="frage-zeilen-ordnen-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-</ul>
+<p class="question-hint">Bringe die Einträge in die richtige Reihenfolge. <span class="question-order-how" hidden>Ziehe am Griff ⠿ oder nutze die Pfeile.</span></p>
+<ol class="question-order">
+<li data-item="4"><button type="button" class="question-handle" aria-label="drehe dich nach rechts verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">drehe dich nach rechts</span><button type="button" class="question-move" data-move="-1" aria-label="drehe dich nach rechts nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="drehe dich nach rechts nach unten" hidden>▼</button></li>
+<li data-item="0"><button type="button" class="question-handle" aria-label="drehe dich nach links verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">drehe dich nach links</span><button type="button" class="question-move" data-move="-1" aria-label="drehe dich nach links nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="drehe dich nach links nach unten" hidden>▼</button></li>
+<li data-item="3"><button type="button" class="question-handle" aria-label="ENDE SOLANGE verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">ENDE SOLANGE</span><button type="button" class="question-move" data-move="-1" aria-label="ENDE SOLANGE nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="ENDE SOLANGE nach unten" hidden>▼</button></li>
+<li data-item="1"><button type="button" class="question-handle" aria-label="SOLANGE nicht Wand voraus TUE verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">SOLANGE nicht Wand voraus TUE</span><button type="button" class="question-move" data-move="-1" aria-label="SOLANGE nicht Wand voraus TUE nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="SOLANGE nicht Wand voraus TUE nach unten" hidden>▼</button></li>
+<li data-item="2"><button type="button" class="question-handle" aria-label="gehe vorwärts verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">gehe vorwärts</span><button type="button" class="question-move" data-move="-1" aria-label="gehe vorwärts nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="gehe vorwärts nach unten" hidden>▼</button></li>
+</ol>
+<p class="question-order-status question-sr" role="status"></p>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
@@ -286,7 +287,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithmen und Programme","root":"../../","repository":"lernapps/informatik-algorithmen","revision":"10fe4eb","page":{"title":"Pseudocode","order":9}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithmen und Programme","root":"../../","repository":"lernapps/informatik-algorithmen","revision":"787f388","page":{"title":"Pseudocode","order":9}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

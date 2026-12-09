@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-BMuk-3Yc.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-JVy8sf1F.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../../assets/index-BdRwwL6M.css">
+    <link rel="stylesheet" crossorigin href="../../../assets/index-CJiCCQOO.css">
     <title>Stored twice, soon contradictory – Storing and finding data: databases</title>
     <meta name="description" content="Why data stored more than once (redundancy) leads to contradictions, and how separate tables avoid it." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -61,7 +61,7 @@
 harm when the same fact is in many records, and how class 9b splits the list.</p></div>
 </div>
 <div class="explainer-block" data-block="einstieg/3" data-block-id="bc39355c" data-block-type="table" data-block-order="3">
-<div class="block-table" role="region" aria-label="Part of the old table ausleihliste (loan list): nr, vorname = first name, klasse = class, titel = title" tabindex="0"><table><caption>Part of the old table ausleihliste (loan list): nr, vorname = first name, klasse = class, titel = title</caption><thead><tr><th scope="col">nr</th><th scope="col">vorname</th><th scope="col">klasse</th><th scope="col">titel</th></tr></thead><tbody><tr><td>1</td><td>Jona</td><td>9b</td><td>Die Spur im Nebel</td></tr><tr><td>3</td><td>Lea</td><td>9b</td><td>Das Rätsel des Uhrmachers</td></tr><tr><td>4</td><td>Jona</td><td>9b</td><td>Die Stadt der Kometen</td></tr><tr><td>6</td><td>Lea</td><td>8b</td><td>Die Spur im Nebel</td></tr></tbody></table></div>
+<div class="block-table-frame"><p class="block-table-more" aria-hidden="true" hidden>The table goes on: swipe sideways →</p><div class="block-table-view"><div class="block-table" role="region" aria-label="Part of the old table ausleihliste (loan list): nr, vorname = first name, klasse = class, titel = title" tabindex="0"><table><caption>Part of the old table ausleihliste (loan list): nr, vorname = first name, klasse = class, titel = title</caption><thead><tr><th scope="col">nr</th><th scope="col">vorname</th><th scope="col">klasse</th><th scope="col">titel</th></tr></thead><tbody><tr><td>1</td><td>Jona</td><td>9b</td><td>Die Spur im Nebel</td></tr><tr><td>3</td><td>Lea</td><td>9b</td><td>Das Rätsel des Uhrmachers</td></tr><tr><td>4</td><td>Jona</td><td>9b</td><td>Die Stadt der Kometen</td></tr><tr><td>6</td><td>Lea</td><td>8b</td><td>Die Spur im Nebel</td></tr></tbody></table></div></div></div>
 </div>
 <div class="explainer-block" data-block="einstieg/4" data-block-id="604255a8" data-block-type="single-choice" data-block-order="4">
 <div class="explainer-exercise explainer-question" id="welche-klasse-stimmt">
@@ -125,7 +125,7 @@ lost. Redundancy inside one table protects nothing.</p></div>
 book&#39;s number.</p></div>
 </div>
 <div class="explainer-block" data-block="beispiel/2" data-block-id="99bbfbe8" data-block-type="table" data-block-order="9">
-<div class="block-table" role="region" aria-label="Split: Lea's class is now stored only once, in the table leser." tabindex="0"><table><caption>Split: Lea's class is now stored only once, in the table leser.</caption><thead><tr><th scope="col">Table</th><th scope="col">stores once</th></tr></thead><tbody><tr><td>leser</td><td>leser_id, vorname, klasse</td></tr><tr><td>buch</td><td>buch_id, titel, autor, …</td></tr><tr><td>ausleihe</td><td>ausleihe_id, leser_id, buch_id</td></tr></tbody></table></div>
+<div class="block-table-frame"><p class="block-table-more" aria-hidden="true" hidden>The table goes on: swipe sideways →</p><div class="block-table-view"><div class="block-table" role="region" aria-label="Split: Lea's class is now stored only once, in the table leser." tabindex="0"><table><caption>Split: Lea's class is now stored only once, in the table leser.</caption><thead><tr><th scope="col">Table</th><th scope="col">stores once</th></tr></thead><tbody><tr><td>leser</td><td>leser_id, vorname, klasse</td></tr><tr><td>buch</td><td>buch_id, titel, autor, …</td></tr><tr><td>ausleihe</td><td>ausleihe_id, leser_id, buch_id</td></tr></tbody></table></div></div></div>
 </div>
 <div class="explainer-block" data-block="beispiel/3" data-block-id="39bbe284" data-block-type="text" data-block-order="10">
 <div class="block-text"><p>Nothing is lost when you split: with the numbers, the database finds everything again. If Lea moves to
@@ -284,7 +284,7 @@ that out next.</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"efd96ae","page":{"title":"Stored twice, soon contradictory","order":10}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"ff96b00","page":{"title":"Stored twice, soon contradictory","order":10}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

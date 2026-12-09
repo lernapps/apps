@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-BMuk-3Yc.js"></script>
+    <script type="module" crossorigin src="../../assets/index-JVy8sf1F.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../assets/index-BdRwwL6M.css">
+    <link rel="stylesheet" crossorigin href="../../assets/index-CJiCCQOO.css">
     <title>Selbsteinschätzung – Daten darstellen und codieren</title>
     <meta name="description" content="Die Klasse 6b fährt an den Seeberg. Wer fährt mit, wohin, wann? Diese Information schreibst du immer wieder neu auf: als Tabelle und Baum, als Zahl aus Bits, als Pixelbild und als Geheimschrift, ein Jahr später in der 7b auch als Bytes und als Sprachnachricht. So lernst du, wie ein Computer alles mit 0 und 1 speichert. Kapitel 1 bis 4 für die Klassen 5 und 6, Kapitel 5 für die Klassen 7 und 8." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -70,14 +70,15 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Ordne die Datenmengen, die kleinste zuerst.</legend>
-<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
-<ul class="question-pairs">
-<li><label><span>1 Byte</span> <select name="frage-a8-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>1 Bit</span> <select name="frage-a8-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>1 Gigabyte</span> <select name="frage-a8-4" data-item="4"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>1 Megabyte</span> <select name="frage-a8-3" data-item="3"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>1 Kilobyte</span> <select name="frage-a8-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-</ul>
+<p class="question-hint">Bringe die Einträge in die richtige Reihenfolge. <span class="question-order-how" hidden>Ziehe am Griff ⠿ oder nutze die Pfeile.</span></p>
+<ol class="question-order">
+<li data-item="1"><button type="button" class="question-handle" aria-label="1 Byte verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">1 Byte</span><button type="button" class="question-move" data-move="-1" aria-label="1 Byte nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="1 Byte nach unten" hidden>▼</button></li>
+<li data-item="0"><button type="button" class="question-handle" aria-label="1 Bit verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">1 Bit</span><button type="button" class="question-move" data-move="-1" aria-label="1 Bit nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="1 Bit nach unten" hidden>▼</button></li>
+<li data-item="4"><button type="button" class="question-handle" aria-label="1 Gigabyte verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">1 Gigabyte</span><button type="button" class="question-move" data-move="-1" aria-label="1 Gigabyte nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="1 Gigabyte nach unten" hidden>▼</button></li>
+<li data-item="3"><button type="button" class="question-handle" aria-label="1 Megabyte verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">1 Megabyte</span><button type="button" class="question-move" data-move="-1" aria-label="1 Megabyte nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="1 Megabyte nach unten" hidden>▼</button></li>
+<li data-item="2"><button type="button" class="question-handle" aria-label="1 Kilobyte verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">1 Kilobyte</span><button type="button" class="question-move" data-move="-1" aria-label="1 Kilobyte nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="1 Kilobyte nach unten" hidden>▼</button></li>
+</ol>
+<p class="question-order-status question-sr" role="status"></p>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
@@ -147,7 +148,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-daten-codieren","app":"Daten darstellen und codieren","root":"../../","repository":"lernapps/informatik-daten-codieren","revision":"19aa97c"}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-daten-codieren","app":"Daten darstellen und codieren","root":"../../","repository":"lernapps/informatik-daten-codieren","revision":"634a79d"}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
