@@ -23,6 +23,8 @@ Belege (Lauf 48240185420, Logs):
 3. `site-deploy` nutzt JamesIves/github-pages-deploy-action: Fetch gh-pages 26 s, Checkout 263k Dateien 53 s, rsync 5 s, Umschalten/Commit rund 9 s, `worktree remove` 45 s; zusammen 139 s. Rund 125 s hängen an den 248k Vorschaudateien, die die Action mit-auscheckt und wieder löscht.
 4. Teil-Bau: nicht lohnend (siehe Key Decisions).
 
+Hinweis der Session zum Epic #1296 (nachgeprüft mit `gh api .../actions/runs?branch=gh-pages`, 9.12.2026): Jeder Push auf gh-pages startet "pages build and deployment"; ein neuer Lauf bricht den laufenden ab. Von 11:14 bis 11:35 UTC wurden 6 Läufe in Folge abgebrochen, der letzte erfolgreiche war von 10:44; erfolgreiche Läufe dauern 4 bis 11 min. Folge: Vorschauen und Katalog hängen hinter gh-pages her. Bei A und B nicht gelöst: weniger Pushes auf gh-pages (Zusammenfassen von Vorschau- und Deploy-Pushes) wäre eine eigene Maßnahme. Zweiter Befund: `listing` am Pull Request mit vielen Einträgen (#1301: 34) liefert vereinzelt 503; Wiederholen bei 503 in lernapps/tooling.
+
 Vorschlag (Ersparnis geschätzt): A) changes ohne vollen Klon (-200 bis 240 s); B) Umfang "entries" ohne `npm test`, `npm run check` (schema) und `listing.yml` bleiben (-210 s); C) Deploy mit Sparse-Checkout ohne pr-preview/ und start/ oder eigenem Schritt (-80 bis 110 s). Alle drei Änderungen liegen in lernapps/tooling (gilt für alle Sites), danach Pin in apps anheben.
 
 ## Explore
