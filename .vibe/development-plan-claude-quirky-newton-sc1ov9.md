@@ -79,6 +79,15 @@ Stand 2026-12-09, 11:00 UTC:
 - #1301 (#1299 Teil A): Texte für Lernende erledigt (e331f2a); dann Zwischenüberschriften nach Klasse durch eine
   durchgehende Liste mit Filter ersetzt (531dded), weil die abgeleitete Folge nicht nach Klasse aufsteigt. Prüfung
   `listing` einmal rot (zwei Audiodateien der Live-Apps mit 503, nicht von der Änderung), einmal neu gestartet.
+Stand 2026-12-09, 12:00 UTC: alle drei PRs beim Owner zum Review, CI grün, an den Vorschauen geprüft.
+- #1300 (22ac65d): Lageplan gedreht (KD-12) und auf der Karte schmal (höchstens 12 px je Spalte).
+- #1302 (255e4e3): gedrehten Lageplan eingemergt.
+- #1301 (f2c4924): Scrollen zur App aus `?from=` (Wunsch Owner), gedrehten Lageplan eingemergt; `listing` grün.
+- Befund: GitHub Pages bricht eine laufende Verteilung bei jedem Push auf `gh-pages` ab; sie dauerte zuletzt
+  11 Minuten. Mit drei PRs, die Vorschauen pushen, kam fast eine Stunde nichts durch. An die Session zur Bauzeit
+  weitergegeben. Für Reviews: `last-modified` der Vorschau prüfen, bevor man ihr glaubt.
+- Offen beim Owner: Zugriff auf lernapps/app-templates und lernapps/tooling (Teil B von #1299); eigenes Issue für
+  den Überlauf der App-Seite bei 320 px (12 px, Ursache ungeklärt: Link-Feld oder Abschnitt „Wo die App steht“).
 - #1299 Teil B und das Issue in lernapps/tooling: blockiert. `add_repo` mit Schreibzugriff auf lernapps/tooling
   wurde in der Session und in dieser Session abgelehnt (Berechtigungsprüfung). Entscheidung des Owners nötig.
 
