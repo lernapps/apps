@@ -17,8 +17,8 @@
   <div class="{{ 'with-loc' if onMap else '' }}">
     <div class="min-w-0">
     <p class="m-0 text-sm text-slate-500"><span{{ app.subject | fallbackLang(lang) | safe }}>{{ app.subject | tx(lang) }}</span> · {{ app.grades | gradeLabel(lang) }}
-      <p class="m-0 text-sm text-slate-500"><span{{ app.subject | fallbackLang(lang) | safe }}>{{ app.subject | tx(lang) }}</span> · {{ app.grades | gradeLabel(lang) }}
-      {%- set inSeries = series.byApp[app.id] %}</p>
+      {%- set inSeries = series.byApp[app.id] %}
+      {%- if inSeries %} · <a href="{{ ('/series/' + inSeries.series + '/') | inLang(lang) | url }}" class="font-semibold text-blue-800 underline underline-offset-2"><span class="sr-only">{{ t.find.seriesSpoken(inSeries.title | tx(lang), inSeries.index, inSeries.of) }}</span><span aria-hidden="true"{{ inSeries.title | fallbackLang(lang) | safe }}>{{ inSeries.title | tx(lang) }} {{ t.find.seriesMark(inSeries.index, inSeries.of) }}</span></a>{% endif %}</p>
       <h2 class="m-0 mt-1 text-xl font-bold text-slate-900"{{ app.title | fallbackLang(lang) | safe }}><a href="{{ ('/' + app.id + '/') | inLang(lang) | url }}" class="no-underline text-inherit hover:underline underline-offset-2">{{ app.title | tx(lang) }}</a></h2>
     </div>
     {%- if onMap %}{{ locator(onMap) }}{% endif %}
