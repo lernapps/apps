@@ -28,6 +28,10 @@ eleventyComputed:
   <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-6 pb-10">
     <a href="{{ '/' | inLang(lang) | url }}" class="text-sm text-slate-400 hover:text-white">← {{ A.back }}</a>
     <p class="m-0 mt-4 text-slate-400"><span{{ app.subject | fallbackLang(lang) | safe }}>{{ app.subject | tx(lang) }}</span> · {{ app.grades | gradeLabel(lang) }}</p>
+    {%- set inSeries = series.byApp[app.id] %}
+    {%- if inSeries %}
+    <p class="m-0 mt-1 text-slate-300"><a href="{{ ('/series/' + inSeries.series + '/') | inLang(lang) | url }}" class="text-white underline underline-offset-2"{{ inSeries.title | fallbackLang(lang) | safe }}>{{ t.series.linkLabel(inSeries.title | tx(lang)) }}</a> · {{ t.series.appLine(inSeries.index, inSeries.of) }}</p>
+    {%- endif %}
     <h1 class="m-0 mt-1 font-extrabold leading-tight tracking-tight" style="font-size: clamp(1.75rem, 5vw, 2.75rem);"{{ app.title | fallbackLang(lang) | safe }}>{{ app.title | tx(lang) }}</h1>
     <p class="m-0 mt-3 text-lg text-slate-200 max-w-2xl"{{ app.summary | fallbackLang(lang) | safe }}>{{ app.summary | tx(lang) }}</p>
     <p class="m-0 mt-2 text-sm text-slate-400">{{ A.by }} {{ app.creator.name }}</p>
