@@ -58,9 +58,14 @@ Bedienbares Mock-up mit echten Daten im Konzept Teil 2, Abschnitt „Mock-up: Su
 Epic lernapps/apps#1296; Sub-Issues #1297 (Lage statt Balken), #1298 (Fachseite, Start nach Fach, Wege zur Karte),
 #1299 (Reihe für Lernende, `/apps/next/`, Laufzeit in app-templates). Reihenfolge: #1297 zuerst, #1298 und #1299
 bauen auf seinem Zweig auf. Diese Session führt das Epic und baut nicht selbst.
-- #1297: session_016NmpwaA1DYnt6VsrUDG6mu, Zweig `feat/app-place-on-map`, gestartet 2026-12-09.
-- #1298: noch nicht gestartet, geplant Zweig `feat/subject-pages` auf `feat/app-place-on-map`.
-- #1299: noch nicht gestartet, geplant Zweig `feat/series-for-learners` auf `feat/app-place-on-map`.
+- #1297: session_016NmpwaA1DYnt6VsrUDG6mu, Zweig `feat/app-place-on-map`, Entwurfs-PR #1300 (von dieser Session
+  eröffnet, weil die Session einen PR nur auf Wort des Owners öffnet). Erstes Review am lokalen Bau von 6035231cb:
+  vier Punkte zurückgegeben (Karte bei 360 px, Zeile „Im Lehrplan“ ohne erfassten Lehrplan, voller Testlauf,
+  E2E-Tests für Lageplan und „Wo die App steht“).
+- #1298: session_016NmpwZUDK5gBpBe7rbX2NE, Zweig `feat/subject-pages` auf `feat/app-place-on-map`, gestartet.
+- #1299: session_016Nmpwbcp3MSKuzAvAyh8aK, Zweig `feat/series-for-learners` auf `feat/app-place-on-map`, gestartet;
+  Teil B (app-templates) erst nach Teil A.
+Die Sessions melden sich mit `send_message`; die PRs für #1298 und #1299 öffnet diese Session.
 
 ### KD-11: Pull Requests und Review (Owner, 2026-12-09)
 Jede Session öffnet einen Pull Request, sobald ihr Stand reviewbar ist. Das erste Review macht diese Session auf
