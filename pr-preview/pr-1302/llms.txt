@@ -49,6 +49,20 @@ mit ihren Einordnungen):
 Die Karte im Katalog und die Seite einer App zeigen, wo die App steht: je Strang und Richtstufe, wie viele Bausteine sie übt,
 dazu die Apps, auf denen sie aufbaut und die danach passen. Das folgt aus den Bausteinen, die ihre Seiten nennen; im Eintrag steht davon nichts.
 
+## Reihen
+
+Apps, die zusammengehören, bilden eine Reihe (z. B. Mathekarte, Millbrook). Eine Reihe ist eine Datei `series/<id>.yaml`
+im [Katalog](https://github.com/lernapps/apps) (Schema `series.v1`: `title`, `subject`, `summary`, optional `concept` als Markdown und
+`order`); ein Eintrag nennt sie mit `series: <id>`, eine App gehört zu höchstens einer Reihe. Die Reihenfolge steht
+nirgends: Sie folgt aus der Lernlandkarte (App A steht vor App B, wenn mehr Bausteine von B auf A aufbauen als umgekehrt).
+- [Mathekarte](https://lernapps.net/apps/pr-preview/pr-1302/series/mathekarte/): 17 Apps in dieser Reihenfolge
+- [Millbrook](https://lernapps.net/apps/pr-preview/pr-1302/series/millbrook/): 17 Apps in dieser Reihenfolge
+
+Eine Lern-App, die als Kopie unter `https://lernapps.net/apps/pr-preview/pr-1302/start/&lt;id&gt;/` läuft, liest
+`https://lernapps.net/apps/pr-preview/pr-1302/next/&lt;id&gt;.json`: die Reihe mit Platz der App, die Apps, die danach kommen (`next`, die erste ist
+vorgewählt), und die, auf denen sie aufbaut (`before`). Ohne Reihe stehen dort die Nachbarn im Fach.
+Das Format beschreibt der [Vertrag](https://github.com/lernapps/apps/blob/main/docs/learning-map-contract.md).
+
 Plant jemand mit dir eine App, wähle einen Strang und Bausteine daraus; eine App bleibt in einem Strang.
 Ausnahme: Hat ein Fach `explainerFocus: competency` (Fremdsprachen, Deutsch), darf eine Einheiten-App Bausteine
 mehrerer Stränge üben. Sie nennt dann das Fach statt eines Strangs; jede Seite bleibt in einem Strang, und was ein
