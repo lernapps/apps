@@ -13,7 +13,8 @@
     data-grades="{{ app.grades | join(' ') }}"
     data-search="{{ [app.title | tx(lang), app.subject | tx(lang), app.summary | tx(lang), app.keywords | txAll(lang) | join(' '), app.creator.name, (app.series.title | tx(lang)) if app.series else ''] | join(' ') }}">
   <p class="m-0 text-sm text-slate-500"><span{{ app.subject | fallbackLang(lang) | safe }}>{{ app.subject | tx(lang) }}</span> · {{ app.grades | gradeLabel(lang) }}
-    {%- if app.series %} · <span class="font-semibold text-blue-800"><span class="sr-only">{{ t.find.seriesSpoken(app.series.title | tx(lang), app.series.part, app.series.of) }}</span><span aria-hidden="true"{{ app.series.title | fallbackLang(lang) | safe }}>{{ app.series.title | tx(lang) }} {{ t.find.seriesMark(app.series.part, app.series.of) }}</span></span>{% endif %}</p>
+    {%- set inSeries = series.byApp[app.id] %}
+    {%- if inSeries %} · <a href="{{ ('/series/' + inSeries.series + '/') | inLang(lang) | url }}" class="font-semibold text-blue-800 underline underline-offset-2"><span class="sr-only">{{ t.find.seriesSpoken(inSeries.title | tx(lang), inSeries.index, inSeries.of) }}</span><span aria-hidden="true"{{ inSeries.title | fallbackLang(lang) | safe }}>{{ inSeries.title | tx(lang) }} {{ t.find.seriesMark(inSeries.index, inSeries.of) }}</span></a>{% endif %}</p>
   {%- set onMap = map.byApp[app.id] %}
   <div class="{{ 'with-loc' if onMap else '' }}">
     <div class="min-w-0">

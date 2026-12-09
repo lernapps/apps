@@ -75,9 +75,9 @@ const en = {
     cardLink: (title) => `More about ${title}`,
     start: "Start",
     details: "Details, fitness & QR code",
-    // The series of an app (entry field series): "Millbrook 2/6", spoken "Series Millbrook, part 2 of 6".
-    seriesMark: (part, of) => (of ? `${part}/${of}` : `Part ${part}`),
-    seriesSpoken: (title, part, of) => `Series ${title}, part ${part}${of ? ` of ${of}` : ""}`,
+    // The series of an app (entry field series): "Millbrook 2/6", spoken "Series Millbrook, app 2 of 6".
+    seriesMark: (index, of) => `${index}/${of}`,
+    seriesSpoken: (title, index, of) => `Series ${title}, app ${index} of ${of}`,
     // Where an app stands in its subject (lernapps/apps#1297): the locator (strands × grade bands) and the line below the
     // summary. A cell is light for 1 to 3 building blocks of the app, strong for 4 or more.
     place: {
@@ -199,6 +199,25 @@ const en = {
   },
 
   // ── Build ────────────────────────────────────────────────────────────────────────────
+  // A series of apps (lernapps/apps#1299): its page /series/<id>/ and the line on an app's page.
+  series: {
+    title: (name) => `Series ${name}`,
+    description: (name, count) => `The ${count} apps of the series ${name}, in the order in which they build on each other.`,
+    back: "All apps",
+    appLine: (index, of) => `App ${index} of ${of}`,
+    linkLabel: (title) => `Series ${title}`,
+    listHeadline: "The apps of the series",
+    count: (n) => `${n} apps, in the order in which they build on each other`,
+    orderNote:
+      "The order comes from the learning map: an app comes before another when more building blocks of the other build on it than the other way round. Some apps do not depend on each other. Then the number is only a suggestion.",
+    noBand: "No grade band",
+    start: "Start",
+    details: "Details",
+    from: "You come from here",
+    fromHint: "You have just finished the marked app.",
+    conceptSummary: "For teachers and parents: the concept of the series",
+    appLabel: (title) => `More about ${title}`,
+  },
   build: {
     title: "Build an app · lernapps.net",
     description:

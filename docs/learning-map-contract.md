@@ -253,23 +253,71 @@ competencies: [laplace, baumdiagramm]              # only for apps that are not 
 | `competencies` | optional; not for an explainer, whose pages name their competencies in `lernapps-pages.json`. With `strand`, ids of that strand; without, ids of several strands, only where the subject has `explainerFocus: competency` (a unit app) |
 | `topics` | stays, for apps that are not explainers; for a format-2 explainer the catalog takes its pages from `lernapps-pages.json` |
 
-A **series** is no part of the map: it is a hand-written order of apps that belong together, for the search (e.g. the
-English explainers around Millbrook). It works for any app, with or without strand or competencies, and does not depend
-on grade bands, so it also fits a second or third foreign language.
+A **series** is a group of apps that belong together (e.g. the English explainers around Millbrook). It is no part of
+the map, but its order comes from the map. It is a file, `series/<id>.yaml` (schema `series.v1`,
+`schemas/series.js`, published at <https://lernapps.net/apps/schemas/series.v1.schema.json>), and the entry names it:
 
 ```yaml
-series: { title: Millbrook, part: 2, of: 6 }       # optional
+# entries/hello-millbrook.yaml
+series: millbrook                  # optional: the id of a series file; at most one
+```
+
+```yaml
+# series/millbrook.yaml
+title: Millbrook                   # text, or { de, en }
+subject: englisch                  # a subject of the map; every app of the series has this subject
+summary: 17 Apps …                 # one or two sentences for learners, plain text
+concept: |                         # optional, Markdown: the pedagogical concept, for teachers and parents
+  …
+order: [hello-millbrook, …]        # optional: only where no order can be derived
 ```
 
 | Field | Rule |
 |---|---|
-| `series.title` | text; the same in every entry of the series (the German text groups them) |
-| `series.part` | integer from 1; apps that can be learnt in parallel share a number |
-| `series.of` | optional integer, at least `part`: how many parts the series has in all, planned ones included; the same in every entry that gives it (the catalog fails otherwise) |
+| `title`, `summary` | required; a string (German) or `{ de, en }` as in entries |
+| `subject` | required; a subject of the map |
+| `concept` | optional Markdown (`markdown-it`, `html: false`): paragraphs, lists, emphasis, links; no HTML, no images; its headings stand one level below the page's. Shown collapsed below the list, "for teachers and parents" |
+| `order` | optional; only for a series whose apps have no competencies on the map. It lists exactly the ids of the series' apps |
 
-The search shows "Millbrook 2/6" on the card ("Teil 2" without `of`), finds the series by its title, and lists the
-apps of a series together in the order of `part`, then by title, where the series' title belongs alphabetically
-(`lib/series.js`).
+The build fails for an unknown series id, a series of another subject than the app's, a series no entry names, or an
+`order` that does not list exactly the apps of the series. There is no list of apps in the series file, and no `part`
+or `of` in the entry.
+
+**The order is derived** (`lib/series.js`, `arrange`), never written down. App A comes before app B when more
+competencies of B require competencies of A than the other way round: the rule of `neighbours` (`links` in
+`lib/map.js`), applied to the apps of the series only. The build fails when the apps of a series build on each other in
+a circle. The **successors** of an app are all apps with an edge from it, sorted by earliest grade band, then by the number of
+links, then by id; the first is the one to preselect. The **number** of an app ("App 8 von 17") is its place in a
+topological order; of the apps that may come next, the one with the earliest grade band goes first, then the lower mean
+step in the chain, then the title, so the numbers do not change for unchanged data. An app with no competency on the map
+has no edges and comes last, by title. With `order`, that list is the order and the successor is the next one in it.
+
+**The series page** is `/apps/series/<id>/` (`/apps/en/series/<id>/`): the apps as a numbered list in this order, in groups
+by earliest grade band, each with a start link; `?from=<app id>` marks the app the learner comes from (a script reads
+the address; nothing is stored; the page is complete without it); the concept below, collapsed. Cards, app pages and
+this page's list link to it.
+
+**The file an explainer reads** is `/apps/next/<id>.json`, one per listed app, written with every build:
+
+```json
+{ "format": 1,
+  "series": { "title": "Mathekarte", "url": "https://lernapps.net/apps/series/mathekarte/?from=mathe-algebra", "index": 10, "of": 17 },
+  "next":   [ { "title": "Zuordnungen und lineare Funktionen", "grades": "5–8", "url": "https://lernapps.net/apps/start/mathe-zuordnungen-funktionen/" } ],
+  "before": [ { "title": "Große Zahlen und Rechnen", "url": "https://lernapps.net/apps/start/mathe-grosse-zahlen/" } ] }
+```
+
+| Field | Rule |
+|---|---|
+| `format` | `1`; a reader that does not know the number shows nothing |
+| `series` | only for an app with a series: its title, the address of its page with `?from=<id>`, the app's number `index` and the number of apps `of` |
+| `next` | the successors in the series in the order above (the first is preselected); for an app without a series the `after` neighbours of its subject; may be empty |
+| `before` | the apps the app builds on (in the series, or the `before` neighbours of its subject) |
+| `title` | a string, or `{ de, en }` where the entry has both |
+| `grades` | the entry's grades as "5–8", or "7" for one |
+| `url` | the app's address as the catalog links it: its copy at `/apps/start/<id>/` once that is live, else the entry's `url` |
+
+An explainer reads it only where it runs at `/apps/start/<id>/` (same origin); `series` and `next` are paths of the
+catalog an entry's id cannot take (`schemas/reserved.js`).
 
 The **place** of an app in the map is computed, never written down (lernapps/apps#1297), from the competencies its
 pages practise (or its entry names; a recap page does not count). Three pure functions of `lib/map.js` give it:

@@ -1,0 +1,10 @@
+---
+pagination:
+  data: series.nextFiles
+  size: 1
+  alias: item
+permalink: "/next/{{ item.id }}.json"
+eleventyExcludeFromCollections: true
+---
+{#- What an explainer reads at the end: its place in the series and the apps that come next (docs/series-contract.md). -#}
+{{ item.data | dump(2) | safe }}

@@ -1,0 +1,64 @@
+---
+pagination:
+  data: series.pages
+  size: 1
+  alias: view
+permalink: "/{{ view.l.root }}series/{{ view.series.id }}/index.html"
+layout: base.njk
+scripts: [series.js]
+eleventyComputed:
+  title: "{{ t.series.title(view.series.title | tx(lang)) }}"
+  description: "{{ t.series.description(view.series.title | tx(lang), view.series.count) }}"
+---
+{#-
+  The page of a series (lernapps/apps#1299): for learners, in "du": its apps as a numbered list in the order derived
+  from the learning map, by grade band; below, collapsed, the concept for teachers and parents. Complete without
+  JavaScript; assets/series.js only marks the app named by ?from=<id> ("Von hier kommst du"). Nothing is stored.
+-#}
+{%- set S = t.series %}
+{%- set item = view.series %}
+{%- set mapSubject = map.subjects | byId(item.subjectId) %}
+
+<div class="max-w-4xl mx-auto px-4 sm:px-6 pt-6 pb-12 flex flex-col gap-6">
+  <a href="{{ '/' | inLang(lang) | url }}" class="text-sm text-slate-600 hover:text-slate-900">← {{ S.back }}</a>
+
+  <div class="flex flex-col gap-2 items-start">
+    <p class="m-0 text-sm text-slate-500"><span{{ mapSubject.name | fallbackLang(lang) | safe }}>{{ mapSubject.name | tx(lang) }}</span></p>
+    <h1 class="m-0 font-extrabold leading-tight tracking-tight text-slate-900" style="font-size: clamp(1.5rem, 4.5vw, 2.25rem);"{{ item.title | fallbackLang(lang) | safe }}>{{ item.title | tx(lang) }}</h1>
+    <p class="m-0 text-lg text-slate-700"{{ item.summary | fallbackLang(lang) | safe }}>{{ item.summary | tx(lang) }}</p>
+  </div>
+
+  <section aria-labelledby="apps" class="flex flex-col gap-4">
+    <h2 id="apps" class="m-0 text-xl font-bold text-slate-900">{{ S.listHeadline }}</h2>
+    <p class="m-0 text-sm text-slate-600">{{ S.count(item.count) }}. {{ S.orderNote if not item.order else "" }}</p>
+    {%- for group in item.groups %}
+    <div class="flex flex-col gap-2">
+      <h3 class="m-0 text-base font-semibold text-slate-700">{{ (group.band | bandLabel(mapSubject, lang)) if group.band else S.noBand }}</h3>
+      <ol class="list-none p-0 m-0 flex flex-col gap-3" start="{{ group.items[0].index }}">
+        {%- for entry in group.items %}{% set app = entry.app %}
+        <li class="series-app bg-white rounded-xl border border-slate-200 shadow-sm p-4" value="{{ entry.index }}" data-series-app="{{ app.id }}">
+          <p class="series-from m-0 mb-2 text-sm font-semibold text-blue-800" hidden>{{ S.from }}. {{ S.fromHint }}</p>
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <span class="font-bold text-slate-500" aria-hidden="true">{{ entry.index }}.</span>
+            <h4 class="m-0 text-lg font-bold text-slate-900"{{ app.title | fallbackLang(lang) | safe }}><a href="{{ ('/' + app.id + '/') | inLang(lang) | url }}" class="no-underline text-inherit hover:underline underline-offset-2" aria-label="{{ S.appLabel(app.title | tx(lang)) }}"><span class="sr-only">{{ entry.index }}. </span>{{ app.title | tx(lang) }}</a></h4>
+            <span class="text-sm text-slate-600">{{ app.grades | gradeLabel(lang) }}</span>
+          </div>
+          <p class="m-0 mt-1 text-slate-700"{{ app.summary | fallbackLang(lang) | safe }}>{{ app.summary | tx(lang) }}</p>
+          <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <a href="{{ app.startUrl | tx(lang) }}" target="_blank" rel="noopener" class="btn btn-primary" data-la-count="app/{{ app.id }}">{{ S.start }} <span aria-hidden="true">→</span></a>
+            <a href="{{ ('/' + app.id + '/') | inLang(lang) | url }}" class="text-sm font-medium text-slate-600 hover:text-slate-900 underline underline-offset-2">{{ S.details }}</a>
+          </div>
+        </li>
+        {%- endfor %}
+      </ol>
+    </div>
+    {%- endfor %}
+  </section>
+
+  {%- if item.hasConcept %}
+  <details class="panel">
+    <summary class="cursor-pointer font-semibold text-slate-800">{{ S.conceptSummary }}</summary>
+    <div class="prose mt-3 max-w-none"{{ item.conceptLang[lang] | safe }}>{{ item.concept[lang] | safe }}</div>
+  </details>
+  {%- endif %}
+</div>
