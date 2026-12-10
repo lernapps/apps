@@ -316,7 +316,7 @@ const de = {
     // Step before building: look for a gap on the learning map (lernapps/apps#1298).
     gap: {
       headline: "Finde eine Lücke",
-      body: "Auf der Lernlandkarte siehst du, welche Bausteine eines Fachs noch keine App üben. Such dir einen aus, den du bauen willst, und sag ihn deinem Assistenten.",
+      body: "Auf der Lernlandkarte siehst du, zu welchen Bausteinen eines Fachs es noch keine App gibt. Such dir einen Baustein aus und sag ihn deinem Assistenten.",
       link: "Lernlandkarte ansehen",
     },
     haveApp: "Du hast schon eine App?",
@@ -336,7 +336,7 @@ const de = {
     },
     codespaces: {
       headline: "Ohne Installation bauen",
-      body: "Du hast keinen Assistenten auf deinem Rechner? Dann bau im Browser: in einem GitHub-Codespace, mit Claude oder ChatGPT darin. Du installierst nichts.",
+      body: "Du hast keinen Assistenten auf deinem Rechner? Dann bau im Browser: in einem GitHub-Codespace, mit Claude oder ChatGPT darin.",
       link: "Mit Codespaces bauen",
     },
     which: {
@@ -346,11 +346,11 @@ const de = {
       linkLang: "en",
     },
     tools: {
-      headline: "Was lernapps.net dir zum Bauen bereitstellt",
-      body: "Anleitungen, Vorlagen für die Apps und Prüfungen, mit denen du leichter und schneller eine App baust, die auch andere gut nutzen können. Dein Assistent nutzt sie von selbst. Du kannst sie auch selbst nachlesen.",
+      headline: "Was lernapps.net dir zum Bauen gibt",
+      body: "Anleitungen, Vorlagen und Prüfungen helfen dir, leichter und schneller eine App zu bauen, die auch andere gut nutzen können. Dein Assistent nutzt sie von allein. Du kannst sie auch selbst nachlesen.",
       link: "Zu den Bauhilfen (auf Englisch)",
       linkLang: "en",
-      github: "Deine App wird über GitHub veröffentlicht: kostenlos, öffentlich und unter deiner eigenen Adresse. GitHub musst du nicht kennen. Die Werkzeuge erledigen das meiste, und dein Assistent sagt dir, wenn du etwas klicken musst.",
+      github: "Du veröffentlichst deine App über GitHub: kostenlos, öffentlich und unter deiner eigenen Adresse. GitHub musst du nicht kennen. Die Werkzeuge erledigen das meiste, und dein Assistent sagt dir, wenn du etwas klicken musst.",
       githubLink: "Was GitHub ist und wofür wir es nutzen (auf Englisch)",
     },
     free: {
@@ -358,13 +358,13 @@ const de = {
       body: "Du kannst deine App auch ohne unsere Vorlagen bauen: von Hand, mit einem anderen Framework oder mit Werkzeugen wie Lovable oder bolt.new. Gib dem Werkzeug dann",
       rulesLink: "die Regeln von lernapps.net (auf Englisch)",
       rulesLang: "en",
-      rules: "mit, zum Beispiel als Wissen für das Projekt. Sie gelten für jede App, egal womit sie gebaut ist. Wichtig sind",
+      rules: "mit, zum Beispiel als Wissen für das Projekt. Sie gelten für jede App, egal womit du sie baust. Wichtig sind",
       criteriaLink: "die Bedingungen",
-      check: "Wenn du die App einträgst, prüfen wir die veröffentlichte App genauso wie jede andere.",
+      check: "Trägst du sie ein, prüfen wir die veröffentlichte App wie jede andere.",
     },
     next: {
       headline: "Und dann: raus in die Welt",
-      body: "Deine App kann richtig gute Software für dich sein. Aber wenn die Welt davon erfahren soll, musst du sie veröffentlichen!",
+      body: "Deine App kann für dich schon richtig gut sein. Die Welt erfährt von ihr aber erst, wenn du sie veröffentlichst!",
       enterLink: "So veröffentlichst du deine App",
     },
   },
@@ -386,7 +386,7 @@ const de = {
       items: [
         "Ein kostenloses GitHub-Konto.",
         "Ein Abo oder einen Schlüssel für einen KI-Assistenten: Claude (Claude Pro oder höher) oder ChatGPT (mit Codex).",
-        "Die Kosten für die KI trägst du selbst. lernapps.net bezahlt keine KI-Nutzung.",
+        "Die KI bezahlst du selbst. lernapps.net zahlt dafür nichts.",
       ],
     },
     overview: {
@@ -395,7 +395,7 @@ const de = {
       alt:
         "Der Codespace im Browser: links die Dateien der App, in der Mitte die Anleitung, rechts die Anmeldung von Claude Code, unten das Terminal. Oben rechts im Editor stehen die Symbole für Claude und Codex.",
       parts: [
-        { title: "Links:", body: "Die Dateien deiner App. Sie werden nach und nach angelegt." },
+        { title: "Links:", body: "Hier erscheinen nach und nach die Dateien deiner App." },
         { title: "Oben rechts im Editor:", body: "Hier startest du deinen Assistenten: Claude oder Codex (ChatGPT)." },
         { title: "Rechts:", body: "Danach öffnet sich hier die Anmeldung. Manchmal gibt es damit Probleme. Wie du sie löst, steht weiter unten." },
         { title: "In der Mitte:", body: "Die Anleitung (README). Lies sie, wenigstens beim ersten Mal." },
@@ -406,19 +406,19 @@ const de = {
     steps: {
       headline: "So geht es",
       intro:
-        "Du kannst hier zwei Dinge tun: eine App bauen und teilen, oder für einen Anlass üben, etwa eine Arbeit. Die Schritte sind dieselben, bis auf drei Stellen. Sie sind mit „Bauen“ und „Üben“ gekennzeichnet.",
+        "Du kannst hier zwei Dinge tun: eine App bauen und teilen, oder für einen Anlass üben, etwa eine Arbeit. Die Schritte sind dieselben, bis auf drei Stellen. Dort steht jeweils „Bauen“ oder „Üben“.",
       buildLabel: "Bauen:",
       practiceLabel: "Üben:",
       template:
         "Öffne die Vorlage auf GitHub (github.com/lernapps/start). Klicke auf „Use this template“ und dann auf „Create a new repository“. Gib einen kurzen Namen ein, zum Beispiel „bruchrechnen“. Das Repository gehört dir.",
-      templateBuild: "Dieses Repository wird das Repository deiner App und bleibt.",
-      templatePractice: "Dieses Repository ist nur dein Arbeitsplatz. Es kann danach weg.",
+      templateBuild: "Es wird das Repository deiner App und bleibt.",
+      templatePractice: "Es ist nur dein Arbeitsplatz und kann danach weg.",
       start:
         "Öffne dein neues Repository. Klicke auf „Code“, dann auf „Codespaces“ und auf „Create codespace on main“. GitHub startet die Arbeitsumgebung. Das dauert etwa zwei Minuten.",
       trust:
         "Der Editor fragt, ob du den Autoren der Dateien in diesem Ordner vertraust. Klicke auf „Ordner vertrauen und fortfahren“. Ohne dieses Ja bleiben die Erweiterungen für Claude und Codex ausgeschaltet.",
       trustAlt: "Die Rückfrage „Vertrauen Sie den Autoren der Dateien in diesem Ordner?“ mit einem Pfeil auf den Knopf „Ordner vertrauen und fortfahren“.",
-      signIn: "Melde dich bei deinem Assistenten an. Wie das geht, steht für Claude und für ChatGPT weiter unten.",
+      signIn: "Melde dich bei deinem Assistenten an. Wie das geht, steht weiter unten:",
       describe:
         "Sag dem Assistenten, was du möchtest. Er legt alles in diesem Ordner an, nicht in einem Unterordner. Du bestätigst seinen Plan und die Zwischenstände.",
       describeBuild: "Welche App du bauen möchtest. Er fragt nach Thema, Klassenstufe und dem, was Lernende tun sollen.",
@@ -437,7 +437,7 @@ const de = {
         "Beim ersten Öffnen klappt die Anmeldung wahrscheinlich nicht. Der Browser meldet dann, dass die Seite „localhost“ nicht erreichbar ist. Das ist im Codespace normal.",
       errorAlt: "Eine Browserseite mit der Meldung „Diese Seite ist leider nicht erreichbar. localhost hat die Verbindung verweigert“.",
       open:
-        "Kopiere die Adresse aus dem Fenster von Claude (Knopf neben dem Feld) und füge sie noch einmal in einem neuen Tab deines Browsers ein. Dann geht die Anmeldung weiter. Zeigt die Seite einen Code, kopiere ihn und füge ihn im Fenster von Claude ein. Der Editor fragt manchmal, ob er die Webseite öffnen darf: Klicke auf „Öffnen“.",
+        "Kopiere die Adresse aus dem Fenster von Claude (Knopf neben dem Feld). Füge sie noch einmal in einem neuen Tab ein. Dann geht die Anmeldung weiter. Zeigt die Seite einen Code, kopiere ihn und füge ihn im Fenster von Claude ein. Der Editor fragt manchmal, ob er die Webseite öffnen darf: Klicke auf „Öffnen“.",
       openAlt: "Die Rückfrage „Möchten Sie, dass Code die externe Website öffnet?“ mit einem Pfeil auf den Knopf „Öffnen“.",
     },
     chatgpt: {
@@ -454,11 +454,11 @@ const de = {
     pause: {
       headline: "Pausieren und später weitermachen",
       lead:
-        "Ein Codespace hält standardmäßig nach 30 Minuten ohne Eingabe von selbst an (Auto-Pause). Ein Codespace, den du 30 Tage lang nicht öffnest, wird gelöscht. Beides kannst du bei GitHub ändern.",
+        "Ein Codespace hält standardmäßig nach 30 Minuten ohne Eingabe von selbst an (Auto-Pause). GitHub löscht einen Codespace, den du 30 Tage nicht öffnest. Beides kannst du bei GitHub ändern.",
       items: [
-        "Beim Anhalten bleiben deine Dateien erhalten, auch Änderungen, die noch nicht gespeichert sind. Laufende Arbeit des Assistenten und die Vorschau werden beendet.",
+        "Beim Anhalten bleiben deine Dateien erhalten, auch ungespeicherte Änderungen. Laufende Arbeit des Assistenten und die Vorschau stoppen.",
         "Zum Weitermachen öffnest du deine Codespaces auf GitHub (Knopf unten) und klickst bei deinem Codespace auf „Open“. Das dauert etwa eine Minute. Oder öffne im Repository „Code“ und dann „Codespaces“ und wähle den vorhandenen aus. Lege keinen neuen an: Der wäre leer.",
-        "Weil nach 30 Tagen ohne Nutzung alles gelöscht wird: Bitte den Assistenten am Ende einer Sitzung, deine Arbeit auf GitHub zu sichern.",
+        "Nach 30 Tagen ohne Nutzung löscht GitHub alles. Bitte den Assistenten am Ende einer Sitzung, deine Arbeit auf GitHub zu sichern.",
         "Ein angehaltener Codespace kostet keine Rechenzeit, nur ein wenig Speicher. Wartezeit und Aufbewahrung stellst du bei GitHub unter „Settings“ und „Codespaces“ ein.",
       ],
       link: "Zu deinen Codespaces auf GitHub",
