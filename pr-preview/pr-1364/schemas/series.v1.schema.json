@@ -1,0 +1,113 @@
+{
+  "$id": "https://lernapps.net/apps/schemas/series.v1.schema.json",
+  "title": "lernapps.net series of apps",
+  "description": "A series of apps that belong together",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "title": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object",
+          "properties": {
+            "de": {
+              "type": "string",
+              "minLength": 1,
+              "description": "German"
+            },
+            "en": {
+              "description": "English",
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "de"
+          ],
+          "additionalProperties": false
+        }
+      ],
+      "description": "Name of the series, e.g. Mathekarte, or a map by language { de, en }"
+    },
+    "subject": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "The subject of the learning map the series belongs to, by its id; every app of the series has this subject"
+    },
+    "summary": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object",
+          "properties": {
+            "de": {
+              "type": "string",
+              "minLength": 1,
+              "description": "German"
+            },
+            "en": {
+              "description": "English",
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "de"
+          ],
+          "additionalProperties": false
+        }
+      ],
+      "description": "One or two sentences for learners, plain text: what the series is and who it is for"
+    },
+    "concept": {
+      "description": "The pedagogical concept of the series for teachers and parents, as Markdown: paragraphs, lists, emphasis and links; no HTML, no images. Shown below the list of apps, collapsed. Leave it out until there is one",
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object",
+          "properties": {
+            "de": {
+              "type": "string",
+              "minLength": 1,
+              "description": "German"
+            },
+            "en": {
+              "description": "English",
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "de"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "order": {
+      "description": "Only for a series whose apps have no competencies on the learning map, so that no order can be derived: the ids of its apps in the order to learn them. Otherwise leave it out",
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    }
+  },
+  "required": [
+    "title",
+    "subject",
+    "summary"
+  ],
+  "additionalProperties": false
+}
