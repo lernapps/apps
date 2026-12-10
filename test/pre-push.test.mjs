@@ -50,7 +50,7 @@ test("a push of only the plan checks nothing", { timeout: 120_000 }, () => {
   }
 });
 
-test("a push of 300,000 files, as the gh-pages branch is, is classified: all, not a crash", { timeout: 300_000 }, () => {
+test("a push of very many long paths, as the gh-pages branch is, is classified: all, not a crash", { timeout: 120_000 }, () => {
   const dir = mkdtempSync(join(tmpdir(), "lernapps-pre-push-"));
   try {
     const git = (...args) => spawnSync("git", ["-c", "user.name=t", "-c", "user.email=t@example.org", ...args], { cwd: dir, encoding: "utf8" });
@@ -59,9 +59,14 @@ test("a push of 300,000 files, as the gh-pages branch is, is classified: all, no
     git("add", ".");
     git("commit", "--quiet", "-m", "base");
     const base = git("rev-parse", "HEAD").stdout.trim();
-    // 300,000 paths do not fit in the argument list of a process (about 2 MB): the classifier is given the refs instead
+    // the paths together are longer than the argument list of a process (at most 6 MB on Linux, 1 MB on macOS), which is
+    // what 260,000 short paths of gh-pages were; 8,000 paths of 1,000 characters make it in a moment: the classifier is
+    // given the refs instead
+    const folder = (letter) => letter.repeat(240);
     const lines = ["commit refs/heads/x", "committer t <t@example.org> 0 +0000", "data 1", "m", `from ${base}`];
-    for (let i = 0; i < 300_000; i++) lines.push(`M 100644 inline pr-preview/pr-1/page-${i}.html`, "data 1", "x");
+    for (let i = 0; i < 8_000; i++) {
+      lines.push(`M 100644 inline pr-preview/${folder("a")}/${folder("b")}/${folder("c")}/${folder("d")}/p${i}.html`, "data 1", "x");
+    }
     const imported = spawnSync("git", ["fast-import", "--quiet"], { cwd: dir, input: `${lines.join("\n")}\n`, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
     assert.equal(imported.status, 0, imported.stderr);
     const head = git("rev-parse", "x").stdout.trim();
