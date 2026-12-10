@@ -145,9 +145,12 @@ export function prePush(lines, { cwd, write, run }) {
       say(`cannot fetch the classifier of lernapps/tooling at ${TOOLING_REF} (offline?)`);
       return 1;
     }
-    const result = spawnSync(process.execPath, [main, "--", ...files], { cwd, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
-    if (result.status !== 0) {
-      say(`lernapps changes failed (exit ${result.status ?? 1}): ${result.stderr.trim()}`);
+    // the pushed refs on standard input, not the paths as arguments: a push of 260,000 files (the gh-pages branch) does
+    // not fit in the argument list of a process
+    const result = spawnSync(process.execPath, [main, "--pushed"], { cwd, input: lines, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
+    if (result.error || result.status !== 0) {
+      const why = result.error ? result.error.message : (result.stderr ?? "").trim();
+      say(`lernapps changes failed (exit ${result.status ?? 1}): ${why}`);
       return result.status ?? 1;
     }
     scope = result.stdout.trim();
