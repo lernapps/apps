@@ -72,9 +72,19 @@ textarea.field { resize: vertical; font-size: .875rem; }
 .flow-who { display: inline-block; font-size: .75rem; font-weight: 600; padding: .1rem .55rem; border-radius: 999px; background: var(--flow-bg); color: var(--flow-fg); }
 @media (min-width: 48rem) {
   .flow { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; }
+  .flow-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .flow-step { padding-left: 0; padding-top: 2.75rem; }
   .flow-step:not(:last-child)::after { left: 2rem; right: -1rem; top: calc(1rem - 1px); bottom: auto; width: auto; height: 2px; }
 }
+
+/* The side ways on /build/ (build.njk): a panel that folds; the plus turns into a cross when it is open. */
+.more { padding: 0 1.25rem; }
+.more > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; font-weight: 700; color: var(--la-text, #0f172a); }
+.more > summary::after { content: "+"; font-size: 1.5rem; line-height: 1; color: var(--la-muted, #475569); transition: transform .15s; }
+.more[open] > summary::after { transform: rotate(45deg); }
+.more > summary::-webkit-details-marker { display: none; }
+.more[open] { padding-bottom: 1.25rem; }
+.more > summary:focus-visible { outline: 3px solid #60a5fa; outline-offset: 2px; }
 
 /* The learning map (src/map*.njk). A competency is filled when an app practises it and dashed when it is a gap; the
    text says so as well (sr-only), so colour is never the only signal. Grids scroll sideways in their own box. */
