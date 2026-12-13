@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
+  <title id="t">Die Organe einer Blütenpflanze</title>
+  <desc id="d">Eine ganze Blütenpflanze im Schnitt durch den Boden: Oben in der Luft sitzt am Ende der grünen Sprossachse eine Blüte mit fünf rosa Kronblättern und gelber Mitte. An der Sprossachse wachsen abwechselnd links und rechts vier grüne Blätter. Unter der Erdlinie liegt im hellbraunen Boden das Wurzelsystem mit einer dicken, senkrechten Hauptwurzel und dünneren, verzweigten Seitenwurzeln.</desc>
+  <defs>
+    <clipPath id="rahmen"><rect x="0" y="0" width="800" height="600" rx="24"/></clipPath>
+    <ellipse id="kb" cx="400" cy="50" rx="21" ry="30"/>
+    <g id="blatt">
+      <path d="M 400 320 C 362 272 290 262 236 296 C 288 338 360 344 400 320 Z" fill="#4F8F3A"/>
+      <path d="M 396 319 Q 320 300 252 297" fill="none" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="#FFFDF5"/>
+  <g clip-path="url(#rahmen)" stroke="#2B2B2B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Boden -->
+    <path d="M -10 372 C 120 362 240 376 400 368 C 560 360 690 376 810 366 L 810 610 L -10 610 Z" fill="#E8D9BE"/>
+    <g fill="#CDB893" stroke-width="2">
+      <ellipse cx="120" cy="430" rx="14" ry="9"/><ellipse cx="200" cy="530" rx="11" ry="7"/><ellipse cx="640" cy="420" rx="13" ry="8"/><ellipse cx="610" cy="520" rx="10" ry="7"/><ellipse cx="80" cy="550" rx="10" ry="6"/><ellipse cx="710" cy="490" rx="11" ry="7"/>
+    </g>
+    <g fill="none" stroke-width="2">
+      <path d="M 60 480 l 14 0 M 160 400 l 14 0 M 250 580 l 14 0 M 560 570 l 14 0 M 700 410 l 14 0 M 520 400 l 14 0 M 300 400 l 14 0 M 140 500 l 14 0 M 650 560 l 14 0"/>
+    </g>
+    <!-- Seitenwurzeln -->
+    <g fill="none">
+      <g stroke-width="11">
+        <path d="M 394 404 C 350 412 300 428 236 436"/>
+        <path d="M 310 424 C 290 450 270 466 240 486"/>
+        <path d="M 396 462 C 362 480 326 506 296 548"/>
+        <path d="M 406 424 C 450 432 500 440 566 472"/>
+        <path d="M 478 437 C 520 448 560 442 600 430"/>
+        <path d="M 404 490 C 440 506 474 524 506 556"/>
+      </g>
+      <g stroke="#9C6B3C" stroke-width="5">
+        <path d="M 394 404 C 350 412 300 428 236 436"/>
+        <path d="M 310 424 C 290 450 270 466 240 486"/>
+        <path d="M 396 462 C 362 480 326 506 296 548"/>
+        <path d="M 406 424 C 450 432 500 440 566 472"/>
+        <path d="M 478 437 C 520 448 560 442 600 430"/>
+        <path d="M 404 490 C 440 506 474 524 506 556"/>
+      </g>
+    </g>
+    <!-- Hauptwurzel -->
+    <path d="M 388 368 L 412 368 C 412 450 405 530 400 578 C 395 530 388 450 388 368 Z" fill="#9C6B3C"/>
+    <!-- Sprossachse -->
+    <path d="M 392 372 L 392 96 L 408 96 L 408 372 Z" fill="#6FA354"/>
+    <!-- Blätter -->
+    <use xlink:href="#blatt" href="#blatt" transform="translate(-6 14)"/>
+    <use xlink:href="#blatt" href="#blatt" transform="translate(806 -22) scale(-1 1)"/>
+    <use xlink:href="#blatt" href="#blatt" transform="translate(42 -52) scale(0.88)"/>
+    <use xlink:href="#blatt" href="#blatt" transform="translate(712 -52) scale(-0.76 0.76)"/>
+    <!-- Blüte -->
+    <g fill="#E58FB2">
+      <use xlink:href="#kb" href="#kb"/>
+      <use xlink:href="#kb" href="#kb" transform="rotate(72 400 90)"/>
+      <use xlink:href="#kb" href="#kb" transform="rotate(144 400 90)"/>
+      <use xlink:href="#kb" href="#kb" transform="rotate(216 400 90)"/>
+      <use xlink:href="#kb" href="#kb" transform="rotate(288 400 90)"/>
+    </g>
+    <circle cx="400" cy="90" r="17" fill="#F2D95C"/>
+    <g fill="#E8903A" stroke-width="1.2"><circle cx="394" cy="86" r="3"/><circle cx="406" cy="86" r="3"/><circle cx="400" cy="96" r="3"/></g>
+  </g>
+</svg>
