@@ -71,11 +71,11 @@ ensure_pages() {  # $1 = Repository: Branch gh-pages (zeigt zuerst auf main) und
 # Welle 1 = Klasse 5-6, Grammatik, Zeichensetzung und Märchen, Fabeln, Sagen. Reihenfolge in der Welle nach den
 # `requires` der Lernlandkarte Deutsch und den Besitzern der gemeinsamen Konzepte (lernapps/apps#488).
 REPOS=(
-  "1|1477|deutsch-wortarten|Wortarten, Klasse 5-6 (Explainer Deutsch)"
-  "1|1478|deutsch-saetze-bauen|Sätze bauen, Klasse 5-6 (Explainer Deutsch)"
-  "1|1479|deutsch-zeitformen|Zeitformen, Klasse 5-6 (Explainer Deutsch)"
-  "1|1476|deutsch-satzzeichen|Satzzeichen, Klasse 5-6 (Explainer Deutsch)"
-  "1|1490|deutsch-maerchen-fabeln-sagen|Märchen, Fabeln, Sagen, Klasse 5-6 (Explainer Deutsch)"
+  "1|1477|deutsch-wortarten|Wortarten (Explainer Deutsch)"
+  "1|1478|deutsch-saetze-bauen|Sätze bauen (Explainer Deutsch)"
+  "1|1479|deutsch-zeitformen|Zeitformen (Explainer Deutsch)"
+  "1|1476|deutsch-satzzeichen|Satzzeichen (Explainer Deutsch)"
+  "1|1490|deutsch-maerchen-fabeln-sagen|Märchen, Fabeln, Sagen (Explainer Deutsch)"
 )
 
 only="${1:-}"   # leer = alle; 1, 2, 3 = Welle
