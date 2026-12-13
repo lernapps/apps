@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Legt die Repositories der Deutsch-Explainer (Epic lernapps/apps#488) in der Organisation lernapps an (leer, öffentlich).
-# Aufruf: ./create-repos-deutsch.sh            alle der Welle
+# Aufruf: ./create-repos-deutsch.sh            alle 31
 #         ./create-repos-deutsch.sh 1          nur Welle 1 (ebenso 2 und 3)
+#         ./create-repos-deutsch.sh 2 3        Welle 2 und 3 in einem Lauf
 #         DRY=1 ./create-repos-deutsch.sh      zeigt nur, was angelegt würde
 # Voraussetzung: gh angemeldet mit dem Recht, in lernapps Repositories anzulegen.
 # main entsteht mit der Regel-Datei .claude/settings.json; gh-pages (zeigt zuerst auf main) und Pages werden hier
@@ -68,21 +69,47 @@ ensure_pages() {  # $1 = Repository: Branch gh-pages (zeigt zuerst auf main) und
 }
 
 # Welle|Issue|Repository|Beschreibung
-# Welle 1 = Klasse 5-6, Grammatik, Zeichensetzung und Märchen, Fabeln, Sagen. Reihenfolge in der Welle nach den
-# `requires` der Lernlandkarte Deutsch und den Besitzern der gemeinsamen Konzepte (lernapps/apps#488).
+# Welle = Richtstufe des Explainers: 1 = 5-6, 2 = 7-8, 3 = 9-10. Jeder Explainer liegt in genau einer Richtstufe,
+# es gibt keine Inkremente. Reihenfolge in der Welle: lernapps/apps#488, Kommentar „Plan des Epics“.
 REPOS=(
   "1|1477|deutsch-wortarten|Wortarten (Explainer Deutsch)"
   "1|1478|deutsch-saetze-bauen|Sätze bauen (Explainer Deutsch)"
   "1|1479|deutsch-zeitformen|Zeitformen (Explainer Deutsch)"
   "1|1476|deutsch-satzzeichen|Satzzeichen (Explainer Deutsch)"
+  "1|1480|deutsch-silben-und-laute|Silben und Laute (Explainer Deutsch)"
+  "1|1481|deutsch-verwandte-woerter-grossschreibung|Verwandte Wörter, Großschreibung, Nachschlagen (Explainer Deutsch)"
+  "1|1482|deutsch-woerter-und-sprachebenen|Wörter und Sprachebenen (Explainer Deutsch)"
+  "1|1483|deutsch-miteinander-sprechen-und-ueberzeugen|Miteinander sprechen und überzeugen (Explainer Deutsch)"
+  "1|1484|deutsch-vortragen-und-szenen-spielen|Vortragen und Szenen spielen (Explainer Deutsch)"
+  "1|1485|deutsch-schreiben-planen-beschreiben|Schreiben planen, beschreiben, berichten (Explainer Deutsch)"
+  "1|1486|deutsch-eine-erzaehlung-schreiben|Eine Erzählung schreiben (Explainer Deutsch)"
+  "1|1487|deutsch-lesestrategien|Lesestrategien (Explainer Deutsch)"
+  "1|1488|deutsch-medien-entdecken|Medien entdecken (Explainer Deutsch)"
+  "1|1489|deutsch-geschichten-verstehen|Geschichten verstehen (Explainer Deutsch)"
   "1|1490|deutsch-maerchen-fabeln-sagen|Märchen, Fabeln, Sagen (Explainer Deutsch)"
+  "1|1491|deutsch-gedichte|Gedichte (Explainer Deutsch)"
+  "2|1492|deutsch-satz-und-verb|Satz und Verb (Explainer Deutsch)"
+  "2|1493|deutsch-schwierige-faelle|Schwierige Fälle: Komma und Rechtschreibung (Explainer Deutsch)"
+  "2|1494|deutsch-sprache-in-gebrauch|Sprache in Gebrauch (Explainer Deutsch)"
+  "2|1495|deutsch-sachlich-schreiben|Sachlich schreiben (Explainer Deutsch)"
+  "2|1496|deutsch-figuren-und-innere-welt|Figuren und innere Welt (Explainer Deutsch)"
+  "2|1497|deutsch-erzaehler-kurzgeschichte-ballade|Erzähler, Kurzgeschichte, Ballade (Explainer Deutsch)"
+  "2|1498|deutsch-argumentieren-und-diskutieren|Argumentieren und diskutieren (Explainer Deutsch)"
+  "2|1499|deutsch-recherche-referat-lesen|Recherchieren, Interview, Referat, tiefer lesen (Explainer Deutsch)"
+  "2|1500|deutsch-zeitung-werbung-film-theater|Zeitung, Reportage, Werbung, Film, Theater (Explainer Deutsch)"
+  "3|1501|deutsch-sprache-und-wirkung|Sprache und Wirkung (Explainer Deutsch)"
+  "3|1502|deutsch-schule-und-beruf|Schule und Beruf (Explainer Deutsch)"
+  "3|1503|deutsch-texte-und-quellen|Texte und Quellen (Explainer Deutsch)"
+  "3|1504|deutsch-eroertern-debattieren|Erörtern, debattieren, Argumentation untersuchen (Explainer Deutsch)"
+  "3|1505|deutsch-erzaehltexte-deuten|Erzähltexte deuten (Explainer Deutsch)"
+  "3|1506|deutsch-gedichte-novelle-drama|Gedichte, Novelle, Drama analysieren (Explainer Deutsch)"
 )
 
-only="${1:-}"   # leer = alle; 1, 2, 3 = Welle
+waves=" $* "   # leer = alle; sonst die genannten Wellen 1, 2, 3
 
 for row in "${REPOS[@]}"; do
   IFS='|' read -r layer issue name desc <<<"$row"
-  [[ -n "$only" && "$only" != "$layer" ]] && continue
+  [[ "$waves" != "  " && "$waves" != *" $layer "* ]] && continue
   if [[ -z "$DRY" ]] && gh api "repos/$ORG/$name" --silent 2>/dev/null; then
     echo "vorhanden: $ORG/$name (Issue #$issue)"
     ensure_settings "$name"
