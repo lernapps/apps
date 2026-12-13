@@ -1,0 +1,52 @@
+<!-- Vereinfachte Neuzeichnung nach: Scheme female reproductive system-de-2.svg (CDC, Mysid, Hic et nunc; gemeinfrei) bzw. Male anatomy numbers 1.png (Tsaitgaist, Sciencia58; CC BY-SA 4.0), https://commons.wikimedia.org. Bearbeitung: Oliver Jägle, CC BY-SA 4.0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 450" role="img" aria-labelledby="wi-title wi-desc">
+  <title id="wi-title">Innere weibliche Geschlechtsorgane von vorn</title>
+  <desc id="wi-desc">Schema im Umriss des Beckens: In der Mitte liegt die Gebärmutter. Von ihr führen links und rechts die Eileiter mit Fransen zu den beiden Eierstöcken. Nach unten folgen der Gebärmutterhals und die Scheide. Eierstöcke sind violett mit Punkten, die Wege orange mit Streifen.</desc>
+  <defs>
+    <pattern id="wi-punkte" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#7b4fb3"/>
+      <circle cx="2" cy="2" r="1.3" fill="#fff"/>
+      <circle cx="6" cy="6" r="1.3" fill="#fff"/>
+    </pattern>
+    <pattern id="wi-streifen" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#e8792a"/>
+      <rect width="2" height="7" fill="#fff" fill-opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <!-- Körperumriss -->
+  <path d="M98,0 C100,50 96,90 80,115 C56,150 50,230 48,300 C46,360 40,410 34,450 L436,450 C440,410 434,360 432,300 C430,230 424,150 400,115 C384,90 380,50 382,0 Z" fill="#fbf6ec" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M168,380 C198,382 212,396 218,410 C226,428 254,428 262,410 C268,396 282,382 312,380" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round"/>
+  <path d="M236,424 L236,450 M244,424 L244,450" fill="none" stroke="#333" stroke-width="2"/>
+
+  <!-- Eileiter mit Fransen: erst Kontur, dann Fläche -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#333">
+      <path d="M200,194 C165,190 140,160 108,162 C82,164 70,186 76,210" stroke-width="15"/>
+      <path d="M76,210 L62,238 M76,210 L76,246 M76,210 L90,242 M76,210 L100,232" stroke-width="11"/>
+      <path d="M280,194 C315,190 340,160 372,162 C398,164 410,186 404,210" stroke-width="15"/>
+      <path d="M404,210 L418,238 M404,210 L404,246 M404,210 L390,242 M404,210 L380,232" stroke-width="11"/>
+    </g>
+    <g stroke="url(#wi-streifen)">
+      <path d="M200,194 C165,190 140,160 108,162 C82,164 70,186 76,210" stroke-width="11"/>
+      <path d="M76,210 L62,238 M76,210 L76,246 M76,210 L90,242 M76,210 L100,232" stroke-width="7"/>
+      <path d="M280,194 C315,190 340,160 372,162 C398,164 410,186 404,210" stroke-width="11"/>
+      <path d="M404,210 L418,238 M404,210 L404,246 M404,210 L390,242 M404,210 L380,232" stroke-width="7"/>
+    </g>
+  </g>
+
+  <!-- Eierstöcke -->
+  <ellipse cx="138" cy="226" rx="28" ry="19" fill="url(#wi-punkte)" stroke="#333" stroke-width="2"/>
+  <ellipse cx="342" cy="226" rx="28" ry="19" fill="url(#wi-punkte)" stroke="#333" stroke-width="2"/>
+
+  <!-- Scheide -->
+  <path d="M204,300 C202,335 216,370 220,404 L260,404 C264,370 278,335 276,300 Z" fill="url(#wi-streifen)" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Gebärmutter -->
+  <path d="M240,160 C276,160 304,170 304,192 C304,218 268,246 262,274 L218,274 C212,246 176,218 176,192 C176,170 204,160 240,160 Z" fill="url(#wi-streifen)" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Gebärmutterhöhle -->
+  <path d="M208,190 C228,186 252,186 272,190 C260,208 247,236 245,268 L235,268 C233,236 220,208 208,190 Z" fill="#fdebdc" stroke="#333" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- Gebärmutterhals -->
+  <path d="M218,274 L262,274 C266,290 266,304 262,316 C258,324 222,324 218,316 C214,304 214,290 218,274 Z" fill="url(#wi-streifen)" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+</svg>

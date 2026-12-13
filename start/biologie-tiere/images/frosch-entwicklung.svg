@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 300" role="img" aria-labelledby="frosch-title frosch-desc">
+  <title id="frosch-title">Entwicklung des Grasfrosches in vier Stufen</title>
+  <desc id="frosch-desc">Von links nach rechts, durch Pfeile verbunden: ein Laichklumpen aus durchsichtigen Eiern mit dunklem Punkt im Wasser, eine Kaulquappe mit Ruderschwanz und äußeren Kiemenbüscheln im Wasser, ein Jungfrosch mit vier Beinen und kurzem Schwanzrest an Land und ein erwachsener Frosch ohne Schwanz mit kräftigen Hinterbeinen an Land.</desc>
+  <defs>
+    <!-- Frosch von der Seite, sitzend, Blick nach rechts; Boden bei y=0 -->
+    <g id="frosch-koerper" stroke="#2f3a1c" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Vorderbein -->
+      <path d="M17,-27 L27,-25 C27,-15 28,-9 30,-6 L39,-3 L38,0 L21,0 C22,-8 18,-15 17,-27 Z" fill="#6b7f3a"/>
+      <!-- Rumpf und Kopf -->
+      <path d="M-34,-14 C-30,-34 -4,-50 16,-56 C28,-60 40,-52 42,-44 C43,-38 36,-34 30,-32 C28,-20 14,-8 -6,-6 C-20,-4 -34,-6 -34,-14 Z" fill="#6b7f3a"/>
+      <!-- Rückenflecken -->
+      <g fill="#8a6a3a" stroke="none">
+        <ellipse cx="-2" cy="-42" rx="5" ry="3" transform="rotate(-25 -2 -42)"/>
+        <ellipse cx="-16" cy="-34" rx="4" ry="2.5" transform="rotate(-35 -16 -34)"/>
+        <ellipse cx="12" cy="-34" rx="3.5" ry="2.5"/>
+      </g>
+      <!-- Schläfenfleck mit Trommelfell (typisch Grasfrosch) -->
+      <path d="M8,-48 C14,-52 22,-50 26,-46 C22,-42 14,-41 8,-48 Z" fill="#8a6a3a" stroke-width="1.2"/>
+      <!-- Maul -->
+      <path d="M42,-43 C36,-41 30,-41 24,-43" fill="none" stroke-width="1.5"/>
+      <!-- Auge -->
+      <circle cx="26" cy="-55" r="6" fill="#f2c14e"/>
+      <ellipse cx="27" cy="-55" rx="3.2" ry="2.2" fill="#2f3a1c" stroke="none"/>
+      <!-- Hinterbein: Fuß, dann gefalteter Ober- und Unterschenkel -->
+      <path d="M-31,-7 L10,-5 L24,-1 L16,0 L-31,0 Z" fill="#6b7f3a"/>
+      <path d="M-33,-9 C-36,-31 -8,-42 7,-29 C13,-23 9,-13 0,-10 C-8,-7 -18,-5 -27,-3 Z" fill="#6b7f3a"/>
+      <path d="M5,-25 C-5,-15 -17,-9 -28,-5" fill="none" stroke-width="1.5"/>
+    </g>
+  </defs>
+
+  <rect x="0" y="0" width="400" height="300" fill="#f7f5ef"/>
+
+  <!-- Wasser (nur unter Stufe 1 und 2), gewellte Oberfläche -->
+  <path d="M0,96 q12.5,-8 25,0 t25,0 t25,0 t25,0 t25,0 t25,0 t25,0 t25,0 L200,262 L0,262 Z" fill="#cfe6f2"/>
+  <path d="M0,96 q12.5,-8 25,0 t25,0 t25,0 t25,0 t25,0 t25,0 t25,0 t25,0" fill="none" stroke="#2f3a1c" stroke-width="2" stroke-linecap="round"/>
+  <g fill="none" stroke="#2f3a1c" stroke-width="1.5" stroke-linecap="round" opacity="0.55">
+    <path d="M14,222 q8,-5 16,0 t16,0"/>
+    <path d="M96,240 q8,-5 16,0 t16,0"/>
+    <path d="M150,216 q8,-5 16,0 t16,0"/>
+  </g>
+
+  <!-- Land (unter Stufe 3 und 4) -->
+  <path d="M200,200 L400,200 L400,262 L200,262 Z" fill="#dccfa6"/>
+  <path d="M200,262 L200,200 L400,200" fill="none" stroke="#2f3a1c" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Grasbüschel und Bodenstriche als Muster -->
+  <g fill="none" stroke="#2f3a1c" stroke-width="2" stroke-linecap="round">
+    <path d="M300,200 l-4,-12 M303,200 l0,-15 M306,200 l5,-11"/>
+    <path d="M212,224 h14 M246,240 h14 M286,222 h14 M318,242 h14 M352,224 h14 M226,252 h10 M300,254 h10"/>
+  </g>
+
+  <!-- Pfeile zwischen den Stufen -->
+  <g fill="none" stroke="#2f3a1c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M86,62 H112 M104,54 L113,62 L104,70"/>
+    <path d="M186,62 H212 M204,54 L213,62 L204,70"/>
+    <path d="M288,62 H314 M306,54 L315,62 L306,70"/>
+  </g>
+
+  <!-- Stufe 1: Laich -->
+  <g stroke="#2f3a1c" stroke-width="1.8" fill="#f4fafd" fill-opacity="0.85">
+    <circle cx="33" cy="136" r="9.5"/>
+    <circle cx="51" cy="134" r="9.5"/>
+    <circle cx="69" cy="137" r="9.5"/>
+    <circle cx="23" cy="152" r="9.5"/>
+    <circle cx="41" cy="151" r="9.5"/>
+    <circle cx="59" cy="151" r="9.5"/>
+    <circle cx="77" cy="153" r="9.5"/>
+    <circle cx="31" cy="168" r="9.5"/>
+    <circle cx="50" cy="167" r="9.5"/>
+    <circle cx="68" cy="169" r="9.5"/>
+    <circle cx="41" cy="183" r="9.5"/>
+    <circle cx="60" cy="184" r="9.5"/>
+  </g>
+  <g fill="#2f3a1c">
+    <circle cx="33" cy="137" r="3.4"/>
+    <circle cx="52" cy="134" r="3.4"/>
+    <circle cx="68" cy="138" r="3.4"/>
+    <circle cx="23" cy="153" r="3.4"/>
+    <circle cx="42" cy="151" r="3.4"/>
+    <circle cx="59" cy="152" r="3.4"/>
+    <circle cx="77" cy="152" r="3.4"/>
+    <circle cx="31" cy="168" r="3.4"/>
+    <circle cx="51" cy="168" r="3.4"/>
+    <circle cx="68" cy="169" r="3.4"/>
+    <circle cx="41" cy="184" r="3.4"/>
+    <circle cx="60" cy="183" r="3.4"/>
+  </g>
+
+  <!-- Stufe 2: Kaulquappe -->
+  <g stroke="#2f3a1c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Flossensaum des Ruderschwanzes -->
+    <path d="M158,146 C140,136 122,144 104,160 C122,172 140,180 158,172 Z" fill="#8a6a3a" fill-opacity="0.45"/>
+    <!-- Schwanzmuskel -->
+    <path d="M156,153 C138,152 120,156 104,160 C120,163 138,167 156,166 Z" fill="#8a6a3a" stroke-width="1.5"/>
+    <!-- Körper -->
+    <ellipse cx="172" cy="159" rx="21" ry="15" fill="#8a6a3a"/>
+    <!-- äußere Kiemenbüschel -->
+    <g fill="#f7f5ef" stroke-width="1.6">
+      <path d="M165,160 C158,157 150,158 143,163 C151,166 159,166 165,163 Z"/>
+      <path d="M165,163 C158,164 151,168 146,175 C154,175 161,172 166,166 Z"/>
+      <path d="M167,166 C162,169 158,175 156,183 C163,180 168,175 170,168 Z"/>
+      <path d="M162,161 L149,162 M163,165 L151,172 M167,169 L159,179" fill="none" stroke-width="1"/>
+    </g>
+    <!-- Auge und Maul -->
+    <circle cx="183" cy="154" r="3.6" fill="#f7f5ef" stroke-width="1.5"/>
+    <circle cx="184" cy="154" r="1.6" fill="#2f3a1c" stroke="none"/>
+    <path d="M192,163 C189,165 187,165 185,164" fill="none" stroke-width="1.5"/>
+  </g>
+
+  <!-- Stufe 3: Jungfrosch mit Schwanzrest -->
+  <g transform="translate(258,200) scale(0.78)">
+    <path d="M-30,-18 C-44,-16 -54,-9 -62,-2 C-50,-1 -38,-3 -28,-8 Z" fill="#8a6a3a" stroke="#2f3a1c" stroke-width="2.8" stroke-linejoin="round"/>
+    <use xlink:href="#frosch-koerper" href="#frosch-koerper" stroke-width="2.8"/>
+  </g>
+
+  <!-- Stufe 4: erwachsener Frosch -->
+  <g transform="translate(350,200) scale(1.05)">
+    <use xlink:href="#frosch-koerper" href="#frosch-koerper" stroke-width="2.2"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Eigene Zeichnung, CC BY-SA 4.0, Oliver Jägle -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 320" role="img" aria-labelledby="es-title es-desc">
+  <title id="es-title">Eine Eizelle und fünf Spermienzellen</title>
+  <desc id="es-desc">Links liegt eine große, runde Eizelle. Sie ist violett mit Punkten, hat einen hellen Zellkern und außen eine helle Hülle. Rechts schwimmen fünf Spermienzellen nach links auf die Eizelle zu. Jede hat einen kleinen violetten Kopf und einen langen, gewellten Schwanz. Die Eizelle ist viel größer als eine Spermienzelle.</desc>
+  <defs>
+    <pattern id="es-punkte" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#7b4fb3"/>
+      <circle cx="2.5" cy="2.5" r="1.4" fill="#fff"/>
+      <circle cx="7.5" cy="7.5" r="1.4" fill="#fff"/>
+    </pattern>
+    <g id="es-spermium" stroke="#333" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M26,0 q11,-11 22,0 t22,0 t22,0 t22,0" fill="none" stroke-width="2.5"/>
+      <rect x="9" y="-4" width="20" height="8" rx="4" fill="#c9b3e6" stroke-width="2"/>
+      <ellipse cx="0" cy="0" rx="13" ry="9" fill="#7b4fb3" stroke-width="2"/>
+      <path d="M-4,-8.5 C-15,-6 -15,6 -4,8.5 C-8,3 -8,-3 -4,-8.5 Z" fill="#e3d6f3" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <rect width="640" height="320" fill="#f4efe2"/>
+  <!-- Eizelle: Hülle, Zelle, Zellkern -->
+  <circle cx="160" cy="160" r="104" fill="#fbf3e4" stroke="#333" stroke-width="2"/>
+  <circle cx="160" cy="160" r="93" fill="#efe4fa" stroke="#333" stroke-width="1.5" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <circle cx="160" cy="160" r="80" fill="url(#es-punkte)" stroke="#333" stroke-width="2"/>
+  <circle cx="204" cy="118" r="21" fill="#efe4fa" stroke="#333" stroke-width="2"/>
+  <circle cx="209" cy="113" r="6" fill="#4a2a78" stroke="#333" stroke-width="1.5"/>
+  <!-- Spermienzellen, schwimmen nach links -->
+  <use xlink:href="#es-spermium" href="#es-spermium" transform="translate(430 160) rotate(0)"/>
+  <use xlink:href="#es-spermium" href="#es-spermium" transform="translate(350 78) rotate(-23)"/>
+  <use xlink:href="#es-spermium" href="#es-spermium" transform="translate(362 246) rotate(23)"/>
+  <use xlink:href="#es-spermium" href="#es-spermium" transform="translate(505 58) rotate(-16)"/>
+  <use xlink:href="#es-spermium" href="#es-spermium" transform="translate(490 256) rotate(12)"/>
+</svg>

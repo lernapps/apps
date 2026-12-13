@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- © 2026 Oliver Jägle, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.de -->
+<!-- teile: Zellwand=50,14.3; Zellmembran=16.5,63.3; Zellplasma=57.5,77.3; Vakuole=50,50; Zellkern=76.5,72.7; Chloroplast=31.3,22.7 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <pattern id="vakuole-punkte" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#BFE3F2"/>
+      <circle cx="3" cy="3" r="1" fill="#4C8DAA"/>
+      <circle cx="9" cy="9" r="1" fill="#4C8DAA"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="396" height="296" rx="14" fill="#FFFFFF"/>
+  <!-- Zellwand (dicke Außenschicht) -->
+  <rect x="50" y="35" width="300" height="230" rx="28" fill="#A8845A" stroke="#1b1b1b" stroke-width="3"/>
+  <!-- Zellplasma, Rand = Zellmembran -->
+  <rect x="66" y="51" width="268" height="198" rx="16" fill="#FFF3C4" stroke="#1b1b1b" stroke-width="2.5"/>
+  <!-- Vakuole -->
+  <path d="M 125,86 L 280,86 Q 300,86 300,106 L 300,160 Q 300,173 288,178 Q 266,186 262,204 Q 260,214 248,214 L 125,214 Q 104,214 104,194 L 104,106 Q 104,86 125,86 Z"
+        fill="url(#vakuole-punkte)" stroke="#1b1b1b" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Chloroplasten mit Streifen -->
+  <g stroke="#1b1b1b" stroke-width="1.8">
+    <g transform="translate(125 68) rotate(-6)">
+      <ellipse rx="18" ry="9.5" fill="#3E9B4F"/>
+      <path d="M -9,-5 V 5 M -3,-6.5 V 6.5 M 3,-6.5 V 6.5 M 9,-5 V 5" stroke="#D6F2D0" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </g>
+    <g transform="translate(245 68) rotate(5)">
+      <ellipse rx="18" ry="9.5" fill="#3E9B4F"/>
+      <path d="M -9,-5 V 5 M -3,-6.5 V 6.5 M 3,-6.5 V 6.5 M 9,-5 V 5" stroke="#D6F2D0" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </g>
+    <g transform="translate(85 125) rotate(88)">
+      <ellipse rx="18" ry="9.5" fill="#3E9B4F"/>
+      <path d="M -9,-5 V 5 M -3,-6.5 V 6.5 M 3,-6.5 V 6.5 M 9,-5 V 5" stroke="#D6F2D0" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </g>
+    <g transform="translate(150 232) rotate(4)">
+      <ellipse rx="18" ry="9.5" fill="#3E9B4F"/>
+      <path d="M -9,-5 V 5 M -3,-6.5 V 6.5 M 3,-6.5 V 6.5 M 9,-5 V 5" stroke="#D6F2D0" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </g>
+    <g transform="translate(317 115) rotate(93)">
+      <ellipse rx="18" ry="9.5" fill="#3E9B4F"/>
+      <path d="M -9,-5 V 5 M -3,-6.5 V 6.5 M 3,-6.5 V 6.5 M 9,-5 V 5" stroke="#D6F2D0" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <!-- Zellkern mit Kernkörperchen, an den Rand gedrückt -->
+  <circle cx="306" cy="218" r="22" fill="#8E5BB5" stroke="#1b1b1b" stroke-width="3"/>
+  <circle cx="313" cy="211" r="6" fill="#3A2050" stroke="#1b1b1b" stroke-width="1.5"/>
+</svg>

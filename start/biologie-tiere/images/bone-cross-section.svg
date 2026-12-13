@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="bone-title bone-desc">
+  <title id="bone-title">Säugetierknochen und Vogelknochen im Längsschnitt</title>
+  <desc id="bone-desc">Zwei gleich große aufgeschnittene Röhrenknochen nebeneinander: links ein Säugetierknochen mit dicker Wand und schmaler, mit gelbem Knochenmark gefüllter Markhöhle, rechts ein Vogelknochen mit dünner Wand und großem, luftgefülltem Hohlraum, der von schrägen Stützstreben durchzogen ist.</desc>
+  <defs>
+    <clipPath id="bone-cavity">
+      <path d="M264,82 C264,64 245,62 245,42 C245,30 261,24 273,32 Q285,38 297,32 C309,24 325,30 325,42 C325,62 306,64 306,82 L306,218 C306,236 325,238 325,258 C325,270 309,276 297,268 Q285,262 273,268 C261,276 245,270 245,258 C245,238 264,236 264,218 Z"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="400" height="300" fill="#f7f5ef"/>
+
+  <!-- Trennlinie zwischen den beiden Knochen -->
+  <line x1="195" y1="30" x2="195" y2="270" stroke="#5b4a2a" stroke-width="1.5" stroke-dasharray="3 7" stroke-linecap="round"/>
+
+  <!-- Links: Säugetierknochen, dicke Wand, schmale Markhöhle -->
+  <g stroke="#5b4a2a" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M77,80 C77,60 57,60 57,40 C57,22 80,14 95,24 Q105,30 115,24 C130,14 153,22 153,40 C153,60 133,60 133,80 L133,220 C133,240 153,240 153,260 C153,278 130,286 115,276 Q105,270 95,276 C80,286 57,278 57,260 C57,240 77,240 77,220 Z" fill="#e8d9b5" stroke-width="3"/>
+    <!-- Schwammknochen in den Gelenkenden: kleine Poren -->
+    <g fill="#f7f5ef" stroke-width="1.5">
+      <circle cx="76" cy="40" r="4"/>
+      <circle cx="92" cy="46" r="3.5"/>
+      <circle cx="118" cy="46" r="3.5"/>
+      <circle cx="134" cy="40" r="4"/>
+      <circle cx="84" cy="56" r="3"/>
+      <circle cx="126" cy="56" r="3"/>
+      <circle cx="105" cy="54" r="3.5"/>
+      <circle cx="76" cy="260" r="4"/>
+      <circle cx="92" cy="254" r="3.5"/>
+      <circle cx="118" cy="254" r="3.5"/>
+      <circle cx="134" cy="260" r="4"/>
+      <circle cx="84" cy="244" r="3"/>
+      <circle cx="126" cy="244" r="3"/>
+      <circle cx="105" cy="246" r="3.5"/>
+    </g>
+    <!-- Markhöhle mit Knochenmark -->
+    <rect x="94" y="68" width="22" height="164" rx="11" fill="#f2c14e" stroke-width="2.5"/>
+    <!-- Punktmuster im Mark -->
+    <g fill="#5b4a2a" stroke="none">
+      <circle cx="101" cy="84" r="1.6"/>
+      <circle cx="109" cy="96" r="1.6"/>
+      <circle cx="101" cy="108" r="1.6"/>
+      <circle cx="109" cy="120" r="1.6"/>
+      <circle cx="101" cy="132" r="1.6"/>
+      <circle cx="109" cy="144" r="1.6"/>
+      <circle cx="101" cy="156" r="1.6"/>
+      <circle cx="109" cy="168" r="1.6"/>
+      <circle cx="101" cy="180" r="1.6"/>
+      <circle cx="109" cy="192" r="1.6"/>
+      <circle cx="101" cy="204" r="1.6"/>
+      <circle cx="109" cy="216" r="1.6"/>
+    </g>
+  </g>
+
+  <!-- Rechts: Vogelknochen, dünne Wand, großer Hohlraum mit Streben -->
+  <g stroke="#5b4a2a" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M257,80 C257,60 237,60 237,40 C237,22 260,14 275,24 Q285,30 295,24 C310,14 333,22 333,40 C333,60 313,60 313,80 L313,220 C313,240 333,240 333,260 C333,278 310,286 295,276 Q285,270 275,276 C260,286 237,278 237,260 C237,240 257,240 257,220 Z" fill="#e8d9b5" stroke-width="3"/>
+    <!-- luftgefüllter Hohlraum -->
+    <path d="M264,82 C264,64 245,62 245,42 C245,30 261,24 273,32 Q285,38 297,32 C309,24 325,30 325,42 C325,62 306,64 306,82 L306,218 C306,236 325,238 325,258 C325,270 309,276 297,268 Q285,262 273,268 C261,276 245,270 245,258 C245,238 264,236 264,218 Z" fill="#ffffff" stroke="none"/>
+    <!-- Stützstreben (Fachwerk) -->
+    <g clip-path="url(#bone-cavity)" fill="none">
+      <polyline points="332,30 240,56 308,84 262,106 308,128 262,150 308,172 262,194 308,216 240,244 332,270" stroke="#5b4a2a" stroke-width="6"/>
+      <polyline points="332,30 240,56 308,84 262,106 308,128 262,150 308,172 262,194 308,216 240,244 332,270" stroke="#e8d9b5" stroke-width="2.5"/>
+    </g>
+    <path d="M264,82 C264,64 245,62 245,42 C245,30 261,24 273,32 Q285,38 297,32 C309,24 325,30 325,42 C325,62 306,64 306,82 L306,218 C306,236 325,238 325,258 C325,270 309,276 297,268 Q285,262 273,268 C261,276 245,270 245,258 C245,238 264,236 264,218 Z" fill="none" stroke-width="2"/>
+  </g>
+</svg>
