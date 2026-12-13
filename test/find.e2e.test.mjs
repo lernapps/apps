@@ -98,7 +98,7 @@ describe("the start of the catalog", () => {
   test("shows the search and a tile per subject with apps, then the dashed tile; no selects", async () => {
     const page = await open("");
     assert.equal(await page.locator("select").count(), 0, "the subject and grade selects are gone");
-    assert.equal(await page.locator("[data-tile]").count(), 9);
+    assert.equal(await page.locator("[data-tile]").count(), 10);
     const counts = await page.$$eval("[data-tile]", (tiles) => tiles.map((t) => Number(t.dataset.subjectCount)));
     assert.deepEqual(counts, [...counts].sort((a, b) => b - a), "most apps first");
     assert.equal(new URL(await page.getAttribute("[data-tile] a", "href"), base).pathname, "/apps/subject/mathematik/");
@@ -112,7 +112,7 @@ describe("the start of the catalog", () => {
 
   test("without JavaScript the subjects and below them all apps are there", async () => {
     const page = await openWithoutScript("");
-    assert.equal(await page.locator("[data-tile]:visible").count(), 9);
+    assert.equal(await page.locator("[data-tile]:visible").count(), 10);
     assert.equal(await page.locator("[data-all] [data-app]:visible").count(), await page.locator("[data-app]").count());
     assert.ok((await page.locator("[data-app]").count()) >= 60);
     await page.context().close();
