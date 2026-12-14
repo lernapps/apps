@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="ia-title ia-desc">
+  <title id="ia-title">Drei Arten von Impfstoffen</title>
+  <desc id="ia-desc">Drei Teilbilder nebeneinander. In jedem steht links eine Spritze, ein Kreis daneben zeigt vergrößert, was in der Spritze ist. Bild 1, Lebendimpfstoff: ein abgeschwächter Erreger als rotes Stäbchen mit gestrichelter Kontur und dunkelroten Dreiecken auf der Oberfläche; ein Bogenpfeil führt zu einem zweiten, kleineren Stäbchen, denn der Erreger kann sich noch vermehren. Bild 2, Totimpfstoff: ein zerbrochenes Stäbchen in zwei Hälften mit gezackter Bruchkante und einzelne dunkelrote Dreiecke als Bruchstücke; nichts davon kann sich vermehren. Bild 3, mRNA-Impfstoff: ein Fetttröpfchen mit Perlenrand, darin ein gewellter violetter Faden als Bauanleitung. Dahinter liegt eine grüne Körperzelle mit Zellkern. Der Faden liegt im Zellplasma neben dem Zellkern, nicht darin; an ihm entsteht ein dunkelrotes Dreieck. In allen drei Bildern sitzt unten eine blaue Abwehrzelle mit einer Kerbe, in die genau ein dunkelrotes Dreieck passt: Die Abwehrzelle erkennt das Dreieck.</desc>
+  <defs>
+    <marker id="ia-pfeil" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#2b2b3a"/>
+    </marker>
+    <polygon id="ia-dreieck" points="-12,-9 12,-9 0,12" fill="#7a1712" stroke="#7a1712" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Spritze, Nadel zeigt nach unten ins Leere -->
+    <g id="ia-spritze" stroke="#2b2b3a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <line x1="50" y1="246" x2="50" y2="292" stroke-width="2.5"/>
+      <path d="M43 232 H57 L54 247 H46 Z" fill="#ffffff"/>
+      <rect x="46" y="70" width="8" height="74" fill="#ffffff"/>
+      <rect x="33" y="62" width="34" height="9" rx="3" fill="#dfe7f5"/>
+      <rect x="35" y="120" width="30" height="112" rx="4" fill="#ffffff"/>
+      <rect x="37" y="154" width="26" height="76" rx="2" fill="#dfe7f5" stroke="none"/>
+      <rect x="36.5" y="143" width="27" height="11" fill="#2b2b3a" stroke="none"/>
+      <rect x="27" y="113" width="46" height="9" rx="3" fill="#dfe7f5"/>
+      <path d="M36.5 172 h10 M36.5 190 h10 M36.5 208 h10" stroke-width="2"/>
+    </g>
+    <!-- Abwehrzelle mit Kerbe und passendem Dreieck -->
+    <g id="ia-abwehr" stroke-linejoin="round">
+      <path d="M168 282.7 L180 300 L192 282.7 A28 28 0 1 1 168 282.7 Z" fill="#cfe0f5" stroke="#1f4e8c" stroke-width="3.5"/>
+      <circle cx="180" cy="314" r="9" fill="#1f4e8c"/>
+      <polygon points="163,271 197,271 180,295.5" fill="#7a1712" stroke="#7a1712" stroke-width="2"/>
+    </g>
+    <g id="ia-marke">
+      <circle r="20" fill="#2b2b3a"/>
+    </g>
+  </defs>
+
+  <!-- Flächen der drei Teilbilder -->
+  <rect x="6" y="6" width="288" height="348" rx="14" fill="#f4f1ea"/>
+  <rect x="306" y="6" width="288" height="348" rx="14" fill="#f4f1ea"/>
+  <rect x="606" y="6" width="288" height="348" rx="14" fill="#f4f1ea"/>
+
+  <!-- 1 Lebendimpfstoff -->
+  <g>
+    <path d="M66 156 L116 88 M66 228 L124 192" fill="none" stroke="#2b2b3a" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+    <use href="#ia-spritze"/>
+    <circle cx="180" cy="135" r="80" fill="#ffffff" stroke="#2b2b3a" stroke-width="3.5"/>
+    <g transform="translate(176 110) rotate(-18)">
+      <use href="#ia-dreieck" transform="translate(-26 -28) rotate(180) scale(.8)"/>
+      <use href="#ia-dreieck" transform="translate(0 -28) rotate(180) scale(.8)"/>
+      <use href="#ia-dreieck" transform="translate(26 -28) rotate(180) scale(.8)"/>
+      <rect x="-50" y="-19" width="100" height="38" rx="19" fill="#f6c8c4" stroke="#b3261e" stroke-width="3.5" stroke-dasharray="8 5"/>
+    </g>
+    <g transform="translate(194 170) rotate(10)">
+      <use href="#ia-dreieck" transform="translate(-14 21) scale(.7)"/>
+      <use href="#ia-dreieck" transform="translate(14 21) scale(.7)"/>
+      <rect x="-34" y="-13" width="68" height="26" rx="13" fill="#f6c8c4" stroke="#b3261e" stroke-width="3" stroke-dasharray="6 4"/>
+    </g>
+    <path d="M124 140 C118 160 132 168 151 168" fill="none" stroke="#2b2b3a" stroke-width="3" marker-end="url(#ia-pfeil)"/>
+    <line x1="180" y1="222" x2="180" y2="259" stroke="#2b2b3a" stroke-width="3" marker-end="url(#ia-pfeil)"/>
+    <use href="#ia-abwehr"/>
+  </g>
+
+  <!-- 2 Totimpfstoff -->
+  <g transform="translate(300 0)">
+    <path d="M66 156 L116 88 M66 228 L124 192" fill="none" stroke="#2b2b3a" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+    <use href="#ia-spritze"/>
+    <circle cx="180" cy="135" r="80" fill="#ffffff" stroke="#2b2b3a" stroke-width="3.5"/>
+    <g fill="#f6c8c4" stroke="#b3261e" stroke-width="3.5" stroke-linejoin="round">
+      <path transform="translate(156 104) rotate(-22)" d="M-28 -18 H2 L-8 -7 L5 3 L-6 18 H-28 A18 18 0 0 1 -28 -18 Z"/>
+      <path transform="translate(208 120) rotate(18)" d="M28 -18 H-1 L-10 -6 L3 4 L-8 18 H28 A18 18 0 0 0 28 -18 Z"/>
+    </g>
+    <use href="#ia-dreieck" transform="translate(146 160) rotate(-25)"/>
+    <use href="#ia-dreieck" transform="translate(180 152) rotate(160)"/>
+    <use href="#ia-dreieck" transform="translate(214 166) rotate(40)"/>
+    <use href="#ia-dreieck" transform="translate(180 188) rotate(10)"/>
+    <line x1="180" y1="222" x2="180" y2="259" stroke="#2b2b3a" stroke-width="3" marker-end="url(#ia-pfeil)"/>
+    <use href="#ia-abwehr"/>
+  </g>
+
+  <!-- 3 mRNA-Impfstoff -->
+  <g transform="translate(600 0)">
+    <path d="M66 156 L104 82 M66 228 L112 142" fill="none" stroke="#2b2b3a" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+    <use href="#ia-spritze"/>
+    <!-- Körperzelle, Zellkern rechts, Faden im Zellplasma -->
+    <ellipse cx="205" cy="200" rx="82" ry="55" fill="#cfe8c8" stroke="#2e6b2e" stroke-width="3.5"/>
+    <circle cx="252" cy="196" r="21" fill="#9fcf95" stroke="#2e6b2e" stroke-width="3"/>
+    <path d="M238 196 q7 -9 14 0 t14 0" fill="none" stroke="#2e6b2e" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M136 198 q7 -11 14 0 t14 0 t14 0 t14 0 t14 0" fill="none" stroke="#5b2a86" stroke-width="3.5" stroke-linecap="round"/>
+    <ellipse cx="198" cy="196" rx="11" ry="8" fill="#2e6b2e"/>
+    <ellipse cx="198" cy="207" rx="8" ry="5" fill="#2e6b2e"/>
+    <use href="#ia-dreieck" transform="translate(200 228) scale(.8)"/>
+    <line x1="193" y1="241" x2="185" y2="262" stroke="#2b2b3a" stroke-width="3" marker-end="url(#ia-pfeil)"/>
+    <!-- Lupe mit Fetttröpfchen -->
+    <circle cx="150" cy="105" r="54" fill="#ffffff" stroke="#2b2b3a" stroke-width="3.5"/>
+    <circle cx="150" cy="105" r="36" fill="#fbe6b0" stroke="#8a5a00" stroke-width="2.5"/>
+    <circle cx="150" cy="105" r="29" fill="none" stroke="#8a5a00" stroke-width="6" stroke-dasharray="0 9.11" stroke-linecap="round"/>
+    <path d="M131 105 q4.75 -10 9.5 0 t9.5 0 t9.5 0 t9.5 0" fill="none" stroke="#5b2a86" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="150" y1="162" x2="150" y2="184" stroke="#2b2b3a" stroke-width="3" marker-end="url(#ia-pfeil)"/>
+    <use href="#ia-abwehr"/>
+  </g>
+
+  <!-- Ziffernmarker -->
+  <g font-family="sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    <use href="#ia-marke" x="34" y="34"/><text x="34" y="43.5">1</text>
+    <use href="#ia-marke" x="334" y="34"/><text x="334" y="43.5">2</text>
+    <use href="#ia-marke" x="634" y="34"/><text x="634" y="43.5">3</text>
+  </g>
+</svg>

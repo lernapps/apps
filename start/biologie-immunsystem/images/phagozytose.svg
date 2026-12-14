@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="phago-t phago-d">
+  <title id="phago-t">Phagozytose: Eine Fresszelle nimmt ein Bakterium auf</title>
+  <desc id="phago-d">Vier Schritte. 1: Ein rotes, stäbchenförmiges Bakterium berührt eine grüne Fresszelle mit Zellkern. 2: Die Fresszelle streckt zwei Fortsätze aus und umfließt das Bakterium. 3: Das Bakterium liegt in einem geschlossenen Bläschen im Inneren der Fresszelle. 4: Kleine Verdauungsbläschen verschmelzen mit dem Bläschen, das Bakterium ist in blasse Bruchstücke zerlegt.</desc>
+  <defs>
+    <pattern id="raute" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#9ccf9c"/>
+      <path d="M0 6 L6 0 L12 6 L6 12 Z" fill="none" stroke="#2e6b2e" stroke-width="1.2"/>
+    </pattern>
+    <g id="bak">
+      <rect x="-45" y="-17" width="90" height="34" rx="17" fill="#f6c8c4" stroke="#b3261e" stroke-width="3.5"/>
+      <path d="M-24 -17 V17 M-8 -17 V17 M8 -17 V17 M24 -17 V17" stroke="#b3261e" stroke-width="2.5"/>
+    </g>
+    <g id="stueck">
+      <rect x="-11" y="-8" width="22" height="16" rx="7" fill="#fdeeed" stroke="#b3261e" stroke-width="2.5"/>
+      <path d="M0 -8 V8" stroke="#b3261e" stroke-width="2"/>
+    </g>
+    <g id="lyso">
+      <circle r="12" fill="#f1f9ee" stroke="#2e6b2e" stroke-width="3"/>
+      <circle cx="-4" cy="-3" r="2" fill="#2e6b2e"/><circle cx="4" cy="-1" r="2" fill="#2e6b2e"/><circle cx="-1" cy="5" r="2" fill="#2e6b2e"/>
+    </g>
+    <g id="punkte">
+      <circle cx="-4" cy="-3" r="2" fill="#2e6b2e"/><circle cx="4" cy="-1" r="2" fill="#2e6b2e"/><circle cx="-1" cy="5" r="2" fill="#2e6b2e"/>
+    </g>
+    <g id="kern">
+      <ellipse rx="36" ry="45" fill="url(#raute)" stroke="#2e6b2e" stroke-width="3.5"/>
+    </g>
+  </defs>
+
+  <!-- Teilbild 1: Kontakt -->
+  <g transform="translate(5 5)">
+    <rect width="390" height="290" rx="14" fill="#dfe7f5" stroke="#2b2b3a" stroke-width="3"/>
+    <path d="M165 62 C215 58 262 92 268 140 C274 190 245 250 180 256 C115 262 62 222 60 165 C58 108 110 66 165 62 Z" fill="#cfe8c8" stroke="#2e6b2e" stroke-width="4"/>
+    <use href="#kern" x="130" y="158"/>
+    <use href="#lyso" x="205" y="105"/><use href="#lyso" x="220" y="195"/><use href="#lyso" x="150" y="228"/>
+    <use href="#bak" transform="translate(311 108) rotate(-28)"/>
+    <path d="M288 158 l16 6 M280 170 l10 14 M296 146 l18 -2" stroke="#2b2b3a" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Teilbild 2: Umfließen -->
+  <g transform="translate(405 5)">
+    <rect width="390" height="290" rx="14" fill="#f3e3c4" stroke="#2b2b3a" stroke-width="3"/>
+    <path d="M150 55 C200 50 250 68 300 76 C332 81 356 92 350 110 C345 124 322 119 300 115 C268 109 238 116 232 150 C238 184 268 191 300 185 C322 181 345 176 350 190 C356 208 332 219 300 224 C250 232 200 250 150 245 C90 245 50 200 50 150 C50 100 90 55 150 55 Z" fill="#cfe8c8" stroke="#2e6b2e" stroke-width="4"/>
+    <use href="#kern" x="110" y="150"/>
+    <use href="#lyso" x="170" y="92"/><use href="#lyso" x="180" y="210"/>
+    <use href="#bak" x="290" y="150"/>
+  </g>
+
+  <!-- Teilbild 3: Bläschen geschlossen -->
+  <g transform="translate(5 305)">
+    <rect width="390" height="290" rx="14" fill="#f3e3c4" stroke="#2b2b3a" stroke-width="3"/>
+    <path d="M195 40 C265 36 330 85 335 150 C340 215 280 262 200 264 C120 266 58 220 56 152 C54 88 120 44 195 40 Z" fill="#cfe8c8" stroke="#2e6b2e" stroke-width="4"/>
+    <use href="#kern" x="118" y="152"/>
+    <ellipse cx="240" cy="150" rx="64" ry="34" fill="#f1f9ee" stroke="#2e6b2e" stroke-width="3.5"/>
+    <use href="#bak" x="240" y="150"/>
+    <use href="#lyso" x="205" y="82"/><use href="#lyso" x="275" y="215"/><use href="#lyso" x="165" y="228"/>
+  </g>
+
+  <!-- Teilbild 4: Verdauung -->
+  <g transform="translate(405 305)">
+    <path d="M14 0 H376 A14 14 0 0 1 390 14 V248 H348 V290 H14 A14 14 0 0 1 0 276 V14 A14 14 0 0 1 14 0 Z" fill="#dfe7f5" stroke="#2b2b3a" stroke-width="3"/>
+    <path d="M195 40 C265 36 330 85 335 150 C340 215 280 262 200 264 C120 266 58 220 56 152 C54 88 120 44 195 40 Z" fill="#cfe8c8" stroke="#2e6b2e" stroke-width="4"/>
+    <use href="#kern" x="112" y="152"/>
+    <circle cx="211" cy="104" r="13" fill="#f1f9ee" stroke="#2e6b2e" stroke-width="3"/>
+    <circle cx="301" cy="170" r="13" fill="#f1f9ee" stroke="#2e6b2e" stroke-width="3"/>
+    <ellipse cx="235" cy="150" rx="70" ry="45" fill="#f1f9ee" stroke="#2e6b2e" stroke-width="3.5"/>
+    <circle cx="211" cy="104" r="11.5" fill="#f1f9ee"/><circle cx="301" cy="170" r="11.5" fill="#f1f9ee"/>
+    <use href="#punkte" x="211" y="103"/><use href="#punkte" x="301" y="170"/>
+    <use href="#stueck" transform="translate(198 146) rotate(25)"/>
+    <use href="#stueck" transform="translate(234 170) rotate(-35)"/>
+    <use href="#stueck" transform="translate(262 140) rotate(70)"/>
+    <use href="#stueck" transform="translate(232 130) rotate(-10) scale(.75)"/>
+    <g fill="#b3261e"><circle cx="216" cy="168" r="2.5"/><circle cx="252" cy="118" r="2.5"/><circle cx="270" cy="166" r="2.5"/><circle cx="188" cy="128" r="2.5"/></g>
+    <use href="#lyso" x="196" y="214"/><use href="#lyso" x="282" y="84"/><use href="#lyso" x="150" y="225"/>
+  </g>
+
+  <!-- Ziffern -->
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="34" text-anchor="middle" fill="#2b2b3a">
+    <g fill="#ffffff" stroke="#2b2b3a" stroke-width="3"><circle cx="43" cy="43" r="25"/><circle cx="443" cy="43" r="25"/><circle cx="43" cy="343" r="25"/><circle cx="443" cy="343" r="25"/></g>
+    <text x="43" y="55">1</text><text x="443" y="55">2</text><text x="43" y="355">3</text><text x="443" y="355">4</text>
+  </g>
+</svg>

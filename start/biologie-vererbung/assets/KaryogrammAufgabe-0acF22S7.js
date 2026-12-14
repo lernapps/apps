@@ -1,0 +1,1 @@
+export{n as about,r as check,i as describe,a as generate,s as mistakes,c as params,l as reason,u as show,d as solution,f as template,m as unanswered,h as wrong}from"./Karyogramm-CoWtvdjs.js";

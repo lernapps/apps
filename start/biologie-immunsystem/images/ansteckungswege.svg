@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="aw-title aw-desc">
+  <title id="aw-title">Vier Wege der Ansteckung</title>
+  <desc id="aw-desc">Vier Teilbilder im Raster. Bild 1: Eine Person hustet, Tröpfchen und feine Aerosole mit Erregern fliegen durch die Luft zu einer zweiten Person. Bild 2: Erreger sitzen auf einer Türklinke, gelangen auf eine Hand und von dort zum Mund einer Person (Schmierinfektion). Bild 3: Erreger befinden sich in einem Glas Wasser und auf einem Apfel auf einem Teller, ein Pfeil führt zum Mund einer Person. Bild 4: Eine Mücke sticht in einen Arm und eine Zecke sitzt auf der Haut, an der Stichstelle gelangen Erreger in den Körper. Erreger sind als rote Ringe mit Punkt und als kleine rote Punkte gezeichnet.</desc>
+  <defs>
+    <g id="aw-ring">
+      <circle r="7.5" fill="#f6c8c4" stroke="#b3261e" stroke-width="3"/>
+      <circle r="2.2" fill="#b3261e"/>
+    </g>
+    <circle id="aw-dot" r="3.6" fill="#b3261e"/>
+    <g id="aw-bust" fill="#ffffff" stroke="#2b2b3a" stroke-width="3" stroke-linejoin="round">
+      <path d="M-45 150 V85 a45 45 0 0 1 90 0 V150 Z"/>
+      <circle r="24"/>
+    </g>
+    <marker id="aw-pfeil" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#2b2b3a"/>
+    </marker>
+    <g id="aw-marke">
+      <circle r="22" fill="#2b2b3a"/>
+    </g>
+  </defs>
+
+  <!-- Flächen der vier Teilbilder -->
+  <rect x="10" y="10" width="380" height="280" rx="16" fill="#dfe7f5"/>
+  <rect x="410" y="10" width="380" height="280" rx="16" fill="#f3e3c4"/>
+  <rect x="10" y="310" width="380" height="280" rx="16" fill="#d7efd9"/>
+  <path d="M426 310 H774 Q790 310 790 326 V550 H750 V590 H426 Q410 590 410 574 V326 Q410 310 426 310 Z" fill="#dfe7f5"/>
+
+  <!-- 1: Tröpfchen und Aerosole -->
+  <g>
+    <use href="#aw-bust" x="85" y="115"/>
+    <use href="#aw-bust" x="315" y="115"/>
+    <g fill="none" stroke="#2b2b3a" stroke-width="3" stroke-linecap="round">
+      <path d="M118 104 q10 16 0 32"/>
+      <path d="M131 94 q16 26 0 52"/>
+      <path d="M146 84 q22 36 0 72"/>
+    </g>
+    <use href="#aw-ring" x="172" y="104"/>
+    <use href="#aw-ring" x="196" y="140"/>
+    <use href="#aw-ring" x="214" y="84"/>
+    <use href="#aw-ring" x="236" y="120"/>
+    <use href="#aw-ring" x="262" y="96"/>
+    <use href="#aw-ring" x="270" y="146"/>
+    <use href="#aw-dot" x="176" y="132"/>
+    <use href="#aw-dot" x="192" y="78"/>
+    <use href="#aw-dot" x="208" y="112"/>
+    <use href="#aw-dot" x="226" y="160"/>
+    <use href="#aw-dot" x="244" y="68"/>
+    <use href="#aw-dot" x="252" y="140"/>
+    <use href="#aw-dot" x="280" y="118"/>
+    <use href="#aw-dot" x="284" y="78"/>
+  </g>
+
+  <!-- 2: Schmierinfektion -->
+  <g stroke="#2b2b3a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="428" y="85" width="80" height="185" fill="#ffffff"/>
+    <circle cx="490" cy="180" r="10" fill="#dfe7f5"/>
+    <rect x="442" y="173" width="54" height="14" rx="7" fill="#dfe7f5"/>
+    <path d="M516 162 q19 -14 36 -2" fill="none" marker-end="url(#aw-pfeil)"/>
+    <!-- Hand -->
+    <g fill="#ffffff">
+      <rect x="576" y="215" width="36" height="50"/>
+      <rect x="560" y="158" width="13" height="50" rx="6.5" transform="rotate(-38 567 204)"/>
+      <rect x="565" y="128" width="13" height="50" rx="6.5"/>
+      <rect x="579" y="116" width="13" height="60" rx="6.5"/>
+      <rect x="593" y="120" width="13" height="56" rx="6.5"/>
+      <rect x="607" y="132" width="13" height="46" rx="6.5"/>
+      <path d="M565 165 H620 V212 a14 14 0 0 1 -14 14 H579 a14 14 0 0 1 -14 -14 Z" stroke="none"/>
+      <path d="M620 165 V212 a14 14 0 0 1 -14 14 H579 a14 14 0 0 1 -14 -14 V165" fill="none"/>
+    </g>
+    <path d="M634 142 q26 -28 50 -20" fill="none" marker-end="url(#aw-pfeil)"/>
+  </g>
+  <use href="#aw-bust" x="725" y="115"/>
+  <use href="#aw-ring" x="452" y="168"/>
+  <use href="#aw-ring" x="472" y="190"/>
+  <use href="#aw-dot" x="484" y="166"/>
+  <use href="#aw-ring" x="585" y="190"/>
+  <use href="#aw-ring" x="604" y="206"/>
+  <use href="#aw-ring" x="599" y="134"/>
+  <use href="#aw-dot" x="572" y="146"/>
+  <use href="#aw-dot" x="607" y="182"/>
+  <use href="#aw-ring" x="700" y="127"/>
+  <use href="#aw-dot" x="690" y="140"/>
+
+  <!-- 3: Lebensmittel und Wasser -->
+  <g stroke="#2b2b3a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M42 420 L118 420 L109 552 L51 552 Z" fill="#ffffff"/>
+    <path d="M44.2 452 L115.8 452 L109 552 L51 552 Z" fill="#dfe7f5"/>
+    <ellipse cx="200" cy="548" rx="72" ry="14" fill="#ffffff"/>
+    <path d="M200 474 c-14 -12 -40 -4 -40 26 c0 26 20 42 40 36 c20 6 40 -10 40 -36 c0 -30 -26 -38 -40 -26 Z" fill="#f3e3c4"/>
+    <path d="M200 474 q0 -14 8 -22" fill="none"/>
+    <path d="M208 458 q16 -14 28 -4 q-14 12 -28 4 Z" fill="#d7efd9"/>
+    <path d="M246 462 q22 -34 44 -34" fill="none" marker-end="url(#aw-pfeil)"/>
+  </g>
+  <use href="#aw-bust" x="325" y="420"/>
+  <use href="#aw-ring" x="68" y="482"/>
+  <use href="#aw-ring" x="92" y="520"/>
+  <use href="#aw-dot" x="92" y="472"/>
+  <use href="#aw-dot" x="66" y="528"/>
+  <use href="#aw-dot" x="80" y="502"/>
+  <use href="#aw-ring" x="182" y="496"/>
+  <use href="#aw-ring" x="216" y="514"/>
+  <use href="#aw-dot" x="210" y="490"/>
+  <use href="#aw-dot" x="190" y="520"/>
+  <use href="#aw-ring" x="300" y="432"/>
+
+  <!-- 4: Insektenstich -->
+  <g stroke="#2b2b3a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M410 475 L630 488 C660 476 735 480 735 512 C735 545 665 548 630 536 L410 552 Z" fill="#f3e3c4" stroke="none"/>
+    <path d="M410 475 L630 488 C660 476 735 480 735 512 C735 545 665 548 630 536 L410 552" fill="none"/>
+    <!-- Mücke -->
+    <g fill="none">
+      <path d="M553 422 L530 446 L524 481"/>
+      <path d="M560 426 L552 452 L550 483"/>
+      <path d="M567 424 L580 448 L574 484"/>
+      <path d="M585 431 L598 486"/>
+      <path d="M584 420 q8 -10 18 -8"/>
+    </g>
+    <ellipse cx="528" cy="368" rx="44" ry="11" fill="#ffffff" transform="rotate(38 528 368)"/>
+    <ellipse cx="508" cy="398" rx="46" ry="13" fill="#ffffff" transform="rotate(18 508 398)"/>
+    <circle cx="560" cy="415" r="13" fill="#2b2b3a"/>
+    <circle cx="581" cy="425" r="7" fill="#2b2b3a"/>
+    <!-- Zecke -->
+    <g fill="none">
+      <path d="M448 508 l-14 -10 l-8 4"/>
+      <path d="M447 514 l-18 -2 l-6 6"/>
+      <path d="M447 521 l-17 6 l-4 8"/>
+      <path d="M450 527 l-12 12 l0 8"/>
+      <path d="M472 508 l14 -10 l8 4"/>
+      <path d="M473 514 l18 -2 l6 6"/>
+      <path d="M473 521 l17 6 l4 8"/>
+      <path d="M470 527 l12 12 l0 8"/>
+    </g>
+    <circle cx="460" cy="497" r="5" fill="#2b2b3a"/>
+    <ellipse cx="460" cy="517" rx="14" ry="17" fill="#2b2b3a"/>
+  </g>
+  <use href="#aw-dot" x="490" y="392"/>
+  <use href="#aw-dot" x="508" y="398"/>
+  <use href="#aw-dot" x="526" y="404"/>
+  <use href="#aw-ring" x="598" y="506"/>
+  <use href="#aw-ring" x="622" y="520"/>
+  <use href="#aw-dot" x="582" y="522"/>
+  <use href="#aw-dot" x="606" y="530"/>
+  <use href="#aw-ring" x="500" y="530"/>
+
+  <!-- Ziffernmarker -->
+  <g font-family="sans-serif" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    <use href="#aw-marke" x="42" y="42"/><text x="42" y="52.5">1</text>
+    <use href="#aw-marke" x="442" y="42"/><text x="442" y="52.5">2</text>
+    <use href="#aw-marke" x="42" y="342"/><text x="42" y="352.5">3</text>
+    <use href="#aw-marke" x="442" y="342"/><text x="442" y="352.5">4</text>
+  </g>
+</svg>
