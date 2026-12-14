@@ -291,10 +291,18 @@ const en = {
         { who: "la", title: "lernapps.net brings", body: "Templates, rules and checks, so that the app turns out well. And the way to share it with others." },
       ],
     },
-    gap: {
-      headline: "Find a gap",
-      body: "The learning map shows which building blocks of a subject no app practises yet. Pick one you want to build and tell your assistant.",
-      link: "See the learning map",
+    steps: {
+      headline: "How it works",
+      items: [
+        { who: "you", label: "You", title: "Find a gap", body: "The learning map shows which building blocks no app practises yet. Pick one.", link: "See the learning map" },
+        { who: "you", label: "You", title: "Give the task", body: "Copy the task from above and give it to your assistant." },
+        { who: "team", label: "You and the AI", title: "Confirm the plan", body: "The assistant asks what the app should teach and writes the plan with you. It builds only after your yes." },
+        { who: "you", label: "You", title: "List it", body: "You publish the app for free through GitHub. Your assistant tells you where to click.", link: "How to publish your app" },
+      ],
+    },
+    more: {
+      headline: "Other ways and more help",
+      lead: "The way above is enough for most people. Here is what you need if your case is different.",
     },
     haveApp: "Already have an app?",
     haveAppLink: "Go straight to listing it",

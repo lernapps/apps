@@ -313,11 +313,20 @@ const de = {
         { who: "la", title: "lernapps.net bringt mit", body: "Vorlagen, Regeln und Prüfungen, damit die App gut wird. Und den Weg, sie mit anderen zu teilen." },
       ],
     },
-    // Step before building: look for a gap on the learning map (lernapps/apps#1298).
-    gap: {
-      headline: "Finde eine Lücke",
-      body: "Auf der Lernlandkarte siehst du, zu welchen Bausteinen eines Fachs es noch keine App gibt. Such dir einen Baustein aus und sag ihn deinem Assistenten.",
-      link: "Lernlandkarte ansehen",
+    // The way in four steps (build.njk, ol.flow): the first leads to a gap on the learning map (lernapps/apps#1298).
+    steps: {
+      headline: "So läuft es ab",
+      items: [
+        { who: "you", label: "Du", title: "Lücke finden", body: "Die Lernlandkarte zeigt, wozu es noch keine App gibt. Such dir einen Baustein aus.", link: "Lernlandkarte ansehen" },
+        { who: "you", label: "Du", title: "Auftrag geben", body: "Kopiere den Auftrag von oben in deinen Assistenten." },
+        { who: "team", label: "Du und die KI", title: "Plan bestätigen", body: "Der Assistent fragt, was die App lehren soll, und schreibt mit dir den Plan. Erst nach deinem Ja baut er." },
+        { who: "you", label: "Du", title: "Eintragen", body: "Du veröffentlichst die App kostenlos über GitHub. Dein Assistent sagt dir, wo du klicken musst.", link: "So veröffentlichst du die App" },
+      ],
+    },
+    // The side ways, folded away under one heading.
+    more: {
+      headline: "Andere Wege und mehr Hilfe",
+      lead: "Der Weg oben reicht für die meisten. Hier steht, was du brauchst, wenn es bei dir anders ist.",
     },
     haveApp: "Du hast schon eine App?",
     haveAppLink: "Direkt zum Eintragen",
