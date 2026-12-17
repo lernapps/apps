@@ -79,12 +79,12 @@ Der Orchestrator führt, er baut keine Seiten. Grundlage: Skill `lernlandkarte-e
 |---|---|---|---|
 | 1 | #497 | geschichte-zeit-und-quellen | session_016NmpwaChwKLDv1GS6i1ntK |
 | 1 | #503 | geschichte-griechenland | session_016NmpwcRpn6qA3MGyKMg1t5 |
-| 2 | #499 | geschichte-steinzeit | – |
-| 2 | #501 | geschichte-aegypten | – |
+| 2 | #499 | geschichte-steinzeit | session_016Nmpwdnsq5rUSALkvVbiCx |
+| 2 | #501 | geschichte-aegypten | session_016NmpwbF2MuPvS7hdw7Frnu |
 | 2 | #506 | geschichte-rom | – |
 | 2 | #507 | geschichte-frankenreich | – |
 | 2 | #508 | geschichte-religionen-mittelalter | – |
-| 2 | #510 | geschichte-leben-im-mittelalter | – |
+| 2 | #510 | geschichte-leben-im-mittelalter | session_016NmpwZSeJLWXNJfqx6QzHX |
 | 2 | #511 | geschichte-koenig-papst-fuersten | – |
 | 2 | #512 | geschichte-neue-welten | – |
 | 2 | #513 | geschichte-reformation | – |
@@ -95,7 +95,8 @@ Der Orchestrator führt, er baut keine Seiten. Grundlage: Skill `lernlandkarte-e
 | 2 | #518 | geschichte-imperialismus (Kap. 1) | – |
 | 2 | #519 | geschichte-erster-weltkrieg | – |
 
-Schicht 2 startet, sobald G-01 und G-02/G-03 auf `work` stehen. Prompt wie Schicht 1 (create_session, model sonnet,
+G-01 fertig (geschichte-zeit-und-quellen work 1c37655). #499/#501/#510 brauchen nur G-01 und laufen seit 21:25 UTC. Rest der Schicht 2 startet, sobald G-02/G-03 auf `work` stehen.
+- #299 (ordering: keine Zahl, Warnung bei /\d/) offen; mergen, wenn CI grün (Mensch: weitermachen so weit möglich). Prompt wie Schicht 1 (create_session, model sonnet,
 Tags geschichte-546/schicht-2, source = eigenes Repo), mit Absatz: G-01 aus geschichte-zeit-und-quellen, G-02/G-03 aus
 geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut regeln.md Abschnitt 1 (#501 Pyramide,
 #507 Karte Europa, #512 Karte Welt, #514 Form sonne, #515 G-04, #517 Karte Deutschland).
