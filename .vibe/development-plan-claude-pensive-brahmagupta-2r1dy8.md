@@ -1,0 +1,97 @@
+# Development Plan: apps (claude/pensive-brahmagupta-2r1dy8 branch)
+
+*Generated on 2026-12-17 by Vibe Feature MCP*
+*Workflow: [epcc](https://codemcp.github.io/workflows/workflows/epcc)*
+
+## Goal
+Orchestrierung des Epics Geschichte (lernapps/apps#546, 24 Explainer, 63 Kapitel, 197 Bausteine).
+Der Orchestrator führt, er baut keine Seiten. Grundlage: Skill `lernlandkarte-epic`, Vorbild Epic Informatik #509
+(`.vibe/development-plan-claude-brave-knuth-602d27.md`, `.vibe/regeln-informatik-509.md`).
+
+## Key Decisions
+- 2026-12-17 (Mensch): Alle Explainer in Deutsch und Englisch, Deutsch ist Ausgangssprache.
+- 2026-12-17 (Mensch): Rechte wie Informatik: Sessions pushen `work`/`increment/<stufe>` und legen Vorschau-PR an;
+  Merge und Katalogeintrag durch den Orchestrator erst nach Ja des Menschen je App.
+- 2026-12-17 (Mensch): Orchestrator beantwortet Inhaltsfragen in der Rolle des Menschen und vermerkt sie getrennt.
+  Freigabe, Rechte und Stil bleiben beim Menschen.
+- Offen: Start der Welle 1 (#497 zuerst oder alle parallel) – Frage übersprungen.
+
+## Notes
+
+### Befund: Zuschnitt nach Stufe (aus den 24 Issues)
+| Welle | Explainer |
+|---|---|
+| 1 (5-6) | #497 Werkzeugkasten, #499 Steinzeit, #501 Ägypten, #503 Griechenland, #506 Rom, #507 Frankenreich, #508 Kap. 1 |
+| 2 (7-8) | #508 Kap. 2, #510 Mittelalter, #511 König/Papst, #512 Neue Welten, #513 Reformation, #514 Absolutismus, #515 Aufklärung/Revolution, #516 Industrialisierung, #517 Kap. 1–3, #518 Kap. 1, #519 Erster Weltkrieg |
+| 3 (9-10) | #517 Kap. 4, #518 Kap. 2, #520 Weimar, #521 NS-Diktatur, #522 Zweiter Weltkrieg, #523 Holocaust, #524 Neubeginn, #525 Kalter Krieg, #527 Zwei Staaten |
+
+- Welle 1: 7 Repos, Welle 2: 10 neue Repos + 1 Inkrement (#508), Welle 3: 7 neue Repos + 2 Inkremente (#517, #518).
+- #497 ist Werkzeug-Explainer: legt Zeitstrahl und Quellenlupe an, die alle anderen nutzen. Darum als Schicht vor den
+  übrigen der Welle 1 – mindestens bis zu seiner Musterseite, die Aussehen von Zeitstrahl und Quellenkärtchen festlegt.
+- Geteilte Bilder des Fachs: Zeitstrahl (Epochenfarben), Quellenkärtchen, Karten im Wandel, Personen/Perspektiven.
+  Wie bei Informatik: wer zuerst baut, legt fest; Nachtrag an alle.
+- Welle 3 enthält NS-Diktatur und Holocaust (#521, #523): eigene Regeln für Bildquellen, Opfer-Perspektive,
+  Sprache der Täter (Zitate kennzeichnen) nötig. Entscheidung des Menschen vor Welle 3.
+- Fachliche Grundlage: `.vibe/research-geschichte.md` (Recherche zur Karte).
+
+### Befund: Werkzeuge und Rechte
+- Diese Session kann keine Repos in `lernapps` anlegen und keine Org-Repos auflisten (Zugriff nur auf lernapps/apps).
+  Repos legt der Mensch mit einem Skript an: `create-repos-geschichte.sh` nach Vorbild `create-repos-informatik.sh`
+  (Regel-Datei `.claude/settings.json` auf main, gh-pages, Pages, Topics `lernapps geschichte`).
+- Sessions startet der Orchestrator mit `create_session` (Repo als Quelle) und führt sie mit `send_message`.
+- Kein Kommentar in #546 bisher; gemeinsame Regeln entstehen neu.
+
+### Vorschlag (Entscheidung beim Menschen)
+1. Gemeinsame Regeln wie Informatik übernehmen, angepasst ans Fach: Deutsch und Englisch, Rechteinhaber,
+   Bilder-Regeln, Prüfen über Eigenschaften, Checkpoints, Branches `work`/`increment/<stufe>`; dazu Fachregeln
+   (Quellenkärtchen, Quellenangaben mit Lizenz, nur gemeinfreie oder frei lizenzierte Quellen, erfundene Figuren
+   als erfunden gekennzeichnet, Multiperspektivität, Gegenwartsbezug).
+2. Welle 1: erst #497 bis Musterseite, dann die übrigen sechs parallel.
+3. Berechtigungen wie Informatik: Sessions pushen `work`/`increment/*` und legen Vorschau-PR an; Merge und
+   Katalogeintrag nach Ja des Menschen durch den Orchestrator.
+
+## Explore
+### Entrance Criteria
+- Epic #546 und Auftrag des Menschen liegen vor.
+
+### Tasks
+- [ ] Entscheidungen des Menschen einholen: Sprachen, Rechte, Rolle des Orchestrators, Start der Welle 1
+
+### Completed
+- [x] Created development plan file
+- [x] Skill `lernlandkarte-epic` gelesen
+- [x] Epic #546 und 24 Explainer-Issues gelesen (Kopien im Scratchpad `issues/`)
+- [x] Vorbild Informatik (Plan, Regeln, Repo-Skript) gelesen
+
+## Plan
+### Entrance Criteria
+- Der Mensch hat Sprachen, Rechte, Rolle und Start der Welle 1 entschieden.
+
+### Tasks
+- [ ] *To be added when this phase becomes active*
+
+### Completed
+*None yet*
+
+## Code
+### Entrance Criteria
+- Gemeinsame Regeln, Session-Anweisung, Schichten und Berechtigungen sind festgelegt und in #546 veröffentlicht.
+
+### Tasks
+- [ ] *To be added when this phase becomes active*
+
+### Completed
+*None yet*
+
+## Commit
+### Entrance Criteria
+- Repos und Sessions sind angelegt bzw. Dokumente fertig.
+
+### Tasks
+- [ ] *To be added when this phase becomes active*
+
+### Completed
+*None yet*
+
+---
+*This plan is maintained by the LLM. Tool responses provide guidance on which section to focus on and what tasks to work on.*
