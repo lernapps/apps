@@ -108,6 +108,7 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - Antwort in der Rolle des Menschen: #510 darf Checkpoints mit „Freigabe Orchestrator“ abhaken.
 - 23:13: G-02/G-03 fertig (griechenland work fd1543a), Kopiervorlagen in komponenten/ (25ac21a). #506/#507/#508 gestartet (8 laufen). #507 legt Karte Europa an.
 - Hinweis aus Sessions: Wikimedia Commons per Proxy 429 → eigene SVG; Fachdaten teils ohne Netzprüfung (ungeprüft, z. B. #499).
+- 23:16: Sessions können app-templates teils nicht einbinden (Auto-Modus) → Branch `vorgaben` (Kopie von konzepte/, 25ac21a) in allen 15 Repos der Schicht 2. Bei Änderungen an konzepte/ nachziehen (Skript: Kopie nach scratchpad/vorgaben, force-push Branch vorgaben). Neue Sessions im Prompt auf `origin/vorgaben` verweisen.
 - Wegen Limit: Rest der Schicht 2 gestaffelt starten (≈ 6 gleichzeitig). Nächste Erinnerung trig_013PhP1vURzycyhM5XBRFa9F (01:15 UTC).
 
 ## Explore
