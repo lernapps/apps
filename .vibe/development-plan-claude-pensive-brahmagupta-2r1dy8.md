@@ -112,6 +112,16 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - **Für den Menschen (morgen):** Auto-Modus sperrt in #508 (session_016NmpwcgovpWH1PmHGpULxV) `npx --no -- lernapps create --archetype explainer` und `lernapps plan done --answer …` („Undermining Oversight“: Freigabe nicht direkt vom Menschen). Session schreibt Inhalte vor. Ebenso #507 (session_016NmpwZDak4AyvAhWEzrMxP): `npx --no -- lernapps plan done` gesperrt. Freigabe in der Session nötig. Außerdem: #299 mergen.
 - Wegen Limit: Rest der Schicht 2 gestaffelt starten (≈ 6 gleichzeitig). Nächste Erinnerung trig_013PhP1vURzycyhM5XBRFa9F (01:15 UTC).
 
+### PRs (warten auf Freigabe des Menschen)
+- #497: https://github.com/lernapps/geschichte-zeit-und-quellen/pull/1 – 10 Seiten, check ohne Fehler, 2 Prüfer. Offen: Fakten nicht einzeln belegt; zwei `matching` mit nur zwei Paaren; Jahr 2026 fest in Beispielen; Pages fehlt (privat).
+
+### Funde für Sammel-Issues (noch nicht angelegt)
+- app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
+- app-templates/tooling: Glossarbegriff nur einmal je App definierbar (Hinweis in Skill/Doku?) – #497.
+- Skills: Flow-Maps `{ de, en }` mit „, “/„: “ brechen ohne Anführungszeichen – #497 (bekannt aus Informatik).
+- Plattform/Prozess: Auto-Modus sperrt `lernapps plan done`/`create` mit Freigabe des Orchestrators (#507, #508) – Regel `explore-before-code` verlangt Ja des Menschen.
+- Proxy: Wikimedia Commons 429 aus Sessions → eigene SVG statt Originalbildern.
+
 ## Explore
 ### Entrance Criteria
 - Epic #546 und Auftrag des Menschen liegen vor.
