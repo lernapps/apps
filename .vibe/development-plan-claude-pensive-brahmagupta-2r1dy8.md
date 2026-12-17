@@ -81,9 +81,9 @@ Der Orchestrator führt, er baut keine Seiten. Grundlage: Skill `lernlandkarte-e
 | 1 | #503 | geschichte-griechenland | session_016NmpwcRpn6qA3MGyKMg1t5 |
 | 2 | #499 | geschichte-steinzeit | session_016Nmpwdnsq5rUSALkvVbiCx |
 | 2 | #501 | geschichte-aegypten | session_016NmpwbF2MuPvS7hdw7Frnu |
-| 2 | #506 | geschichte-rom | – |
-| 2 | #507 | geschichte-frankenreich | – |
-| 2 | #508 | geschichte-religionen-mittelalter | – |
+| 2 | #506 | geschichte-rom | session_016NmpwbV5wzVoYSUeE2gT9J |
+| 2 | #507 | geschichte-frankenreich | session_016NmpwZDak4AyvAhWEzrMxP |
+| 2 | #508 | geschichte-religionen-mittelalter | session_016NmpwcgovpWH1PmHGpULxV |
 | 2 | #510 | geschichte-leben-im-mittelalter | session_016NmpwZSeJLWXNJfqx6QzHX |
 | 2 | #511 | geschichte-koenig-papst-fuersten | – |
 | 2 | #512 | geschichte-neue-welten | – |
@@ -106,6 +106,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - Sessions können private Repos nicht per add_repo holen → Kopiervorlagen in app-templates `konzepte/geschichte`, `docs/konzepte/komponenten/` (G-01 liegt dort, 87866ac).
 - #299 Merge vom Auto-Modus blockiert → Freigabe Mensch nötig (nicht dringend).
 - Antwort in der Rolle des Menschen: #510 darf Checkpoints mit „Freigabe Orchestrator“ abhaken.
+- 23:13: G-02/G-03 fertig (griechenland work fd1543a), Kopiervorlagen in komponenten/ (25ac21a). #506/#507/#508 gestartet (8 laufen). #507 legt Karte Europa an.
+- Hinweis aus Sessions: Wikimedia Commons per Proxy 429 → eigene SVG; Fachdaten teils ohne Netzprüfung (ungeprüft, z. B. #499).
 - Wegen Limit: Rest der Schicht 2 gestaffelt starten (≈ 6 gleichzeitig). Nächste Erinnerung trig_013PhP1vURzycyhM5XBRFa9F (01:15 UTC).
 
 ## Explore
