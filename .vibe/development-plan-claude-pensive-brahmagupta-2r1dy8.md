@@ -101,6 +101,13 @@ Tags geschichte-546/schicht-2, source = eigenes Repo), mit Absatz: G-01 aus gesc
 geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut regeln.md Abschnitt 1 (#501 Pyramide,
 #507 Karte Europa, #512 Karte Welt, #514 Form sonne, #515 G-04, #517 Karte Deutschland).
 
+### 2026-12-17 23:10 UTC (Erinnerung)
+- Alle Sessions um 21:27 UTC durch Nutzungslimit des Kontos (429 usage_limit_reached) angehalten; 23:11 fortgesetzt, laufen wieder.
+- Sessions können private Repos nicht per add_repo holen → Kopiervorlagen in app-templates `konzepte/geschichte`, `docs/konzepte/komponenten/` (G-01 liegt dort, 87866ac).
+- #299 Merge vom Auto-Modus blockiert → Freigabe Mensch nötig (nicht dringend).
+- Antwort in der Rolle des Menschen: #510 darf Checkpoints mit „Freigabe Orchestrator“ abhaken.
+- Wegen Limit: Rest der Schicht 2 gestaffelt starten (≈ 6 gleichzeitig). Nächste Erinnerung trig_013PhP1vURzycyhM5XBRFa9F (01:15 UTC).
+
 ## Explore
 ### Entrance Criteria
 - Epic #546 und Auftrag des Menschen liegen vor.
