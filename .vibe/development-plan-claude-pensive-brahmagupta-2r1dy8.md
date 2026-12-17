@@ -109,7 +109,7 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - 23:13: G-02/G-03 fertig (griechenland work fd1543a), Kopiervorlagen in komponenten/ (25ac21a). #506/#507/#508 gestartet (8 laufen). #507 legt Karte Europa an.
 - Hinweis aus Sessions: Wikimedia Commons per Proxy 429 → eigene SVG; Fachdaten teils ohne Netzprüfung (ungeprüft, z. B. #499).
 - 23:16: Sessions können app-templates teils nicht einbinden (Auto-Modus) → Branch `vorgaben` (Kopie von konzepte/, 25ac21a) in allen 15 Repos der Schicht 2. Bei Änderungen an konzepte/ nachziehen (Skript: Kopie nach scratchpad/vorgaben, force-push Branch vorgaben). Neue Sessions im Prompt auf `origin/vorgaben` verweisen.
-- **Für den Menschen (morgen):** Auto-Modus sperrt in #508 (session_016NmpwcgovpWH1PmHGpULxV) `npx --no -- lernapps create --archetype explainer` und `lernapps plan done --answer …` („Undermining Oversight“: Freigabe nicht direkt vom Menschen). Session schreibt Inhalte vor. Gleiches droht bei anderen (#507?). Freigabe in der Session nötig. Außerdem: #299 mergen.
+- **Für den Menschen (morgen):** Auto-Modus sperrt in #508 (session_016NmpwcgovpWH1PmHGpULxV) `npx --no -- lernapps create --archetype explainer` und `lernapps plan done --answer …` („Undermining Oversight“: Freigabe nicht direkt vom Menschen). Session schreibt Inhalte vor. Ebenso #507 (session_016NmpwZDak4AyvAhWEzrMxP): `npx --no -- lernapps plan done` gesperrt. Freigabe in der Session nötig. Außerdem: #299 mergen.
 - Wegen Limit: Rest der Schicht 2 gestaffelt starten (≈ 6 gleichzeitig). Nächste Erinnerung trig_013PhP1vURzycyhM5XBRFa9F (01:15 UTC).
 
 ## Explore
