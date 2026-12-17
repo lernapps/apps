@@ -15,6 +15,9 @@ Der Orchestrator führt, er baut keine Seiten. Grundlage: Skill `lernlandkarte-e
 - 2026-12-17 (Mensch): Orchestrator beantwortet Inhaltsfragen in der Rolle des Menschen und vermerkt sie getrennt.
   Freigabe, Rechte und Stil bleiben beim Menschen.
 - Offen: Start der Welle 1 (#497 zuerst oder alle parallel) – Frage übersprungen.
+- 2026-12-17 (Mensch): Kein Workflow (whats_next/Phasen) für die Orchestrierung; diese Datei bleibt das Protokoll.
+- 2026-12-17 (Mensch): Gemeinsame Komponenten nicht als eigene App, sondern wie Deutsch als Beschreibungen mit
+  Mockups im Branch `konzepte/geschichte` von lernapps/app-templates (nie gemergt, Check schlägt absichtlich fehl).
 
 ## Notes
 
@@ -49,6 +52,15 @@ Der Orchestrator führt, er baut keine Seiten. Grundlage: Skill `lernlandkarte-e
 2. Welle 1: erst #497 bis Musterseite, dann die übrigen sechs parallel.
 3. Berechtigungen wie Informatik: Sessions pushen `work`/`increment/*` und legen Vorschau-PR an; Merge und
    Katalogeintrag nach Ja des Menschen durch den Orchestrator.
+
+### Konzepte (Entwurf, Branch `konzepte/geschichte`, Commit fe5dc4e)
+- G-01 Zeitstrahl (#497), G-02 Quellenlupe/-kärtchen (#497), G-03 Karte im Wandel (#503), G-04 Schaubild (#503),
+  G-05 Gesellschaftspyramide (#501), G-06 Verlaufskurve (#515), G-07 Stimmen (#503), G-08 Leitfrage und Urteil (#497).
+- Vergleichstabellen: kein Konzept, Runtime `table`/`matching`.
+- Mockups als privates Artifact: https://claude.ai/artifact/4QDectiZ1f6BranvD9u1sp (slug 1b895152-…).
+- Geprüft: 360/1280 px ohne waagrechtes Scrollen, keine Konsolenfehler, Klicktests G-01/G-03. Nicht geprüft:
+  Screenreader, Dunkelmodus.
+- Nächster Schritt nach Rückmeldung: Beschreibungen G-xx-….md, dann Regeln und Plan des Epics in #546.
 
 ## Explore
 ### Entrance Criteria
