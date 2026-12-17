@@ -53,14 +53,20 @@ Der Orchestrator führt, er baut keine Seiten. Grundlage: Skill `lernlandkarte-e
 3. Berechtigungen wie Informatik: Sessions pushen `work`/`increment/*` und legen Vorschau-PR an; Merge und
    Katalogeintrag nach Ja des Menschen durch den Orchestrator.
 
-### Konzepte (Entwurf, Branch `konzepte/geschichte`, Commit fe5dc4e)
-- G-01 Zeitstrahl (#497), G-02 Quellenlupe/-kärtchen (#497), G-03 Karte im Wandel (#503), G-04 Schaubild (#503),
-  G-05 Gesellschaftspyramide (#501), G-06 Verlaufskurve (#515), G-07 Stimmen (#503), G-08 Leitfrage und Urteil (#497).
-- Vergleichstabellen: kein Konzept, Runtime `table`/`matching`.
-- Mockups als privates Artifact: https://claude.ai/artifact/4QDectiZ1f6BranvD9u1sp (slug 1b895152-…).
-- Geprüft: 360/1280 px ohne waagrechtes Scrollen, keine Konsolenfehler, Klicktests G-01/G-03. Nicht geprüft:
-  Screenreader, Dunkelmodus.
-- Nächster Schritt nach Rückmeldung: Beschreibungen G-xx-….md, dann Regeln und Plan des Epics in #546.
+### Konzepte (Entwurf, Branch `konzepte/geschichte` von app-templates)
+- 2026-12-17 (Mensch): Eigene Komponente nur für eine besondere Darbietung; üben mit Blöcken der Plattform.
+  Bei `ordering` kein Jahr (Ordnungsmerkmal) in den Optionen.
+- Stand: vier reine Anzeigen G-01 Zeitstrahl (#497), G-02 Karte im Wandel (#503), G-03 Schaubild (#503),
+  G-04 Verlaufskurve (#515). Quellenkärtchen, Pyramide, Stimmen, Leitfrage, Vergleichstabelle sind Konventionen
+  mit `quote`, `figure`, `table`, `labelled-figure`, `text` (README des Branches).
+- Mockups als privates Artifact: https://claude.ai/artifact/4QDectiZ1f6BranvD9u1sp (Version 1797539134-d4be).
+- Geprüft: 360/1280 px ohne waagrechtes Scrollen, keine Konsolenfehler. Nicht geprüft: Screenreader, Dunkelmodus.
+- Offen für den Menschen: Anzeige-Komponente als Material einer Übung (Plattform kann das nicht);
+  Verlaufskurve mit Bereich statt Punkt; Jahr 0; historische Grenzen; echte Menschen in #521/#523.
+
+### Aufträge an andere Sessions
+- session_016NmpwZiLsnitHhxHmt88ce (app-templates): Hinweis für `ordering` – kein Ordnungsmerkmal in den Optionen;
+  PR, nicht mergen, Meldung an diese Session. Gestartet 2026-12-17 auf Wunsch des Menschen.
 
 ## Explore
 ### Entrance Criteria
