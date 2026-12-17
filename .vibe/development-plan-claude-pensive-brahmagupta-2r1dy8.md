@@ -68,6 +68,38 @@ Der Orchestrator führt, er baut keine Seiten. Grundlage: Skill `lernlandkarte-e
 - session_016NmpwZiLsnitHhxHmt88ce (app-templates): Hinweis für `ordering` – kein Ordnungsmerkmal in den Optionen;
   PR, nicht mergen, Meldung an diese Session. Gestartet 2026-12-17 auf Wunsch des Menschen.
 
+### Lauf 2026-12-17 (Mensch: „So bauen“, Repos selbst anlegen, alle Sessions mit Sonnet, durchziehen bis PR, Ziel 5-6 und 7-8)
+- Entscheidung Mensch: Konzepte wie vorgeschlagen (vier Anzeigen, sonst Plattform-Blöcke); keine Komponente als Material.
+- Entscheidung Mensch: #298 (ordering-Hinweis) mergen. Mein Merge-Versuch wurde vom Auto-Modus blockiert (explainer-sql rot, auch auf main rot) – Freigabe beim Menschen offen.
+- 17 Repos privat angelegt (Mensch macht sie per Skript öffentlich, Pages fehlen noch), `main` mit `.claude/settings.json`.
+- Verbindlich: `konzepte/geschichte` Commit 1271f74 (G-01..G-04 Beschreibungen, `epic/regeln.md`). Kommentar in #546: 7821170369.
+- Erinnerung: trig_01FkMSUBSzvQ8PrsEndbLLCR, 0:10 Europe/Berlin.
+
+| Schicht | Issue | Repo | Session |
+|---|---|---|---|
+| 1 | #497 | geschichte-zeit-und-quellen | session_016NmpwaChwKLDv1GS6i1ntK |
+| 1 | #503 | geschichte-griechenland | session_016NmpwcRpn6qA3MGyKMg1t5 |
+| 2 | #499 | geschichte-steinzeit | – |
+| 2 | #501 | geschichte-aegypten | – |
+| 2 | #506 | geschichte-rom | – |
+| 2 | #507 | geschichte-frankenreich | – |
+| 2 | #508 | geschichte-religionen-mittelalter | – |
+| 2 | #510 | geschichte-leben-im-mittelalter | – |
+| 2 | #511 | geschichte-koenig-papst-fuersten | – |
+| 2 | #512 | geschichte-neue-welten | – |
+| 2 | #513 | geschichte-reformation | – |
+| 2 | #514 | geschichte-absolutismus | – |
+| 2 | #515 | geschichte-aufklaerung-revolution | – |
+| 2 | #516 | geschichte-industrialisierung | – |
+| 2 | #517 | geschichte-einheit-und-freiheit (Kap. 1–3) | – |
+| 2 | #518 | geschichte-imperialismus (Kap. 1) | – |
+| 2 | #519 | geschichte-erster-weltkrieg | – |
+
+Schicht 2 startet, sobald G-01 und G-02/G-03 auf `work` stehen. Prompt wie Schicht 1 (create_session, model sonnet,
+Tags geschichte-546/schicht-2, source = eigenes Repo), mit Absatz: G-01 aus geschichte-zeit-und-quellen, G-02/G-03 aus
+geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut regeln.md Abschnitt 1 (#501 Pyramide,
+#507 Karte Europa, #512 Karte Welt, #514 Form sonne, #515 G-04, #517 Karte Deutschland).
+
 ## Explore
 ### Entrance Criteria
 - Epic #546 und Auftrag des Menschen liegen vor.
