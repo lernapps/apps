@@ -112,6 +112,10 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - **Für den Menschen (morgen):** Auto-Modus sperrt in #508 (session_016NmpwcgovpWH1PmHGpULxV) `npx --no -- lernapps create --archetype explainer` und `lernapps plan done --answer …` („Undermining Oversight“: Freigabe nicht direkt vom Menschen). Session schreibt Inhalte vor. Ebenso #507 (session_016NmpwZDak4AyvAhWEzrMxP): `npx --no -- lernapps plan done` gesperrt. Freigabe in der Session nötig. Außerdem: #299 mergen.
 - Wegen Limit: Rest der Schicht 2 gestaffelt starten (≈ 6 gleichzeitig). Nächste Erinnerung trig_013PhP1vURzycyhM5XBRFa9F (01:15 UTC).
 
+### 2026-12-18 05:05 UTC (Erinnerung, kam mit 3 h 48 min Verspätung)
+- Erneut viele Sessions gegen 23:26 UTC angehalten (Limit). #506/#507 liefen wieder; #499, #501, #503, #511 fortgesetzt; #510 bestätigt; #508 hing an „Add Repo“-Freigabe → auf `vorgaben` verwiesen.
+- Nächste Erinnerung 07:15 UTC.
+
 ### PRs (warten auf Freigabe des Menschen)
 - #497: https://github.com/lernapps/geschichte-zeit-und-quellen/pull/1 – 10 Seiten, check ohne Fehler, 2 Prüfer. Offen: Fakten nicht einzeln belegt; zwei `matching` mit nur zwei Paaren; Jahr 2026 fest in Beispielen; Pages fehlt (privat).
 
