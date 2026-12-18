@@ -125,6 +125,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 ### 2026-12-18 15:52 UTC (Timer 16:50, vom Menschen gewünscht)
 - Ursache aller Abbrüche: 5-Stunden-Limit des Kontos („resets 3:40pm UTC“). Acht parallele Sonnet-Sessions verbrauchen es in Minuten.
+- Mensch 15:55: Angehaltene nacheinander fertig machen (bis PR), bevor neue starten. #513 (session_016NmpwbYTMQJa96Vud6pnq2) sofort wieder angehalten.
+- Reihenfolge: laufend #506, #511, #512 → dann #507/#508/#510 (sobald Mensch Sperren freigibt) und Plattform-Agent (SQL-Fix) → erst dann #513 weiter, danach #514–#519.
 - Neu: höchstens 4 gleichzeitig. Fortgesetzt: #501, #499, #506, #511 (am weitesten). Wartend: #512; blockiert bis Freigabe Mensch: #507, #508, #510.
 
 ### PRs (warten auf Freigabe des Menschen)
