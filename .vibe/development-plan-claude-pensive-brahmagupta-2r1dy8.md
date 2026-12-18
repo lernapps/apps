@@ -120,6 +120,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 ### PRs (warten auf Freigabe des Menschen)
 - #497: https://github.com/lernapps/geschichte-zeit-und-quellen/pull/1 – 10 Seiten, check ohne Fehler, 2 Prüfer. Offen: Fakten nicht einzeln belegt; zwei `matching` mit nur zwei Paaren; Jahr 2026 fest in Beispielen; Pages fehlt (privat).
 
+- #503: https://github.com/lernapps/geschichte-griechenland/pull/1 – 9 Seiten, check ohne Fehler, 2 Prüfer. Offen: Kartengebiete grob; Fachprüfer: Lücken Solon/Kleisthenes, Sparta, Quellen zu Frauen/Sklaven/Metöken.
+
 ### Funde für Sammel-Issues (noch nicht angelegt)
 - app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
 - app-templates/tooling: Glossarbegriff nur einmal je App definierbar (Hinweis in Skill/Doku?) – #497.
