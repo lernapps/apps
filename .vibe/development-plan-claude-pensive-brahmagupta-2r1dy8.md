@@ -86,7 +86,7 @@ Der Orchestrator führt, er baut keine Seiten. Grundlage: Skill `lernlandkarte-e
 | 2 | #508 | geschichte-religionen-mittelalter | session_016NmpwcgovpWH1PmHGpULxV |
 | 2 | #510 | geschichte-leben-im-mittelalter | session_016NmpwZSeJLWXNJfqx6QzHX |
 | 2 | #511 | geschichte-koenig-papst-fuersten | session_016NmpwbZnymXbVB4e7BmmVf |
-| 2 | #512 | geschichte-neue-welten | – |
+| 2 | #512 | geschichte-neue-welten | session_016Nmpwd8zXrwyvLM89QnCjb |
 | 2 | #513 | geschichte-reformation | – |
 | 2 | #514 | geschichte-absolutismus | – |
 | 2 | #515 | geschichte-aufklaerung-revolution | – |
