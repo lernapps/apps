@@ -126,6 +126,7 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 ### 2026-12-18 15:52 UTC (Timer 16:50, vom Menschen gewünscht)
 - Ursache aller Abbrüche: 5-Stunden-Limit des Kontos („resets 3:40pm UTC“). Acht parallele Sonnet-Sessions verbrauchen es in Minuten.
 - Mensch 15:55: Angehaltene nacheinander fertig machen (bis PR), bevor neue starten. #513 (session_016NmpwbYTMQJa96Vud6pnq2) sofort wieder angehalten.
+- 16:16: app-templates#300 (Reset-Signal, behebt explainer-sql) gemergt 4c5d8ab, CI grün. Folge für Epic Deutsch: lernapps/deutsch-saetze-bauen `src/components/SatzKarten.vue` Knopf „Zurücksetzen“ (Z. 369) muss zusätzlich `emit("reset")` senden und `reset: []` deklarieren – an den Menschen.
 - 16:03: #511 PR fertig → #514 gestartet (#507/#508/#510 weiter blockiert).
 - 16:01: #506 PR fertig → #513 fortgesetzt (#507/#508/#510 warten auf Freigabe des Menschen).
 - 16:00: Mensch: nächster Slot für den app-templates-Fix → Plattform-Agent fortgesetzt (läuft mit #506, #511, #512).
