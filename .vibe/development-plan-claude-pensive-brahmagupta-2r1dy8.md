@@ -88,7 +88,7 @@ Der Orchestrator führt, er baut keine Seiten. Grundlage: Skill `lernlandkarte-e
 | 2 | #511 | geschichte-koenig-papst-fuersten | session_016NmpwbZnymXbVB4e7BmmVf |
 | 2 | #512 | geschichte-neue-welten | session_016Nmpwd8zXrwyvLM89QnCjb |
 | 2 | #513 | geschichte-reformation | – |
-| 2 | #514 | geschichte-absolutismus | – |
+| 2 | #514 | geschichte-absolutismus | (siehe 16:03) |
 | 2 | #515 | geschichte-aufklaerung-revolution | – |
 | 2 | #516 | geschichte-industrialisierung | – |
 | 2 | #517 | geschichte-einheit-und-freiheit (Kap. 1–3) | – |
@@ -126,6 +126,7 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 ### 2026-12-18 15:52 UTC (Timer 16:50, vom Menschen gewünscht)
 - Ursache aller Abbrüche: 5-Stunden-Limit des Kontos („resets 3:40pm UTC“). Acht parallele Sonnet-Sessions verbrauchen es in Minuten.
 - Mensch 15:55: Angehaltene nacheinander fertig machen (bis PR), bevor neue starten. #513 (session_016NmpwbYTMQJa96Vud6pnq2) sofort wieder angehalten.
+- 16:03: #511 PR fertig → #514 gestartet (#507/#508/#510 weiter blockiert).
 - 16:01: #506 PR fertig → #513 fortgesetzt (#507/#508/#510 warten auf Freigabe des Menschen).
 - 16:00: Mensch: nächster Slot für den app-templates-Fix → Plattform-Agent fortgesetzt (läuft mit #506, #511, #512).
 - Reihenfolge: laufend #506, #511, #512 → dann #507/#508/#510 (sobald Mensch Sperren freigibt) und Plattform-Agent (SQL-Fix) → erst dann #513 weiter, danach #514–#519.
@@ -142,6 +143,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - #506: https://github.com/lernapps/geschichte-rom/pull/1 – 15 Seiten, check ohne Fehler, 2 Prüfer. Offen: Originaltexte wörtlich, Karten im Browser, Vindolanda-Übersetzung.
 
+- #511: https://github.com/lernapps/geschichte-koenig-papst-fuersten/pull/1 – 7 Seiten, check ohne Funde, 2 Prüfer. Offen: Selbsteinschätzung fehlt; Canossa/Wormser Konkordat/Kurfürst ungeprüft; Reichskrone-Datierung.
+
 ### Funde für Sammel-Issues (noch nicht angelegt)
 - app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
 - app-templates/tooling: Glossarbegriff nur einmal je App definierbar (Hinweis in Skill/Doku?) – #497.
@@ -150,6 +153,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - G-01 (geschichte-zeit-und-quellen): Jahre der Urgeschichte erscheinen als „300000 v. Chr.“ (kein Tausendertrenner; für Urgeschichte besser „vor … Jahren“) – #499.
 - tooling: `lernapps create` bricht ab, wenn `lernapps update` vorher `.agents/skills/app-content` angelegt hat – #501.
 - G-02: keine Linienform (Limes als dünner Streifen) – #506.
+- G-03: Verben außerhalb der festen Liste nur über Props; `weg` verlangt `{de,en}` – #511.
+- Konto: Wochenlimit (seven_day) meldet allowed_warning (18.12. 16:03).
 - Proxy: Wikimedia Commons 429 aus Sessions → eigene SVG statt Originalbildern.
 
 ## Explore
