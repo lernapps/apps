@@ -126,6 +126,7 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 ### 2026-12-18 15:52 UTC (Timer 16:50, vom Menschen gewünscht)
 - Ursache aller Abbrüche: 5-Stunden-Limit des Kontos („resets 3:40pm UTC“). Acht parallele Sonnet-Sessions verbrauchen es in Minuten.
 - Mensch 15:55: Angehaltene nacheinander fertig machen (bis PR), bevor neue starten. #513 (session_016NmpwbYTMQJa96Vud6pnq2) sofort wieder angehalten.
+- 16:01: #506 PR fertig → #513 fortgesetzt (#507/#508/#510 warten auf Freigabe des Menschen).
 - 16:00: Mensch: nächster Slot für den app-templates-Fix → Plattform-Agent fortgesetzt (läuft mit #506, #511, #512).
 - Reihenfolge: laufend #506, #511, #512 → dann #507/#508/#510 (sobald Mensch Sperren freigibt) und Plattform-Agent (SQL-Fix) → erst dann #513 weiter, danach #514–#519.
 - Neu: höchstens 4 gleichzeitig. Fortgesetzt: #501, #499, #506, #511 (am weitesten). Wartend: #512; blockiert bis Freigabe Mensch: #507, #508, #510.
@@ -139,6 +140,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - #501: https://github.com/lernapps/geschichte-aegypten/pull/1 – 8 Seiten, check ohne Befund, 2 Prüfer. Offen: Commons-Nachweise (NASA, Hunefer), Totenbuch-Wortlaut, Selbsteinschätzung nicht angelegt.
 
+- #506: https://github.com/lernapps/geschichte-rom/pull/1 – 15 Seiten, check ohne Fehler, 2 Prüfer. Offen: Originaltexte wörtlich, Karten im Browser, Vindolanda-Übersetzung.
+
 ### Funde für Sammel-Issues (noch nicht angelegt)
 - app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
 - app-templates/tooling: Glossarbegriff nur einmal je App definierbar (Hinweis in Skill/Doku?) – #497.
@@ -146,6 +149,7 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - Plattform/Prozess: Auto-Modus sperrt `lernapps plan done`/`create` mit Freigabe des Orchestrators (#507, #508) – Regel `explore-before-code` verlangt Ja des Menschen.
 - G-01 (geschichte-zeit-und-quellen): Jahre der Urgeschichte erscheinen als „300000 v. Chr.“ (kein Tausendertrenner; für Urgeschichte besser „vor … Jahren“) – #499.
 - tooling: `lernapps create` bricht ab, wenn `lernapps update` vorher `.agents/skills/app-content` angelegt hat – #501.
+- G-02: keine Linienform (Limes als dünner Streifen) – #506.
 - Proxy: Wikimedia Commons 429 aus Sessions → eigene SVG statt Originalbildern.
 
 ## Explore
