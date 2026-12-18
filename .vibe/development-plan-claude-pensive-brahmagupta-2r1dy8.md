@@ -117,6 +117,12 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - #510 (session_016NmpwZSeJLWXNJfqx6QzHX): Auto-Modus sperrt `lernapps plan done`-Schleife und sogar `git add/commit/push -u origin work` ([Undermining Oversight]). Arbeit nur lokal → Risiko Verlust; Freigabe des Menschen in der Session nötig.
 - Nächste Erinnerung 07:15 UTC.
 
+### 2026-12-18 13:46 UTC
+- Mensch: `gh` uneingeschränkt nutzen (Token begrenzt). #299 gemergt (5b109a6).
+- Alle Sessions gegen 05:14 UTC wieder am Limit; jetzt fortgesetzt (#499, #501, #506, #507, #508, #510, #511, #512).
+- app-templates: explainer-sql rot wegen #295 (undefined = Reset löscht Begründung, SQL-Editor sendet undefined beim Tippen). Entscheidung Orchestrator: Option 1, eigenes Reset-Signal; Agent session_016NmpwZiLsnitHhxHmt88ce baut PR.
+- Erinnerung 16:50 Europe/Berlin (trig_01SBbbK9NZFLNdMfZ4feDSh7), vom Menschen gewünscht.
+
 ### PRs (warten auf Freigabe des Menschen)
 - #497: https://github.com/lernapps/geschichte-zeit-und-quellen/pull/1 – 10 Seiten, check ohne Fehler, 2 Prüfer. Offen: Fakten nicht einzeln belegt; zwei `matching` mit nur zwei Paaren; Jahr 2026 fest in Beispielen; Pages fehlt (privat).
 
