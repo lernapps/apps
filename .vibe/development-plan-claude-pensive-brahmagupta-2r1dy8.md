@@ -134,12 +134,15 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - #499: https://github.com/lernapps/geschichte-steinzeit/pull/1 – 7 Seiten, check ohne Fehler, 2 Prüfer. Offen: Fakten nicht im Netz belegt; Prüferfund Kunst/Glaube nicht eingearbeitet.
 
+- #501: https://github.com/lernapps/geschichte-aegypten/pull/1 – 8 Seiten, check ohne Befund, 2 Prüfer. Offen: Commons-Nachweise (NASA, Hunefer), Totenbuch-Wortlaut, Selbsteinschätzung nicht angelegt.
+
 ### Funde für Sammel-Issues (noch nicht angelegt)
 - app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
 - app-templates/tooling: Glossarbegriff nur einmal je App definierbar (Hinweis in Skill/Doku?) – #497.
 - Skills: Flow-Maps `{ de, en }` mit „, “/„: “ brechen ohne Anführungszeichen – #497 (bekannt aus Informatik).
 - Plattform/Prozess: Auto-Modus sperrt `lernapps plan done`/`create` mit Freigabe des Orchestrators (#507, #508) – Regel `explore-before-code` verlangt Ja des Menschen.
 - G-01 (geschichte-zeit-und-quellen): Jahre der Urgeschichte erscheinen als „300000 v. Chr.“ (kein Tausendertrenner; für Urgeschichte besser „vor … Jahren“) – #499.
+- tooling: `lernapps create` bricht ab, wenn `lernapps update` vorher `.agents/skills/app-content` angelegt hat – #501.
 - Proxy: Wikimedia Commons 429 aus Sessions → eigene SVG statt Originalbildern.
 
 ## Explore
