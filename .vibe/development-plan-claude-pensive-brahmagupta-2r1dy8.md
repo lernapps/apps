@@ -114,6 +114,7 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 ### 2026-12-18 05:05 UTC (Erinnerung, kam mit 3 h 48 min Verspätung)
 - Erneut viele Sessions gegen 23:26 UTC angehalten (Limit). #506/#507 liefen wieder; #499, #501, #503, #511 fortgesetzt; #510 bestätigt; #508 hing an „Add Repo“-Freigabe → auf `vorgaben` verwiesen.
+- #510 (session_016NmpwZSeJLWXNJfqx6QzHX): Auto-Modus sperrt `lernapps plan done`-Schleife und sogar `git add/commit/push -u origin work` ([Undermining Oversight]). Arbeit nur lokal → Risiko Verlust; Freigabe des Menschen in der Session nötig.
 - Nächste Erinnerung 07:15 UTC.
 
 ### PRs (warten auf Freigabe des Menschen)
