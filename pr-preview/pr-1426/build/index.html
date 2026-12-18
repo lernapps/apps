@@ -56,11 +56,56 @@ mit deinem KI-Assistenten.</h1>
     <p class="m-0 mt-3 text-lg text-white font-semibold max-w-2xl" data-searched="Du suchst etwas {suche}? Dann bau es, für dich und alle, die danach suchen."
        data-topic="zu „{v}“" data-subject="in {v}" data-grade="für Klasse {v}" hidden></p>
     <p class="m-0 mt-3 text-lg text-slate-300 max-w-2xl">Programmieren musst du nicht. Du sagst, was die App lehren soll. Dein Assistent plant mit dir, baut die App und prüft sie.</p>
-    <p class="m-0 mt-4 text-slate-300">Du hast schon eine App? <a href="/apps/pr-preview/pr-1426/enter/" class="text-blue-300 underline underline-offset-2 hover:text-white">Direkt zum Eintragen <span aria-hidden="true">→</span></a></p>
+    <section class="panel panel-main min-w-0 mt-8 text-slate-900" aria-labelledby="start">
+      <h2 id="start" class="panel-title">Sag deinem Assistenten:</h2>
+      <p class="m-0 text-slate-700">Du brauchst einen KI-Assistenten, der auf deinem Rechner Befehle ausführen darf. Kopier diesen Auftrag und gib ihn ihm.</p>
+      <div class="mt-3">
+        <div data-prompt="Bau mit mir eine Lern-App für lernapps.net {suche}. Lies zuerst https://lernapps.net/tooling/llms.txt und folge dem Schnellweg: Starte die App in einem neuen, leeren Ordner mit npx --yes @lernapps/tooling init &lt;name&gt; (für &lt;name&gt; ein kurzer Name ohne Leerzeichen). Frag mich dann, was die App lehren soll, und schreib mit mir den Plan. Erst wenn ich den Plan bestätigt habe, legst du die App an, wie der Plan es sagt.">
+        
+<div data-copy>
+  <label for="bauen-auftrag" class="block text-sm font-semibold text-slate-700">Auftrag für deinen Assistenten</label>
+  <div class="mt-1 flex gap-2 flex-col items-start">
+    <textarea id="bauen-auftrag" readonly rows="5" class="field w-full">Bau mit mir eine Lern-App für lernapps.net. Lies zuerst https://lernapps.net/tooling/llms.txt und folge dem Schnellweg: Starte die App in einem neuen, leeren Ordner mit npx --yes @lernapps/tooling init &lt;name&gt; (für &lt;name&gt; ein kurzer Name ohne Leerzeichen). Frag mich dann, was die App lehren soll, und schreib mit mir den Plan. Erst wenn ich den Plan bestätigt habe, legst du die App an, wie der Plan es sagt.</textarea>
+    <button type="button" class="btn btn-secondary" data-copy-button data-done="Kopiert" hidden>Auftrag kopieren</button>
+  </div>
+</div>
+
+        </div>
+      </div>
+    </section>
+    <p class="m-0 mt-5 text-slate-300">Du hast schon eine App? <a href="/apps/pr-preview/pr-1426/enter/" class="text-blue-300 underline underline-offset-2 hover:text-white">Direkt zum Eintragen <span aria-hidden="true">→</span></a></p>
   </div>
 </section>
 
 <div class="max-w-4xl mx-auto px-4 sm:px-6 mt-8 grid gap-6">
+  <section class="panel" aria-labelledby="ablauf">
+    <h2 id="ablauf" class="panel-title">So läuft es ab</h2>
+    <ol class="flow flow-4">
+      <li class="flow-step" data-who="you">
+        <span class="flow-who">Du</span>
+        <h3 class="m-0 mt-1 text-base font-bold text-slate-900">Lücke finden</h3>
+        <p class="m-0 mt-1 text-sm text-slate-700">Die Lernlandkarte zeigt, wozu es noch keine App gibt. Such dir einen Baustein aus.</p>
+        <p class="m-0 mt-2 text-sm"><a href="/apps/pr-preview/pr-1426/map/" class="font-semibold text-blue-700 underline underline-offset-2">Lernlandkarte ansehen <span aria-hidden="true">→</span></a></p>
+      </li>
+      <li class="flow-step" data-who="you">
+        <span class="flow-who">Du</span>
+        <h3 class="m-0 mt-1 text-base font-bold text-slate-900">Auftrag geben</h3>
+        <p class="m-0 mt-1 text-sm text-slate-700">Kopiere den Auftrag von oben in deinen Assistenten.</p>
+      </li>
+      <li class="flow-step" data-who="team">
+        <span class="flow-who">Du und die KI</span>
+        <h3 class="m-0 mt-1 text-base font-bold text-slate-900">Plan bestätigen</h3>
+        <p class="m-0 mt-1 text-sm text-slate-700">Der Assistent fragt, was die App lehren soll, und schreibt mit dir den Plan. Erst nach deinem Ja baut er.</p>
+      </li>
+      <li class="flow-step" data-who="you">
+        <span class="flow-who">Du</span>
+        <h3 class="m-0 mt-1 text-base font-bold text-slate-900">Eintragen</h3>
+        <p class="m-0 mt-1 text-sm text-slate-700">Du veröffentlichst die App kostenlos über GitHub. Dein Assistent sagt dir, wo du klicken musst.</p>
+        <p class="m-0 mt-2 text-sm"><a href="/apps/pr-preview/pr-1426/enter/" class="font-semibold text-blue-700 underline underline-offset-2">So veröffentlichst du die App <span aria-hidden="true">→</span></a></p>
+      </li>
+    </ol>
+  </section>
+
   <section aria-labelledby="mitbringen">
     <h2 id="mitbringen" class="sr-only">Wer was mitbringt</h2>
     <ul class="list-none p-0 m-0 grid gap-4 sm:grid-cols-3">
@@ -70,52 +115,34 @@ mit deinem KI-Assistenten.</h1>
     </ul>
   </section>
 
-  <section class="panel" aria-labelledby="luecke">
-    <h2 id="luecke" class="panel-title">Finde eine Lücke</h2>
-    <p class="m-0 text-slate-700">Auf der Lernlandkarte siehst du, zu welchen Bausteinen eines Fachs es noch keine App gibt. Such dir einen Baustein aus und sag ihn deinem Assistenten.</p>
-    <p class="m-0 mt-3"><a href="/apps/pr-preview/pr-1426/map/" class="font-semibold text-blue-700 underline underline-offset-2">Lernlandkarte ansehen <span aria-hidden="true">→</span></a></p>
-  </section>
-
-  <section class="panel min-w-0" aria-labelledby="start">
-    <h2 id="start" class="panel-title">Sag deinem Assistenten:</h2>
-    <p class="m-0 text-slate-700">Du brauchst einen KI-Assistenten, der auf deinem Rechner Befehle ausführen darf. Kopier diesen Auftrag und gib ihn ihm.</p>
-    <div class="mt-3">
-      <div data-prompt="Bau mit mir eine Lern-App für lernapps.net {suche}. Lies zuerst https://lernapps.net/tooling/llms.txt und folge dem Schnellweg: Starte die App in einem neuen, leeren Ordner mit npx --yes @lernapps/tooling init &lt;name&gt; (für &lt;name&gt; ein kurzer Name ohne Leerzeichen). Frag mich dann, was die App lehren soll, und schreib mit mir den Plan. Erst wenn ich den Plan bestätigt habe, legst du die App an, wie der Plan es sagt.">
-      
-<div data-copy>
-  <label for="bauen-auftrag" class="block text-sm font-semibold text-slate-700">Auftrag für deinen Assistenten</label>
-  <div class="mt-1 flex gap-2 flex-col items-start">
-    <textarea id="bauen-auftrag" readonly rows="5" class="field w-full">Bau mit mir eine Lern-App für lernapps.net. Lies zuerst https://lernapps.net/tooling/llms.txt und folge dem Schnellweg: Starte die App in einem neuen, leeren Ordner mit npx --yes @lernapps/tooling init &lt;name&gt; (für &lt;name&gt; ein kurzer Name ohne Leerzeichen). Frag mich dann, was die App lehren soll, und schreib mit mir den Plan. Erst wenn ich den Plan bestätigt habe, legst du die App an, wie der Plan es sagt.</textarea>
-    <button type="button" class="btn btn-secondary" data-copy-button data-done="Kopiert" hidden>Auftrag kopieren</button>
-  </div>
-</div>
-
-      </div>
+  <section aria-labelledby="weitere">
+    <h2 id="weitere" class="m-0 text-xl font-bold text-slate-900">Andere Wege und mehr Hilfe</h2>
+    <p class="m-0 mt-1 mb-3 text-slate-700">Der Weg oben reicht für die meisten. Hier steht, was du brauchst, wenn es bei dir anders ist.</p>
+    <div class="grid gap-3">
+      <details class="more panel" id="codespaces">
+        <summary>Ohne Installation bauen</summary>
+        <p class="m-0 text-slate-700">Du hast keinen Assistenten auf deinem Rechner? Dann bau im Browser: in einem GitHub-Codespace, mit Claude oder ChatGPT darin.</p>
+        <a href="/apps/pr-preview/pr-1426/build/codespaces/" class="btn btn-secondary mt-3">Mit Codespaces bauen</a>
+      </details>
+      <details class="more panel" id="assistent">
+        <summary>Welcher Assistent?</summary>
+        <p class="m-0 text-slate-700">Jeder Assistent geht, der Skills nutzen und Dateien ändern kann. Wir bauen selbst mit Claude Code. Auch ein sehr günstiges Modell baut schon gute Apps. Am meisten zählt aber, was du über dein Fach und deine Lernenden weißt. <a href="/tooling/assistants/" class="text-blue-700 underline underline-offset-2" hreflang="en">Welche Assistenten wir nutzen (auf Englisch)</a>.</p>
+      </details>
+      <details class="more panel" id="werkzeuge">
+        <summary>Was lernapps.net dir zum Bauen gibt</summary>
+        <p class="m-0 text-slate-700">Anleitungen, Vorlagen und Prüfungen helfen dir, leichter und schneller eine App zu bauen, die auch andere gut nutzen können. Dein Assistent nutzt sie von allein. Du kannst sie auch selbst nachlesen.</p>
+        <p class="m-0 mt-3 text-slate-700">Du veröffentlichst deine App über GitHub: kostenlos, öffentlich und unter deiner eigenen Adresse. GitHub musst du nicht kennen. Die Werkzeuge erledigen das meiste, und dein Assistent sagt dir, wenn du etwas klicken musst. <a href="/tooling/github/" class="text-blue-700 underline underline-offset-2" hreflang="en">Was GitHub ist und wofür wir es nutzen (auf Englisch)</a>.</p>
+        <a href="/tooling/" class="btn btn-secondary mt-3" hreflang="en" lang="en">Zu den Bauhilfen (auf Englisch)</a>
+      </details>
+      <details class="more panel" id="frei">
+        <summary>Lieber frei bauen?</summary>
+        <p class="m-0 text-slate-700">Du kannst deine App auch ohne unsere Vorlagen bauen: von Hand, mit einem anderen Framework oder mit Werkzeugen wie Lovable oder bolt.new. Gib dem Werkzeug dann <a href="https://github.com/lernapps/tooling/blob/main/skills/tooling/lernapps-cli/references/platform-rules.md" class="text-blue-700 underline underline-offset-2" hreflang="en">die Regeln von lernapps.net (auf Englisch)</a> mit, zum Beispiel als Wissen für das Projekt. Sie gelten für jede App, egal womit du sie baust. Wichtig sind <a href="/apps/pr-preview/pr-1426/enter/#bedingungen" class="text-blue-700 underline underline-offset-2">die Bedingungen</a>. Trägst du sie ein, prüfen wir die veröffentlichte App wie jede andere.</p>
+      </details>
+      <details class="more panel" id="ueben">
+        <summary>Du willst für eine Arbeit mit deinem eigenen Material üben?</summary>
+        <p class="m-0 text-slate-700"><a href="/practice/" class="text-blue-700 underline underline-offset-2">Dann schau bei Üben <span aria-hidden="true">→</span></a></p>
+      </details>
     </div>
-    <p class="m-0 mt-3 text-sm text-slate-600">Du willst für eine Arbeit mit deinem eigenen Material üben? <a href="/practice/" class="text-blue-700 underline underline-offset-2">Dann schau bei Üben <span aria-hidden="true">→</span></a></p>
-  </section>
-
-  <section class="panel" aria-labelledby="codespaces">
-    <h2 id="codespaces" class="panel-title">Ohne Installation bauen</h2>
-    <p class="m-0 text-slate-700">Du hast keinen Assistenten auf deinem Rechner? Dann bau im Browser: in einem GitHub-Codespace, mit Claude oder ChatGPT darin.</p>
-    <a href="/apps/pr-preview/pr-1426/build/codespaces/" class="btn btn-secondary mt-4 self-start">Mit Codespaces bauen</a>
-  </section>
-
-  <section class="panel" aria-labelledby="assistent">
-    <h2 id="assistent" class="panel-title">Welcher Assistent?</h2>
-    <p class="m-0 text-slate-700">Jeder Assistent geht, der Skills nutzen und Dateien ändern kann. Wir bauen selbst mit Claude Code. Auch ein sehr günstiges Modell baut schon gute Apps. Am meisten zählt aber, was du über dein Fach und deine Lernenden weißt. <a href="/tooling/assistants/" class="text-blue-700 underline underline-offset-2" hreflang="en">Welche Assistenten wir nutzen (auf Englisch)</a>.</p>
-  </section>
-
-  <section class="panel" aria-labelledby="werkzeuge">
-    <h2 id="werkzeuge" class="panel-title">Was lernapps.net dir zum Bauen gibt</h2>
-    <p class="m-0 text-slate-700">Anleitungen, Vorlagen und Prüfungen helfen dir, leichter und schneller eine App zu bauen, die auch andere gut nutzen können. Dein Assistent nutzt sie von allein. Du kannst sie auch selbst nachlesen.</p>
-    <p class="m-0 mt-3 text-slate-700">Du veröffentlichst deine App über GitHub: kostenlos, öffentlich und unter deiner eigenen Adresse. GitHub musst du nicht kennen. Die Werkzeuge erledigen das meiste, und dein Assistent sagt dir, wenn du etwas klicken musst. <a href="/tooling/github/" class="text-blue-700 underline underline-offset-2" hreflang="en">Was GitHub ist und wofür wir es nutzen (auf Englisch)</a>.</p>
-    <a href="/tooling/" class="btn btn-secondary mt-4 self-start" hreflang="en" lang="en">Zu den Bauhilfen (auf Englisch)</a>
-  </section>
-
-  <section class="panel" aria-labelledby="frei">
-    <h2 id="frei" class="panel-title">Lieber frei bauen?</h2>
-    <p class="m-0 text-slate-700">Du kannst deine App auch ohne unsere Vorlagen bauen: von Hand, mit einem anderen Framework oder mit Werkzeugen wie Lovable oder bolt.new. Gib dem Werkzeug dann <a href="https://github.com/lernapps/tooling/blob/main/skills/tooling/lernapps-cli/references/platform-rules.md" class="text-blue-700 underline underline-offset-2" hreflang="en">die Regeln von lernapps.net (auf Englisch)</a> mit, zum Beispiel als Wissen für das Projekt. Sie gelten für jede App, egal womit du sie baust. Wichtig sind <a href="/apps/pr-preview/pr-1426/enter/#bedingungen" class="text-blue-700 underline underline-offset-2">die Bedingungen</a>. Trägst du sie ein, prüfen wir die veröffentlichte App wie jede andere.</p>
   </section>
 
   <section class="scroll-mt-16 rounded-xl bg-slate-900 text-white p-6 sm:p-8 flex flex-col sm:flex-row gap-5 sm:items-center" aria-labelledby="eintragen">
