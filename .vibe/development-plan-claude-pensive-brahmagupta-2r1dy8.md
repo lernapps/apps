@@ -136,8 +136,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 ### 2026-12-20 13:00 UTC – Nachtrag 3: keine trivialen Aufgaben (Mensch)
 - Regel in regeln.md (Prüffrage: lösbar ohne Thema der Seite? → umbauen), vorgaben synchronisiert; an #507, #510, #517 gemeldet.
 - Nacharbeit der fertigen PRs über ihre eigenen Sessions, je 3 gleichzeitig. Welle 1: #497, #499, #501.
-  Erledigt: #499 (21/28, a46aef6), #497 (19, b52b012), #501 (26/41, 668929f), #503 (26). Laufend: #506, #511, #512.
-  Danach: #513, #514 · #515, #516, #518 · #519, #508.
+  Erledigt: #499 (21/28, a46aef6), #497 (19, b52b012), #501 (26/41, 668929f), #503 (26), #511 (17). Laufend: #506, #512, #513.
+  Danach: #514 · #515, #516, #518 · #519, #508.
 
 ### 2026-12-20 12:15 UTC
 - 13 PRs fertig. Keine Session läuft. Offen nur #507/#508/#510/#517 (Freigabe Mensch). Erinnerungen nicht mehr nötig, bis der Mensch freigibt.
