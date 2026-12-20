@@ -200,6 +200,12 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - #507: https://github.com/lernapps/geschichte-frankenreich/pull/1 – 8 Seiten, check ohne Funde, 2 Prüfer, Nachtrag 3 beachtet. Offen: Quellenwortlaut; Plan-Checkpoint Musterseite (Freigabe Mensch).
 
+### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
+- aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
+- frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
+- absolutismus: ludwig-xiv-rigaud. rom: res-gestae.
+- leben-im-mittelalter: schedel-augsburg, katalanischer-atlas, pest-tournai (PD aus Werkalter abgeleitet).
+
 ### Funde für Sammel-Issues (noch nicht angelegt)
 - app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
 - app-templates/tooling: Glossarbegriff nur einmal je App definierbar (Hinweis in Skill/Doku?) – #497.
