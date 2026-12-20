@@ -168,6 +168,7 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - Keine Strichzeichnungen berühmter Gemälde/historischer Personen; Originale (gemeinfrei/frei lizenziert).
 - Bilder-Session session_016NmpwcszdSnoNGqhvhBRzf in Umgebung „Voll Internet“ (env_011E5eNxsXSj2AuwjgggcwT8), Ablage app-templates Branch `bilder/geschichte` (`bilder/<repo>/` + `nachweis.yaml`). sync-vorgaben.sh zieht `bilder/` in den Branch `vorgaben`.
 - Alle 17 Explainer-Sessions informiert: betroffene Bilder sammeln, ein gebündelter Auftrag an die Bilder-Session, nach Lieferung einbauen.
+- Stand 16:45 UTC: Originale eingebaut in #499, #501, #503, #506, #507, #508, #511, #512 (ohne Tenochtitlan/Codex), #513, #514, #515, #516, #518, #519; #497 ohne Bedarf. Offen: #510, #517 (bauen noch). CC-BY-SA-Bilder in #499, #501, #503, #506, #508, #518 → Katalog/Lizenz beachten.
 
 ### PRs (warten auf Freigabe des Menschen)
 - #497: https://github.com/lernapps/geschichte-zeit-und-quellen/pull/1 – 10 Seiten, check ohne Fehler, 2 Prüfer. Offen: Fakten nicht einzeln belegt; zwei `matching` mit nur zwei Paaren; Jahr 2026 fest in Beispielen; Pages fehlt (privat).
