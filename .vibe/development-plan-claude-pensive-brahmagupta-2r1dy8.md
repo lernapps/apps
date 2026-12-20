@@ -133,6 +133,11 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - Reihenfolge: laufend #506, #511, #512 → dann #507/#508/#510 (sobald Mensch Sperren freigibt) und Plattform-Agent (SQL-Fix) → erst dann #513 weiter, danach #514–#519.
 - Neu: höchstens 4 gleichzeitig. Fortgesetzt: #501, #499, #506, #511 (am weitesten). Wartend: #512; blockiert bis Freigabe Mensch: #507, #508, #510.
 
+### 2026-12-20 13:00 UTC – Nachtrag 3: keine trivialen Aufgaben (Mensch)
+- Regel in regeln.md (Prüffrage: lösbar ohne Thema der Seite? → umbauen), vorgaben synchronisiert; an #507, #510, #517 gemeldet.
+- Nacharbeit der fertigen PRs über ihre eigenen Sessions, je 3 gleichzeitig. Welle 1: #497, #499, #501.
+  Danach: #503, #506, #511 · #512, #513, #514 · #515, #516, #518 · #519, #508.
+
 ### 2026-12-20 12:15 UTC
 - 13 PRs fertig. Keine Session läuft. Offen nur #507/#508/#510/#517 (Freigabe Mensch). Erinnerungen nicht mehr nötig, bis der Mensch freigibt.
 
