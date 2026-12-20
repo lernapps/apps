@@ -225,6 +225,7 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - G-02 (#507): Orte bei 360 px nur als Liste, Punkte ohne Namen; Kürzel je Stand nicht eindeutig; dicker Rand „neu“ unerklärt (Legende).
 - G-01 (#507): Schrift bei 360 px sehr klein, Ereignisse im selben Abschnitt klumpen, „≈“ ohne Erklärung.
 - Nachtrag 3 Nacharbeit: ~350 Übungen umgebaut; Prüfskript scan-trivial-exercises.py (e5fc7e8) → 0 echte Treffer.
+- app-templates: Lizenzfeld kennt keine Public-Domain-ID, Sessions nutzen `LicenseRef-PD` (#514) – eigene Kennung „gemeinfrei“ wünschenswert.
 - Proxy: Wikimedia Commons 429 aus Sessions → eigene SVG statt Originalbildern.
 
 ## Explore
