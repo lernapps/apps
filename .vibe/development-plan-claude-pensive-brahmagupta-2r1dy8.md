@@ -133,6 +133,9 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - Reihenfolge: laufend #506, #511, #512 → dann #507/#508/#510 (sobald Mensch Sperren freigibt) und Plattform-Agent (SQL-Fix) → erst dann #513 weiter, danach #514–#519.
 - Neu: höchstens 4 gleichzeitig. Fortgesetzt: #501, #499, #506, #511 (am weitesten). Wartend: #512; blockiert bis Freigabe Mensch: #507, #508, #510.
 
+### 2026-12-20 07:02 UTC
+- #512 PR fertig → #515 gestartet (baut G-04).
+
 ### 2026-12-20 07:00 UTC
 - #512/#513/#514 standen seit 18.12. 16:16 UTC (5-h-Limit, frei ab 20:50 UTC); keine Erinnerung gesetzt → 1,5 Tage Stillstand. Fortgesetzt. Ab jetzt immer Folge-Erinnerung (~90 min).
 - #512: Prüferberichte liegen vor, Funde einarbeiten, dann PR. #513: work noch leer. #514: work 16:06.
@@ -150,6 +153,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - #511: https://github.com/lernapps/geschichte-koenig-papst-fuersten/pull/1 – 7 Seiten, check ohne Funde, 2 Prüfer. Offen: Selbsteinschätzung fehlt; Canossa/Wormser Konkordat/Kurfürst ungeprüft; Reichskrone-Datierung.
 
+- #512: https://github.com/lernapps/geschichte-neue-welten/pull/1 – 10 Seiten, check ohne Funde, 2 Prüfer. Offen: Zitate sinngemäß; Quelle im Buchdruck, Malinche/Inka-Stimme, Natural-Earth-Hinweis sichtbar.
+
 ### Funde für Sammel-Issues (noch nicht angelegt)
 - app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
 - app-templates/tooling: Glossarbegriff nur einmal je App definierbar (Hinweis in Skill/Doku?) – #497.
@@ -160,6 +165,7 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - G-02: keine Linienform (Limes als dünner Streifen) – #506.
 - G-03: Verben außerhalb der festen Liste nur über Props; `weg` verlangt `{de,en}` – #511.
 - Konto: Wochenlimit (seven_day) meldet allowed_warning (18.12. 16:03).
+- tooling: pre-push läuft nur mit Node 22 (CI Node 26 ungeprüft) – #512.
 - Proxy: Wikimedia Commons 429 aus Sessions → eigene SVG statt Originalbildern.
 
 ## Explore
