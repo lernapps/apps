@@ -199,7 +199,11 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - #508: https://github.com/lernapps/geschichte-religionen-mittelalter/pull/1 – 13 Seiten, check ohne Fehler, 2 Prüfer. Offen: Nacherzählungen gegen Originale, hebräische Chroniken 1096.
 
-- #507: https://github.com/lernapps/geschichte-frankenreich/pull/1 – 8 Seiten, check ohne Funde, 2 Prüfer, Nachtrag 3 beachtet. Offen: Quellenwortlaut; Plan-Checkpoint Musterseite (Freigabe Mensch).
+- #507: https://github.com/lernapps/geschichte-frankenreich/pull/1 – 8 Seiten, check ohne Funde, 2 Prüfer, Nachtrag 3 beachtet. Offen: Quellenwortlaut; nach Freigabe fertig (797b384), Scan 0 Treffer.
+
+- #517 (Kap. 1–3): https://github.com/lernapps/geschichte-einheit-und-freiheit/pull/1 – 15 Seiten, check grün, Scan 0 Treffer. Grundkarte Deutschland korrigiert (kx 50,0, ky 78,607) → Vorlage G-02 a9d7482.
+
+- 17:25 UTC: 16 PRs fertig, nur #510 baut (Kap. 2). vorgaben synchronisiert.
 
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
