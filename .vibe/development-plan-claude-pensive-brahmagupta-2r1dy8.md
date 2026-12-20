@@ -205,6 +205,11 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - 17:25 UTC: 16 PRs fertig, nur #510 baut (Kap. 2). vorgaben synchronisiert.
 
+- 18:40 UTC: #510 PR https://github.com/lernapps/geschichte-leben-im-mittelalter/pull/1 – 5 Kapitel, 13 Seiten + 2 Wiederholungen, check ohne Funde, app grün. Scan: 1 Treffer (hanse-was, richtige Option länger) → an Session. Damit alle 17 PRs da.
+- 17:30–17:50 UTC: CI rot bei #508, #513, #516, #518, #519 (Test „tables at 360 px“, Seite scrollt seitwärts). Ursache G-01 `.zs-balkenname` (nowrap, zentriert) ragt bei Abschnitt rechts über den Rand. Fix aus #518 (zs-name-rechts bei links > 50) → Vorlage G-01 d90bd3d. Alle 16 PRs app+preview grün.
+- 11 Repos noch privat (Preview 404), frankenreich öffentlich aber Pages aus → Mensch soll publish-repos-geschichte.sh ohne Argumente laufen lassen.
+- Funde #510: labelled-figure-alt verrät Lösung im Übungsmaterial; Antwortreihenfolge fest; G-01 „Davor schon eingetragen“ nur als Text.
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
