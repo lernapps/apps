@@ -17,7 +17,12 @@ REPOS=(
   koenig-papst-fuersten neue-welten reformation absolutismus aufklaerung-revolution industrialisierung
   einheit-und-freiheit imperialismus erster-weltkrieg
 )
-[[ $# -gt 0 ]] && REPOS=("$@")
+if [[ $# -gt 0 ]]; then
+  for a in "$@"; do
+    [[ " ${REPOS[*]} " == *" $a "* ]] || { echo "Unbekannter Repo-Name: '$a'. Erlaubt: ${REPOS[*]}" >&2; exit 1; }
+  done
+  REPOS=("$@")
+fi
 
 for short in "${REPOS[@]}"; do
   name="geschichte-$short"
