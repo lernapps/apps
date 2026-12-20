@@ -133,6 +133,9 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - Reihenfolge: laufend #506, #511, #512 → dann #507/#508/#510 (sobald Mensch Sperren freigibt) und Plattform-Agent (SQL-Fix) → erst dann #513 weiter, danach #514–#519.
 - Neu: höchstens 4 gleichzeitig. Fortgesetzt: #501, #499, #506, #511 (am weitesten). Wartend: #512; blockiert bis Freigabe Mensch: #507, #508, #510.
 
+### 2026-12-20 07:13 UTC
+- #514 PR fertig → #517 (Kap. 1–3) gestartet. G-03 mit Form sonne als Vorlage (7d5f5a6).
+
 ### 2026-12-20 07:06 UTC
 - #513 PR fertig → #516 gestartet.
 
@@ -159,6 +162,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - #512: https://github.com/lernapps/geschichte-neue-welten/pull/1 – 10 Seiten, check ohne Funde, 2 Prüfer. Offen: Zitate sinngemäß; Quelle im Buchdruck, Malinche/Inka-Stimme, Natural-Earth-Hinweis sichtbar.
 
 - #513: https://github.com/lernapps/geschichte-reformation/pull/1 – 12 Seiten, check ohne Fehler, 2 Prüfer. Offen: keine Callot-Bilder, Zitate nacherzählt, kein Browser-Rundgang, rateleichte Übungen, Sachsen-1530-Polygon.
+
+- #514: https://github.com/lernapps/geschichte-absolutismus/pull/1 – 7 Seiten, check ohne Fehler, 2 Prüfer. Offen: Mémoires-Zitat, Ämterkauf, Heerzahlen ungeprüft.
 
 ### Funde für Sammel-Issues (noch nicht angelegt)
 - app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
