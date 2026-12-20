@@ -115,7 +115,7 @@
     </div>
     <div class="map-legend" role="group" aria-label="Show building blocks" data-map-filter hidden>
       <button type="button" class="map-filter" data-show="covered" aria-pressed="false"><span aria-hidden="true" class="map-swatch map-chip-covered"></span>Covered <span class="map-filter-count">21</span></button>
-      <button type="button" class="map-filter" data-show="gap" aria-pressed="false"><span aria-hidden="true" class="map-swatch map-chip-gap"></span>Gap <span class="map-filter-count">88</span></button>
+      <button type="button" class="map-filter" data-show="gap" aria-pressed="false"><span aria-hidden="true" class="map-swatch map-chip-gap"></span>Gap <span class="map-filter-count">95</span></button>
     </div>
   </div>
   <div class="map-scroll" role="region" aria-label="Learning map Physics: building blocks by strand and grade" tabindex="0">
@@ -131,12 +131,12 @@
           </th>
           <th scope="col">
             <a href="/apps/en/map/physik/elektrizitaetslehre/" class="text-lg font-bold text-slate-900 underline underline-offset-2">Electricity</a>
-            <span class="block mt-1 text-sm text-slate-600">21 of 40 building blocks practised</span>
-            <span aria-hidden="true" class="map-bar mt-2"><span style="width: 53%;"></span></span>
+            <span class="block mt-1 text-sm text-slate-600">21 of 41 building blocks practised</span>
+            <span aria-hidden="true" class="map-bar mt-2"><span style="width: 51%;"></span></span>
           </th>
           <th scope="col">
             <a href="/apps/en/map/physik/mechanik/" class="text-lg font-bold text-slate-900 underline underline-offset-2">Mechanics</a>
-            <span class="block mt-1 text-sm text-slate-600">0 of 15 building blocks practised</span>
+            <span class="block mt-1 text-sm text-slate-600">0 of 21 building blocks practised</span>
             <span aria-hidden="true" class="map-bar mt-2"><span style="width: 0%;"></span></span>
           </th>
           <th scope="col">
@@ -402,6 +402,14 @@
   <a href="/apps/en/map/physik/c/spannung-messen/" class="map-chip map-chip-covered" data-opens="detail-spannung-messen">
     <span>Measuring voltage</span>
     <span class="sr-only">(an app practises it)</span>
+  </a>
+</li>
+
+              
+<li data-competency="gleich-wechselstrom">
+  <a href="/apps/en/map/physik/c/gleich-wechselstrom/" class="map-chip map-chip-gap" data-opens="detail-gleich-wechselstrom">
+    <span>Direct and alternating current</span>
+    <span class="sr-only">(gap, no app yet)</span>
   </a>
 </li>
 
@@ -839,6 +847,14 @@
 </li>
 
               
+<li data-competency="beschleunigung">
+  <a href="/apps/en/map/physik/c/beschleunigung/" class="map-chip map-chip-gap" data-opens="detail-beschleunigung">
+    <span>Acceleration</span>
+    <span class="sr-only">(gap, no app yet)</span>
+  </a>
+</li>
+
+              
 <li data-competency="bewegungsdiagramme">
   <a href="/apps/en/map/physik/c/bewegungsdiagramme/" class="map-chip map-chip-gap" data-opens="detail-bewegungsdiagramme">
     <span>Motion graphs</span>
@@ -914,6 +930,46 @@
 <li data-competency="gewichtskraft-berechnen">
   <a href="/apps/en/map/physik/c/gewichtskraft-berechnen/" class="map-chip map-chip-gap" data-opens="detail-gewichtskraft-berechnen">
     <span>Calculating weight</span>
+    <span class="sr-only">(gap, no app yet)</span>
+  </a>
+</li>
+
+              
+<li data-competency="freier-fall">
+  <a href="/apps/en/map/physik/c/freier-fall/" class="map-chip map-chip-gap" data-opens="detail-freier-fall">
+    <span>Free fall</span>
+    <span class="sr-only">(gap, no app yet)</span>
+  </a>
+</li>
+
+              
+<li data-competency="waagerechter-wurf">
+  <a href="/apps/en/map/physik/c/waagerechter-wurf/" class="map-chip map-chip-gap" data-opens="detail-waagerechter-wurf">
+    <span>Horizontal projectile motion</span>
+    <span class="sr-only">(gap, no app yet)</span>
+  </a>
+</li>
+
+              
+<li data-competency="hebel">
+  <a href="/apps/en/map/physik/c/hebel/" class="map-chip map-chip-gap" data-opens="detail-hebel">
+    <span>Levers</span>
+    <span class="sr-only">(gap, no app yet)</span>
+  </a>
+</li>
+
+              
+<li data-competency="rollen-flaschenzug">
+  <a href="/apps/en/map/physik/c/rollen-flaschenzug/" class="map-chip map-chip-gap" data-opens="detail-rollen-flaschenzug">
+    <span>Pulleys and block and tackle</span>
+    <span class="sr-only">(gap, no app yet)</span>
+  </a>
+</li>
+
+              
+<li data-competency="goldene-regel">
+  <a href="/apps/en/map/physik/c/goldene-regel/" class="map-chip map-chip-gap" data-opens="detail-goldene-regel">
+    <span>Golden rule of mechanics</span>
     <span class="sr-only">(gap, no app yet)</span>
   </a>
 </li>
@@ -1889,6 +1945,23 @@
 </template>
 
 
+<template id="detail-gleich-wechselstrom" data-kind="Building block · Electricity">
+  <p data-dialog-title>Direct and alternating current</p>
+  <div data-dialog-body>
+    <p class="m-0" lang="de">Ich kann die Unterschiede von Gleich- und Wechselstrom benennen und Beispiele für beide nennen.</p>
+    <dl class="map-facts">
+      <div><dt>Grade band</dt><dd>Grade 7/8</dd></div>
+      <div><dt>Builds on</dt><dd><ul class="list-none p-0 m-0 flex flex-col gap-1"><li>
+<a href="/apps/en/map/physik/c/spannung/" class="text-blue-700 underline underline-offset-2" title="Voltage"><span>Voltage</span></a>
+</li></ul></dd></div>
+      <div><dt>Practised in</dt><dd>no app yet – a gap
+</dd></div>
+    </dl>
+    <p class="m-0"><a href="/apps/en/map/physik/c/gleich-wechselstrom/" class="btn btn-primary">All about this building block</a></p>
+  </div>
+</template>
+
+
 <template id="detail-widerstand" data-kind="Building block · Electricity">
   <p data-dialog-title>Electrical resistance</p>
   <div data-dialog-body>
@@ -2236,6 +2309,8 @@
       <div><dt>Grade band</dt><dd>Grade 9/10</dd></div>
       <div><dt>Builds on</dt><dd><ul class="list-none p-0 m-0 flex flex-col gap-1"><li>
 <a href="/apps/en/map/physik/c/elektromagnetische-induktion/" class="text-blue-700 underline underline-offset-2" title="Electromagnetic induction"><span>Electromagnetic induction</span></a>
+</li><li>
+<a href="/apps/en/map/physik/c/gleich-wechselstrom/" class="text-blue-700 underline underline-offset-2" title="Direct and alternating current"><span>Direct and alternating current</span></a>
 </li></ul></dd></div>
       <div><dt>Practised in</dt><dd>no app yet – a gap
 </dd></div>
@@ -2253,6 +2328,8 @@
       <div><dt>Grade band</dt><dd>Grade 9/10</dd></div>
       <div><dt>Builds on</dt><dd><ul class="list-none p-0 m-0 flex flex-col gap-1"><li>
 <a href="/apps/en/map/physik/c/elektromagnetische-induktion/" class="text-blue-700 underline underline-offset-2" title="Electromagnetic induction"><span>Electromagnetic induction</span></a>
+</li><li>
+<a href="/apps/en/map/physik/c/gleich-wechselstrom/" class="text-blue-700 underline underline-offset-2" title="Direct and alternating current"><span>Direct and alternating current</span></a>
 </li></ul></dd></div>
       <div><dt>Practised in</dt><dd>no app yet – a gap
 </dd></div>
@@ -2345,6 +2422,23 @@
 </dd></div>
     </dl>
     <p class="m-0"><a href="/apps/en/map/physik/c/geschwindigkeitsaenderung/" class="btn btn-primary">All about this building block</a></p>
+  </div>
+</template>
+
+
+<template id="detail-beschleunigung" data-kind="Building block · Mechanics">
+  <p data-dialog-title>Acceleration</p>
+  <div data-dialog-body>
+    <p class="m-0" lang="de">Ich kann Beschleunigung als Geschwindigkeitsänderung pro Zeit (a = Δv / Δt) erklären und berechnen.</p>
+    <dl class="map-facts">
+      <div><dt>Grade band</dt><dd>Grade 9/10</dd></div>
+      <div><dt>Builds on</dt><dd><ul class="list-none p-0 m-0 flex flex-col gap-1"><li>
+<a href="/apps/en/map/physik/c/geschwindigkeitsaenderung/" class="text-blue-700 underline underline-offset-2" title="Changes in motion"><span>Changes in motion</span></a>
+</li></ul></dd></div>
+      <div><dt>Practised in</dt><dd>no app yet – a gap
+</dd></div>
+    </dl>
+    <p class="m-0"><a href="/apps/en/map/physik/c/beschleunigung/" class="btn btn-primary">All about this building block</a></p>
   </div>
 </template>
 
@@ -2534,6 +2628,97 @@
 </dd></div>
     </dl>
     <p class="m-0"><a href="/apps/en/map/physik/c/gewichtskraft-berechnen/" class="btn btn-primary">All about this building block</a></p>
+  </div>
+</template>
+
+
+<template id="detail-freier-fall" data-kind="Building block · Mechanics">
+  <p data-dialog-title>Free fall</p>
+  <div data-dialog-body>
+    <p class="m-0" lang="de">Ich kann den freien Fall als Bewegung mit der Fallbeschleunigung g beschreiben und Fallgeschwindigkeit und Fallstrecke nach einer gegebenen Zeit berechnen.</p>
+    <dl class="map-facts">
+      <div><dt>Grade band</dt><dd>Grade 9/10</dd></div>
+      <div><dt>Builds on</dt><dd><ul class="list-none p-0 m-0 flex flex-col gap-1"><li>
+<a href="/apps/en/map/physik/c/beschleunigung/" class="text-blue-700 underline underline-offset-2" title="Acceleration"><span>Acceleration</span></a>
+</li><li>
+<a href="/apps/en/map/physik/c/gewichtskraft/" class="text-blue-700 underline underline-offset-2" title="Mass and weight"><span>Mass and weight</span></a>
+</li></ul></dd></div>
+      <div><dt>Practised in</dt><dd>no app yet – a gap
+</dd></div>
+    </dl>
+    <p class="m-0"><a href="/apps/en/map/physik/c/freier-fall/" class="btn btn-primary">All about this building block</a></p>
+  </div>
+</template>
+
+
+<template id="detail-waagerechter-wurf" data-kind="Building block · Mechanics">
+  <p data-dialog-title>Horizontal projectile motion</p>
+  <div data-dialog-body>
+    <p class="m-0" lang="de">Ich kann den waagerechten Wurf als Überlagerung einer gleichförmigen waagerechten Bewegung und eines freien Falls beschreiben.</p>
+    <dl class="map-facts">
+      <div><dt>Grade band</dt><dd>Grade 9/10</dd></div>
+      <div><dt>Builds on</dt><dd><ul class="list-none p-0 m-0 flex flex-col gap-1"><li>
+<a href="/apps/en/map/physik/c/freier-fall/" class="text-blue-700 underline underline-offset-2" title="Free fall"><span>Free fall</span></a>
+</li><li>
+<a href="/apps/en/map/physik/c/traegheitsprinzip/" class="text-blue-700 underline underline-offset-2" title="Law of inertia"><span>Law of inertia</span></a>
+</li></ul></dd></div>
+      <div><dt>Practised in</dt><dd>no app yet – a gap
+</dd></div>
+    </dl>
+    <p class="m-0"><a href="/apps/en/map/physik/c/waagerechter-wurf/" class="btn btn-primary">All about this building block</a></p>
+  </div>
+</template>
+
+
+<template id="detail-hebel" data-kind="Building block · Mechanics">
+  <p data-dialog-title>Levers</p>
+  <div data-dialog-body>
+    <p class="m-0" lang="de">Ich kann das Hebelgesetz nennen und anwenden.</p>
+    <dl class="map-facts">
+      <div><dt>Grade band</dt><dd>Grade 9/10</dd></div>
+      <div><dt>Builds on</dt><dd><ul class="list-none p-0 m-0 flex flex-col gap-1"><li>
+<a href="/apps/en/map/physik/c/kraft-darstellen/" class="text-blue-700 underline underline-offset-2" title="Representing and measuring forces"><span>Representing and measuring forces</span></a>
+</li></ul></dd></div>
+      <div><dt>Practised in</dt><dd>no app yet – a gap
+</dd></div>
+    </dl>
+    <p class="m-0"><a href="/apps/en/map/physik/c/hebel/" class="btn btn-primary">All about this building block</a></p>
+  </div>
+</template>
+
+
+<template id="detail-rollen-flaschenzug" data-kind="Building block · Mechanics">
+  <p data-dialog-title>Pulleys and block and tackle</p>
+  <div data-dialog-body>
+    <p class="m-0" lang="de">Ich kann erklären, wie feste und lose Rollen und Flaschenzüge Kräfte umlenken und verkleinern.</p>
+    <dl class="map-facts">
+      <div><dt>Grade band</dt><dd>Grade 9/10</dd></div>
+      <div><dt>Builds on</dt><dd><ul class="list-none p-0 m-0 flex flex-col gap-1"><li>
+<a href="/apps/en/map/physik/c/kraft-darstellen/" class="text-blue-700 underline underline-offset-2" title="Representing and measuring forces"><span>Representing and measuring forces</span></a>
+</li></ul></dd></div>
+      <div><dt>Practised in</dt><dd>no app yet – a gap
+</dd></div>
+    </dl>
+    <p class="m-0"><a href="/apps/en/map/physik/c/rollen-flaschenzug/" class="btn btn-primary">All about this building block</a></p>
+  </div>
+</template>
+
+
+<template id="detail-goldene-regel" data-kind="Building block · Mechanics">
+  <p data-dialog-title>Golden rule of mechanics</p>
+  <div data-dialog-body>
+    <p class="m-0" lang="de">Ich kann erklären, warum man an Kraft spart, aber an Weg zahlt.</p>
+    <dl class="map-facts">
+      <div><dt>Grade band</dt><dd>Grade 9/10</dd></div>
+      <div><dt>Builds on</dt><dd><ul class="list-none p-0 m-0 flex flex-col gap-1"><li>
+<a href="/apps/en/map/physik/c/hebel/" class="text-blue-700 underline underline-offset-2" title="Levers"><span>Levers</span></a>
+</li><li>
+<a href="/apps/en/map/physik/c/rollen-flaschenzug/" class="text-blue-700 underline underline-offset-2" title="Pulleys and block and tackle"><span>Pulleys and block and tackle</span></a>
+</li></ul></dd></div>
+      <div><dt>Practised in</dt><dd>no app yet – a gap
+</dd></div>
+    </dl>
+    <p class="m-0"><a href="/apps/en/map/physik/c/goldene-regel/" class="btn btn-primary">All about this building block</a></p>
   </div>
 </template>
 

@@ -407,7 +407,7 @@
             "band": "5-6",
             "step": 1
           },
-          "opens": 32,
+          "opens": 33,
           "practisedBy": [
             {
               "app": "elektrizitaet",
@@ -836,7 +836,7 @@
             "band": "7-8",
             "step": 1
           },
-          "opens": 15,
+          "opens": 16,
           "practisedBy": [
             {
               "app": "elektrizitaet",
@@ -873,6 +873,24 @@
               ]
             }
           ]
+        },
+        {
+          "id": "gleich-wechselstrom",
+          "name": {
+            "de": "Gleich- und Wechselstrom",
+            "en": "Direct and alternating current"
+          },
+          "iCan": "Ich kann die Unterschiede von Gleich- und Wechselstrom benennen und Beispiele für beide nennen.",
+          "gradeBand": "7-8",
+          "requires": [
+            "spannung"
+          ],
+          "place": {
+            "band": "7-8",
+            "step": 2
+          },
+          "opens": 3,
+          "practisedBy": []
         },
         {
           "id": "widerstand",
@@ -1246,7 +1264,8 @@
           "iCan": "Ich kann erklären, wie ein Generator mit Induktion Wechselspannung erzeugt.",
           "gradeBand": "9-10",
           "requires": [
-            "elektromagnetische-induktion"
+            "elektromagnetische-induktion",
+            "gleich-wechselstrom"
           ],
           "place": {
             "band": "9-10",
@@ -1264,7 +1283,8 @@
           "iCan": "Ich kann erklären, wie ein Transformator Spannungen verändert, und die Spannungen berechnen.",
           "gradeBand": "9-10",
           "requires": [
-            "elektromagnetische-induktion"
+            "elektromagnetische-induktion",
+            "gleich-wechselstrom"
           ],
           "place": {
             "band": "9-10",
@@ -1315,7 +1335,7 @@
             "band": "5-6",
             "step": 1
           },
-          "opens": 16,
+          "opens": 22,
           "practisedBy": []
         },
         {
@@ -1333,7 +1353,7 @@
             "band": "7-8",
             "step": 1
           },
-          "opens": 15,
+          "opens": 21,
           "practisedBy": []
         },
         {
@@ -1369,7 +1389,25 @@
             "band": "9-10",
             "step": 1
           },
-          "opens": 11,
+          "opens": 17,
+          "practisedBy": []
+        },
+        {
+          "id": "beschleunigung",
+          "name": {
+            "de": "Beschleunigung",
+            "en": "Acceleration"
+          },
+          "iCan": "Ich kann Beschleunigung als Geschwindigkeitsänderung pro Zeit (a = Δv / Δt) erklären und berechnen.",
+          "gradeBand": "9-10",
+          "requires": [
+            "geschwindigkeitsaenderung"
+          ],
+          "place": {
+            "band": "9-10",
+            "step": 2
+          },
+          "opens": 2,
           "practisedBy": []
         },
         {
@@ -1405,7 +1443,7 @@
             "band": "9-10",
             "step": 2
           },
-          "opens": 10,
+          "opens": 15,
           "practisedBy": []
         },
         {
@@ -1423,7 +1461,7 @@
             "band": "9-10",
             "step": 3
           },
-          "opens": 9,
+          "opens": 14,
           "practisedBy": []
         },
         {
@@ -1477,7 +1515,7 @@
             "band": "9-10",
             "step": 4
           },
-          "opens": 1,
+          "opens": 2,
           "practisedBy": []
         },
         {
@@ -1495,7 +1533,7 @@
             "band": "9-10",
             "step": 4
           },
-          "opens": 1,
+          "opens": 2,
           "practisedBy": []
         },
         {
@@ -1514,7 +1552,7 @@
             "band": "9-10",
             "step": 5
           },
-          "opens": 0,
+          "opens": 1,
           "practisedBy": []
         },
         {
@@ -1530,7 +1568,7 @@
             "band": "5-6",
             "step": 1
           },
-          "opens": 4,
+          "opens": 6,
           "practisedBy": []
         },
         {
@@ -1549,7 +1587,7 @@
             "band": "9-10",
             "step": 4
           },
-          "opens": 3,
+          "opens": 5,
           "practisedBy": []
         },
         {
@@ -1568,6 +1606,99 @@
             "step": 5
           },
           "opens": 2,
+          "practisedBy": []
+        },
+        {
+          "id": "freier-fall",
+          "name": {
+            "de": "Freier Fall",
+            "en": "Free fall"
+          },
+          "iCan": "Ich kann den freien Fall als Bewegung mit der Fallbeschleunigung g beschreiben und Fallgeschwindigkeit und Fallstrecke nach einer gegebenen Zeit berechnen.",
+          "gradeBand": "9-10",
+          "requires": [
+            "beschleunigung",
+            "gewichtskraft"
+          ],
+          "place": {
+            "band": "9-10",
+            "step": 5
+          },
+          "opens": 1,
+          "practisedBy": []
+        },
+        {
+          "id": "waagerechter-wurf",
+          "name": {
+            "de": "Waagerechter Wurf",
+            "en": "Horizontal projectile motion"
+          },
+          "iCan": "Ich kann den waagerechten Wurf als Überlagerung einer gleichförmigen waagerechten Bewegung und eines freien Falls beschreiben.",
+          "gradeBand": "9-10",
+          "requires": [
+            "freier-fall",
+            "traegheitsprinzip"
+          ],
+          "place": {
+            "band": "9-10",
+            "step": 6
+          },
+          "opens": 0,
+          "practisedBy": []
+        },
+        {
+          "id": "hebel",
+          "name": {
+            "de": "Hebel",
+            "en": "Levers"
+          },
+          "iCan": "Ich kann das Hebelgesetz nennen und anwenden.",
+          "gradeBand": "9-10",
+          "requires": [
+            "kraft-darstellen"
+          ],
+          "place": {
+            "band": "9-10",
+            "step": 4
+          },
+          "opens": 1,
+          "practisedBy": []
+        },
+        {
+          "id": "rollen-flaschenzug",
+          "name": {
+            "de": "Rollen und Flaschenzug",
+            "en": "Pulleys and block and tackle"
+          },
+          "iCan": "Ich kann erklären, wie feste und lose Rollen und Flaschenzüge Kräfte umlenken und verkleinern.",
+          "gradeBand": "9-10",
+          "requires": [
+            "kraft-darstellen"
+          ],
+          "place": {
+            "band": "9-10",
+            "step": 4
+          },
+          "opens": 1,
+          "practisedBy": []
+        },
+        {
+          "id": "goldene-regel",
+          "name": {
+            "de": "Goldene Regel der Mechanik",
+            "en": "Golden rule of mechanics"
+          },
+          "iCan": "Ich kann erklären, warum man an Kraft spart, aber an Weg zahlt.",
+          "gradeBand": "9-10",
+          "requires": [
+            "hebel",
+            "rollen-flaschenzug"
+          ],
+          "place": {
+            "band": "9-10",
+            "step": 5
+          },
+          "opens": 0,
           "practisedBy": []
         }
       ]
