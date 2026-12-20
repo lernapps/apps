@@ -164,6 +164,11 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - #512/#513/#514 standen seit 18.12. 16:16 UTC (5-h-Limit, frei ab 20:50 UTC); keine Erinnerung gesetzt → 1,5 Tage Stillstand. Fortgesetzt. Ab jetzt immer Folge-Erinnerung (~90 min).
 - #512: Prüferberichte liegen vor, Funde einarbeiten, dann PR. #513: work noch leer. #514: work 16:06.
 
+### 2026-12-20 14:25 UTC – Nachtrag 4: Originalbilder (Mensch)
+- Keine Strichzeichnungen berühmter Gemälde/historischer Personen; Originale (gemeinfrei/frei lizenziert).
+- Bilder-Session session_016NmpwcszdSnoNGqhvhBRzf in Umgebung „Voll Internet“ (env_011E5eNxsXSj2AuwjgggcwT8), Ablage app-templates Branch `bilder/geschichte` (`bilder/<repo>/` + `nachweis.yaml`). sync-vorgaben.sh zieht `bilder/` in den Branch `vorgaben`.
+- Alle 17 Explainer-Sessions informiert: betroffene Bilder sammeln, ein gebündelter Auftrag an die Bilder-Session, nach Lieferung einbauen.
+
 ### PRs (warten auf Freigabe des Menschen)
 - #497: https://github.com/lernapps/geschichte-zeit-und-quellen/pull/1 – 10 Seiten, check ohne Fehler, 2 Prüfer. Offen: Fakten nicht einzeln belegt; zwei `matching` mit nur zwei Paaren; Jahr 2026 fest in Beispielen; Pages fehlt (privat).
 
