@@ -133,6 +133,10 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - Reihenfolge: laufend #506, #511, #512 → dann #507/#508/#510 (sobald Mensch Sperren freigibt) und Plattform-Agent (SQL-Fix) → erst dann #513 weiter, danach #514–#519.
 - Neu: höchstens 4 gleichzeitig. Fortgesetzt: #501, #499, #506, #511 (am weitesten). Wartend: #512; blockiert bis Freigabe Mensch: #507, #508, #510.
 
+### 2026-12-20 07:00 UTC
+- #512/#513/#514 standen seit 18.12. 16:16 UTC (5-h-Limit, frei ab 20:50 UTC); keine Erinnerung gesetzt → 1,5 Tage Stillstand. Fortgesetzt. Ab jetzt immer Folge-Erinnerung (~90 min).
+- #512: Prüferberichte liegen vor, Funde einarbeiten, dann PR. #513: work noch leer. #514: work 16:06.
+
 ### PRs (warten auf Freigabe des Menschen)
 - #497: https://github.com/lernapps/geschichte-zeit-und-quellen/pull/1 – 10 Seiten, check ohne Fehler, 2 Prüfer. Offen: Fakten nicht einzeln belegt; zwei `matching` mit nur zwei Paaren; Jahr 2026 fest in Beispielen; Pages fehlt (privat).
 
