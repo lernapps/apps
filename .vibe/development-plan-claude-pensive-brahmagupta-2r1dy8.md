@@ -185,6 +185,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - #518 (Kap. 1): https://github.com/lernapps/geschichte-imperialismus/pull/1 – 7 Seiten, check ohne Funde, 2 Prüfer. Offen: Menelik/Salisbury/Rhodes-Wortlaut, Karte grob, nur zwei Stimmen Kolonisierter im Wortlaut.
 
+- #508: https://github.com/lernapps/geschichte-religionen-mittelalter/pull/1 – 13 Seiten, check ohne Fehler, 2 Prüfer. Offen: Nacherzählungen gegen Originale, hebräische Chroniken 1096.
+
 ### Funde für Sammel-Issues (noch nicht angelegt)
 - app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
 - app-templates/tooling: Glossarbegriff nur einmal je App definierbar (Hinweis in Skill/Doku?) – #497.
@@ -198,6 +200,9 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - tooling: pre-push läuft nur mit Node 22 (CI Node 26 ungeprüft) – #512.
 - G-01: Balkenname (`.zs-balkenname`, nowrap) läuft bei Abschnitt nahe rechtem Rand über (360 px) – #515.
 - app-templates: `explainer-tutor-select` auf jeder Seite breiter als 360 px – #516.
+- G-01 Maßstab gross: nahe Marken (476/622–732/1095–1453) verschmelzen; „heute“ bei 360 px angeschnitten – #508.
+- app-templates: Lizenzetikett überdeckt Bildecken bei labelled-figure; ordering-Rückmeldung bei unverändertem Prüfen missverständlich – #508.
+- Mensch 20.12.: `publish-repos-geschichte.sh` geschrieben (48c9d1e, Fix e9d363d).
 - Proxy: Wikimedia Commons 429 aus Sessions → eigene SVG statt Originalbildern.
 
 ## Explore
