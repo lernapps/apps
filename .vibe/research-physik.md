@@ -139,3 +139,59 @@ Die Lehrkräfte sollten entscheiden, ob er sich lohnt.
   neu geöffnet.
 
 Downloads: `/tmp/claude-0/-home-user/63cb6fc9-e6ad-586d-91c1-59230f4b1df1/scratchpad/src-physik/`.
+
+## 7. Welle 0 des Physik-Epics: 7 neue Bausteine (2026-12-20, feat/physik-karte-welle0)
+
+Auftrag: Epic lernapps/apps#376. Vor dem Bau der Explainer kommen 7 Bausteine in die Karte, die ihnen fehlen. Methode:
+Skill `map-research`. Ids, `gradeBand` und `requires` bestehender Bausteine sind unverändert, außer zwei neuen Kanten
+(`generator` → `gleich-wechselstrom`, `transformator` → `gleich-wechselstrom`). Es wurde kein Baustein umbenannt oder entfernt.
+
+### 7.1 Quellen
+
+Dieselben Ausgaben wie in 6.2, am 20.12.2026 neu geöffnet (PDF mit `pypdf`, LehrplanPLUS als HTML): KMK 2024 (S. 15-16),
+HE Kerncurriculum 2011 (S. 34-35, rechte Spalte = nach Jg 9/10), NW Kernlehrplan Heft 3411 (S. 36-37, S. 43), BY LehrplanPLUS
+Ph8, Ph9, Ph10; SiLP NRW (31.01.2020) nur als Hinweis. Keine Fachdidaktik.
+
+### 7.2 Die Bausteine
+
+| Baustein | Strang | Stufe | requires | Belege |
+|---|---|---|---|---|
+| `gleich-wechselstrom` | elektrizitaetslehre | 7-8 | `spannung` | BY Ph8 1 („Gleich- und Wechselstrom“, Jg 8); NW IF11 S. 43 (Wechselspannung) |
+| `beschleunigung` | mechanik | 9-10 | `geschwindigkeitsaenderung` | NW IF7 S. 36; BY Ph8 3.1; KMK S. 15 nur „Geschwindigkeitsänderungen“ |
+| `freier-fall` | mechanik | 9-10 | `beschleunigung`, `gewichtskraft` | nur BY: Ph8 3.2, Ph10 3 (schwach) |
+| `waagerechter-wurf` | mechanik | 9-10 | `freier-fall`, `traegheitsprinzip` | nur BY: Ph10 3 (schwach) |
+| `hebel` | mechanik | 9-10 | `kraft-darstellen` | NW IF7 S. 36 („einfache Maschinen“); HE s2 S. 35 („Kraftwandler“) |
+| `rollen-flaschenzug` | mechanik | 9-10 | `kraft-darstellen` | wie `hebel` |
+| `goldene-regel` | mechanik | 9-10 | `hebel`, `rollen-flaschenzug` | NW IF7 S. 36-37 („Goldene Regel der Mechanik“); HE s2 S. 35 |
+
+Kanten zu den Bausteinen der Elektrizitätslehre: `generator` und `transformator` setzen `gleich-wechselstrom` voraus (NW S. 43:
+„Erzeugung und Wandlung von Wechselspannung mithilfe der elektromagnetischen Induktion“). Die Kante schließt die Lücke zum Trafo.
+
+### 7.3 Abweichungen vom Vorschlag
+
+1. **`hebel`, `rollen-flaschenzug`: 9-10 statt 7-8.** `kraft-darstellen` (die Voraussetzung) ist 9-10; eine Voraussetzung mit späterer
+   Stufe ist nicht erlaubt. Die Stimmen sprechen auch dafür: HE s2 = 9-10, NW nennt die einfachen Maschinen im Inhaltsfeld 7 der Sek I
+   (Spanne 7-10, im SiLP Jg 9).
+2. **`gleich-wechselstrom`: 7-8 statt 9-10.** BY lehrt es in Jg 8 (Ph8 1), NW in Jg 10 (IF11). Gleichstand, der frühere Band gewinnt.
+   Die Voraussetzung `spannung` ist 7-8. `generator` und `transformator` liegen in 9-10 und setzen ihn voraus, das passt.
+3. **`goldene-regel`: ohne `requires energieerhaltung`.** NW begründet die Regel mit dem Energieerhaltungssatz (S. 37). Die Kante
+   `goldene-regel` → `energieerhaltung` schließt aber einen Zirkel Energie ↔ Mechanik in 9-10 (`lageenergie-berechnen` →
+   `gewichtskraft-berechnen`). Im Strang Energie hätte der Baustein dagegen zwei von drei Nachbarn in der Mechanik (Befund KD-23
+   von `probe.mjs`). Beide Wege geben einen neuen Befund. Gewählt ist der Weg ohne Befund; die Kante steht als „Siehe auch: energieerhaltung“.
+   Das SiLP 9.3 lehrt die Goldene Regel ohnehin vor der Energieerhaltung (9.4). `energieuebertragung` wäre kein Ersatz: Der Grund ist der Erhaltungssatz.
+4. **`hebel`, `rollen-flaschenzug`: Herleitung.** Weder NW noch HE nennen Hebel oder Rollen mit Namen, nur „einfache Maschinen“ und „Kraftwandler“.
+   Sie sind die Standardbeispiele dazu. Das ist im Kommentar als Herleitung markiert.
+
+### 7.4 Schwach belegt, offen
+
+- `freier-fall` und `waagerechter-wurf` stehen nur im LehrplanPLUS Bayern. KMK, HE und NW nennen sie nicht. Die Regel „zwei von drei Ländern“
+  trägt sie nicht. Aufgenommen auf Auftrag des Epics; die Lehrkräfte sollten prüfen, ob sie bleiben.
+- `waagerechter-wurf` → `traegheitsprinzip` ist eine Herleitung (Zeile `Funktion: fraglich` im Kommentar).
+- Die Karte kennt keinen Baustein „mechanische Arbeit“ (W = F · s). Die Goldene Regel in der Form „Kraft sparen, Weg zahlen, Arbeit gleich“
+  setzt ihn eigentlich voraus. `energieuebertragung` nennt Arbeit nur im iCan. Ein Vorschlag für die Prüfpunkte, nicht in diesem PR.
+
+### 7.5 Messwerte
+
+`probe.mjs physik`: vorher und nachher 0 Zirkel, 0 Bausteine zu prüfen. `npm run build` und `npm run check` bestehen. `npm test`: 185 von 190 bestanden,
+4 Fehlschläge (Links `/apps/build/` und `/apps/enter/` wegen `uno.css`, `lernapps create` im nicht leeren Ordner, Tastatur-Test des Lehrplan-Dropdowns),
+1 übersprungen; dieselben 4 scheitern auf `origin/main` ohne die Änderung. Listing von `entries/elektrizitaet.yaml`: bestanden, dieselbe eine Warnung wie vorher.

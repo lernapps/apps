@@ -265,6 +265,14 @@ strands:
         iCan: "Ich kann die Spannung mit einem Voltmeter richtig messen."
         gradeBand: "7-8"
         requires: [spannung, schaltzeichen]
+      # NEU. BY Ph8 1 (Inhalte: „Gleich- und Wechselstrom“, Jg 8); NW IF11 (Wechselspannung, Jg 10; KLP 2019 S. 43). KMK und HE nennen es nicht. Zweigeteilt (7-8/9-10), Gleichstand: der frühere Band
+      # requires spannung: Wechselstrom ist der Strom, den eine Wechselspannung antreibt; wer die Spannung als Antrieb noch nicht kennt, kann „Richtung wechselt“ nicht an ihr festmachen (BY Ph8 1: „elektrische Spannung als Antrieb für den elektrischen Strom, Gleich- und Wechselstrom“ im selben Inhaltspunkt)
+      # Nur der Unterschied und Beispiele, nicht die Erzeugung: Die Induktion und der Generator setzen ihn voraus (generator, transformator)
+      - id: gleich-wechselstrom
+        name: { de: "Gleich- und Wechselstrom", en: "Direct and alternating current" }
+        iCan: "Ich kann die Unterschiede von Gleich- und Wechselstrom benennen und Beispiele für beide nennen."
+        gradeBand: "7-8"
+        requires: [spannung]
       # KMK Elektrizitätslehre (Widerstand); NW IF9 (Jg 9-10); HE s2 (Einfluss von Widerständen); BY Ph8 1 (Jg 8). Abweichung: BY 7-8. Früher 7-8
       - id: widerstand
         name: { de: "Elektrischer Widerstand", en: "Electrical resistance" }
@@ -369,17 +377,19 @@ strands:
         gradeBand: "9-10"
         requires: [magnetfeld-spule, spannung]
       # NW IF11 (Generator, Wechselspannung); BY Ph10 1; HE s2 (Energiewandler)
+      # requires gleich-wechselstrom: Der Generator erzeugt Wechselspannung; ohne den Unterschied zur Gleichspannung bleibt offen, was er erzeugt (NW KLP 2019 S. 43: „die Erzeugung und Wandlung von Wechselspannung mithilfe der elektromagnetischen Induktion erklären“)
       - id: generator
         name: { de: "Generator", en: "Generator" }
         iCan: "Ich kann erklären, wie ein Generator mit Induktion Wechselspannung erzeugt."
         gradeBand: "9-10"
-        requires: [elektromagnetische-induktion]
+        requires: [elektromagnetische-induktion, gleich-wechselstrom]
       # NW IF11; BY Ph10 1 (idealer Transformator); HE s2 (Spannungstransformation)
+      # requires gleich-wechselstrom: Ein Transformator wandelt nur Wechselspannung; eine Gleichspannung induziert nach dem Einschalten nichts (NW KLP 2019 S. 43: „Erzeugung und Wandlung von Wechselspannung“; BY Ph10 1 lehrt Generator und Transformator im selben Lernbereich)
       - id: transformator
         name: { de: "Transformator", en: "Transformer" }
         iCan: "Ich kann erklären, wie ein Transformator Spannungen verändert, und die Spannungen berechnen."
         gradeBand: "9-10"
-        requires: [elektromagnetische-induktion]
+        requires: [elektromagnetische-induktion, gleich-wechselstrom]
       # KMK Elektrizitätslehre (Versorgung mit elektrischer Energie); NW IF11 (Energieübertragung); HE s2 (Energieversorgungsnetze); BY Ph10 1 (Transformator)
       - id: stromversorgung
         name: { de: "Stromversorgung", en: "Electricity supply" }
@@ -413,6 +423,13 @@ strands:
         iCan: "Ich kann beschreiben, wann sich eine Bewegung beschleunigt, verlangsamt oder die Richtung ändert."
         gradeBand: "9-10"
         requires: [geschwindigkeit]
+      # NEU. NW IF7 (Beschleunigung, KLP 2019 S. 36; SiLP 9.2 Jg 9); BY Ph8 3.1 (Beschleunigung, Jg 8); KMK S. 15 nennt nur „Geschwindigkeitsänderungen“, HE s2 nur „Bewegungsänderungen“. Abweichung: BY 7-8; 9-10 wegen requires
+      # requires geschwindigkeitsaenderung: Die Beschleunigung misst die Geschwindigkeitsänderung pro Zeit; der Begriff der Änderung kommt zuerst (BY Ph8 3.1: „bestimmen zeichnerisch die Geschwindigkeitsänderung“ vor „Beschleunigung, Kraft als Produkt von Masse und Beschleunigung“; NW IF7 S. 36: „Bewegungen: Geschwindigkeit, Beschleunigung“)
+      - id: beschleunigung
+        name: { de: "Beschleunigung", en: "Acceleration" }
+        iCan: "Ich kann Beschleunigung als Geschwindigkeitsänderung pro Zeit (a = Δv / Δt) erklären und berechnen."
+        gradeBand: "9-10"
+        requires: [geschwindigkeitsaenderung]
       # KMK Mechanik (Diagramme); NW IF7 (Orts-Zeit-Diagramme, Jg 9); BY Ph10 3 (Zeit-Ort- und Zeit-Geschwindigkeit-Diagramme); HE s1 (Darstellung Weg/Zeit/Geschwindigkeit). Abweichung: HE s1. Früher 7-8
       - id: bewegungsdiagramme
         name: { de: "Bewegungsdiagramme", en: "Motion graphs" }
@@ -479,6 +496,45 @@ strands:
         iCan: "Ich kann die Gewichtskraft aus der Masse berechnen."
         gradeBand: "9-10"
         requires: [gewichtskraft]
+      # NEU, schwach belegt: nur BY (Ph8 3.2: „freier Fall als Beispiel einer eindimensionalen Bewegung, Fallbeschleunigung“, Jg 8; Ph10 3: „Bewegungsfunktionen bei konstanter Geschwindigkeit und konstanter Beschleunigung, freier Fall“, Jg 10). KMK, HE und NW nennen ihn nicht. Abweichung: BY 7-8 und 9-10; 9-10 wegen requires
+      # requires beschleunigung: Der freie Fall ist die Bewegung mit konstanter Beschleunigung g (BY Ph10 3: „konstanter Beschleunigung, freier Fall“ im selben Inhaltspunkt)
+      # requires gewichtskraft: Die Gewichtskraft ist die Ursache der Fallbewegung; die Fallbeschleunigung hängt mit dem Ortsfaktor zusammen (BY Ph8 3.2: „Bewegungen unter dem Einfluss der Gewichtskraft, freier Fall …, Fallbeschleunigung, Zusammenhang zwischen Masse und Gewichtskraft“)
+      - id: freier-fall
+        name: { de: "Freier Fall", en: "Free fall" }
+        iCan: "Ich kann den freien Fall als Bewegung mit der Fallbeschleunigung g beschreiben und Fallgeschwindigkeit und Fallstrecke nach einer gegebenen Zeit berechnen."
+        gradeBand: "9-10"
+        requires: [beschleunigung, gewichtskraft]
+      # NEU, schwach belegt: nur BY (Ph10 3: „Schülerexperiment: Untersuchung und komponentenweise Beschreibung des waagrechten Wurfs“, „Beschreibung des waagrechten Wurfs in der Koordinatenschreibweise“, Jg 10). KMK, HE und NW nennen ihn nicht
+      # requires freier-fall: Die senkrechte Komponente des Wurfs ist ein freier Fall (BY Ph10 3: „komponentenweise Beschreibung des waagrechten Wurfs“ nach „freier Fall“ im selben Lernbereich)
+      # requires traegheitsprinzip (Herleitung): Waagerecht wirkt keine Kraft, darum bleibt die waagerechte Geschwindigkeit gleich; das ist das Trägheitsprinzip (BY Ph8 3.2: „Kräftegleichgewicht, Trägheitssatz“)
+      #   Funktion: fraglich – hergeleitet, keine Quelle verbindet beide Bausteine; sinnvoll, weil die Überlagerung ohne die Begründung der gleichförmigen Komponente nur ein Rezept bleibt
+      - id: waagerechter-wurf
+        name: { de: "Waagerechter Wurf", en: "Horizontal projectile motion" }
+        iCan: "Ich kann den waagerechten Wurf als Überlagerung einer gleichförmigen waagerechten Bewegung und eines freien Falls beschreiben."
+        gradeBand: "9-10"
+        requires: [freier-fall, traegheitsprinzip]
+      # NEU. NW IF7 („Goldene Regel der Mechanik: einfache Maschinen“, KLP 2019 S. 36; SiLP 9.3, Jg 9); HE s2 („Gesetzmäßigkeiten an Kraftwandlern“, „quantitative Darstellung der Bedingung für ein Gleichgewicht“, KC 2011 S. 35). KMK und BY nennen ihn nicht. Der Hebel steht in keiner Quelle mit Namen; er ist das Standardbeispiel für „einfache Maschinen“ und „Kraftwandler“ (Herleitung). Abweichung vom Vorschlag: 9-10 statt 7-8 (NW 7-10 als Spanne, HE s2 = 9-10; requires kraft-darstellen ist 9-10)
+      # requires kraft-darstellen: Das Hebelgesetz vergleicht Kräfte nach Betrag und Angriffspunkt; man braucht die Kraft als Größe mit Pfeil (NW IF7 S. 36: „Kräfte als vektorielle Größen beschreiben“ im selben Inhaltsfeld wie die einfachen Maschinen; SiLP 9.3: „Vernetzung: Vektorielle Größen, Kraft“)
+      - id: hebel
+        name: { de: "Hebel", en: "Levers" }
+        iCan: "Ich kann das Hebelgesetz nennen und anwenden."
+        gradeBand: "9-10"
+        requires: [kraft-darstellen]
+      # NEU. Quellen und Abweichung wie hebel: NW IF7 („einfache Maschinen“), HE s2 („Kraftwandler“); Rollen und Flaschenzug stehen in keiner Quelle mit Namen (Herleitung). 9-10 statt 7-8
+      # requires kraft-darstellen: Eine Rolle lenkt eine Kraft um und verkleinert sie; dafür braucht man Betrag und Richtung der Kraft (NW IF7 S. 36: „Kräfte als vektorielle Größen“; SiLP 9.3 „Vernetzung: Vektorielle Größen, Kraft“)
+      - id: rollen-flaschenzug
+        name: { de: "Rollen und Flaschenzug", en: "Pulleys and block and tackle" }
+        iCan: "Ich kann erklären, wie feste und lose Rollen und Flaschenzüge Kräfte umlenken und verkleinern."
+        gradeBand: "9-10"
+        requires: [kraft-darstellen]
+      # NEU. NW IF7 („Goldene Regel der Mechanik“, KLP 2019 S. 36-37; SiLP 9.3, Jg 9); HE s2 („Kraftwandler“, KC 2011 S. 35). KMK und BY nennen sie nicht
+      # requires hebel, rollen-flaschenzug: Die Regel verallgemeinert, was Hebel und Rolle zeigen: kleinere Kraft, längerer Weg (NW IF7 S. 36: „die Goldene Regel anhand der Kraftwandlung an einfachen Maschinen erläutern“)
+      # Ohne requires energieerhaltung (Zirkel): Der KLP begründet die Regel mit dem Erhaltungssatz (NW IF7 S. 37: „mit dem Energieerhaltungssatz begründen“; Basiskonzept Energie: „beschreibt einen Aspekt der Energieerhaltung“). Die Kante schlösse aber einen Zirkel Energie ↔ Mechanik in 9-10 (lageenergie-berechnen → gewichtskraft-berechnen); im Strang Energie stünde der Baustein mit lauter Nachbarn der Mechanik (KD-23). Das iCan verlangt nur den Zusammenhang Kraft und Weg; SiLP 9.3 lehrt die Regel vor der Energieerhaltung (SiLP 9.4: „Energieerhaltung erst hier“). Siehe auch: energieerhaltung
+      - id: goldene-regel
+        name: { de: "Goldene Regel der Mechanik", en: "Golden rule of mechanics" }
+        iCan: "Ich kann erklären, warum man an Kraft spart, aber an Weg zahlt."
+        gradeBand: "9-10"
+        requires: [hebel, rollen-flaschenzug]
 
   - id: elektromagnetische-strahlung
     name: { de: Elektromagnetische Strahlung, en: Electromagnetic radiation }
