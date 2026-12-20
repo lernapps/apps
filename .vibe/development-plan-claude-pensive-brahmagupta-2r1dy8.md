@@ -174,6 +174,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - #514: https://github.com/lernapps/geschichte-absolutismus/pull/1 – 7 Seiten, check ohne Fehler, 2 Prüfer. Offen: Mémoires-Zitat, Ämterkauf, Heerzahlen ungeprüft.
 
+- #515: https://github.com/lernapps/geschichte-aufklaerung-revolution/pull/1 – 16 Seiten, check grün, 2 Prüfer. Offen: Karte grob, Selbsteinschätzung fehlt.
+
 ### Funde für Sammel-Issues (noch nicht angelegt)
 - app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
 - app-templates/tooling: Glossarbegriff nur einmal je App definierbar (Hinweis in Skill/Doku?) – #497.
