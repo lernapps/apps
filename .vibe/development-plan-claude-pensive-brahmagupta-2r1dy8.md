@@ -178,6 +178,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - #516: https://github.com/lernapps/geschichte-industrialisierung/pull/1 – 10 Seiten, check ohne Fehler, 2 Prüfer. Offen: Streckeneröffnungen/Zahlen, EN fachlich.
 
+- #519: https://github.com/lernapps/geschichte-erster-weltkrieg/pull/1 – 12 Seiten, check ohne Fehler, 2 Prüfer. Offen: Selbsteinschätzung, Kartengrenzen grob, keine echte französische Quelle.
+
 ### Funde für Sammel-Issues (noch nicht angelegt)
 - app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
 - app-templates/tooling: Glossarbegriff nur einmal je App definierbar (Hinweis in Skill/Doku?) – #497.
