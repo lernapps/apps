@@ -209,6 +209,9 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - G-01 Maßstab gross: nahe Marken (476/622–732/1095–1453) verschmelzen; „heute“ bei 360 px angeschnitten – #508.
 - app-templates: Lizenzetikett überdeckt Bildecken bei labelled-figure; ordering-Rückmeldung bei unverändertem Prüfen missverständlich – #508.
 - Mensch 20.12.: `publish-repos-geschichte.sh` geschrieben (48c9d1e, Fix e9d363d).
+- G-02 (#507): Orte bei 360 px nur als Liste, Punkte ohne Namen; Kürzel je Stand nicht eindeutig; dicker Rand „neu“ unerklärt (Legende).
+- G-01 (#507): Schrift bei 360 px sehr klein, Ereignisse im selben Abschnitt klumpen, „≈“ ohne Erklärung.
+- Nachtrag 3 Nacharbeit: ~350 Übungen umgebaut; Prüfskript scan-trivial-exercises.py (e5fc7e8) → 0 echte Treffer.
 - Proxy: Wikimedia Commons 429 aus Sessions → eigene SVG statt Originalbildern.
 
 ## Explore
