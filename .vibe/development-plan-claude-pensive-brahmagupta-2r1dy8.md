@@ -193,6 +193,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - #508: https://github.com/lernapps/geschichte-religionen-mittelalter/pull/1 – 13 Seiten, check ohne Fehler, 2 Prüfer. Offen: Nacherzählungen gegen Originale, hebräische Chroniken 1096.
 
+- #507: https://github.com/lernapps/geschichte-frankenreich/pull/1 – 8 Seiten, check ohne Funde, 2 Prüfer, Nachtrag 3 beachtet. Offen: Quellenwortlaut; Plan-Checkpoint Musterseite (Freigabe Mensch).
+
 ### Funde für Sammel-Issues (noch nicht angelegt)
 - app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
 - app-templates/tooling: Glossarbegriff nur einmal je App definierbar (Hinweis in Skill/Doku?) – #497.
