@@ -176,6 +176,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - #515: https://github.com/lernapps/geschichte-aufklaerung-revolution/pull/1 – 16 Seiten, check grün, 2 Prüfer. Offen: Karte grob, Selbsteinschätzung fehlt.
 
+- #516: https://github.com/lernapps/geschichte-industrialisierung/pull/1 – 10 Seiten, check ohne Fehler, 2 Prüfer. Offen: Streckeneröffnungen/Zahlen, EN fachlich.
+
 ### Funde für Sammel-Issues (noch nicht angelegt)
 - app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
 - app-templates/tooling: Glossarbegriff nur einmal je App definierbar (Hinweis in Skill/Doku?) – #497.
@@ -188,6 +190,7 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - Konto: Wochenlimit (seven_day) meldet allowed_warning (18.12. 16:03).
 - tooling: pre-push läuft nur mit Node 22 (CI Node 26 ungeprüft) – #512.
 - G-01: Balkenname (`.zs-balkenname`, nowrap) läuft bei Abschnitt nahe rechtem Rand über (360 px) – #515.
+- app-templates: `explainer-tutor-select` auf jeder Seite breiter als 360 px – #516.
 - Proxy: Wikimedia Commons 429 aus Sessions → eigene SVG statt Originalbildern.
 
 ## Explore
