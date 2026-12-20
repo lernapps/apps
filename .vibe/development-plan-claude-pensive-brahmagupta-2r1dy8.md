@@ -176,6 +176,7 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - G-03: Verben außerhalb der festen Liste nur über Props; `weg` verlangt `{de,en}` – #511.
 - Konto: Wochenlimit (seven_day) meldet allowed_warning (18.12. 16:03).
 - tooling: pre-push läuft nur mit Node 22 (CI Node 26 ungeprüft) – #512.
+- G-01: Balkenname (`.zs-balkenname`, nowrap) läuft bei Abschnitt nahe rechtem Rand über (360 px) – #515.
 - Proxy: Wikimedia Commons 429 aus Sessions → eigene SVG statt Originalbildern.
 
 ## Explore
