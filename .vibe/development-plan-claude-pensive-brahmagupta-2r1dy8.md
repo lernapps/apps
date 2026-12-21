@@ -229,6 +229,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - 07:22: #523 PR https://github.com/lernapps/geschichte-holocaust/pull/1 (app+preview grün, 7 Seiten, 17 Übungen; Scan 1 Treffer = Fehlalarm). Offen: Bildrechte Anne Frank Stichting/HU, Stolperstein/Mahnmal/Kennkarte fehlen. #527 hängt am Plan-Checkpoint „confirm the plan“ (Auto-Modus: Ja nur vom Menschen) → Mensch gefragt.
 
+- 07:26: #525 PR https://github.com/lernapps/geschichte-kalter-krieg/pull/1 (app grün, preview hängt – privat; Scan 1 Fehlalarm). #522 Zeugnisse geliefert: Black Book voll, drei weitere nur Kurzzitat § 51, Stalingrad-Brief „Echtheit umstritten“. Inkremente gestartet: #517 Kap. 4, #518 Kap. 2 (Branch increment/9-10, PR → main).
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
