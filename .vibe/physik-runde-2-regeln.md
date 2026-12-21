@@ -21,6 +21,8 @@ Diese Regeln ergänzen die AGENTS.md der App und die `lernapps-*`-Skills. Bei Wi
 - Optionen sind ähnlich lang und grammatisch gleich gebaut. Die richtige steht an wechselnden Stellen. Distraktoren sind echte Fehlvorstellungen der Stufe.
 - Die Rückmeldung nennt Fehler und Weg, nie das Ergebnis.
 - Seed-Bereiche mischen die Fälle; kein Pool unter 67 verschiedenen Aufgaben, wo der Generator mehr hergibt.
+- Jede Falle lehrt die Seite vorher. Schwerer heißt: Die Übung braucht einen Gedanken der Seite, nicht einen Trick, den die Seite nie zeigt. Fehlt der Gedanke, kommt ein kurzer Block auf die Seite, oder die Falle fliegt raus. (Nachtrag 11:34)
+- Mehrere naive Löser je Generator sind erlaubt (Alltag, Dreisatz …). Jeder liegt einzeln bei ≥ 70 % falsch. (Nachtrag 11:34)
 - Keine trivialen Übungen. Zu leicht ist: „Wer ist älter: 1950 oder 2000 geboren?“
 - Animationen laufen in Echtzeit (Takt 2 s = 2 s).
 
