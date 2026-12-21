@@ -70,8 +70,8 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Explore |
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Plan ok, baut Musterseite |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | Plan ok, baut Musterseite |
-| physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | Recherche ok |
-| physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | Explore |
+| physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | Plan ok, baut Musterseite |
+| physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | Recherche ok |
 
 ## Code
 ### Phase Entrance Criteria
@@ -90,6 +90,8 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 11:39 physik-radioaktivitaet, Plan: Ja. Musterseite kernspaltung; Satz zu Regelstäben/Wasser nur für Leichtwasserreaktoren, Fachprüfung bestätigt.
+- 11:39 physik-licht, Recherche: Ja. loch-drei weg nur ohne Verweise; naive Löser auch für Gitter-Aufgaben; Legende der Linienarten im Leitfaden; Radiogruppen-Bug mit Test.
 - 11:38 physik-strahlung-klima, Plan: Ja. Übungswerte ≠ Rechenbeispiel; Konto-Bild auch beim Treibhauseffekt.
 - 11:37 physik-elektrizitaet-9-10, Plan: Ja. Musterseite = ladung Seite 1; material-pruefen nicht allein über Material lösbar.
 - 11:37 elektrizitaet, Plan: Ja. Musterseite = spannungsquellen nach Slice 1 (einheitliches Aussehen); alle betroffenen Komponenten bei 360 px prüfen.
