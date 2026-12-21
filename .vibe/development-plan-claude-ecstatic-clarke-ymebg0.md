@@ -70,7 +70,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Plan ok, baut Musterseite |
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Plan ok, baut Musterseite |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | Plan ok, baut Musterseite |
-| physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | Plan ok, baut Musterseite |
+| physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | Musterseite ok, baut Rest |
 | physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | Plan ok, baut Musterseite |
 
 ## Code
@@ -91,6 +91,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 12:10 physik-radioaktivitaet, Musterseite kernspaltung: Ja (selbst gebaut, 360 px angesehen). Doppelung im Text, Moderator-Option zu wörtlich, unnötige Protonenzahl prüfen.
 - 12:03 physik-bewegung-kraft, Musterseite messen/strecke-zeit: Ja, vorläufig (Bilder noch nicht gepusht, offen: selbst ansehen). Rest „Ablesen ist der Baustein“ nur für messen.
 - 11:58 physik-elektrizitaet-9-10, Musterseite ladung/elektrische-ladung: Ja (1280-Bild selbst angesehen). Verweis „e erklärt der nächste Abschnitt“ durch halben Satz ersetzen.
 - 11:54 physik-magnete, Plan: Ja. Musterseite permanentmagnete nach Grundlage-Slice.
@@ -111,6 +112,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - 11:33 physik-energie, Recherche: Ja. IDs bleiben, aber alter gespeicherter Stand darf die Seite nicht brechen; Torf nur mit Quelle; Masse/Tempo nur im Bild.
 
 ### Funde
+- app-templates: Zuordnungs-Auswahl (match, Runtime-select) wird bei 360 px abgeschnitten, wenn rechte Seiten lang sind. (physik-radioaktivitaet)
 - Tooling: Überlappungs-Skript `.vibe/werkzeug/ueberlappung.mjs` in physik-bewegung-kraft (Playwright, alle ?id=1..67, SVG-Text-Überlappung, liest lernapps-pages.json). Kandidat für `lernapps screenshots`/check.
 - Tooling (lernapps-learner-check / Tutor): Tipps verweisen auf Abschnitt „Erklärung“, obwohl Abschnitte eigene Titel haben. Laientester melden das. (physik-elektrizitaet-9-10)
 
