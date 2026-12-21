@@ -67,7 +67,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Plan ok, baut Musterseite |
 | elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Plan ok, baut Musterseite |
 | physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | Plan ok, baut Musterseite |
-| physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Explore |
+| physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Recherche ok |
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Plan ok, baut Musterseite |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | Plan ok, baut Musterseite |
 | physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | Plan ok, baut Musterseite |
@@ -90,6 +90,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 11:53 physik-magnete, Recherche: Ja. Fach- und Anzeigefehler zuerst; fremde Begriffe einführen oder ersetzen; Geschichte erklärt die Bedienung.
 - 11:40 physik-licht, Plan: Ja. Schatten dunkel/hell gefüllt statt schraffiert/gepunktet; Faser mit 4 Antworten; Sub-Agenten nur mit fertigem Leitfaden.
 - 11:39 physik-radioaktivitaet, Plan: Ja. Musterseite kernspaltung; Satz zu Regelstäben/Wasser nur für Leichtwasserreaktoren, Fachprüfung bestätigt.
 - 11:39 physik-licht, Recherche: Ja. loch-drei weg nur ohne Verweise; naive Löser auch für Gitter-Aufgaben; Legende der Linienarten im Leitfaden; Radiogruppen-Bug mit Test.

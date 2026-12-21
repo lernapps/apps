@@ -19,7 +19,7 @@ Diese Regeln ergänzen die AGENTS.md der App und die `lernapps-*`-Skills. Bei Wi
 - Gibt es eine Zeichnung, liest man die Werte dort ab. Im Aufgabentext steht keine Zahl, die in der Zeichnung steht.
 - Messgeräte haben Zeiger und Skala, keine Digitalanzeige.
 - Optionen sind ähnlich lang und grammatisch gleich gebaut. Die richtige steht an wechselnden Stellen. Distraktoren sind echte Fehlvorstellungen der Stufe.
-- Die Rückmeldung nennt Fehler und Weg, nie das Ergebnis.
+- Die Rückmeldung nennt Fehler und Weg, nie das Ergebnis. Auch nicht verdeckt: Bei wenigen Antworten verrät „das Gegenteil der gewählten Antwort“ die Lösung. (Nachtrag 11:53, aus physik-magnete)
 - Seed-Bereiche mischen die Fälle; kein Pool unter 67 verschiedenen Aufgaben, wo der Generator mehr hergibt.
 - Jede Falle lehrt die Seite vorher. Schwerer heißt: Die Übung braucht einen Gedanken der Seite, nicht einen Trick, den die Seite nie zeigt. Fehlt der Gedanke, kommt ein kurzer Block auf die Seite, oder die Falle fliegt raus. (Nachtrag 11:34)
 - Mehrere naive Löser je Generator sind erlaubt (Alltag, Dreisatz …). Jeder liegt einzeln bei ≥ 70 % falsch. (Nachtrag 11:34)
