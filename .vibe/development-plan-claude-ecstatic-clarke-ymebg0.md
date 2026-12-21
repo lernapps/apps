@@ -64,7 +64,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 ### Session-Tabelle
 | App | Session | Issue | Stand |
 |---|---|---|---|
-| physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Explore |
+| physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Recherche ok |
 | elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Explore |
 | physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | Explore |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Explore |
@@ -90,6 +90,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 11:34 physik-bewegung-kraft, Recherche: Ja. Jeder naive Löser einzeln ≥ 70 % falsch; jede Falle muss die Seite lehren; Lichtschranke als Zeigeruhr mit Hinweis.
 - 11:33 physik-energie, Recherche: Ja. IDs bleiben, aber alter gespeicherter Stand darf die Seite nicht brechen; Torf nur mit Quelle; Masse/Tempo nur im Bild.
 
 ### Funde
