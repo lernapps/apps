@@ -220,6 +220,9 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - 06:30: Plan-Hook lehnt Commits ab (Platzhalter `<archetype>` im Gerüst-Commit). Meine Korrektur (Plandatei entfernen, force-push) vom Auto-Modus gesperrt → Mensch gefragt. Lösung von #525 ohne Umgehung: Platzhalterzeilen stehen lassen und abhaken, echte mit `plan add`. In Nachtrag 5 aufgenommen; Frage an Mensch erledigt. Fund tooling: init-Plan mit `<archetype>` in Aufgabentexten kollidiert mit `changedPlanTasks` (Filter nur Zeilen, die mit `<` beginnen).
 
+- 06:47: #520 Verfassungsschaubild 6d07cae → Vorlage G-03 (mit `partikel`, Ordner weimar/) 7c897b3. Mensch: eigene Diagramme ok.
+- 06:50: #521 gestartet session_016NmpwdbbSB4hjNo4Lv34SB (5 laufen). #524 startet, sobald #520 PR fertig.
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
