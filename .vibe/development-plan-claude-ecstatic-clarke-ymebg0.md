@@ -66,7 +66,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 |---|---|---|---|
 | physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Plan ok, baut Musterseite |
 | elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Plan ok, baut Musterseite |
-| physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | Plan ok, baut Musterseite |
+| physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | Musterseite ok, baut Rest |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Plan ok, baut Musterseite |
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Plan ok, baut Musterseite |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | Plan ok, baut Musterseite |
@@ -90,6 +90,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 11:58 physik-elektrizitaet-9-10, Musterseite ladung/elektrische-ladung: Ja (1280-Bild selbst angesehen). Verweis „e erklärt der nächste Abschnitt“ durch halben Satz ersetzen.
 - 11:54 physik-magnete, Plan: Ja. Musterseite permanentmagnete nach Grundlage-Slice.
 - 11:53 physik-magnete, Recherche: Ja. Fach- und Anzeigefehler zuerst; fremde Begriffe einführen oder ersetzen; Geschichte erklärt die Bedienung.
 - 11:40 physik-licht, Plan: Ja. Schatten dunkel/hell gefüllt statt schraffiert/gepunktet; Faser mit 4 Antworten; Sub-Agenten nur mit fertigem Leitfaden.
@@ -108,6 +109,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - 11:33 physik-energie, Recherche: Ja. IDs bleiben, aber alter gespeicherter Stand darf die Seite nicht brechen; Torf nur mit Quelle; Masse/Tempo nur im Bild.
 
 ### Funde
+- Tooling (lernapps-learner-check / Tutor): Tipps verweisen auf Abschnitt „Erklärung“, obwohl Abschnitte eigene Titel haben. Laientester melden das. (physik-elektrizitaet-9-10)
 
 ## Commit
 ### Phase Entrance Criteria

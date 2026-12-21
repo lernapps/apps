@@ -27,6 +27,9 @@ Diese Regeln ergänzen die AGENTS.md der App und die `lernapps-*`-Skills. Bei Wi
 - Keine trivialen Übungen. Zu leicht ist: „Wer ist älter: 1950 oder 2000 geboren?“
 - Animationen laufen in Echtzeit (Takt 2 s = 2 s).
 
+- Tipps und Rückmeldungen nennen einen Abschnitt mit seinem echten Titel, nie „die Erklärung“. (Nachtrag 11:58)
+- Zahlenfelder lesen auch „6 e“, „+6“, „−2“ (Minuszeichen U+2212) und Komma. (Nachtrag 11:58)
+
 ## Prüfen
 
 - Jede geänderte Komponente bei 360 px mit 5 Seeds ansehen: nichts überlappt.
