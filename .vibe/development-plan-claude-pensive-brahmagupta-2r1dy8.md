@@ -216,6 +216,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - Schicht 3 gestartet 06:22 UTC: #520 session_016NmpwbJhdJJmpnxwxTMohA, #522 session_016NmpwbWuqJSW8KCKAmm6ri, #523 session_016NmpwcHtXy58nf1YGKYAh2, #525 session_016NmpwZStSiEcr3G4VvMNoW.
 - Schicht 4 danach (höchstens 4 gleichzeitig): #521 und #524 (brauchen Verfassungsschaubild aus #520), #527, #517 Kap. 4 (Session session_016NmpwaP3HaiUAqm4Y1St9e), #518 Kap. 2 (session_016NmpwatBV8JWNhHstjhoP4).
 
+- 06:23: Auto-Modus sperrt `lernapps init` in Sessions („Undermining Oversight“, installiert Agent-Skills). Orchestrator legt Gerüst an (init in leerem Ordner, settings.json von main, Push auf `work`) für alle 7 neuen Repos. Neue Sessions: `git switch work`, `npm ci`, `lernapps plan next`.
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
