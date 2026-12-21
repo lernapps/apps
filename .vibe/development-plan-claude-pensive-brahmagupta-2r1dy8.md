@@ -225,6 +225,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - 07:10: #520 PR https://github.com/lernapps/geschichte-weimarer-republik/pull/1 (app grün, preview hängt – Repo privat). Scan 3 Treffer (urteil-final, putsch-scheitert, urteil-ruhe) → an Session. G-02 Ländergebiete aus #525 → Vorlage ba2140d. #524 gestartet session_016NmpwdvNHVLZFPx9f8krmK.
 
+- 07:18: #520 Scan nach Fix 0 Treffer (932bfe3). #522 PR https://github.com/lernapps/geschichte-zweiter-weltkrieg/pull/1 (app+preview grün, Scan 0); offen: Zeugnisse im Wortlaut, Zahlenquellen, Plandatei → an Session. #527 gestartet session_016NmpwZg2E4b9CcDEG7FnMn.
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
