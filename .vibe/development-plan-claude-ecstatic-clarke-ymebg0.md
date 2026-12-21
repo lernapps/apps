@@ -117,6 +117,8 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - 11:33 physik-energie, Recherche: Ja. IDs bleiben, aber alter gespeicherter Stand darf die Seite nicht brechen; Torf nur mit Quelle; Masse/Tempo nur im Bild.
 
 ### Funde
+- app-templates: generated mit compare: order – ist die gemischte Startreihenfolge schon die Lösung, meldet „Prüfen“ „Bringe zuerst die Einträge in die richtige Reihenfolge“. (physik-strahlung-klima)
+- Apps: eigene Übungskomponenten mit `:disabled="checked"` sperren auch nach falscher Antwort; nur nach richtiger sperren. (physik-strahlung-klima, an alle gemeldet)
 - app-templates: Zuordnungs-Auswahl (match, Runtime-select) wird bei 360 px abgeschnitten, wenn rechte Seiten lang sind. (physik-radioaktivitaet)
 - Tooling: Überlappungs-Skript `.vibe/werkzeug/ueberlappung.mjs` in physik-bewegung-kraft (Playwright, alle ?id=1..67, SVG-Text-Überlappung, liest lernapps-pages.json). Kandidat für `lernapps screenshots`/check.
 - Tooling (lernapps-learner-check / Tutor): Tipps verweisen auf Abschnitt „Erklärung“, obwohl Abschnitte eigene Titel haben. Laientester melden das. (physik-elektrizitaet-9-10)
