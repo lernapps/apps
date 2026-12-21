@@ -65,12 +65,12 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | App | Session | Issue | Stand |
 |---|---|---|---|
 | physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Recherche ok |
-| elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Explore |
-| physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | Explore |
+| elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Recherche ok |
+| physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | Recherche ok |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Explore |
-| physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Recherche ok |
+| physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Plan ok, baut Musterseite |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | Explore |
-| physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | Explore |
+| physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | Recherche ok |
 | physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | Explore |
 
 ## Code
@@ -90,6 +90,10 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 11:35 elektrizitaet, Recherche: Ja. Skalenzeiger überall; Perlen = „Strom“ in technischer Stromrichtung, nie „Elektronen“ (Abstimmung mit 9-10); Batterie-Schaltzeichen.
+- 11:35 physik-elektrizitaet-9-10, Recherche: Ja. Übungs-IDs bleiben (guess der Session verworfen); feste Zahlen als generated; Elektronen-Lupe zeigt Übergang zur technischen Stromrichtung.
+- 11:35 physik-energie, Plan: Ja. Werte in der Zeichnung, nicht im Bildtitel.
+- 11:35 physik-radioaktivitaet, Recherche: Ja. Tabellenwert nur als Zutat, die Übung braucht einen Gedanken der Seite.
 - 11:34 physik-bewegung-kraft, Recherche: Ja. Jeder naive Löser einzeln ≥ 70 % falsch; jede Falle muss die Seite lehren; Lichtschranke als Zeigeruhr mit Hinweis.
 - 11:33 physik-energie, Recherche: Ja. IDs bleiben, aber alter gespeicherter Stand darf die Seite nicht brechen; Torf nur mit Quelle; Masse/Tempo nur im Bild.
 
