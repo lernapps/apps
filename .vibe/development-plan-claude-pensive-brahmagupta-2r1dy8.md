@@ -231,6 +231,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - 07:26: #525 PR https://github.com/lernapps/geschichte-kalter-krieg/pull/1 (app grün, preview hängt – privat; Scan 1 Fehlalarm). #522 Zeugnisse geliefert: Black Book voll, drei weitere nur Kurzzitat § 51, Stalingrad-Brief „Echtheit umstritten“. Inkremente gestartet: #517 Kap. 4, #518 Kap. 2 (Branch increment/9-10, PR → main).
 
+- 07:37: #521 PR https://github.com/lernapps/geschichte-ns-diktatur/pull/1 (app grün). Scan 3 Treffer (sopade-schluss, grundgesetz, leuschner-weg „20. Juli“) + WRV/GG-Wortlaut aus Gedächtnis + Opfer zuerst → an Session. Bilder/Texte geliefert für #527, #517 Kap. 4, #518 Kap. 2 (Texte).
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
