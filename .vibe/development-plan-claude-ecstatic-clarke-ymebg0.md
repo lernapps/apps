@@ -92,6 +92,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 22:18 Statusabfrage Owner: Alle 8 Sessions seit 15:23-17:18 UTC still (status failed, wieder vermutlich Nutzungslimit). bewegung-kraft hat runde-2 nie gepusht (Arbeit nur im Container, Sub-Agent C allein ~59 USD bisher). PRs offen: magnete#3, strahlung-klima#3. Nicht geweckt: wartet auf Entscheidung des Owners zur Parallelität.
 - 16:22 elektrizitaet, Musterseite spannungsquellen: Ja (Bilder angesehen, ziel nachgerechnet). Pflicht: Messwerte als versteckter Text für Screenreader (SVG war aria-hidden, Text nur „Lies am Zeiger ab“).
 - 16:15 physik-licht, Musterseite strahlen/geradlinige-lichtausbreitung: Ja (Screenshots angesehen, 4 Zeichnungen nachgerechnet).
 - 16:08 physik-magnete, Musterseite permanentmagnete: Ja (selbst gebaut, 360 px). Fachfehler Löffel-Aufgabe (Edelstahl enthält Fe/Ni) zuerst beheben.
