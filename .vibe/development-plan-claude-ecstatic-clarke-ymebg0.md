@@ -65,8 +65,8 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | App | Session | Issue | Stand |
 |---|---|---|---|
 | physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Plan ok, baut Musterseite |
-| elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Recherche ok |
-| physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | Recherche ok |
+| elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Plan ok, baut Musterseite |
+| physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | Plan ok, baut Musterseite |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Explore |
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Plan ok, baut Musterseite |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | Recherche ok |
@@ -90,6 +90,8 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 11:37 physik-elektrizitaet-9-10, Plan: Ja. Musterseite = ladung Seite 1; material-pruefen nicht allein über Material lösbar.
+- 11:37 elektrizitaet, Plan: Ja. Musterseite = spannungsquellen nach Slice 1 (einheitliches Aussehen); alle betroffenen Komponenten bei 360 px prüfen.
 - 11:36 physik-bewegung-kraft, Plan: Ja. Sub-Agenten B/C/D bekommen die Komponentenliste der Musterseite; nach dem Zusammenführen alle Prüfungen über die ganze App.
 - 11:36 physik-strahlung-klima, Recherche: Ja. Test „keine konstante Antwort > 30 %“; 2-Antwort-Aufgaben vermeiden; Quellen für UV/Röntgen durch Fachprüfung.
 - 11:35 elektrizitaet, Recherche: Ja. Skalenzeiger überall; Perlen = „Strom“ in technischer Stromrichtung, nie „Elektronen“ (Abstimmung mit 9-10); Batterie-Schaltzeichen.
