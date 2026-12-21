@@ -68,7 +68,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Explore |
 | physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | Explore |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Explore |
-| physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Explore |
+| physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Recherche ok |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | Explore |
 | physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | Explore |
 | physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | Explore |
@@ -90,6 +90,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 11:33 physik-energie, Recherche: Ja. IDs bleiben, aber alter gespeicherter Stand darf die Seite nicht brechen; Torf nur mit Quelle; Masse/Tempo nur im Bild.
 
 ### Funde
 

@@ -31,6 +31,7 @@ Diese Regeln ergänzen die AGENTS.md der App und die `lernapps-*`-Skills. Bei Wi
 - Laientest gleich nach der ersten überarbeiteten Seite jedes Kapitels, nicht erst am Ende.
 - LLM-Laientester lösen viel durch Nachdenken. Ein Rest bleibt; er wird pro Aufgabe im Bericht begründet.
 - Seiten-IDs, URLs und Tutorregeln bleiben gleich (bestehende Links und Fortschritt der Lernenden).
+- Übungs-IDs bleiben, auch wenn die Art einer Übung wechselt. Dann prüfen: Ein gespeicherter Stand der alten Art bricht die Seite nicht. (Nachtrag 11:33, aus physik-energie)
 
 ## Ablauf und Rechte
 
