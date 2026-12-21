@@ -218,6 +218,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - 06:23: Auto-Modus sperrt `lernapps init` in Sessions („Undermining Oversight“, installiert Agent-Skills). Orchestrator legt Gerüst an (init in leerem Ordner, settings.json von main, Push auf `work`) für alle 7 neuen Repos. Neue Sessions: `git switch work`, `npm ci`, `lernapps plan next`.
 
+- 06:30: Plan-Hook lehnt Commits ab (Platzhalter `<archetype>` im Gerüst-Commit). Meine Korrektur (Plandatei entfernen, force-push) vom Auto-Modus gesperrt → Mensch gefragt. Lösung von #525 ohne Umgehung: Platzhalterzeilen stehen lassen und abhaken, echte mit `plan add`. In Nachtrag 5 aufgenommen; Frage an Mensch erledigt. Fund tooling: init-Plan mit `<archetype>` in Aufgabentexten kollidiert mit `changedPlanTasks` (Filter nur Zeilen, die mit `<` beginnen).
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
