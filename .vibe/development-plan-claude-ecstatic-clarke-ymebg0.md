@@ -64,14 +64,14 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 ### Session-Tabelle
 | App | Session | Issue | Stand |
 |---|---|---|---|
-| physik-bewegung-kraft | – | #2 | offen |
-| elektrizitaet | – | – | offen |
-| physik-elektrizitaet-9-10 | – | #2 | offen |
-| physik-magnete | – | – | offen |
-| physik-energie | – | #2 | offen |
-| physik-strahlung-klima | – | – | offen |
-| physik-radioaktivitaet | – | #2 | offen |
-| physik-licht | – | #2 | offen |
+| physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Explore |
+| elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Explore |
+| physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | Explore |
+| physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Explore |
+| physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Explore |
+| physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | Explore |
+| physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | Explore |
+| physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | Explore |
 
 ## Code
 ### Phase Entrance Criteria
@@ -79,10 +79,19 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - Auftrag je App und Reihenfolge sind festgelegt.
 
 ### Tasks
-- [ ] *To be added when this phase becomes active*
+- [ ] Checkpoints der 8 Sessions beantworten (Recherche, Plan, Musterseite); Antworten hier unter „Antworten des Orchestrators“ vermerken
+- [ ] Regeln, die alle betreffen, in `.vibe/physik-runde-2-regeln.md` ergänzen und einmal an alle senden
+- [ ] Funde an Vorlage, Werkzeug, Karte sammeln (Abschnitt „Funde“)
+- [ ] 8 PRs grün: Owner um Merge-Freigabe bitten
+- [ ] Nach Freigabe: mergen (Squash, `-f sha=<head>`), Pages-Lauf abwarten, Apps live prüfen
+- [ ] PR in lernapps/tooling: naiver Löser je Generator, fremder Laientest, Komponente einführen, nichts Ungenutztes
 
 ### Completed
-*None yet*
+- [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
+
+### Antworten des Orchestrators
+
+### Funde
 
 ## Commit
 ### Phase Entrance Criteria
