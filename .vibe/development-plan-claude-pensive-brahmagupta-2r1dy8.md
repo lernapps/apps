@@ -235,6 +235,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - 07:47: #521 Scan-Fix b1f8335, WRV/GG-Wortlaute + Aronstein (eine Quelle) geliefert. #524 PR https://github.com/lernapps/geschichte-neubeginn-und-teilung/pull/1 (app grün, Scan 0); Zitate aus Gedächtnis entfernen, Wortlaute + sowjetische Quelle bestellen → an Session.
 
+- 08:04: #522 Zeugnisse eingebaut (d52683a, grün). #521 Lieferung 3 eingebaut (46636db). #524 Übungen und Nacherzählungen (44dfbf0), Wortlaute liegen bereit. #518 Kap. 2 PR https://github.com/lernapps/geschichte-imperialismus/pull/2 (app+preview grün, Scan 0 echte Treffer).
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
