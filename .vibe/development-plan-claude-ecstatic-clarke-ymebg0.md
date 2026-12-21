@@ -66,7 +66,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | App | Session | Issue | Stand |
 |---|---|---|---|
 | physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Musterseite ok (vorläufig), baut Rest |
-| elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Plan ok, baut Musterseite |
+| elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Musterseite ok, baut Rest |
 | physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | Musterseite ok, baut Rest |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Musterseite ok, baut Rest |
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Plan ok, baut Musterseite |
@@ -92,6 +92,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 16:22 elektrizitaet, Musterseite spannungsquellen: Ja (Bilder angesehen, ziel nachgerechnet). Pflicht: Messwerte als versteckter Text für Screenreader (SVG war aria-hidden, Text nur „Lies am Zeiger ab“).
 - 16:15 physik-licht, Musterseite strahlen/geradlinige-lichtausbreitung: Ja (Screenshots angesehen, 4 Zeichnungen nachgerechnet).
 - 16:08 physik-magnete, Musterseite permanentmagnete: Ja (selbst gebaut, 360 px). Fachfehler Löffel-Aufgabe (Edelstahl enthält Fe/Ni) zuerst beheben.
 - 16:09 Sieben Sessions brachen 11:12-11:21 UTC am 5-Stunden-Nutzungslimit des Kontos ab (Reset 14:40 UTC). Alle per Nachricht geweckt, mit Auftrag: nach jedem Schritt committen und pushen.
@@ -117,6 +118,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - 11:33 physik-energie, Recherche: Ja. IDs bleiben, aber alter gespeicherter Stand darf die Seite nicht brechen; Torf nur mit Quelle; Masse/Tempo nur im Bild.
 
 ### Funde
+- Tooling (Regel accessible / learner-check): Werte nur in der Zeichnung + SVG aria-hidden sperrt Screenreader aus. Ein Check, der Zeichnungen in Übungen ohne Textalternative findet, fehlt. (elektrizitaet)
 - app-templates: generated mit compare: order – ist die gemischte Startreihenfolge schon die Lösung, meldet „Prüfen“ „Bringe zuerst die Einträge in die richtige Reihenfolge“. (physik-strahlung-klima)
 - Apps: eigene Übungskomponenten mit `:disabled="checked"` sperren auch nach falscher Antwort; nur nach richtiger sperren. (physik-strahlung-klima, an alle gemeldet)
 - app-templates: Zuordnungs-Auswahl (match, Runtime-select) wird bei 360 px abgeschnitten, wenn rechte Seiten lang sind. (physik-radioaktivitaet)

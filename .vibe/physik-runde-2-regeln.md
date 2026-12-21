@@ -18,6 +18,7 @@ Diese Regeln ergänzen die AGENTS.md der App und die `lernapps-*`-Skills. Bei Wi
 - **Statische Übungen** (choice, order, match …) prüft der fremde Laientest. Was er ohne Seite löst, wird schwerer oder fliegt raus. Ein Rest bleibt nur mit Begründung je Aufgabe im Bericht.
 - Gibt es eine Zeichnung, liest man die Werte dort ab. Im Aufgabentext steht keine Zahl, die in der Zeichnung steht.
 - Messgeräte haben Zeiger und Skala, keine Digitalanzeige.
+- Werte nur in der Zeichnung gilt für Sehende. Screenreader bekommen dieselben Angaben als visuell versteckten Text (Regel `accessible`): Zeigerstand mit Skala, Längen, Spannungen, Beschriftungen. Eine Zeichnung mit `aria-hidden` ohne solchen Text sperrt blinde Lernende aus. (Nachtrag 16:22, aus elektrizitaet)
 - Optionen sind ähnlich lang und grammatisch gleich gebaut. Die richtige steht an wechselnden Stellen. Distraktoren sind echte Fehlvorstellungen der Stufe.
 - Die Rückmeldung nennt Fehler und Weg, nie das Ergebnis. Auch nicht verdeckt: Bei wenigen Antworten verrät „das Gegenteil der gewählten Antwort“ die Lösung. (Nachtrag 11:53, aus physik-magnete)
 - Seed-Bereiche mischen die Fälle; kein Pool unter 67 verschiedenen Aufgaben, wo der Generator mehr hergibt.
