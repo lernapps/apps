@@ -1,0 +1,100 @@
+# Development Plan: apps (claude/ecstatic-clarke-ymebg0 branch)
+
+*Generated on 2026-12-21 by Vibe Feature MCP*
+*Workflow: [epcc](https://codemcp.github.io/workflows/workflows/epcc)*
+
+## Goal
+Runde 2 der Physik-Explainer (Epic lernapps/apps#376) orchestrieren. Der Orchestrator führt, er baut keine Seiten (Skill lernlandkarte-epic). Der Owner will autonomes Arbeiten.
+
+Aufträge der Runde 2 für alle 8 Apps:
+1. Übungen aus den Issues #2 schwerer machen: Ein naiver Löser scheitert bei den meisten Seeds.
+2. Jede interaktive Komponente beim ersten Einsatz einführend erklären, nicht nur beschreiben.
+3. Komponenten durchgehend gleich nutzen: Bedienung, Begriffe, Beschriftung.
+4. Nichts zeigen, was die App nie nutzt (Beispiel: Legende „Wärme“ in physik-energie).
+5. Laientest durch einen fremden Prüfer, nicht durch den Autor.
+
+Dazu: Regeln dauerhaft in lernapps/tooling (Skills lernapps-exercise-patterns, lernapps-learner-check).
+
+Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizitaet-9-10, physik-magnete, physik-energie, physik-strahlung-klima, physik-radioaktivitaet, physik-licht.
+
+## Key Decisions
+- Workflow epcc. Owner wählt „Runde 2 orchestrieren“ und „autonom arbeiten“ (2026-12-21).
+- Diese Session läuft in der Cloud, nicht auf dem Mac des Owners. Lokale Klone und Kiro-Arbeiter aus Runde 1 stehen nicht bereit.
+- Arbeiter sind Cloud-Sessions, eine je Repo (Regel „ein Issue, ein Repo, eine Session“). Grund: eigener Container, eigene AGENTS.md, keine Konkurrenz um Platten-Kontingent.
+- Rolle: Der Owner hat Autonomie erteilt. Der Orchestrator beantwortet die Checkpoints Recherche, Plan und Musterseite in der Rolle des Menschen und vermerkt das. Den Merge nach main (= Veröffentlichen) gibt der Owner frei, gesammelt für alle Apps.
+- Gemeinsame Regeln Runde 2 stehen in `.vibe/physik-runde-2-regeln.md` (dieses Repo) und gehen wörtlich in jeden Session-Auftrag. Die dauerhafte Fassung kommt nach der Retro als PR in lernapps/tooling.
+
+## Notes
+Übergabe Runde 1 (Stand 2026-12-21 11:30):
+- Alles gemergt. Folge-Issues #2 in: bewegung-kraft, elektrizitaet-9-10, energie, radioaktivitaet, licht.
+- Ablauf: Arbeiter auf Branch `work`, PR nach main, Squash-Merge mit `-f sha=<head>`.
+- Eintrags-PR in lernapps/apps erst nach grünem Pages-Lauf.
+- In neuen Repos fehlen Ruleset und Auto-Merge (nur Owner).
+- elektrizitaet: vorher `git fetch`, der alte Klon lag 31 Commits zurück.
+- Erkenntnisse: Werte in der Zeichnung ablesen; Zeigerinstrumente; Optionen gleich lang, Distraktoren als Fehlvorstellungen; Rückmeldung ohne Ergebnis; Seed-Bereiche mischen Fälle; 360 px mit 5 Seeds; Laientest nach der ersten Seite jedes Kapitels.
+
+## Explore
+### Phase Entrance Criteria
+- Auftrag des Owners liegt vor.
+
+### Tasks
+
+### Completed
+- [x] Created development plan file
+- [x] Zugriff: alle 8 App-Repos und lernapps/tooling mit Push-Recht angehängt und geklont (/home/user/<repo>). `npm ci` läuft ohne Fehler.
+- [x] Issues #2 gelesen. Offene Folge-Issues: bewegung-kraft#2 (Ablese-, Dreisatz-, Hebel-, Tauziehen-Aufgaben; Stoppuhr mit Digitalanzeige; Überlappungen 360 px), elektrizitaet-9-10#2 (12 Transferaufgaben; Kurzschluss im Bild; Schmelzsicherung gegen LS-Schalter), energie#2 (19 Übungen, kleine Pools), radioaktivitaet#2 (13 Übungen, `bauteile` über Grammatik lösbar), licht#2 (Dreisatz-Aufgaben, fleck-marke, Blenden-Regler, Pools < 67). magnete, strahlung-klima, elektrizitaet: kein Issue #2, nur die 5 allgemeinen Punkte.
+- [x] Skills in tooling: `exercise-needs-the-page` steht in lernapps-exercise-patterns (88 Zeilen). Naiver Löser, fremder Prüfer, Komponente einführen, nichts Ungenutztes fehlen noch. lernapps-learner-check hat 46 Zeilen.
+- [x] Arbeitsweise der Apps: eigener Prozess aus AGENTS.md der App mit `lernapps plan` (Explore, Plan, Code, Commit, Checkpoints). Runde 2 = `lernapps plan new runde-2`, Branch `work`.
+- [x] Arbeitsmodell: je App eine Cloud-Session (create_session, source_url = App-Repo). Sie lädt die AGENTS.md der App. Der Orchestrator beantwortet Checkpoints per send_message.
+
+## Plan
+### Phase Entrance Criteria
+- Zugriff und Stand aller Repos sind bekannt.
+- Offene Aufträge je App sind gesammelt.
+
+### Tasks
+
+### Completed
+- [x] Gemeinsame Regeln Runde 2 geschrieben: `.vibe/physik-runde-2-regeln.md`
+- [x] Schnitt: 8 Sessions parallel, keine Schichten nötig (Runde 2 ändert nur bestehende Apps, keine neuen `requires`).
+- [x] Branch je App: `runde-2` ab `origin/main`. Der Rest-Branch `work` aus Runde 1 liegt noch auf dem Remote; ein neuer Name vermeidet Force-Push.
+- [x] Umfang elektrizitaet: Punkte 2-4 in der ganzen App, schwerere Übungen nur auf den 2 Seiten aus PR #105 und bei Laientest-Funden. (guess: Die App ist älter und groß; eine Überarbeitung aller Übungen wäre ein eigenes Vorhaben.)
+- [x] Session-Auftrag: Regeltext wörtlich, Issue #2 der App, Rückmeldeweg (send_message an die Orchestrator-Session), Checkpoints.
+
+### Session-Tabelle
+| App | Session | Issue | Stand |
+|---|---|---|---|
+| physik-bewegung-kraft | – | #2 | offen |
+| elektrizitaet | – | – | offen |
+| physik-elektrizitaet-9-10 | – | #2 | offen |
+| physik-magnete | – | – | offen |
+| physik-energie | – | #2 | offen |
+| physik-strahlung-klima | – | – | offen |
+| physik-radioaktivitaet | – | #2 | offen |
+| physik-licht | – | #2 | offen |
+
+## Code
+### Phase Entrance Criteria
+- Gemeinsame Regeln für Runde 2 stehen an einem Ort.
+- Auftrag je App und Reihenfolge sind festgelegt.
+
+### Tasks
+- [ ] *To be added when this phase becomes active*
+
+### Completed
+*None yet*
+
+## Commit
+### Phase Entrance Criteria
+- Alle App-PRs der Runde 2 sind gemergt oder als offen dokumentiert.
+
+### Tasks
+- [ ] *To be added when this phase becomes active*
+
+### Completed
+*None yet*
+
+
+
+---
+*This plan is maintained by the LLM. Tool responses provide guidance on which section to focus on and what tasks to work on.*

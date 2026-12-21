@@ -1,0 +1,42 @@
+# Physik-Explainer Runde 2: gemeinsame Regeln
+
+Epic lernapps/apps#376. Gilt für alle 8 Apps: physik-bewegung-kraft, elektrizitaet (Kl. 5-8: Punkte 2-4 in der ganzen App; Übungen schwerer auf den 2 Seiten aus PR #105 und dort, wo der Laientest es meldet. Seiten-IDs, URLs und Tutorregeln bleiben.), physik-elektrizitaet-9-10, physik-magnete, physik-energie, physik-strahlung-klima, physik-radioaktivitaet, physik-licht.
+
+Diese Regeln ergänzen die AGENTS.md der App und die `lernapps-*`-Skills. Bei Widerspruch gilt die AGENTS.md der App. Neue Erkenntnisse meldet die Session dem Orchestrator. Er ergänzt sie hier und schickt sie einmal an alle.
+
+## Auftrag (5 Punkte)
+
+1. **Schwerere Übungen.** Alle Übungen aus dem Issue #2 der App, dazu jede Übung, die der fremde Laientest als „ohne die Seite lösbar“ meldet.
+2. **Komponente einführen.** Jede interaktive Komponente wird beim ersten Einsatz in der App mit einer kleinen Geschichte eingeführt, nicht nur beschrieben. Beispiel: „Stell dir vor, ein Auto fährt an einer Kamera vorbei, die in gleichen Zeitabständen blitzt.“ Danach erst: was man sieht, was man bedient.
+3. **Komponenten gleich nutzen.** Gleiche Komponente, gleiche Bedienung, gleiche Begriffe, gleiche Beschriftung in der ganzen App. Eine Liste je Komponente in `.agents/skills/app-content/SKILL.md` hält fest: Name, Bedienung, Begriffe, Beschriftung, Seite der Einführung.
+4. **Nichts Ungenutztes.** Keine Legende, kein Regler, keine Größe, kein Begriff, den die App nie nutzt. Beispiel (Owner, physik-energie, Seite formen/lageenergie-bewegungsenergie, Block 2): Legende „Lage / Bewegung / Wärme“, obwohl die Komponente dort nie Wärme zeigt. Prüfe jede Komponente: Was sie zeigen kann, muss auf dieser Seite vorkommen.
+5. **Fremder Laientest.** Ein Sub-Agent ohne deinen Kontext prüft als Lernender (Skill `lernapps-learner-check`). Er bekommt nur Adresse, Klassenstufe und die Brief-Vorlage, keine Lösungen, keine Erklärung deiner Absicht. Ein zweiter Sub-Agent prüft fachlich. Du schreibst ihre Funde in `.vibe/laientest.md` (Abschnitt „Runde 2“) und behebst sie.
+
+## Übungen
+
+- **Naiver Löser je Generator.** Jeder generated-Generator exportiert `naiv(task)`: die Antwort ohne die Seite, also aus Alltag, Titel, der größten oder ersten Zahl, dem Raten einer Richtung. Ein Test prüft über 67 Seeds: Der naive Löser liegt bei mindestens 70 % falsch. Muster: `physik-bewegung-kraft/src/components/MessgeraetAufgabe.test.ts`.
+- **Statische Übungen** (choice, order, match …) prüft der fremde Laientest. Was er ohne Seite löst, wird schwerer oder fliegt raus. Ein Rest bleibt nur mit Begründung je Aufgabe im Bericht.
+- Gibt es eine Zeichnung, liest man die Werte dort ab. Im Aufgabentext steht keine Zahl, die in der Zeichnung steht.
+- Messgeräte haben Zeiger und Skala, keine Digitalanzeige.
+- Optionen sind ähnlich lang und grammatisch gleich gebaut. Die richtige steht an wechselnden Stellen. Distraktoren sind echte Fehlvorstellungen der Stufe.
+- Die Rückmeldung nennt Fehler und Weg, nie das Ergebnis.
+- Seed-Bereiche mischen die Fälle; kein Pool unter 67 verschiedenen Aufgaben, wo der Generator mehr hergibt.
+- Keine trivialen Übungen. Zu leicht ist: „Wer ist älter: 1950 oder 2000 geboren?“
+- Animationen laufen in Echtzeit (Takt 2 s = 2 s).
+
+## Prüfen
+
+- Jede geänderte Komponente bei 360 px mit 5 Seeds ansehen: nichts überlappt.
+- Reihenfolge: erst naiver Löser (Tests grün), dann Laientest.
+- Laientest gleich nach der ersten überarbeiteten Seite jedes Kapitels, nicht erst am Ende.
+- LLM-Laientester lösen viel durch Nachdenken. Ein Rest bleibt; er wird pro Aufgabe im Bericht begründet.
+- Seiten-IDs, URLs und Tutorregeln bleiben gleich (bestehende Links und Fortschritt der Lernenden).
+
+## Ablauf und Rechte
+
+- Plan: `npx --no -- lernapps plan new runde-2`. Ziel, Entscheidungen und Funde in der Sprache des Owners (Deutsch).
+- Checkpoints (Recherche, Plan, Musterseite): Melde sie dem Orchestrator, nicht dem Owner. Der Orchestrator antwortet in der Rolle des Owners; vermerke das bei `plan done --answer` als „(Orchestrator)“.
+- Branch `runde-2`, neu ab `origin/main`. Der alte Branch `work` aus Runde 1 bleibt unberührt. Push nur auf `runde-2`, nie auf `main`. Immer `git push origin runde-2`, nie bloß `git push`. Nie `--no-verify`.
+- Am Ende: PR `runde-2` → `main`, Checks grün, dann Checkpoint „Veröffentlichen“ an den Orchestrator. Nicht selbst mergen. Den Merge gibt der Owner frei.
+- Funde an Vorlage, Werkzeug (`lernapps/tooling`) oder Karte nicht selbst beheben. Melde sie dem Orchestrator.
+- Commits ohne Signatur, wenn GPG fehlt.
