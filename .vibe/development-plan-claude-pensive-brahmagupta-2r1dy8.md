@@ -210,6 +210,12 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - 11 Repos noch privat (Preview 404), frankenreich öffentlich aber Pages aus → Mensch soll publish-repos-geschichte.sh ohne Argumente laufen lassen.
 - Funde #510: labelled-figure-alt verrät Lösung im Übungsmaterial; Antwortreihenfolge fest; G-01 „Davor schon eingetragen“ nur als Text.
 
+### Runde 2 · Stufe 9-10 (Mensch 21.12.: „Ja, leg los“)
+- 7 Repos privat angelegt (main mit .claude/settings.json): weimarer-republik, ns-diktatur, zweiter-weltkrieg, holocaust, neubeginn-und-teilung, kalter-krieg, zwei-deutsche-staaten. publish-Skript um sie ergänzt.
+- Nachtrag 5 (app-templates konzepte/geschichte 9304897): Stufe 9-10, Inkremente auf `increment/9-10`, CI grün vor „PR fertig“, Regeln NS-Zeit/Holocaust/DDR. vorgaben in 22 Repos.
+- Schicht 3 gestartet 06:22 UTC: #520 session_016NmpwbJhdJJmpnxwxTMohA, #522 session_016NmpwbWuqJSW8KCKAmm6ri, #523 session_016NmpwcHtXy58nf1YGKYAh2, #525 session_016NmpwZStSiEcr3G4VvMNoW.
+- Schicht 4 danach (höchstens 4 gleichzeitig): #521 und #524 (brauchen Verfassungsschaubild aus #520), #527, #517 Kap. 4 (Session session_016NmpwaP3HaiUAqm4Y1St9e), #518 Kap. 2 (session_016NmpwatBV8JWNhHstjhoP4).
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.

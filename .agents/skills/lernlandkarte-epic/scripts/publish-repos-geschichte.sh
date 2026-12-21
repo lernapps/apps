@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Macht die Repositories der Geschichte-Explainer (Epic lernapps/apps#546) öffentlich und schaltet Pages ein.
 # Die Repos hat der Orchestrator privat angelegt, mit main und .claude/settings.json.
-# Aufruf: ./publish-repos-geschichte.sh            alle 17 Repos
+# Aufruf: ./publish-repos-geschichte.sh            alle 24 Repos
 #         ./publish-repos-geschichte.sh rom aegypten  nur diese (Name ohne Präfix „geschichte-“)
 #         DRY=1 ./publish-repos-geschichte.sh      zeigt nur, was passieren würde
 # Voraussetzung: gh angemeldet mit Admin-Recht in lernapps.
@@ -16,6 +16,7 @@ REPOS=(
   zeit-und-quellen griechenland steinzeit aegypten rom frankenreich religionen-mittelalter leben-im-mittelalter
   koenig-papst-fuersten neue-welten reformation absolutismus aufklaerung-revolution industrialisierung
   einheit-und-freiheit imperialismus erster-weltkrieg
+  weimarer-republik ns-diktatur zweiter-weltkrieg holocaust neubeginn-und-teilung kalter-krieg zwei-deutsche-staaten
 )
 if [[ $# -gt 0 ]]; then
   for a in "$@"; do
