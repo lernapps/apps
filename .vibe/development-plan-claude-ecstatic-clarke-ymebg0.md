@@ -64,7 +64,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 ### Session-Tabelle
 | App | Session | Issue | Stand |
 |---|---|---|---|
-| physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Plan ok, baut Musterseite |
+| physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Musterseite ok (vorläufig), baut Rest |
 | elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Plan ok, baut Musterseite |
 | physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | Musterseite ok, baut Rest |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Plan ok, baut Musterseite |
@@ -82,6 +82,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [ ] Checkpoints der 8 Sessions beantworten (Recherche, Plan, Musterseite); Antworten hier unter „Antworten des Orchestrators“ vermerken
 - [ ] Regeln, die alle betreffen, in `.vibe/physik-runde-2-regeln.md` ergänzen und einmal an alle senden
 - [ ] Funde an Vorlage, Werkzeug, Karte sammeln (Abschnitt „Funde“)
+- [ ] Bilder der Musterseite bewegung-kraft ansehen, sobald gepusht
 - [ ] 8 PRs grün: Owner um Merge-Freigabe bitten
 - [ ] Nach Freigabe: mergen (Squash, `-f sha=<head>`), Pages-Lauf abwarten, Apps live prüfen
 - [ ] PR in lernapps/tooling: naiver Löser je Generator, fremder Laientest, Komponente einführen, nichts Ungenutztes
@@ -90,6 +91,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 12:03 physik-bewegung-kraft, Musterseite messen/strecke-zeit: Ja, vorläufig (Bilder noch nicht gepusht, offen: selbst ansehen). Rest „Ablesen ist der Baustein“ nur für messen.
 - 11:58 physik-elektrizitaet-9-10, Musterseite ladung/elektrische-ladung: Ja (1280-Bild selbst angesehen). Verweis „e erklärt der nächste Abschnitt“ durch halben Satz ersetzen.
 - 11:54 physik-magnete, Plan: Ja. Musterseite permanentmagnete nach Grundlage-Slice.
 - 11:53 physik-magnete, Recherche: Ja. Fach- und Anzeigefehler zuerst; fremde Begriffe einführen oder ersetzen; Geschichte erklärt die Bedienung.
@@ -109,6 +111,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - 11:33 physik-energie, Recherche: Ja. IDs bleiben, aber alter gespeicherter Stand darf die Seite nicht brechen; Torf nur mit Quelle; Masse/Tempo nur im Bild.
 
 ### Funde
+- Tooling: Überlappungs-Skript `.vibe/werkzeug/ueberlappung.mjs` in physik-bewegung-kraft (Playwright, alle ?id=1..67, SVG-Text-Überlappung, liest lernapps-pages.json). Kandidat für `lernapps screenshots`/check.
 - Tooling (lernapps-learner-check / Tutor): Tipps verweisen auf Abschnitt „Erklärung“, obwohl Abschnitte eigene Titel haben. Laientester melden das. (physik-elektrizitaet-9-10)
 
 ## Commit
