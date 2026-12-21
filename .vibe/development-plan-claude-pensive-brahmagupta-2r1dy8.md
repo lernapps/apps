@@ -233,6 +233,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - 07:37: #521 PR https://github.com/lernapps/geschichte-ns-diktatur/pull/1 (app grün). Scan 3 Treffer (sopade-schluss, grundgesetz, leuschner-weg „20. Juli“) + WRV/GG-Wortlaut aus Gedächtnis + Opfer zuerst → an Session. Bilder/Texte geliefert für #527, #517 Kap. 4, #518 Kap. 2 (Texte).
 
+- 07:47: #521 Scan-Fix b1f8335, WRV/GG-Wortlaute + Aronstein (eine Quelle) geliefert. #524 PR https://github.com/lernapps/geschichte-neubeginn-und-teilung/pull/1 (app grün, Scan 0); Zitate aus Gedächtnis entfernen, Wortlaute + sowjetische Quelle bestellen → an Session.
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
