@@ -25,16 +25,16 @@ concurrency:
 
 jobs:
   changes:
-    uses: lernapps/tooling/.github/workflows/changes.yml@412cd38c326be19bb66fba71f9c208b76bc6e0b3 # main
+    uses: lernapps/tooling/.github/workflows/changes.yml@96af0a50233423da4889fecf1388445ac486ebea # main
     with:
-      tooling-ref: 412cd38c326be19bb66fba71f9c208b76bc6e0b3 # the commit of @lernapps/tooling in package.json, and TOOLING_REF of the pre-push hook
+      tooling-ref: 96af0a50233423da4889fecf1388445ac486ebea # the commit of @lernapps/tooling in package.json, and TOOLING_REF of the pre-push hook
 
   build: # builds and checks the site
     needs: changes
     if: needs.changes.outputs.site == 'true'
     runs-on: ubuntu-latest
     steps:
-      - uses: lernapps/tooling/actions/site-check@412cd38c326be19bb66fba71f9c208b76bc6e0b3 # main
+      - uses: lernapps/tooling/actions/site-check@96af0a50233423da4889fecf1388445ac486ebea # main
 
   # The end-to-end tests (npm test): the listing validation on fixture entries against a fixture app, and the
   # creator's entry point (its links resolve, its command to start an app gives an app that passes lernapps check).
@@ -63,7 +63,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: lernapps/tooling/actions/site-deploy@412cd38c326be19bb66fba71f9c208b76bc6e0b3 # main
+      - uses: lernapps/tooling/actions/site-deploy@96af0a50233423da4889fecf1388445ac486ebea # main
         with:
           keep: start/ # the copies of the listed apps (publish.yml)
 
