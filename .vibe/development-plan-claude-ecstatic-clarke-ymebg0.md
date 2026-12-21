@@ -18,6 +18,7 @@ Dazu: Regeln dauerhaft in lernapps/tooling (Skills lernapps-exercise-patterns, l
 Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizitaet-9-10, physik-magnete, physik-energie, physik-strahlung-klima, physik-radioaktivitaet, physik-licht.
 
 ## Key Decisions
+- Nutzungslimit: 8 parallele Sessions erschöpfen das 5-Stunden-Limit in ~45 min (eine Session ≈ 15 USD bis zum Abbruch). Sessions sichern ihren Stand nach jedem Schritt per Push; der Orchestrator weckt sie nach dem Reset.
 - Workflow epcc. Owner wählt „Runde 2 orchestrieren“ und „autonom arbeiten“ (2026-12-21).
 - Diese Session läuft in der Cloud, nicht auf dem Mac des Owners. Lokale Klone und Kiro-Arbeiter aus Runde 1 stehen nicht bereit.
 - Arbeiter sind Cloud-Sessions, eine je Repo (Regel „ein Issue, ein Repo, eine Session“). Grund: eigener Container, eigene AGENTS.md, keine Konkurrenz um Platten-Kontingent.
@@ -67,7 +68,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Musterseite ok (vorläufig), baut Rest |
 | elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Plan ok, baut Musterseite |
 | physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | Musterseite ok, baut Rest |
-| physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Plan ok, baut Musterseite |
+| physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | Musterseite ok, baut Rest |
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Plan ok, baut Musterseite |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | Musterseite ok, baut Rest |
 | physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | Musterseite ok, baut Rest |
@@ -91,6 +92,8 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 16:08 physik-magnete, Musterseite permanentmagnete: Ja (selbst gebaut, 360 px). Fachfehler Löffel-Aufgabe (Edelstahl enthält Fe/Ni) zuerst beheben.
+- 16:09 Sieben Sessions brachen 11:12-11:21 UTC am 5-Stunden-Nutzungslimit des Kontos ab (Reset 14:40 UTC). Alle per Nachricht geweckt, mit Auftrag: nach jedem Schritt committen und pushen.
 - 12:14 physik-strahlung-klima, Musterseite spektrum/sensoren: Ja (selbst gebaut, 360 px). Röntgenfilm überall gleich benennen; Handykamera/nahes IR eindeutig machen.
 - 12:10 physik-radioaktivitaet, Musterseite kernspaltung: Ja (selbst gebaut, 360 px angesehen). Doppelung im Text, Moderator-Option zu wörtlich, unnötige Protonenzahl prüfen.
 - 12:03 physik-bewegung-kraft, Musterseite messen/strecke-zeit: Ja, vorläufig (Bilder noch nicht gepusht, offen: selbst ansehen). Rest „Ablesen ist der Baustein“ nur für messen.
