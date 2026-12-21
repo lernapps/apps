@@ -72,7 +72,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Plan ok, baut Musterseite |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | Musterseite ok, baut Rest |
 | physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | Musterseite ok, baut Rest |
-| physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | Plan ok, baut Musterseite |
+| physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | Musterseite ok, baut Rest |
 
 ## Code
 ### Phase Entrance Criteria
@@ -92,6 +92,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 16:15 physik-licht, Musterseite strahlen/geradlinige-lichtausbreitung: Ja (Screenshots angesehen, 4 Zeichnungen nachgerechnet).
 - 16:08 physik-magnete, Musterseite permanentmagnete: Ja (selbst gebaut, 360 px). Fachfehler Löffel-Aufgabe (Edelstahl enthält Fe/Ni) zuerst beheben.
 - 16:09 Sieben Sessions brachen 11:12-11:21 UTC am 5-Stunden-Nutzungslimit des Kontos ab (Reset 14:40 UTC). Alle per Nachricht geweckt, mit Auftrag: nach jedem Schritt committen und pushen.
 - 12:14 physik-strahlung-klima, Musterseite spektrum/sensoren: Ja (selbst gebaut, 360 px). Röntgenfilm überall gleich benennen; Handykamera/nahes IR eindeutig machen.
