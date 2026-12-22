@@ -68,11 +68,11 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 |---|---|---|---|
 | physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Musterseite ok (vorläufig), baut Rest |
 | elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Musterseite ok, baut Rest |
-| physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | PR #4 grün, wartet auf Merge-Freigabe |
-| physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | PR #3 grün, wartet auf Merge-Freigabe |
+| physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | live (PR #4 gemergt) |
+| physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | live (PR #3 gemergt) |
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Plan ok, baut Musterseite |
-| physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | PR #3 grün, wartet auf Merge-Freigabe |
-| physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | PR #4 grün, wartet auf Merge-Freigabe |
+| physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | live (PR #3 gemergt) |
+| physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | live (PR #4 gemergt) |
 | physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | Musterseite ok, baut Rest |
 
 ## Code
@@ -93,6 +93,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 2026-12-22 Owner: „Ja“ zu Merge und Wecken. Gemergt (Squash, sha geprüft): magnete#3 → 4a567e9, elektrizitaet-9-10#4 → d554180, radioaktivitaet#4 → 1397869, strahlung-klima#3 → c1fd18c. Pages-Läufe grün; Live-Seiten zeigen neuen Inhalt, keine JS-Fehler. Geweckt: bewegung-kraft (zuerst sichern), energie (Musterseite melden), elektrizitaet, licht; alle mit „sparsam“.
 - 06:23 physik-strahlung-klima, Veröffentlichen: PR lernapps/physik-strahlung-klima#3 grün; Merge liegt beim Owner. Alle vier geweckten Apps fertig.
 - 06:19 physik-radioaktivitaet, Veröffentlichen: PR lernapps/physik-radioaktivitaet#4 grün; Merge liegt beim Owner.
 - 06:17 physik-elektrizitaet-9-10, Veröffentlichen: PR lernapps/physik-elektrizitaet-9-10#4 grün; Merge liegt beim Owner.
