@@ -84,7 +84,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [ ] Checkpoints der 8 Sessions beantworten (Recherche, Plan, Musterseite); Antworten hier unter „Antworten des Orchestrators“ vermerken
 - [ ] Regeln, die alle betreffen, in `.vibe/physik-runde-2-regeln.md` ergänzen und einmal an alle senden
 - [ ] Funde an Vorlage, Werkzeug, Karte sammeln (Abschnitt „Funde“)
-- [ ] Bilder der Musterseite bewegung-kraft ansehen, sobald gepusht
+- [x] Bilder der Musterseite bewegung-kraft ansehen, sobald gepusht
 - [ ] 8 PRs grün: Owner um Merge-Freigabe bitten
 - [ ] Nach Freigabe: mergen (Squash, `-f sha=<head>`), Pages-Lauf abwarten, Apps live prüfen
 - [ ] PR in lernapps/tooling: naiver Löser je Generator, fremder Laientest, Komponente einführen, nichts Ungenutztes
@@ -93,6 +93,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 07:10 physik-bewegung-kraft: runde-2 gesichert (B/C/D zusammengeführt, 342 Tests grün). Bilder der Musterseite angesehen, Freigabe endgültig; Stoppuhr: Grund für Start ≠ 0 und Ablesegenauigkeit bei 360 px.
 - 2026-12-22 Owner: „Ja“ zu Merge und Wecken. Gemergt (Squash, sha geprüft): magnete#3 → 4a567e9, elektrizitaet-9-10#4 → d554180, radioaktivitaet#4 → 1397869, strahlung-klima#3 → c1fd18c. Pages-Läufe grün; Live-Seiten zeigen neuen Inhalt, keine JS-Fehler. Geweckt: bewegung-kraft (zuerst sichern), energie (Musterseite melden), elektrizitaet, licht; alle mit „sparsam“.
 - 06:23 physik-strahlung-klima, Veröffentlichen: PR lernapps/physik-strahlung-klima#3 grün; Merge liegt beim Owner. Alle vier geweckten Apps fertig.
 - 06:19 physik-radioaktivitaet, Veröffentlichen: PR lernapps/physik-radioaktivitaet#4 grün; Merge liegt beim Owner.
