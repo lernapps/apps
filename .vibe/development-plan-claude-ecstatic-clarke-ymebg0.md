@@ -83,9 +83,9 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - Auftrag je App und Reihenfolge sind festgelegt.
 
 ### Tasks
-- [ ] Checkpoints der 8 Sessions beantworten (Recherche, Plan, Musterseite); Antworten hier unter „Antworten des Orchestrators“ vermerken
-- [ ] Regeln, die alle betreffen, in `.vibe/physik-runde-2-regeln.md` ergänzen und einmal an alle senden
-- [ ] Funde an Vorlage, Werkzeug, Karte sammeln (Abschnitt „Funde“)
+- [x] Checkpoints der 8 Sessions beantworten (Recherche, Plan, Musterseite); Antworten hier unter „Antworten des Orchestrators“ vermerken
+- [x] Regeln, die alle betreffen, in `.vibe/physik-runde-2-regeln.md` ergänzen und einmal an alle senden
+- [x] Funde an Vorlage, Werkzeug, Karte sammeln (Abschnitt „Funde“)
 - [x] Bilder der Musterseite bewegung-kraft ansehen, sobald gepusht
 - [x] 8 PRs grün: Owner um Merge-Freigabe bitten
 - [x] Nach Freigabe: mergen (Squash, `-f sha=<head>`), Pages-Lauf abwarten, Apps live prüfen
@@ -95,6 +95,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 09:40 lernapps/tooling: Branch claude/physik-runde-2-regeln mit neuer Referenz hard-exercises.md, Ergänzung figures.md, Verweisen; guidance-Tests und npm run check grün. Commit/Push läuft.
 - 09:16 physik-energie: Fachprüfung Kap. 2–6 nachgeholt (keine falsche Lösung, 6 Punkte behoben). PR #4 gemergt (0c78a08), Pages grün, live geprüft; Seite des Owner-Feedbacks zeigt keine „Wärme“ mehr. Issue #2 geschlossen. Alle 8 Apps live.
 - 08:58 physik-licht: Fachprüfung Kap. 2–5 nachgeholt (keine falsche Lösung, 9 Punkte behoben), Diamant 24°. PR #4 gemergt (b7755fc), Pages grün, live geprüft, Issue #2 geschlossen.
 - 08:45 physik-energie, Veröffentlichen (PR #4): noch nicht. Fachprüfung Kap. 2–6 nachholen (meine Sparvorgabe hatte sie verhindert).
