@@ -72,7 +72,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | PR #3 grün, wartet auf Merge-Freigabe |
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Plan ok, baut Musterseite |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | Musterseite ok, baut Rest |
-| physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | Musterseite ok, baut Rest |
+| physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | PR #4 grün, wartet auf Merge-Freigabe |
 | physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | Musterseite ok, baut Rest |
 
 ## Code
@@ -93,6 +93,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 06:19 physik-radioaktivitaet, Veröffentlichen: PR lernapps/physik-radioaktivitaet#4 grün; Merge liegt beim Owner.
 - 06:17 physik-elektrizitaet-9-10, Veröffentlichen: PR lernapps/physik-elektrizitaet-9-10#4 grün; Merge liegt beim Owner.
 - 06:09 physik-magnete, Veröffentlichen: PR lernapps/physik-magnete#3 grün. Letzte Korrektur 768 °C angefordert; Merge liegt beim Owner.
 - 22:18 Statusabfrage Owner: Alle 8 Sessions seit 15:23-17:18 UTC still (status failed, wieder vermutlich Nutzungslimit). bewegung-kraft hat runde-2 nie gepusht (Arbeit nur im Container, Sub-Agent C allein ~59 USD bisher). PRs offen: magnete#3, strahlung-klima#3. Nicht geweckt: wartet auf Entscheidung des Owners zur Parallelität.
@@ -122,6 +123,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - 11:33 physik-energie, Recherche: Ja. IDs bleiben, aber alter gespeicherter Stand darf die Seite nicht brechen; Torf nur mit Quelle; Masse/Tempo nur im Bild.
 
 ### Funde
+- app-templates: Ordnen-Kästchen brechen bei 360 px mitten im Wort; „210.000“ (Tausenderpunkt) im generated-Zahlenfeld ohne Hinweis falsch; Aufgaben-Nummern über dem Vorrat springen still zurück. (physik-radioaktivitaet)
 - Tooling (Regel accessible / learner-check): Werte nur in der Zeichnung + SVG aria-hidden sperrt Screenreader aus. Ein Check, der Zeichnungen in Übungen ohne Textalternative findet, fehlt. (elektrizitaet)
 - app-templates: generated mit compare: order – ist die gemischte Startreihenfolge schon die Lösung, meldet „Prüfen“ „Bringe zuerst die Einträge in die richtige Reihenfolge“. (physik-strahlung-klima)
 - Apps: eigene Übungskomponenten mit `:disabled="checked"` sperren auch nach falscher Antwort; nur nach richtiger sperren. (physik-strahlung-klima, an alle gemeldet)
