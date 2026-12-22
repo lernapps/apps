@@ -66,7 +66,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 ### Session-Tabelle
 | App | Session | Issue | Stand |
 |---|---|---|---|
-| physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Musterseite ok (vorläufig), baut Rest |
+| physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2, #5 (neu) | PR #4, Nacharbeit vor Veröffentlichen |
 | elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | #109 (neu) | PR #108 grün, wartet auf Merge-Freigabe |
 | physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | live (PR #4 gemergt) |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | live (PR #3 gemergt) |
@@ -93,6 +93,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 07:45 physik-bewegung-kraft, Veröffentlichen (PR #4): noch nicht. Beschleunigungsbühne (gleiche Punkte bei 1/2/4 N) falsch, Kraftmesser ohne Skala, Fachprüfung der umgebauten Kapitel fehlt. Folge-Issue lernapps/physik-bewegung-kraft#5 angelegt (Tauziehen schräg, Restübungen).
 - 07:38 elektrizitaet: Fachprüfung 7-8 nachgeholt (Lösungen stimmen, 6 Texte korrigiert). Folge-Issue lernapps/elektrizitaet#109 vom Orchestrator angelegt (Session durfte nicht). PR #108 04cac03 grün, clean → Owner.
 - 07:27 elektrizitaet, Veröffentlichen (PR lernapps/elektrizitaet#108): noch nicht. Fachprüfung Kl. 7-8 fehlt (am Limit abgebrochen) → nachholen; groessen-Übungen ungehärtet → Folge-Issue.
 - 07:15 physik-energie, Musterseite formen/lageenergie-bewegungsenergie: Ja (360-px-Bild angesehen). Owner-Feedback Wärme erfüllt. Rennen: Starthöhe nur an der Skala; Kran-Paar ungleich wählen.
