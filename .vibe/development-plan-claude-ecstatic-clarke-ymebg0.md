@@ -75,7 +75,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | PR #4, Fachprüfung Kap. 2–6 ausstehend |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | live (PR #3 gemergt) |
 | physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | live (PR #4 gemergt) |
-| physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | PR #4, Fachprüfung Kap. 2–5 ausstehend |
+| physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | live (PR #4 gemergt) |
 
 ## Code
 ### Phase Entrance Criteria
@@ -95,6 +95,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 08:58 physik-licht: Fachprüfung Kap. 2–5 nachgeholt (keine falsche Lösung, 9 Punkte behoben), Diamant 24°. PR #4 gemergt (b7755fc), Pages grün, live geprüft, Issue #2 geschlossen.
 - 08:45 physik-energie, Veröffentlichen (PR #4): noch nicht. Fachprüfung Kap. 2–6 nachholen (meine Sparvorgabe hatte sie verhindert).
 - 08:32 physik-licht, Veröffentlichen (PR #4): noch nicht. Fachprüfung Kap. 2–5 fehlt (nur Musterseite geprüft); Diamant-Grenzwinkel 24°.
 - 08:20 physik-bewegung-kraft: Retrospektive lag nach dem Merge nur auf runde-2 → PR lernapps/physik-bewegung-kraft#6 (nur Plan) gemergt. Branch runde-2-plan bleibt (Löschen per Proxy gesperrt). Übrige gemergte Apps: main = runde-2, nichts nachzuziehen.
