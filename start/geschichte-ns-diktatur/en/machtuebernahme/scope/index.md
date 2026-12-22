@@ -1,0 +1,26 @@
+# The Nazi takeover of power in 1933
+
+## What you need here
+
+This revision page covers the rules of the Weimar constitution of 1919 that are needed to understand 1933. Voters chose the parliament (Reichstag) and the head of state (Reich President) in elections, while the Reich President put the Reich chancellor into office and could also dismiss him. The Reichstag had the right to topple the Reich chancellor and to cancel emergency decrees under Article 48, with which the Reich President could make rules without parliament in an emergency; he could also dissolve the Reichstag. From 1930 governments lacked a majority in parliament, so they worked as so-called presidential cabinets with such decrees. The republic was also burdened by the Great Depression with about six million unemployed and by many opponents of democracy.
+
+## Hitler becomes Reich chancellor
+
+On 30 January 1933 Reich President Hindenburg made Adolf Hitler, leader of the anti-democratic Nazi Party, Reich chancellor; Article 53 of the Reich constitution allowed this and it was not a coup, so people speak of a takeover or transfer of power and treat the perpetrators' word "Machtergreifung" critically. The background includes the economic crisis, the Nazi election success of July 1932 (about 37 %), its losses in November 1932 (about 33 %) and the failure of the Papen and Schleicher governments, which had no majority. Hindenburg had long rejected Hitler but wanted a stable right-wing government without the SPD and KPD. Advisers such as Papen, who wanted to govern again, pushed him, and the conservatives wanted to use Hitler's voters for their own aims. Because only three Nazis sat in the cabinet (among them interior minister Frick), while Vice-chancellor Papen and economics minister Hugenberg were conservatives, these men believed they could "box Hitler in", that is steer him, which was a grave mistake. The appointment counts as the first step of the staircase into dictatorship, although the constitution still applied in full that day. Article 53 as a source is classed as remains, unlike tradition, which is written for later memory.
+
+## The Enabling Act
+
+After the Reichstag fire of 27 February 1933 the government claimed that a communist uprising was planned, and the next day Hindenburg used an emergency decree under Article 48 to suspend important basic rights such as free expression, so that opponents were arrested without a court order. Despite this pressure and campaign advertising about the fire, whose claim is not proven (who started it is disputed), the Nazi Party won only about 44 % on 5 March. To make laws without parliament, even against the constitution, the government demanded the Enabling Act, which needed a two-thirds majority. On 23 March the Reichstag voted in the Kroll Opera House while SA and SS intimidated the deputies and the communists were absent: the act passed by 444 to 94, and only the SPD said No. The Centre and others agreed partly because of Hitler's promises and fear of violence, and so helped to destroy democracy. Otto Wels spoke against the act for the SPD although he could not expect success, in order to put its principles on public record. The constitution remained on paper, but the Reichstag's vote of no confidence and its power to cancel emergency decrees no longer worked in practice. The poster and the speech are sources to be asked who addressed whom with what aim, and the speech is given here after an edition of 1935, not after the minutes.
+
+## Gleichschaltung (bringing into line)
+
+"Gleichschaltung" was the Nazis' own word for bringing everything independent under their control. In the states, the parliaments were re-formed according to the election result and Reich governors were placed above the governments; after 1 May the trade unions were occupied on 2 May 1933 and forced into the German Labour Front, which a circular by Robert Ley shows to have been planned in advance, including "protective custody" for officials and reassurance for members. The KPD was suppressed, the SPD banned and the other parties dissolved under pressure, and from 14 July 1933 only the Nazi Party was allowed; unwelcome and Jewish civil servants could also be dismissed, and Jewish shops were boycotted. After Hindenburg's death on 2 August 1934 Hitler combined the two highest offices and had the soldiers swear to him, so that no arrow of the constitution diagram worked any more. People joined in out of belief or hope for work and order, or gave in out of worry about their jobs and fear, some clubs adapted without orders, and so the dictatorship grew stronger. The teacher Philipp Aronstein shows what this meant for one person: because of his Jewish origin he was excluded from 1933 and could no longer publish, and in 1942 he was deported to Theresienstadt and died there. The verdict on the key question is that within months democracy was removed step by step through laws, pressure and violence, that much of this looked legal, and that the constitution was never formally repealed.
+
+## Out of scope
+
+- The course of the Second World War
+- The genocide of the European Jews in detail
+- The history of the Weimar Republic before 1929
+- Party politics today
+
+The whole app: [scope of the app](../../scope/)

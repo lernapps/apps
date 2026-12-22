@@ -1,0 +1,26 @@
+# After the end of Rome
+
+## What you need here
+
+The page goes over what the first chapter builds on. Its key question is: what was left of the Roman Empire when it fell apart in the west, and who carried it on? The chapter runs from 375 to 751, at the start of the Middle Ages, after Egypt, Greece and Rome. The periods in order are prehistory, antiquity, the Middle Ages and the modern age, and the Middle Ages begin around 500. The limes was the fortified northern border of the Roman Empire. Germanic tribes lived on the other side; they traded with the Romans but also fought them. Christians in the Roman Empire were first persecuted, and later Christianity became the state religion.
+
+## The Migration Period: new kingdoms on Roman soil
+
+In the Migration Period many groups, mostly Germanic, moved into the Roman Empire and founded kingdoms of their own. Around 375 the Huns attacked the Goths, and many Goths fled to the Roman border. The Romans let groups in because they needed soldiers; even so there were quarrels over land, money and supplies. In 410 Visigoths plundered Rome. The west grew weak: its borders were very long, and army commanders had more say than the emperor. In 476 Germanic soldiers who wanted land of their own made Odoaker their king. He deposed the last emperor in the west, Romulus Augustulus, and sent the signs of imperial rank to Constantinople. Around 490 Theoderic moved to Italy with the Ostrogoths and defeated Odoaker. Around 500 the Visigoths ruled in Spain, the Vandals in North Africa, the Ostrogoths in Italy and the Anglo-Saxons in Britain, alongside the Franks and Burgundians. The start of the Middle Ages cannot be pinned to 476: little changed for many people, Latin, the church and Roman officials remained, and the Eastern Roman Empire lasted almost another thousand years. Around 518 Marcellinus Comes wrote in Constantinople that the western empire perished with Augustulus. This is an interpretation from the eastern point of view and a tradition, that is, written on purpose for later readers. A relic was not meant for later readers. A source is evidence from earlier times; an account is a later reconstruction by today's researchers or writers.
+
+## Clovis and the baptism of the Franks
+
+Clovis came from the Merovingian family and became king of the Salian Franks, a Germanic people, in 481. In 486 he defeated the Roman Syagrius, he won lands of the Alemanni, and in 507 he defeated the Visigoths at Vouillé and gained Aquitaine. He died in 511. Around 500 he had himself baptised as a Catholic, probably in Reims by Bishop Remigius; researchers give years between 497 and 508. His wife Chrodechild was already a Catholic and wanted this. Most Christian Germanic peoples were Arians, while the people in Gaul were mostly Catholic. As a Catholic, Clovis could hope for the support of the Romans and the bishops, who could read, write and administer, and also of Catholics in other Germanic kingdoms. The bishops hoped for a king who would protect their churches. Around 590, almost 90 years after the baptism, Gregory of Tours, a Catholic bishop, tells that Clovis prayed to Christ in a battle against the Alemanni, won and was then baptised. Gregory wanted to show that the Christian God is stronger and helped the king with the right faith. He was not there. It is certain that Clovis became a Catholic; that God gave him victory is Gregory's interpretation; what Clovis prayed is unknown. The 14th century book painting of the baptism is also a picture from a much later time.
+
+## From kingdom to large empire
+
+The Frankish kingdom had three roots: Roman (Latin in church and administration, bishops' seats in Roman towns, Roman law for Romans), Christian (the king's baptism, bishops as advisers, monasteries and mission) and Germanic (the king as war leader, followers, their own law such as the Salic Law, written in Latin). After Clovis the kings often divided the kingdom among their sons, they grew weaker, and the mayors of the palace, their highest officials, governed. In 732 the mayor Charles Martel defeated an Arab army near Tours and Poitiers. Around 750 his son Pippin was mayor of the palace and ruled, but the king was a Merovingian. Pippin wanted the title. Because the Merovingians counted as the rightful kings, he needed a good reason and asked the pope for his approval. The pope was threatened by the Lombards and was looking for a strong protector; Boniface had tied the Frankish church closely to Rome. In 751 Pippin became king with the pope's approval, later he also received his blessing and protected him. The new royal family is called the Carolingians. The Royal Frankish Annals report the pope's answer only in a version revised after 800, meant to show that Pippin became king rightfully. Judgement on the chapter's key question: much of the Roman Empire remained, such as Latin, towns, bishops and knowledge of administration. The Franks carried this heritage on and joined it with Germanic law and the Catholic faith, without rebuilding the empire.
+
+## Out of scope
+
+- Egypt, Greece and the history of Rome up to the end of the Western Roman Empire, beyond what the recap page mentions
+- The rise and spread of Islam
+- The feudal system
+- The conflict between emperor and pope later in the Middle Ages
+
+The whole app: [scope of the app](../../scope/)

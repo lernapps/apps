@@ -1,0 +1,23 @@
+# Der Holocaust
+
+Die Seite erklärt, wie es von der Entrechtung zum Holocaust (hebräisch Shoah) kam, dem Mord an etwa sechs Millionen europäischen Jüdinnen und Juden. „Endlösung der Judenfrage“ war das Tarnwort der Täter dafür. Die Nationalsozialisten waren Antisemiten, hielten Jüdinnen und Juden fälschlich für eine fremde „Rasse“ und Feinde und wollten ein Reich ohne sie. Erst drängten sie zur Auswanderung. Nach Kriegsbeginn 1939 herrschten sie über Länder mit Millionen Jüdinnen und Juden, und Auswandern ging kaum noch. Zum Mord zwang die Täter niemand: Sie entschieden sich dafür, weil sie diese Menschen um jeden Preis loswerden wollten. Die Verfolgten wollten überleben und ihre Familien schützen, hatten aber kaum einen Ausweg, weil man sie bewachte, beraubte und einsperrte.
+
+Stationen: ab Oktober 1939 Ghettos in Polen (abgesperrte Zwangsviertel), das erste in Piotrków Trybunalski, insgesamt mehr als 1.300; ab Juni 1941 Erschießungen durch die Einsatzgruppen (Mordkommandos von SS und Polizei) hinter der Front, mit weit über einer Million getöteter Zivilpersonen; ab 15. Oktober 1941 Deportationen aus dem Reich in den Osten, zuerst nach Łódź; am 20. Januar 1942 Wannsee-Konferenz; Mord in Vernichtungslagern; am 27. Januar 1945 befreit die Rote Armee Auschwitz, davor Todesmärsche. Deportation heißt, dass der Staat Menschen gewaltsam an einen anderen Ort bringt. Die SS bewachte die Lager und führte den Massenmord aus.
+
+Das Wannsee-Protokoll ist die Mitschrift einer geheimen Besprechung hoher Beamter aus Staat und SS unter Heydrich, überarbeitet von Eichmann. Der Mord lief schon; Ämter und SS sollten zusammenarbeiten. Es nennt die „Evakuierung der Juden nach dem Osten“ statt der Auswanderung; gemeint ist die Deportation in den Tod. Tarnwörter wie „Umsiedlung“ oder „Arbeitseinsatz“ sollten Opfer täuschen und Täter entlasten. Ein Überrest entstand damals ohne Absicht, der Nachwelt zu berichten; eine Tradition will für später erzählen. Das Protokoll ist ein Überrest und ein Täterdokument, nur ein Exemplar ist erhalten.
+
+Die fünf Vernichtungslager nach dem USHMM (Holocaust-Museum der USA), mit Zeitraum und ermordeten Jüdinnen und Juden: Chełmno (Ende 1941 bis 1944/45, mindestens 152.000), Bełżec (1942, etwa 435.000), Sobibor (1942 bis 1943, mindestens 167.000), Treblinka (1942 bis 1943, etwa 925.000), Auschwitz-Birkenau (1942 bis 1944, etwa 1 Million); Auschwitz war auch Zwangsarbeitslager. Zusammen etwa 2,7 Millionen, fast die Hälfte; andere starben etwa durch Erschießungen oder in Ghettos. Nach Auschwitz kamen mindestens 1,3 Millionen Menschen, etwa 1,1 Millionen starben, davon rund eine Million Jüdinnen und Juden, außerdem rund 70.000 Polinnen und Polen, 21.000 Sinti und Roma und 15.000 sowjetische Kriegsgefangene.
+
+Zeugnisse zeigen die Sicht der Verfolgten, die dem Täterdokument fehlt. Der Dichter Abraham Sutzkever aus dem Ghetto Wilna sagte am 27. Februar 1946 vor dem Internationalen Militärgerichtshof in Nürnberg aus, wo die Siegermächte die Hauptkriegsverbrecher bestrafen und ihre Taten beweisen wollten. Er berichtete vom Tod seines Kindes und vom leeren Zimmer der Mutter: Die Bewohner des Hauses waren nach Ponary bei Wilna gebracht worden, wo die Täter Jüdinnen und Juden erschossen; später fand er ihre Schuhe unter denen Erschossener. Das Protokoll ist ein Überrest des Prozesses, sein Bericht darin eine Tradition. In Berlin ging Auguste Bendheim Anfang 1943 zur Polizei, um bei ihrem verhafteten Sohn Ralph zu bleiben, und ließ ihrer Tochter Margot (später Friedländer) durch Nachbarn ausrichten, sie solle versuchen, ihr Leben zu machen. Diese erst 2008 veröffentlichte Erinnerung ist eine Tradition. Auguste und Ralph wurden in Auschwitz ermordet. Margot versteckte sich, wurde 1944 festgenommen, überlebte Theresienstadt und ging 1946 nach New York. Bei Zeugnissen fragt man, wer, wann und warum berichtet.
+
+Die Deportationen blieben nicht unbemerkt. Viele Deutsche sahen weg: aus Angst vor Strafe, aus Gleichgültigkeit, weil sie die von der Propaganda verbreitete Judenfeindschaft teilten oder weil sie profitierten, etwa durch eine frei gewordene Wohnung. Nur wenige versteckten Verfolgte und halfen trotz harter Strafen, aus Mitgefühl, Freundschaft oder Überzeugung.
+
+## Gehört nicht dazu
+
+- Der Verlauf des Zweiten Weltkriegs an den Fronten; der Vernichtungskrieg im Osten wird nur als Vorwissen wiederholt.
+- Wie die Nationalsozialisten an die Macht kamen und die Demokratie abschafften; das wird vorausgesetzt.
+- Heutige Parteipolitik und Bewertungen aktueller Konflikte.
+- Genaue Schilderungen von Gewalt und Tötungen.
+- Rollenspiele als Opfer oder Täter.
+
+Alle Seiten des Kapitels: [Scope des Kapitels](../../scope/)
