@@ -239,6 +239,9 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - 21.12. abends: #527 und Bilder-Session hingen am 5-h-Limit (15:35/11:37), 21:18 fortgesetzt. Commons weiter 429, Retry für heute beendet. #527 PR https://github.com/lernapps/geschichte-zwei-deutsche-staaten/pull/1 (app grün; Scan nur Fehlalarme); Nacharbeit: Übungen per Ausschluss, Zahlenquellen. #517 Kap. 4 wartet auf Recherche-Ja des Menschen. 7 Repos noch privat.
 
+- 22.12.: Mensch-Feedback #527: Texte zu knapp, Zusammenhänge fehlen, „Darstellung“ falsch verwendet. Nachtrag 6 „Verständlich und folgerichtig“ (67d4b7d): Wolf Schneider, Konsistenz, Motive der Beteiligten, offene Aufgabe am Kapitelende (9-10: „Was hätte sich von außen ändern müssen?“), nur YAML, Subagent je Kapitel. Erst #527 als Probe, Mensch prüft, dann übrige Apps.
+- `/compact` per send_message wirkt nicht (kommt als Text an); nur der Mensch kann im Web kompaktieren. #527 vom Menschen kompaktiert, Auftrag Nachtrag 6 gesendet.
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
