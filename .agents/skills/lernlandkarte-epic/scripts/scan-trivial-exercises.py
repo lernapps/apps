@@ -1,5 +1,6 @@
 # Sucht in den Übungen von Explainer-Repos nach typischen Verrätern (Nachtrag 3 Epic Geschichte #546):
-# Zahl in ordering, absurde Ablenker, richtige Option viel länger als die falschen, Signalwörter der Zeit.
+# Zahl in ordering, absurde Ablenker, richtige Option viel länger als die falschen, Signalwörter der Zeit,
+# richtige Option meist an erster Stelle (die App mischt Einfachwahl auf den Seiten nicht).
 # Aufruf: python3 -I scan-trivial-exercises.py <Ordner mit Klonen der Repos (Branch work)>
 # Treffer sind Hinweise, keine Fehler: „gerade“ im Sinn von „ausgerechnet“ oder echte Panzer 1916 sind Fehlalarme.
 import sys, os, re, yaml, glob, collections
@@ -37,10 +38,15 @@ for repo in sorted(os.listdir(sys.argv[1])):
                 for s, c in o:
                     if ABSURD.search(s): hits.append((repo, qid, 'absurder Ablenker?', s[:70]))
                 corr = [s for s, c in o if c]; wrong = [s for s, c in o if not c]
+                if t == 'single-choice' and len(corr) == 1:
+                    res[repo, 'sc'] += 1; res[repo, 'erste'] += o[0][1]
                 if len(corr) == 1 and wrong and len(corr[0]) > 1.6 * max(len(w) for w in wrong):
                     hits.append((repo, qid, 'richtige Option viel länger', corr[0][:70]))
             if SIGNAL.search(text) or any(SIGNAL.search(s) for s, _ in o):
                 hits.append((repo, qid, 'Signalwort', text[:70]))
-for r in sorted({k[0] for k in res}): print(f'{r}: {res[r, "n"]} Übungen')
+for r in sorted({k[0] for k in res}):
+    sc = res[r, 'sc']; erste = res[r, 'erste']
+    print(f'{r}: {res[r, "n"]} Übungen' + (f', richtige Option oben in {erste} von {sc} Einfachwahlen' if sc else ''))
+    if sc >= 4 and erste / sc > 0.5: hits.append((r, '*', 'richtige Option meist oben', f'{erste}/{sc}'))
 print('---', len(hits), 'Treffer')
 for h in hits: print(' | '.join(h))
