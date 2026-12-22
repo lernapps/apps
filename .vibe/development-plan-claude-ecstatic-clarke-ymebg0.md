@@ -71,7 +71,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | PR #4 grün, wartet auf Merge-Freigabe |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | PR #3 grün, wartet auf Merge-Freigabe |
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Plan ok, baut Musterseite |
-| physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | Musterseite ok, baut Rest |
+| physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | PR #3 grün, wartet auf Merge-Freigabe |
 | physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | PR #4 grün, wartet auf Merge-Freigabe |
 | physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | Musterseite ok, baut Rest |
 
@@ -93,6 +93,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 06:23 physik-strahlung-klima, Veröffentlichen: PR lernapps/physik-strahlung-klima#3 grün; Merge liegt beim Owner. Alle vier geweckten Apps fertig.
 - 06:19 physik-radioaktivitaet, Veröffentlichen: PR lernapps/physik-radioaktivitaet#4 grün; Merge liegt beim Owner.
 - 06:17 physik-elektrizitaet-9-10, Veröffentlichen: PR lernapps/physik-elektrizitaet-9-10#4 grün; Merge liegt beim Owner.
 - 06:09 physik-magnete, Veröffentlichen: PR lernapps/physik-magnete#3 grün. Letzte Korrektur 768 °C angefordert; Merge liegt beim Owner.
