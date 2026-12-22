@@ -248,6 +248,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - Nachtrag 6 fertig: 523, 521, 522, 520, 524, 525, 518 (beide), 497, 499, 501, 506. G-01-Vorlage aus 1a525eb + steinzeit 7f78c98 (3c8f2cf). Fund #506: App mischt Einfachwahl auf Seiten nicht; in 16 Apps richtige Option fast immer oben → Regel (260719d), Prüfskript erweitert, Nacharbeit für fertige Apps in Warteschlange (M…). Open-Task braucht `scope` (aus #501) – fertige Apps am Ende prüfen.
 
+- 22.12. ~12:40: Nachtrag 6 in allen 23 Apps + Nacharbeit Antwortreihenfolge/scope fertig (Warteschlange n6-queue.txt). Schlussprüfung: keine App mehr mit richtiger Option meist oben; scope fehlte nur noch bei griechenland und rom → nachgefordert. Alle 24 Repos öffentlich, alle 25 PRs app+preview grün. #517 Kap. 4 wartet weiter auf Recherche-Ja.
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
