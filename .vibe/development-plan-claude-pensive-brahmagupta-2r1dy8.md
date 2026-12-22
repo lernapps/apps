@@ -252,6 +252,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - Issues angelegt: app-templates#308 (Explainer-Seiten mischen Optionen nicht), tooling#402 (verständlich vor knapp, Kontext vor Tabellen, Motive). #517 Kap. 4: Plan-Checkpoint und Bau-Subagent vom Auto-Modus gesperrt, braucht Ja des Menschen in der Session.
 
+- 22.12. nachmittags: Mensch bestätigt #517 Kap. 4 Plan selbst; Session nimmt künftig Aufträge von @parent an. Prüfrunde K (tooling #401: Komponente einführen, überall gleich, nichts Ungenutztes, Falle erst nach dem Lehren) durch frischen Prüf-Agenten je Session, je vier: Warteschlange scratchpad/k-queue.txt, Auftrag k-auftrag.txt. Welle 1: 497, 499, 501, 503.
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
