@@ -334,3 +334,9 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 ---
 *This plan is maintained by the LLM. Tool responses provide guidance on which section to focus on and what tasks to work on.*
+
+### Prüfrunde K abgeschlossen, Katalog gemergt (22.12.2026)
+- Alle 24 Apps: Prüfung nach tooling #401 durch frischen Prüf-Agenten, danach Squash-Merge, Deploy, Eintrag. #517 und #518: PR #2 (alle Kapitel) gemergt, PR #1 geschlossen.
+- Katalog-PR #1856 gemergt (6f296d8): 24 Einträge, Reihe lernlandkarte-geschichte. Test find.e2e angepasst: 11 Fächer-Kacheln, Geschichte (24 Apps) steht zuerst.
+- Listing in CI: vereinzelte 503 von GitHub Pages bei ~2.400 Seitenabrufen; erneuter Lauf grün.
+- Offen: Komponentenfunde (scratchpad komponenten-funde.md) als Reparaturauftrag an die Vorlagen G-01 bis G-04 und an die Laufzeit (ordering, labelled-figure, Lizenzfeld).
