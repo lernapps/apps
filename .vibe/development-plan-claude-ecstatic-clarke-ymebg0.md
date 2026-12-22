@@ -94,6 +94,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 08:20 physik-bewegung-kraft: Retrospektive lag nach dem Merge nur auf runde-2 → PR lernapps/physik-bewegung-kraft#6 (nur Plan) gemergt. Branch runde-2-plan bleibt (Löschen per Proxy gesperrt). Übrige gemergte Apps: main = runde-2, nichts nachzuziehen.
 - 08:08 physik-bewegung-kraft: Nacharbeit erledigt (Beschleunigungsbühne mit Test, Kraftmesser-Skala, Fachprüfung 15 Seiten). PR #4 gemergt (50152dd), Pages grün, live geprüft, Issue #2 geschlossen.
 - 07:50 elektrizitaet#108 gemergt (7d30288).
 - 07:45 physik-bewegung-kraft, Veröffentlichen (PR #4): noch nicht. Beschleunigungsbühne (gleiche Punkte bei 1/2/4 N) falsch, Kraftmesser ohne Skala, Fachprüfung der umgebauten Kapitel fehlt. Folge-Issue lernapps/physik-bewegung-kraft#5 angelegt (Tauziehen schräg, Restübungen).
