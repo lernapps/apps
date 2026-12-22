@@ -72,7 +72,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | #109 (neu) | live (PR #108 gemergt) |
 | physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | live (PR #4 gemergt) |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | live (PR #3 gemergt) |
-| physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | PR #4, Fachprüfung Kap. 2–6 ausstehend |
+| physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | live (PR #4 gemergt) |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | live (PR #3 gemergt) |
 | physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | live (PR #4 gemergt) |
 | physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | live (PR #4 gemergt) |
@@ -87,14 +87,15 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [ ] Regeln, die alle betreffen, in `.vibe/physik-runde-2-regeln.md` ergänzen und einmal an alle senden
 - [ ] Funde an Vorlage, Werkzeug, Karte sammeln (Abschnitt „Funde“)
 - [x] Bilder der Musterseite bewegung-kraft ansehen, sobald gepusht
-- [ ] 8 PRs grün: Owner um Merge-Freigabe bitten
-- [ ] Nach Freigabe: mergen (Squash, `-f sha=<head>`), Pages-Lauf abwarten, Apps live prüfen
+- [x] 8 PRs grün: Owner um Merge-Freigabe bitten
+- [x] Nach Freigabe: mergen (Squash, `-f sha=<head>`), Pages-Lauf abwarten, Apps live prüfen
 - [ ] PR in lernapps/tooling: naiver Löser je Generator, fremder Laientest, Komponente einführen, nichts Ungenutztes
 
 ### Completed
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 09:16 physik-energie: Fachprüfung Kap. 2–6 nachgeholt (keine falsche Lösung, 6 Punkte behoben). PR #4 gemergt (0c78a08), Pages grün, live geprüft; Seite des Owner-Feedbacks zeigt keine „Wärme“ mehr. Issue #2 geschlossen. Alle 8 Apps live.
 - 08:58 physik-licht: Fachprüfung Kap. 2–5 nachgeholt (keine falsche Lösung, 9 Punkte behoben), Diamant 24°. PR #4 gemergt (b7755fc), Pages grün, live geprüft, Issue #2 geschlossen.
 - 08:45 physik-energie, Veröffentlichen (PR #4): noch nicht. Fachprüfung Kap. 2–6 nachholen (meine Sparvorgabe hatte sie verhindert).
 - 08:32 physik-licht, Veröffentlichen (PR #4): noch nicht. Fachprüfung Kap. 2–5 fehlt (nur Musterseite geprüft); Diamant-Grenzwinkel 24°.
