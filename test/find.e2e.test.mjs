@@ -101,7 +101,7 @@ describe("the start of the catalog", () => {
     assert.equal(await page.locator("[data-tile]").count(), 11);
     const counts = await page.$$eval("[data-tile]", (tiles) => tiles.map((t) => Number(t.dataset.subjectCount)));
     assert.deepEqual(counts, [...counts].sort((a, b) => b - a), "most apps first");
-    assert.equal(new URL(await page.getAttribute("[data-tile] a", "href"), base).pathname, "/apps/subject/mathematik/");
+    assert.equal(new URL(await page.getAttribute("[data-tile] a", "href"), base).pathname, "/apps/subject/geschichte/");
     assert.equal(await page.locator(".tile-build").count(), 1);
     assert.equal(new URL(await page.getAttribute(".tile-build", "href"), base).pathname, "/apps/build/");
     assert.equal(await page.isVisible("[data-all]"), false, "the list of all apps is the source of the results");
