@@ -67,7 +67,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 ### Session-Tabelle
 | App | Session | Issue | Stand |
 |---|---|---|---|
-| physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2, #5 (neu) | PR #4, Nacharbeit vor Veröffentlichen |
+| physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2, #5 (neu) | live (PR #4 gemergt) |
 | elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | #109 (neu) | live (PR #108 gemergt) |
 | physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | live (PR #4 gemergt) |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | live (PR #3 gemergt) |
@@ -94,6 +94,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 08:08 physik-bewegung-kraft: Nacharbeit erledigt (Beschleunigungsbühne mit Test, Kraftmesser-Skala, Fachprüfung 15 Seiten). PR #4 gemergt (50152dd), Pages grün, live geprüft, Issue #2 geschlossen.
 - 07:50 elektrizitaet#108 gemergt (7d30288).
 - 07:45 physik-bewegung-kraft, Veröffentlichen (PR #4): noch nicht. Beschleunigungsbühne (gleiche Punkte bei 1/2/4 N) falsch, Kraftmesser ohne Skala, Fachprüfung der umgebauten Kapitel fehlt. Folge-Issue lernapps/physik-bewegung-kraft#5 angelegt (Tauziehen schräg, Restübungen).
 - 07:38 elektrizitaet: Fachprüfung 7-8 nachgeholt (Lösungen stimmen, 6 Texte korrigiert). Folge-Issue lernapps/elektrizitaet#109 vom Orchestrator angelegt (Session durfte nicht). PR #108 04cac03 grün, clean → Owner.
