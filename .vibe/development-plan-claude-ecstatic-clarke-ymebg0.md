@@ -18,6 +18,7 @@ Dazu: Regeln dauerhaft in lernapps/tooling (Skills lernapps-exercise-patterns, l
 Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizitaet-9-10, physik-magnete, physik-energie, physik-strahlung-klima, physik-radioaktivitaet, physik-licht.
 
 ## Key Decisions
+- Owner 2026-12-22: „Du darfst alle mergen, sobald sie fertig sind.“ Bedingung des Orchestrators bleibt: Checks grün, Fachprüfung der geänderten Kapitel gemacht, keine bekannten Fachfehler; Merge per Squash mit geprüftem sha, danach Deploy und Live-Seite prüfen.
 - Owner 2026-12-22: „Erst die vier“. Geweckt: magnete, strahlung-klima, elektrizitaet-9-10, radioaktivitaet, mit Auftrag PR fertig und sparsam (keine neuen Sub-Agenten außer abschließendem Laientest). elektrizitaet, licht, energie, bewegung-kraft warten.
 - Nutzungslimit: 8 parallele Sessions erschöpfen das 5-Stunden-Limit in ~45 min (eine Session ≈ 15 USD bis zum Abbruch). Sessions sichern ihren Stand nach jedem Schritt per Push; der Orchestrator weckt sie nach dem Reset.
 - Workflow epcc. Owner wählt „Runde 2 orchestrieren“ und „autonom arbeiten“ (2026-12-21).
@@ -67,7 +68,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | App | Session | Issue | Stand |
 |---|---|---|---|
 | physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2, #5 (neu) | PR #4, Nacharbeit vor Veröffentlichen |
-| elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | #109 (neu) | PR #108 grün, wartet auf Merge-Freigabe |
+| elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | #109 (neu) | live (PR #108 gemergt) |
 | physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | live (PR #4 gemergt) |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | live (PR #3 gemergt) |
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Musterseite ok, baut Rest |
@@ -93,6 +94,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 07:50 elektrizitaet#108 gemergt (7d30288).
 - 07:45 physik-bewegung-kraft, Veröffentlichen (PR #4): noch nicht. Beschleunigungsbühne (gleiche Punkte bei 1/2/4 N) falsch, Kraftmesser ohne Skala, Fachprüfung der umgebauten Kapitel fehlt. Folge-Issue lernapps/physik-bewegung-kraft#5 angelegt (Tauziehen schräg, Restübungen).
 - 07:38 elektrizitaet: Fachprüfung 7-8 nachgeholt (Lösungen stimmen, 6 Texte korrigiert). Folge-Issue lernapps/elektrizitaet#109 vom Orchestrator angelegt (Session durfte nicht). PR #108 04cac03 grün, clean → Owner.
 - 07:27 elektrizitaet, Veröffentlichen (PR lernapps/elektrizitaet#108): noch nicht. Fachprüfung Kl. 7-8 fehlt (am Limit abgebrochen) → nachholen; groessen-Übungen ungehärtet → Folge-Issue.
