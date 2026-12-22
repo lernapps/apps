@@ -256,6 +256,9 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - Mensch 22.12.: „wenn diese Prüfung durch ist, darf die App live gehen und danach auch gelistet werden“ → je App nach Prüfrunde K: Squash-Merge, Deploy prüfen, Listing-PR (Skill lernapps-listing). Bei Auto-Modus-Sperre übernimmt der Orchestrator.
 
+- Sessions #499/#501 mergen nicht auf weitergeleitete Freigabe → Orchestrator merged und legt Katalogeinträge selbst an (wie Informatik #914: Einträge in `entries/` auf diesem Branch, `npm run --silent listing`, PR; Serie `series/lernlandkarte-geschichte.yaml`).
+- Lizenzregel des Orchestrators: Fotos von 2D-Werken alter Zeit gemeinfrei (PD-Art); Fotos von 3D-Objekten mit unbekanntem Fotografen raus → Narmer-Palette (#501) und Karls-Denar (#507) werden entfernt und beschrieben/verlinkt.
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
