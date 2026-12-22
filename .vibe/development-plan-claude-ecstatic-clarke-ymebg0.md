@@ -18,6 +18,7 @@ Dazu: Regeln dauerhaft in lernapps/tooling (Skills lernapps-exercise-patterns, l
 Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizitaet-9-10, physik-magnete, physik-energie, physik-strahlung-klima, physik-radioaktivitaet, physik-licht.
 
 ## Key Decisions
+- Owner 2026-12-22: „Erst die vier“. Geweckt: magnete, strahlung-klima, elektrizitaet-9-10, radioaktivitaet, mit Auftrag PR fertig und sparsam (keine neuen Sub-Agenten außer abschließendem Laientest). elektrizitaet, licht, energie, bewegung-kraft warten.
 - Nutzungslimit: 8 parallele Sessions erschöpfen das 5-Stunden-Limit in ~45 min (eine Session ≈ 15 USD bis zum Abbruch). Sessions sichern ihren Stand nach jedem Schritt per Push; der Orchestrator weckt sie nach dem Reset.
 - Workflow epcc. Owner wählt „Runde 2 orchestrieren“ und „autonom arbeiten“ (2026-12-21).
 - Diese Session läuft in der Cloud, nicht auf dem Mac des Owners. Lokale Klone und Kiro-Arbeiter aus Runde 1 stehen nicht bereit.
