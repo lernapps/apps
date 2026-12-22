@@ -70,7 +70,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Musterseite ok, baut Rest |
 | physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | live (PR #4 gemergt) |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | live (PR #3 gemergt) |
-| physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Plan ok, baut Musterseite |
+| physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Musterseite ok, baut Rest |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | live (PR #3 gemergt) |
 | physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | live (PR #4 gemergt) |
 | physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | Musterseite ok, baut Rest |
@@ -93,6 +93,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 07:15 physik-energie, Musterseite formen/lageenergie-bewegungsenergie: Ja (360-px-Bild angesehen). Owner-Feedback Wärme erfüllt. Rennen: Starthöhe nur an der Skala; Kran-Paar ungleich wählen.
 - 07:10 physik-bewegung-kraft: runde-2 gesichert (B/C/D zusammengeführt, 342 Tests grün). Bilder der Musterseite angesehen, Freigabe endgültig; Stoppuhr: Grund für Start ≠ 0 und Ablesegenauigkeit bei 360 px.
 - 2026-12-22 Owner: „Ja“ zu Merge und Wecken. Gemergt (Squash, sha geprüft): magnete#3 → 4a567e9, elektrizitaet-9-10#4 → d554180, radioaktivitaet#4 → 1397869, strahlung-klima#3 → c1fd18c. Pages-Läufe grün; Live-Seiten zeigen neuen Inhalt, keine JS-Fehler. Geweckt: bewegung-kraft (zuerst sichern), energie (Musterseite melden), elektrizitaet, licht; alle mit „sparsam“.
 - 06:23 physik-strahlung-klima, Veröffentlichen: PR lernapps/physik-strahlung-klima#3 grün; Merge liegt beim Owner. Alle vier geweckten Apps fertig.
