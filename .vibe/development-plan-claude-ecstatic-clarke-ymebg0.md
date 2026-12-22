@@ -74,7 +74,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Musterseite ok, baut Rest |
 | physik-strahlung-klima | session_016Nmpwc62tww4MA5UAm17Eq | – | live (PR #3 gemergt) |
 | physik-radioaktivitaet | session_016Nmpwcq42q4N4rQpzWTDPu | #2 | live (PR #4 gemergt) |
-| physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | Musterseite ok, baut Rest |
+| physik-licht | session_016NmpwaXYkmkSTdFiKyYzdY | #2 | PR #4, Fachprüfung Kap. 2–5 ausstehend |
 
 ## Code
 ### Phase Entrance Criteria
@@ -94,6 +94,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 08:32 physik-licht, Veröffentlichen (PR #4): noch nicht. Fachprüfung Kap. 2–5 fehlt (nur Musterseite geprüft); Diamant-Grenzwinkel 24°.
 - 08:20 physik-bewegung-kraft: Retrospektive lag nach dem Merge nur auf runde-2 → PR lernapps/physik-bewegung-kraft#6 (nur Plan) gemergt. Branch runde-2-plan bleibt (Löschen per Proxy gesperrt). Übrige gemergte Apps: main = runde-2, nichts nachzuziehen.
 - 08:08 physik-bewegung-kraft: Nacharbeit erledigt (Beschleunigungsbühne mit Test, Kraftmesser-Skala, Fachprüfung 15 Seiten). PR #4 gemergt (50152dd), Pages grün, live geprüft, Issue #2 geschlossen.
 - 07:50 elektrizitaet#108 gemergt (7d30288).
@@ -134,6 +135,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - 11:33 physik-energie, Recherche: Ja. IDs bleiben, aber alter gespeicherter Stand darf die Seite nicht brechen; Torf nur mit Quelle; Masse/Tempo nur im Bild.
 
 ### Funde
+- app-templates: generated-Zahlenfeld mit `unit` – Einheit rutscht bei 360 px unter das Eingabefeld. (physik-licht)
 - app-templates (Runtime): Nach „Neu anfangen“ bleibt die alte Rückmeldung stehen. (elektrizitaet)
 - Tooling/Umgebung: Sub-Agent fand den Playwright-Browser nicht; executablePath /opt/pw-browsers/chromium half. Gehört in lernapps-learner-check. (elektrizitaet)
 - app-templates: Ordnen-Kästchen brechen bei 360 px mitten im Wort; „210.000“ (Tausenderpunkt) im generated-Zahlenfeld ohne Hinweis falsch; Aufgaben-Nummern über dem Vorrat springen still zurück. (physik-radioaktivitaet)
