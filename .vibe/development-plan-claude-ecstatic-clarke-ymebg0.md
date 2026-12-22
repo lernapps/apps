@@ -67,7 +67,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 | App | Session | Issue | Stand |
 |---|---|---|---|
 | physik-bewegung-kraft | session_016NmpwcCrRPdNzUcMZpJXdA | #2 | Musterseite ok (vorläufig), baut Rest |
-| elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | Musterseite ok, baut Rest |
+| elektrizitaet | session_016NmpwZHzQThokTgYuhYwvk | – | PR #108, Fachprüfung 7-8 ausstehend |
 | physik-elektrizitaet-9-10 | session_016NmpwdpvcTXcTEwTP42Xta | #2 | live (PR #4 gemergt) |
 | physik-magnete | session_016NmpwbgQ6SC2R1bqLcoQKc | – | live (PR #3 gemergt) |
 | physik-energie | session_016NmpwbzKc7pbq69pEQNenN | #2 | Musterseite ok, baut Rest |
@@ -93,6 +93,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 07:27 elektrizitaet, Veröffentlichen (PR lernapps/elektrizitaet#108): noch nicht. Fachprüfung Kl. 7-8 fehlt (am Limit abgebrochen) → nachholen; groessen-Übungen ungehärtet → Folge-Issue.
 - 07:15 physik-energie, Musterseite formen/lageenergie-bewegungsenergie: Ja (360-px-Bild angesehen). Owner-Feedback Wärme erfüllt. Rennen: Starthöhe nur an der Skala; Kran-Paar ungleich wählen.
 - 07:10 physik-bewegung-kraft: runde-2 gesichert (B/C/D zusammengeführt, 342 Tests grün). Bilder der Musterseite angesehen, Freigabe endgültig; Stoppuhr: Grund für Start ≠ 0 und Ablesegenauigkeit bei 360 px.
 - 2026-12-22 Owner: „Ja“ zu Merge und Wecken. Gemergt (Squash, sha geprüft): magnete#3 → 4a567e9, elektrizitaet-9-10#4 → d554180, radioaktivitaet#4 → 1397869, strahlung-klima#3 → c1fd18c. Pages-Läufe grün; Live-Seiten zeigen neuen Inhalt, keine JS-Fehler. Geweckt: bewegung-kraft (zuerst sichern), energie (Musterseite melden), elektrizitaet, licht; alle mit „sparsam“.
@@ -127,6 +128,8 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - 11:33 physik-energie, Recherche: Ja. IDs bleiben, aber alter gespeicherter Stand darf die Seite nicht brechen; Torf nur mit Quelle; Masse/Tempo nur im Bild.
 
 ### Funde
+- app-templates (Runtime): Nach „Neu anfangen“ bleibt die alte Rückmeldung stehen. (elektrizitaet)
+- Tooling/Umgebung: Sub-Agent fand den Playwright-Browser nicht; executablePath /opt/pw-browsers/chromium half. Gehört in lernapps-learner-check. (elektrizitaet)
 - app-templates: Ordnen-Kästchen brechen bei 360 px mitten im Wort; „210.000“ (Tausenderpunkt) im generated-Zahlenfeld ohne Hinweis falsch; Aufgaben-Nummern über dem Vorrat springen still zurück. (physik-radioaktivitaet)
 - Tooling (Regel accessible / learner-check): Werte nur in der Zeichnung + SVG aria-hidden sperrt Screenreader aus. Ein Check, der Zeichnungen in Übungen ohne Textalternative findet, fehlt. (elektrizitaet)
 - app-templates: generated mit compare: order – ist die gemischte Startreihenfolge schon die Lösung, meldet „Prüfen“ „Bringe zuerst die Einträge in die richtige Reihenfolge“. (physik-strahlung-klima)
