@@ -250,6 +250,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - 22.12. ~12:40: Nachtrag 6 in allen 23 Apps + Nacharbeit Antwortreihenfolge/scope fertig (Warteschlange n6-queue.txt). Schlussprüfung: keine App mehr mit richtiger Option meist oben; scope fehlte nur noch bei griechenland und rom → nachgefordert. Alle 24 Repos öffentlich, alle 25 PRs app+preview grün. #517 Kap. 4 wartet weiter auf Recherche-Ja.
 
+- Issues angelegt: app-templates#308 (Explainer-Seiten mischen Optionen nicht), tooling#402 (verständlich vor knapp, Kontext vor Tabellen, Motive). #517 Kap. 4: Plan-Checkpoint und Bau-Subagent vom Auto-Modus gesperrt, braucht Ja des Menschen in der Session.
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
