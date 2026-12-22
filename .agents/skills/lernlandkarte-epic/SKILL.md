@@ -25,8 +25,13 @@ Ein Epic hat ein Überblicks-Issue und ein Issue je Explainer. Jeder Explainer w
 
 - **Checkpoints** je Session: Recherche, Plan, Musterseite, Veröffentlichen. Antworte kurz mit Entscheidung und Grund.
 - **Musterseite als Tor:** Eine Seite komplett bauen und als Lernender prüfen. Erst dann entstehen die übrigen nach ihrem Muster.
-- **Prüfen durch Dritte:** Wer schreibt, prüft nicht allein: ein Prüfer in der Rolle der Lernenden und ein fachlicher Prüfer. Die Sessions starten diese Prüfer selbst.
+- **Kontext klein halten:** Jede Session arbeitet als Koordinatorin und gibt jedes Kapitel an einen eigenen Subagenten, beim ersten Bau wie bei Überarbeitungen. Sie liest die Kapiteldateien nicht selbst ein.
+- **Prüfen durch Dritte, immer mit frischem Kontext:** Wer schreibt, prüft nicht. Jeder Review läuft als neuer Agent ohne den Kontext des Schreibenden: ein Prüfer in der Rolle der Lernenden, ein fachlicher Prüfer. Das gilt für alle Reviews, auch die des Orchestrators.
 - **Keine Arbeit doppelt:** Der Orchestrator startet keine eigenen Reviews auf denselben Inhalten und schreibt nichts ungefragt. Er antwortet auf Fragen und meldet Regeln, die alle betreffen, einmal an alle. Vor einem Auftrag klären, wer ihn schon macht.
+- **Neue Regel erst an einer App erproben:** Der Mensch nimmt das Ergebnis ab, das Beispiel kommt in die gemeinsamen Regeln, dann geht die Regel an alle.
+- **Vorgaben dorthin, wo Sessions lesen:** Sessions sehen oft nur ihr eigenes Repo. Gemeinsame Regeln, Komponenten-Vorlagen und Bilder kopiert `scripts/sync-vorgaben.sh` in einen Branch `vorgaben` jedes Repos.
+- **Nach jedem PR:** CI grün, dann `scripts/scan-trivial-exercises.py` über die Übungen.
+- **Höchstens vier Sessions gleichzeitig,** nach jedem Auftrag eine Erinnerung setzen; nach dem Nutzungslimit selbst fortsetzen.
 - **Den Menschen nur bei seinen Entscheidungen fragen:** Freigabe, Berechtigungen, Stil. Berichte kurz.
 - **Nichts Ungeprüftes als geprüft melden.** Offene Prüfungen bleiben in einer Liste, bis sie jemand gemacht hat.
 - **Funde an Vorlage, Werkzeug und Karte** einmal sammeln und als Issues erfassen, nicht in jeder Session beheben.
