@@ -21,7 +21,7 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 ## Rules of this app
 
 - Explain current, voltage and resistance with the water picture (pump, pipe) and say that every picture has limits. Electrons and atoms do not appear in this app.
-- The app is about direct current, as batteries supply it. Alternating current comes later. Talk about the socket only as a warning: never experiment with it.
+- The app is about direct current, as batteries supply it. Alternating current follows on the last page. Talk about the socket only as a warning and as an example of alternating voltage: never experiment with it.
 - Calculations on paper, the result in the app. Watch the units: amperes (not milliamperes), volts, ohms.
 - For building tasks and measuring exercises, any build that does what the task says counts, not only the model solution. Let the learners give reasons instead of guessing.
 
@@ -50,37 +50,45 @@ Metals conduct electricity; rubber, glass and plastic do not. That is how you ca
 
 ### The idea
 
-Inside, a cable is made of copper; outside, of plastic. Why not all copper or all plastic? Because some
-materials let current through and others do not.
+You build a circuit of a battery, a lamp and wires and leave a gap at one place: two wire ends that do not touch.
+The lamp is off. Now you hold different things into the gap so that they touch both ends: a paper clip, an eraser,
+a glass of water. With some the lamp lights, with others it does not. Why?
 
 ### What to remember
 
-- **Conductor**: A conductor lets electric current through well. All metals are conductors, for example copper, iron and aluminium.
+- **Conductor**: A conductor lets electric current through well. All metals are conductors, for example copper, iron and aluminium. Graphite, the material of a pencil lead, is a conductor too, although it is not a metal.
 
-- **Insulator**: An insulator (also called a non-conductor) hardly lets any electric current through, for example plastic, rubber, glass, wood and porcelain.
+- **Insulator**: An insulator lets so little current through that no lamp lights. Examples are plastic, rubber, glass, porcelain and dry wood.
 
-Important materials and whether they conduct electricity:
-- Material | Conductor or insulator?
-- Copper | Conductor
-- Iron | Conductor
-- Aluminium | Conductor
-- Graphite (pencil lead) | Conductor
-- Plastic | Insulator
-- Rubber | Insulator
-- Glass | Insulator
-- Wood (dry) | Insulator
+**Remember: How to test a material**
+
+The gap in the circuit is called a **test gap**. If the lamp lights when the object touches both wire ends,
+the material between the ends is a conductor. If it stays dark, it is an insulator. Watch which part of the
+material touches both ends: the lamp tells you only about that one.
+
+Results at the test gap:
+- Material | What the lamp does
+- Copper, iron, aluminium (metals) | lights brightly
+- Graphite (pencil lead) | lights
+- Salt water with a lot of salt | lights dimly
+- Tap water | stays dark, but a little current flows
+- distilled (very pure) water | stays dark, almost no current
+- Plastic, rubber, glass, porcelain, dry wood | stays dark
 
 **Remember: Water can conduct, too**
 
-Tap water and salt water conduct electricity because substances are dissolved in them. That is why wet
-hands and electricity are a dangerous mix. More on the page “Staying safe”.
+Tap water and salt water conduct electricity because salts are dissolved in them, for example table salt. Tap
+water conducts weakly: with a battery the lamp does not light, but at the socket, with a much higher voltage, enough
+current flows to hurt you. Very pure, distilled water has no salts and hardly conducts. That is why wet hands and electricity are a dangerous mix. More on the page
+Staying safe.
 
 ### Example
 
 **Example: Why a cable has two parts**
 
-The **copper wire** inside is a conductor: the current flows in it. The **sheath** of plastic is an
-insulator: it protects you when you touch the cable and stops two wires from touching each other.
+A cable is made of copper inside and plastic outside. The **copper wire** inside is a conductor: the current
+flows in it. The **sheath** of plastic is an insulator: it protects you when you touch the cable. A mains
+cable holds several wires side by side, each in its own sheath, so that they do not touch.
 
 ### Practice
 
@@ -92,33 +100,40 @@ insulator: it protects you when you touch the cable and stops two wires from tou
 
 ### Exercise ln-leiter
 
-- Task: Which materials are conductors?
+- Task: Ben holds six things into the test gap one after the other, so that they touch both wire ends. With which does the lamp light?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Copper – Copper is a metal and conducts electricity very well. That is why cables are made of copper inside.
-  - ✓ Iron – Iron is a metal too and conducts electricity.
-  - ✗ Rubber – Rubber does not conduct electricity. That is why it is suitable as a sheath around cables and on handles.
-  - ✗ Glass – Glass does not conduct electricity and is an insulator.
-- Solution: Copper; Iron
-- Explanation: All metals are conductors. Rubber and glass are insulators.
+  - ✓ an iron key – Iron is a metal, and all metals conduct.
+  - ✓ a pencil lead without the wood – The lead is made of graphite. Graphite conducts, although it is not a metal.
+  - ✓ a glass of water with a lot of salt – Salts are dissolved in salt water. The lamp lights, though dimly.
+  - ✗ a glass of distilled water – Very pure water has no salts and hardly conducts. The lamp stays dark.
+  - ✗ a dry wooden ruler – Dry wood is an insulator.
+  - ✗ a glass marble – Glass is an insulator.
+- Solution: an iron key; a pencil lead without the wood; a glass of water with a lot of salt
+- Explanation: The lamp lights with metals, graphite and water with dissolved salts. Wood, glass and pure water stay dark.
 - Link: [../?via=tutor#ln-leiter](../?via=tutor#ln-leiter)
 
 ### Exercise ln-huelle
 
-- Task: What is the sheath of a cable, which protects you, made of?
+- Task: Lea says: “Only metals conduct electricity.” What is true?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Plastic, an insulator – Plastic does not let current through. That is why you can touch the sheath safely.
-  - ✗ Copper, a conductor – Copper is the wire inside. It conducts the current and would be dangerous as a sheath.
-  - ✗ Iron, a conductor – Iron conducts electricity and is not suitable as a protective sheath.
-- Solution: Plastic, an insulator
-- Explanation: The sheath must be an insulator so that the current flows only in the wire and you are protected.
+  - ✗ Lea is wrong, because rubber conducts too, only worse than metal. – At the test gap the lamp stays dark with rubber. Rubber is an insulator.
+  - ✓ Lea is wrong, because graphite conducts too, although it is not a metal. – A pencil lead made of graphite makes the lamp light. Water with dissolved salts conducts too.
+  - ✗ Lea is right, because everything except metal is an insulator. – Graphite and salt water are not metals and still conduct. Look at the table.
+  - ✗ Lea is wrong, because dry wood conducts too, because it has grown. – Dry wood is an insulator. Whether a material has grown tells you nothing about it.
+- Solution: Lea is wrong, because graphite conducts too, although it is not a metal.
+- Explanation: All metals conduct, but not only they. Graphite and water with dissolved salts conduct too.
 - Link: [../?via=tutor#ln-huelle](../?via=tutor#ln-huelle)
 
 ### Exercise ln-wasser
 
-- Task: Tap water conducts electric current.
-- Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: Salts are dissolved in tap water, and they let current through. Pure, distilled water hardly conducts.
+- Task: Tim holds a pencil in the test gap so that both wire ends touch the wood on the outside. The lamp stays dark. What follows from this?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ Graphite does not conduct, because the lamp stays dark. – The wire ends do not touch the lead at all. The test says nothing about the graphite.
+  - ✗ The battery is too weak to get through the lead. – With the lead itself the lamp lights with the same battery. Here there is wood between the ends.
+  - ✓ Dry wood does not conduct; that says nothing about the lead. – There is only wood between the wire ends, an insulator. If the ends touch the lead, the lamp lights.
+- Solution: Dry wood does not conduct; that says nothing about the lead.
+- Explanation: The test gap tests only the material that touches both wire ends. Here that is the wood.
 - Link: [../?via=tutor#ln-wasser](../?via=tutor#ln-wasser)

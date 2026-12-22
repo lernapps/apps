@@ -21,7 +21,7 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 ## Rules of this app
 
 - Explain current, voltage and resistance with the water picture (pump, pipe) and say that every picture has limits. Electrons and atoms do not appear in this app.
-- The app is about direct current, as batteries supply it. Alternating current comes later. Talk about the socket only as a warning: never experiment with it.
+- The app is about direct current, as batteries supply it. Alternating current follows on the last page. Talk about the socket only as a warning and as an example of alternating voltage: never experiment with it.
 - Calculations on paper, the result in the app. Watch the units: amperes (not milliamperes), volts, ohms.
 - For building tasks and measuring exercises, any build that does what the task says counts, not only the model solution. Let the learners give reasons instead of guessing.
 
@@ -50,31 +50,38 @@ Sockets, batteries and thunderstorms. You learn what is dangerous and what is no
 
 ### The idea
 
-Electricity is useful but can be dangerous. The battery in your torch is harmless. The current from a
-socket, on the other hand, can **injure you fatally**. If you know the rules, you stay safe.
+Electricity is useful but can be dangerous. The battery in your torch cannot give you an electric shock. The
+current from a socket, on the other hand, can **injure you fatally**. If you know the rules, you stay safe.
 
 ### What to remember
 
-- **Fuse**: A fuse breaks the circuit automatically when too much current flows, for example in a short circuit. This protects against fires.
+- **Fuse**: A fuse in the fuse box breaks the circuit by itself when too much current flows, for example in a short circuit. A short circuit is a path without a device from one terminal to the other, for example when two wires touch. The fuse protects the cables from getting hot and catching fire. It does not protect you from an electric shock, because a small current is already enough for that.
+
+- **Residual-current device**: The residual-current device in the fuse box notices when current takes a wrong path, for example through a person into water or the ground. Then it switches off in a fraction of a second. It protects people.
 
 You should know these rules:
 - **Never** put objects into a socket, not even needles or forks.
 - **Never** touch electrical devices **with wet hands**, and do not use them in the bathtub.
 - Pull on the **plug**, not on the cable, and do not use devices with a damaged cable.
 - **Never experiment with current from the socket.** For experiments use batteries only.
-- **In a thunderstorm** stay indoors or in a car. In an open field and under lone trees you are in danger.
+- **In a thunderstorm** stay indoors or in a car. The metal body of the car leads the lightning around the outside
+  into the ground; the rubber tyres do not protect you. Under lone trees you are in danger, because lightning often
+  strikes the highest point around. In an open field, crouch down with your feet together, far from trees.
 
 **Remember: Battery and socket**
 
-A flat battery has 4.5 volts and is harmless to you. The socket supplies 230 volts. That is far too much
-for your body.
+Voltage is measured in volts (V), see Voltage sources. A flat battery has 4.5
+volts: it cannot give you an electric shock. But never short-circuit it, or the wires get hot. The socket
+supplies 230 volts, more than 50 times as much. That is far too much for your body.
 
 ### Example
 
 **Example: A hairdryer falls into the bathtub**
 
 Water conducts electricity, and so does your body. That is why no electrical device may come near bath
-water. Never bathe with a device plugged in, and do not put devices on the edge of the tub.
+water. Never bathe with a device plugged into the socket, and do not put devices on the edge of the tub. If a
+hairdryer still falls into the water, the residual-current device switches off, if the house has one. Do not touch
+the device.
 
 ### Practice
 
@@ -86,33 +93,39 @@ water. Never bathe with a device plugged in, and do not put devices on the edge 
 
 ### Exercise si-sicher
 
-- Task: What is safe?
-- Answer format: choose all right answers
+- Task: The fuse for the kitchen keeps tripping. Uncle Ben wants to replace it with a thick piece of wire. What is true?
+- Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Making a small bulb shine with a torch battery. – A small battery has only a few volts and is harmless to you.
-  - ✓ Pulling the plug by the plug, not by the cable. – The cable can be damaged when you pull it. Pulling on the plug is right.
-  - ✗ Poking a fork into the socket. – The socket has 230 volts. That can injure you fatally.
-  - ✗ Touching a hairdryer with wet hands. – Wet skin conducts electricity well. That makes an electric shock very dangerous.
-- Solution: Making a small bulb shine with a torch battery.; Pulling the plug by the plug, not by the cable.
-- Explanation: Batteries with a few volts are harmless. For the socket with 230 volts strict rules apply.
+  - ✗ Good idea, because then the power in the kitchen no longer goes off. – The fuse trips because too much current flows. With the wire that would go unnoticed.
+  - ✓ Dangerous, because then the cables can get hot and burn. – Without a fuse nothing switches off when too much current flows. The cables heat up until something burns.
+  - ✗ It does not matter, because the fuse only protects against electric shock anyway. – The residual-current device protects against shock. The fuse protects the cables from heat and fire.
+  - ✗ Dangerous, because a thick wire lets hardly any current through. – A thick wire lets a lot of current through. That is exactly why it would never switch off.
+- Solution: Dangerous, because then the cables can get hot and burn.
+- Explanation: A fuse switches off before the cables get too hot. Anyone who bridges it risks a fire.
 - Link: [../?via=tutor#si-sicher](../?via=tutor#si-sicher)
 
 ### Exercise si-gewitter
 
-- Task: A thunderstorm is coming and you are in a meadow. What do you do?
+- Task: During a thunderstorm you sit in a car. Why are you safe there?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ I go into a building or into a car. – In buildings and cars you are well protected from lightning.
-  - ✗ I stand under a single big tree. – Lone tall trees are often struck by lightning. That is dangerous.
-  - ✗ I stay in the middle of the meadow and stand upright. – In an open field you are the highest point, and lightning can strike you.
-- Solution: I go into a building or into a car.
-- Explanation: In a thunderstorm you look for a safe place such as a building or a car and avoid open areas and lone trees.
+  - ✗ The rubber tyres do not let the lightning's current through. – Lightning jumps through hundreds of metres of air. A few centimetres of rubber do not stop it.
+  - ✓ The metal body leads the lightning around the outside into the ground. – The current flows through the metal around you. Inside you are protected.
+  - ✗ Lightning never strikes a car, because it is too low. – Cars are struck too. They still protect you, because of their metal body.
+  - ✗ It is dry in the car, and only wet people attract lightning. – Lightning strikes the highest point around, whether wet or dry.
+- Solution: The metal body leads the lightning around the outside into the ground.
+- Explanation: The metal body of the car leads the current around the outside into the ground. The tyres do not protect you.
 - Link: [../?via=tutor#si-gewitter](../?via=tutor#si-gewitter)
 
 ### Exercise si-sicherung
 
-- Task: A fuse breaks the circuit when too much current flows.
-- Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: The fuse switches off in an overload or a short circuit. This stops cables from getting too hot.
+- Task: A hairdryer plugged into the socket falls into the full bathtub. What in the fuse box can protect the person now, if it switches off fast enough?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ the fuse, because it switches off in every accident – The fuse only switches off with a lot of current. Much less is already enough for a person.
+  - ✓ the residual-current device, because it notices the wrong path – It notices that current is flowing away through the water and switches off in a fraction of a second.
+  - ✗ nothing, because bath water does not conduct – Bath water is tap water with dissolved salts. It conducts.
+  - ✗ the light switch, because it belongs to the same circuit – A light switch only switches the lamp, and only when you press it.
+- Solution: the residual-current device, because it notices the wrong path
+- Explanation: The residual-current device protects against shock, the fuse protects the cables.
 - Link: [../?via=tutor#si-sicherung](../?via=tutor#si-sicherung)

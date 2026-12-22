@@ -21,7 +21,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 ## Regeln dieser App
 
 - Erkläre Strom, Spannung und Widerstand mit dem Wasserbild (Pumpe, Rohr) und sag dazu, dass jedes Bild Grenzen hat. Elektronen und Atome kommen in dieser App nicht vor.
-- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom kommt später. Über die Steckdose sprichst du nur als Warnung: nie damit experimentieren.
+- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom folgt auf der letzten Seite. Über die Steckdose sprichst du nur als Warnung und als Beispiel für Wechselspannung: nie damit experimentieren.
 - Rechenwege auf Papier, das Ergebnis in die App. Achte auf die Einheiten: Ampere (nicht Milliampere), Volt, Ohm.
 - Bei Bauaufgaben und Messübungen gilt jeder Aufbau, der tut, was die Aufgabe sagt, nicht nur die Musterlösung. Lass die Lernenden begründen, statt zu raten.
 
@@ -79,6 +79,10 @@ Eine Glühlampe wird beim Leuchten heiß, und ihr Widerstand wächst dabei. Ihre
 Ein Widerstand von 20 Ω liegt an 6 V. Gesucht ist die Stromstärke: $I = \frac{U}{R} = \frac{6 \text{ V}}{20 \text{ Ω}} = 0{,}3 \text{ A}$. Das Amperemeter zeigt 0,3 A, also 300 mA.
 
 ### Übung
+
+Stell dir vor, auf deinem Tisch liegt ein Widerstand, dessen Aufdruck abgerieben ist. Du willst herausfinden, wie groß er ist. Dafür misst du bei mehreren Spannungen den Strom und trägst die Paare in ein Diagramm ein.
+**Das siehst du:** den Stromkreis mit dem unbekannten Widerstand „?“, das Voltmeter (Kreis mit V) und das Amperemeter (Kreis mit A), darunter ihre zwei Zeiger mit Skala, und ein leeres Diagramm mit U nach rechts und I nach oben.
+**Das bedienst du:** den Regler für die Spannung, „Messpunkt setzen“ für jeden Punkt im Diagramm, und das Feld für den Widerstand.
 
 - Aufgabe `ohm-labor` (unten)
 

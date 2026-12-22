@@ -21,7 +21,7 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 ## Rules of this app
 
 - Explain current, voltage and resistance with the water picture (pump, pipe) and say that every picture has limits. Electrons and atoms do not appear in this app.
-- The app is about direct current, as batteries supply it. Alternating current comes later. Talk about the socket only as a warning: never experiment with it.
+- The app is about direct current, as batteries supply it. Alternating current follows on the last page. Talk about the socket only as a warning and as an example of alternating voltage: never experiment with it.
 - Calculations on paper, the result in the app. Watch the units: amperes (not milliamperes), volts, ohms.
 - For building tasks and measuring exercises, any build that does what the task says counts, not only the model solution. Let the learners give reasons instead of guessing.
 
@@ -75,6 +75,10 @@ An ammeter lets the current through almost without hindrance. If you connect it 
 The ammeter shows 0.25 A. That is 0.25 · 1000 = 250 mA. So a bulb with 250 mA needs a little more current than the torch bulb above.
 
 ### Practice
+
+Imagine you want to know how much water flows through a pipe. You fit a water meter into the pipe: all the water has to pass through it, and its needle shows how much flows every second. In the same way you build an ammeter into the circuit.
+**What you see:** a circuit diagram with a battery (+ and its voltage), a resistor and three dashed places for the ammeter. Built in, it is a circle with A. Below it its needle with a scale in amperes appears: you read the value off the needle; there is no number. When current flows, dots with arrowheads run through the wires.
+**What you do:** tap a place to build the ammeter in, choose the resistor and switch the power on.
 
 - Exercise `strom-messen` (below)
 

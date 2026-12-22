@@ -21,7 +21,7 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 ## Rules of this app
 
 - Explain current, voltage and resistance with the water picture (pump, pipe) and say that every picture has limits. Electrons and atoms do not appear in this app.
-- The app is about direct current, as batteries supply it. Alternating current comes later. Talk about the socket only as a warning: never experiment with it.
+- The app is about direct current, as batteries supply it. Alternating current follows on the last page. Talk about the socket only as a warning and as an example of alternating voltage: never experiment with it.
 - Calculations on paper, the result in the app. Watch the units: amperes (not milliamperes), volts, ohms.
 - For building tasks and measuring exercises, any build that does what the task says counts, not only the model solution. Let the learners give reasons instead of guessing.
 
@@ -51,8 +51,8 @@ A battery, a lamp and wires form a circuit. It must be closed for the lamp to li
 ### The idea
 
 You press the switch and the lamp lights up. You take off a wire and it goes out. Why? The lamp only gets
-current when the current can **run in a circle**: from the battery through the wire to the lamp and back
-to the battery.
+current when the current can **run in a circle**: from the battery through one wire to the lamp, through the
+lamp and through a second wire back to the battery.
 
 ### What to remember
 
@@ -60,10 +60,21 @@ to the battery.
 
 A simple circuit has three parts:
 - the **power source**, for example a battery. It has two poles, plus and minus.
-- the **load**, for example a lamp. It turns the current into light.
+- the **load**, for example a lamp. It turns the energy that the current brings into light and heat. The current
+  itself does not get less: just as much current flows back to the battery as flows to the lamp.
 - the **wires**, that is, cables. They connect the parts.
 
-Picture: A rectangle of wires. A battery sits on the left and a lamp at the top. The circuit is not broken anywhere. Caption: The circuit is **closed**. The current can flow from the battery through the lamp and back, so the lamp lights up. Labels: 1 battery, 2 lamp, 3 wire.
+Picture: A rectangle of wires. A battery sits on the left and a lamp at the top. The circuit is not broken anywhere. Caption: The circuit is **closed**. The current can flow from the battery through the lamp and back, so the lamp lights up. Labels: 1 battery (plus at the long thin line, minus at the short thick one), 2 lamp (circle with a cross), 3 wires (all lines that connect the parts).
+
+**Remember: Two contacts on the lamp**
+
+Torches and physics rooms often still have bulbs in which a thin, hot wire glows. A bulb has two contacts: the **foot contact** at the very bottom and the **screw thread** at the side. Inside,
+the filament runs from one to the other. For current to flow through the filament, one wire must lead from one
+pole of the battery to one contact and a second wire from the other contact to the other pole. One wire alone
+is never enough. If both wires lead to the same contact or to the same pole, no current flows through the
+filament and the lamp stays dark.
+
+Picture: A bulb from the side. At the top a round glass bulb with a wire inside, below it a base with grooves and at the very bottom a small button. Dashed, one wire leads to the grooves, the other to the button. Caption: Inside, one end of the filament is joined to the screw thread, the other to the foot contact. Labels: 1 glass bulb, 2 filament, 3 screw thread, 4 foot contact.
 
 **Remember: Broken means dark**
 
@@ -87,33 +98,34 @@ current flows through the lamp and it lights up. When you switch off, the switch
 
 ### Exercise sk-geschlossen
 
-- Task: Why does the lamp not light up when a wire in the circuit is loose?
+- Task: Four children each connect a bulb to a battery. Whose lamp lights?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The circuit is broken, so no current can flow. – A circuit must be completely closed. A single open place is enough and the current stops flowing everywhere.
-  - ✗ The battery is empty at once. – A battery does not run down when the circuit is open. No current flows.
-  - ✗ The lamp needs two batteries. – A lamp lights up with a single suitable battery when the circuit is closed.
-- Solution: The circuit is broken, so no current can flow.
-- Explanation: Current only flows in a closed circuit. A loose wire opens the circuit at one place, and then the lamp goes out.
+  - ✗ Anna: one wire from the plus pole and one from the minus pole, both to the foot contact. – The current comes straight back at the foot contact and does not flow through the filament. The lamp stays dark.
+  - ✗ Ben: one wire from the plus pole to the thread, one from the plus pole to the foot contact. – Both wires come from the same pole. There is no way to the minus pole, so no current flows.
+  - ✓ Cem: one wire from the plus pole to the foot contact, one from the thread to the minus pole. – The current flows from one pole through the filament to the other pole. The circuit is closed.
+  - ✗ Dana: one wire from the plus pole and one from the minus pole, both to the thread. – The current comes straight back over the thread and does not flow through the filament. The lamp stays dark.
+- Solution: Cem: one wire from the plus pole to the foot contact, one from the thread to the minus pole.
+- Explanation: Current only flows in a closed circuit, from one pole through the filament to the other pole.
 - Link: [../?via=tutor#sk-geschlossen](../?via=tutor#sk-geschlossen)
 
 ### Exercise sk-teile
 
-- Task: Which parts belong to a simple circuit?
-- Answer format: choose all right answers
+- Task: Lea has a battery, a bulb and one single wire. What else does she need for the lamp to light?
+- Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ a power source, for example a battery – The power source supplies the current for the whole circuit.
-  - ✓ a load, for example a lamp – The load does something with the current, here it makes light.
-  - ✓ wires that connect everything – Without wires there is no path on which the current can flow from part to part.
-  - ✗ a water hose – A water hose carries water. A circuit needs wires made of metal, for example copper cables.
-- Solution: a power source, for example a battery; a load, for example a lamp; wires that connect everything
-- Explanation: A power source, a load and wires together form a simple circuit.
+  - ✗ a second battery, because one alone brings too little current – One suitable battery is enough. What is missing is the way back to the battery.
+  - ✗ a switch, because without it no current flows – A switch only opens and closes the circuit. Without a switch the circuit is simply always closed.
+  - ✓ a second wire, because the current must get back to the battery – Only with two wires is the circuit closed, from one pole through the lamp to the other.
+  - ✗ nothing, because the wire brings the current to the lamp – The current has to flow in a circle. With one wire it cannot get back to the battery.
+- Solution: a second wire, because the current must get back to the battery
+- Explanation: A simple circuit needs a power source, a load and two wires that form a closed circle.
 - Link: [../?via=tutor#sk-teile](../?via=tutor#sk-teile)
 
 ### Exercise sk-offen
 
-- Task: In an open circuit the lamp keeps shining, only more weakly.
+- Task: In the wire from the lamp back to the battery less current flows than in the wire to the lamp, because the lamp uses up current.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: If the circuit is open, no current flows at all. The lamp does not light up.
+- Explanation: The lamp does not use up current but energy. The same current flows there and back.
 - Link: [../?via=tutor#sk-offen](../?via=tutor#sk-offen)

@@ -21,7 +21,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 ## Regeln dieser App
 
 - Erkläre Strom, Spannung und Widerstand mit dem Wasserbild (Pumpe, Rohr) und sag dazu, dass jedes Bild Grenzen hat. Elektronen und Atome kommen in dieser App nicht vor.
-- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom kommt später. Über die Steckdose sprichst du nur als Warnung: nie damit experimentieren.
+- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom folgt auf der letzten Seite. Über die Steckdose sprichst du nur als Warnung und als Beispiel für Wechselspannung: nie damit experimentieren.
 - Rechenwege auf Papier, das Ergebnis in die App. Achte auf die Einheiten: Ampere (nicht Milliampere), Volt, Ohm.
 - Bei Bauaufgaben und Messübungen gilt jeder Aufbau, der tut, was die Aufgabe sagt, nicht nur die Musterlösung. Lass die Lernenden begründen, statt zu raten.
 
@@ -57,12 +57,13 @@ Lampen hängen wie Perlen an einer Kette **hintereinander**.
 
 - **Reihenschaltung**: Bei einer Reihenschaltung sind die Bauteile hintereinander geschaltet. Es gibt nur einen Weg für den Strom.
 
-Bild: Ein Stromkreis mit einer Batterie und zwei Lampen, die oben nebeneinander in derselben Leitung sitzen. Der Strom hat nur einen Weg. Bildunterschrift: Der Strom muss nacheinander durch **beide** Lampen. Es gibt keinen anderen Weg. Beschriftung: 1 Batterie, 2 Lampe 1, 3 Lampe 2.
+Bild: Ein Stromkreis mit einer Batterie und zwei Lampen, die oben hintereinander in derselben Leitung sitzen. Der Strom hat nur einen Weg. Bildunterschrift: Der Strom muss nacheinander durch **beide** Lampen. Es gibt keinen anderen Weg. Beschriftung: 1 Batterie, 2 Lampe 1, 3 Lampe 2.
 
 Daraus folgt:
 - Ist **eine** Lampe kaputt oder herausgeschraubt, ist der Kreis unterbrochen, und **alle** Lampen gehen aus.
 - Ein Schalter in der Reihe schaltet **alle** Lampen zusammen ein und aus.
-- Je mehr Lampen du in Reihe schaltest, desto schwächer leuchten sie.
+- Durch alle Lampen fließt **derselbe** Strom. Keine Lampe verbraucht ihn: Zwei gleiche Lampen leuchten gleich hell, die erste nicht heller als die zweite.
+- Je mehr Lampen du in Reihe schaltest, desto schwächer leuchten sie alle.
 
 ### Beispiel
 
@@ -83,10 +84,15 @@ erlischt die ganze Kette. Dann sucht man das defekte Lämpchen, bis die Kette wi
 
 ### Aufgabe rs-ausfall
 
-- Aufgabe: Bei einer Reihenschaltung von zwei Lampen leuchtet die zweite weiter, wenn die erste herausgeschraubt wird.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Bei der Reihenschaltung gibt es nur einen Weg für den Strom. Fehlt eine Lampe, ist der Kreis offen, und die andere geht auch aus.
+- Aufgabe: Zwei gleiche Lampen sind in Reihe an eine Batterie geschaltet. Welche leuchtet heller?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die erste nach dem Pluspol, denn sie bekommt den Strom zuerst. – Die erste Lampe verbraucht keinen Strom. Hinter ihr fließt genauso viel wie vor ihr.
+  - ✗ Die zweite nach dem Pluspol, denn vor ihr staut sich der Strom. – Der Strom staut sich nicht. Er fließt überall im Kreis gleich stark.
+  - ✓ Beide leuchten gleich hell, denn durch beide fließt derselbe Strom. – In der Reihe gibt es nur einen Weg. Durch beide gleichen Lampen fließt derselbe Strom.
+  - ✗ Keine leuchtet, denn in Reihe teilen sie sich den Strom. – Sie leuchten beide, nur schwächer als eine Lampe allein.
+- Lösung: Beide leuchten gleich hell, denn durch beide fließt derselbe Strom.
+- Erklärung: Der Strom wird in der Lampe nicht verbraucht. Durch alle Bauteile der Reihe fließt derselbe Strom.
 - Link: [../?via=tutor#rs-ausfall](../?via=tutor#rs-ausfall)
 
 ### Aufgabe rs-wege

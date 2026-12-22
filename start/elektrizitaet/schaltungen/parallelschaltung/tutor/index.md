@@ -21,7 +21,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 ## Regeln dieser App
 
 - Erkläre Strom, Spannung und Widerstand mit dem Wasserbild (Pumpe, Rohr) und sag dazu, dass jedes Bild Grenzen hat. Elektronen und Atome kommen in dieser App nicht vor.
-- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom kommt später. Über die Steckdose sprichst du nur als Warnung: nie damit experimentieren.
+- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom folgt auf der letzten Seite. Über die Steckdose sprichst du nur als Warnung und als Beispiel für Wechselspannung: nie damit experimentieren.
 - Rechenwege auf Papier, das Ergebnis in die App. Achte auf die Einheiten: Ampere (nicht Milliampere), Volt, Ohm.
 - Bei Bauaufgaben und Messübungen gilt jeder Aufbau, der tut, was die Aufgabe sagt, nicht nur die Musterlösung. Lass die Lernenden begründen, statt zu raten.
 
@@ -63,20 +63,21 @@ Daraus folgt:
 - Wird **eine** Lampe herausgeschraubt, leuchten die **anderen weiter**.
 - Mit einem Schalter in jedem Zweig schaltest du jede Lampe **einzeln**.
 - Ein Schalter in der gemeinsamen Leitung schaltet **alle** zusammen.
-- Jede Lampe leuchtet gleich hell, auch wenn du eine dazuschaltest.
+- In der gemeinsamen Leitung fließt der Strom aller Zweige zusammen. Je mehr Zweige, desto mehr Strom fließt dort.
+- Jede Lampe leuchtet fast gleich hell, auch wenn du eine dazuschaltest.
 
 **Merke: Vorsicht, Kurzschluss**
 
 - **Kurzschluss**: Bei einem Kurzschluss fließt der Strom über einen Weg ganz ohne Verbraucher. Das Kabel kann sehr heiß werden, deshalb ist ein Kurzschluss gefährlich.
 
-Verbindest du die beiden Pole der Batterie direkt mit einem Kabel, gibt es einen Kurzschluss.
+Verbindest du die beiden Pole der Batterie direkt mit einem Kabel, gibt es einen Kurzschluss. Das passiert auch, wenn in einer Parallelschaltung ein Zweig nur aus Kabel besteht, ohne Lampe. Dieser Zweig verbindet die Pole direkt. Fast der ganze Strom nimmt ihn, und die Lampen in den anderen Zweigen bleiben dunkel.
 
 ### Beispiel
 
 **Beispiel: Das Licht im Haus**
 
 Alle Lampen und Steckdosen im Haus sind parallel geschaltet. Fällt eine Lampe aus, leuchten die
-anderen weiter, und jede Lampe hat ihren eigenen Schalter.
+anderen weiter, und jede Lampe hat ihren eigenen Schalter. In der gemeinsamen Leitung jedes Raums sitzt im Sicherungskasten eine Sicherung. Fließt dort zu viel Strom, unterbricht sie die gemeinsame Leitung, und alles im Raum geht aus. Mehr dazu auf der Seite Sicherheit.
 
 ### Übung
 
@@ -112,10 +113,15 @@ anderen weiter, und jede Lampe hat ihren eigenen Schalter.
 
 ### Aufgabe ps-haus
 
-- Aufgabe: Die Lampen in einem Haus sind parallel geschaltet.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Weil die Lampen und Geräte parallel liegen, funktionieren sie unabhängig voneinander. Du kannst jede einzeln ausschalten.
+- Aufgabe: Bei Familie Kaya gehen im Bad alle Lampen aus, wenn jemand den Föhn einschaltet. Was ist am wahrscheinlichsten passiert?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Lampen und der Föhn hängen in Reihe, der Föhn nimmt den Lampen den Strom weg. – Im Haus ist alles parallel geschaltet. In Reihe würden die Lampen ohne Föhn auch nicht leuchten.
+  - ✓ Die Lampen und der Föhn hängen parallel, aber zusammen fließt zu viel Strom, und die Sicherung schaltet ab. – Parallel addieren sich die Ströme in der gemeinsamen Leitung. Wird es zu viel, unterbricht die Sicherung die gemeinsame Leitung, und alles geht aus.
+  - ✗ Die Lampen und der Föhn hängen parallel, darum leuchten die Lampen mit Föhn nur noch halb so hell. – Parallel leuchtet jede Lampe fast gleich hell, auch wenn ein Gerät dazukommt. Hier gehen sie ganz aus.
+  - ✗ Die Lampen und der Föhn hängen in Reihe, und der Föhn ist eine kaputte Lampe für den Kreis. – Im Haus hängen Geräte nicht in Reihe, sonst ginge beim Ausschalten eines Geräts alles aus.
+- Lösung: Die Lampen und der Föhn hängen parallel, aber zusammen fließt zu viel Strom, und die Sicherung schaltet ab.
+- Erklärung: Im Haus ist alles parallel geschaltet. In der gemeinsamen Leitung fließt die Summe der Ströme; zu viel davon schaltet die Sicherung ab.
 - Link: [../?via=tutor#ps-haus](../?via=tutor#ps-haus)
 
 ### Aufgabe schaltung-bauen
@@ -143,9 +149,9 @@ Nr. | Aufgabe | Lösung
 - Aufgabe: Du setzt eine Lampe in den linken senkrechten Zweig und lässt den rechten Zweig leer, also ohne Lampe. Was passiert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es gibt einen Kurzschluss, und die Lampen leuchten nicht. – Der leere Zweig ist ein Weg für den Strom ganz ohne Lampe. Der Strom nimmt diesen Weg und lässt die Lampen aus.
-  - ✗ Die Lampen leuchten heller. – Die Lampen bekommen dann sogar keinen Strom mehr, weil der Strom den leeren Zweig nimmt.
+  - ✓ Es gibt einen Kurzschluss, und die Lampe leuchtet nicht. – Der leere Zweig ist ein Weg für den Strom ganz ohne Lampe. Der Strom nimmt diesen Weg und lässt die Lampen aus.
+  - ✗ Die Lampe leuchtet heller. – Die Lampe bekommt dann fast keinen Strom mehr, weil der Strom den leeren Zweig nimmt.
   - ✗ Es passiert nichts. – Ein leerer Zweig verändert den Stromkreis deutlich. Es ist ein Kurzschluss.
-- Lösung: Es gibt einen Kurzschluss, und die Lampen leuchten nicht.
+- Lösung: Es gibt einen Kurzschluss, und die Lampe leuchtet nicht.
 - Erklärung: Ein Zweig ohne Verbraucher ist ein Kurzschluss. Der Strom fließt am ganzen Verbraucher vorbei, und das kann Kabel gefährlich heiß machen.
 - Link: [../?via=tutor#be-kurzschluss](../?via=tutor#be-kurzschluss)

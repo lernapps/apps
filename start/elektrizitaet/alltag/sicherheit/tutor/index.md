@@ -21,7 +21,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 ## Regeln dieser App
 
 - Erkläre Strom, Spannung und Widerstand mit dem Wasserbild (Pumpe, Rohr) und sag dazu, dass jedes Bild Grenzen hat. Elektronen und Atome kommen in dieser App nicht vor.
-- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom kommt später. Über die Steckdose sprichst du nur als Warnung: nie damit experimentieren.
+- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom folgt auf der letzten Seite. Über die Steckdose sprichst du nur als Warnung und als Beispiel für Wechselspannung: nie damit experimentieren.
 - Rechenwege auf Papier, das Ergebnis in die App. Achte auf die Einheiten: Ampere (nicht Milliampere), Volt, Ohm.
 - Bei Bauaufgaben und Messübungen gilt jeder Aufbau, der tut, was die Aufgabe sagt, nicht nur die Musterlösung. Lass die Lernenden begründen, statt zu raten.
 
@@ -50,31 +50,38 @@ Steckdose, Batterie und Gewitter. Du lernst, was gefährlich ist und was nicht.
 
 ### Die Idee
 
-Strom ist nützlich, kann aber gefährlich sein. Die Batterie in deiner Taschenlampe ist ungefährlich. Der Strom
-aus der Steckdose kann dich dagegen **lebensgefährlich verletzen**. Wer die Regeln kennt, bleibt sicher.
+Strom ist nützlich, kann aber gefährlich sein. Von der Batterie in deiner Taschenlampe bekommst du keinen
+Stromschlag. Der Strom aus der Steckdose kann dich dagegen **lebensgefährlich verletzen**. Wer die Regeln kennt,
+bleibt sicher.
 
 ### Das merkst du dir
 
-- **Sicherung**: Eine Sicherung unterbricht den Stromkreis automatisch, wenn zu viel Strom fließt, zum Beispiel bei einem Kurzschluss. Das schützt vor Bränden.
+- **Sicherung**: Eine Sicherung im Sicherungskasten unterbricht den Stromkreis von selbst, wenn zu viel Strom fließt, zum Beispiel bei einem Kurzschluss. Ein Kurzschluss ist ein Weg ohne Gerät von einem Pol zum anderen, etwa wenn sich zwei Drähte berühren. Die Sicherung schützt die Kabel davor, heiß zu werden und zu brennen. Vor einem Stromschlag schützt sie dich nicht, denn dafür reicht schon ein kleiner Strom.
+
+- **FI-Schutzschalter**: Der FI-Schutzschalter im Sicherungskasten merkt, wenn Strom einen falschen Weg nimmt, zum Beispiel durch einen Menschen ins Wasser oder in den Boden. Dann schaltet er in einem Bruchteil einer Sekunde ab. Er schützt Menschen.
 
 Diese Regeln solltest du kennen:
 - Stecke **nie** Gegenstände in eine Steckdose, auch keine Nadeln oder Gabeln.
 - Fasse elektrische Geräte **nie mit nassen Händen** an, und benutze sie nicht in der Badewanne.
 - Ziehe am **Stecker**, nicht am Kabel, und benutze keine Geräte mit beschädigtem Kabel.
 - **Experimentiere nie mit Strom aus der Steckdose.** Für Versuche nimmst du nur Batterien.
-- **Bei Gewitter** bleibst du im Haus oder im Auto. Auf freiem Feld und unter einzelnen Bäumen bist du in Gefahr.
+- **Bei Gewitter** bleibst du im Haus oder im Auto. Die Metallhülle des Autos leitet den Blitz außen herum in den
+  Boden; die Gummireifen schützen dich dabei nicht. Unter einzelnen Bäumen bist du in Gefahr, denn der Blitz trifft
+  oft das Höchste in der Umgebung. Auf freiem Feld hockst du dich mit geschlossenen Füßen hin, weit weg von Bäumen.
 
 **Merke: Batterie und Steckdose**
 
-Eine Flachbatterie hat 4,5 Volt und ist für dich ungefährlich. Die Steckdose liefert 230 Volt. Das ist
-viel zu viel für deinen Körper.
+Die Spannung wird in Volt (V) gemessen, siehe Spannungsquellen. Eine
+Flachbatterie hat 4,5 Volt: Einen Stromschlag bekommst du von ihr nicht. Schließe sie aber nie kurz, sonst werden
+die Drähte heiß. Die Steckdose liefert 230 Volt, gut 50-mal so viel. Das ist viel zu viel für deinen Körper.
 
 ### Beispiel
 
 **Beispiel: Ein Föhn fällt in die Badewanne**
 
 Wasser leitet den Strom, und dein Körper auch. Deshalb darf kein elektrisches Gerät in die Nähe von
-Badewasser. Bade nie mit angeschlossenem Gerät, und stelle keine Geräte an den Rand der Wanne.
+Badewasser. Bade nie mit einem Gerät, das an der Steckdose hängt, und stelle keine Geräte an den Rand der Wanne. Fällt
+trotzdem ein Föhn ins Wasser, schaltet der FI-Schutzschalter ab, wenn das Haus einen hat. Fass das Gerät nicht an.
 
 ### Übung
 
@@ -86,33 +93,39 @@ Badewasser. Bade nie mit angeschlossenem Gerät, und stelle keine Geräte an den
 
 ### Aufgabe si-sicher
 
-- Aufgabe: Was ist sicher?
-- Antwortformat: alle richtigen Antworten wählen
+- Aufgabe: Die Sicherung für die Küche springt immer wieder heraus. Onkel Ben will sie durch ein dickes Stück Draht ersetzen. Was stimmt?
+- Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Mit einer Taschenlampenbatterie ein Lämpchen zum Leuchten bringen. – Eine kleine Batterie hat nur wenige Volt und ist für dich ungefährlich.
-  - ✓ Beim Ziehen des Steckers den Stecker anfassen, nicht das Kabel. – Das Kabel kann beim Ziehen beschädigt werden. Am Stecker zu ziehen ist richtig.
-  - ✗ Mit einer Gabel in der Steckdose stochern. – Die Steckdose hat 230 Volt. Das kann dich lebensgefährlich verletzen.
-  - ✗ Einen Föhn mit nassen Händen anfassen. – Nasse Haut leitet den Strom gut. Das macht einen Stromschlag sehr gefährlich.
-- Lösung: Mit einer Taschenlampenbatterie ein Lämpchen zum Leuchten bringen.; Beim Ziehen des Steckers den Stecker anfassen, nicht das Kabel.
-- Erklärung: Batterien mit wenigen Volt sind ungefährlich. Bei der Steckdose mit 230 Volt gelten strenge Regeln.
+  - ✗ Gute Idee, denn dann geht der Strom in der Küche nicht mehr aus. – Die Sicherung springt heraus, weil zu viel Strom fließt. Mit dem Draht bliebe das unbemerkt.
+  - ✓ Gefährlich, denn dann können die Kabel heiß werden und brennen. – Ohne Sicherung schaltet bei zu viel Strom nichts mehr ab. Die Kabel erhitzen sich, bis es brennt.
+  - ✗ Egal, denn die Sicherung schützt sowieso nur vor dem Stromschlag. – Vor dem Stromschlag schützt der FI-Schutzschalter. Die Sicherung schützt die Kabel vor Hitze und Brand.
+  - ✗ Gefährlich, denn ein dicker Draht lässt kaum Strom durch. – Ein dicker Draht lässt viel Strom durch. Gerade deshalb würde er nie abschalten.
+- Lösung: Gefährlich, denn dann können die Kabel heiß werden und brennen.
+- Erklärung: Eine Sicherung schaltet ab, bevor die Kabel zu heiß werden. Wer sie überbrückt, riskiert einen Brand.
 - Link: [../?via=tutor#si-sicher](../?via=tutor#si-sicher)
 
 ### Aufgabe si-gewitter
 
-- Aufgabe: Ein Gewitter zieht auf, und du bist auf einer Wiese. Was tust du?
+- Aufgabe: Bei einem Gewitter sitzt du im Auto. Warum bist du dort sicher?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ich gehe in ein Gebäude oder in ein Auto. – In Gebäuden und Autos bist du vor Blitzen gut geschützt.
-  - ✗ Ich stelle mich unter einen einzelnen großen Baum. – Einzelne hohe Bäume werden oft vom Blitz getroffen. Das ist gefährlich.
-  - ✗ Ich bleibe mitten auf der Wiese und stehe aufrecht. – Auf freiem Feld bist du der höchste Punkt, und der Blitz kann dich treffen.
-- Lösung: Ich gehe in ein Gebäude oder in ein Auto.
-- Erklärung: Bei Gewitter suchst du einen geschützten Ort wie ein Gebäude oder ein Auto und meidest freie Flächen und einzelne Bäume.
+  - ✗ Die Gummireifen lassen den Strom des Blitzes nicht durch. – Ein Blitz springt über viele hundert Meter Luft. Ein paar Zentimeter Gummi halten ihn nicht auf.
+  - ✓ Die Metallhülle leitet den Blitz außen herum in den Boden. – Der Strom fließt durch das Blech um dich herum. Innen bist du geschützt.
+  - ✗ Ein Blitz schlägt nie in ein Auto ein, weil es zu niedrig ist. – Auch Autos werden getroffen. Sie schützen trotzdem, wegen ihrer Metallhülle.
+  - ✗ Im Auto ist es trocken, und nur nasse Menschen ziehen Blitze an. – Der Blitz trifft das Höchste in der Umgebung, egal ob nass oder trocken.
+- Lösung: Die Metallhülle leitet den Blitz außen herum in den Boden.
+- Erklärung: Die Metallhülle des Autos leitet den Strom außen herum in den Boden. Die Reifen schützen nicht.
 - Link: [../?via=tutor#si-gewitter](../?via=tutor#si-gewitter)
 
 ### Aufgabe si-sicherung
 
-- Aufgabe: Eine Sicherung unterbricht den Stromkreis, wenn zu viel Strom fließt.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Die Sicherung schaltet bei einer Überlastung oder einem Kurzschluss ab. So wird verhindert, dass Kabel zu heiß werden.
+- Aufgabe: Ein Föhn, der an der Steckdose hängt, fällt in die volle Badewanne. Was im Sicherungskasten kann jetzt den Menschen schützen, wenn es schnell genug abschaltet?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ die Sicherung, denn sie schaltet bei jedem Unfall ab – Die Sicherung schaltet erst bei sehr viel Strom ab. Für einen Menschen reicht schon viel weniger.
+  - ✓ der FI-Schutzschalter, denn er merkt den falschen Weg – Er merkt, dass Strom durch das Wasser abfließt, und schaltet in einem Bruchteil einer Sekunde ab.
+  - ✗ nichts, denn Badewasser leitet den Strom nicht – Badewasser ist Leitungswasser mit gelösten Salzen. Es leitet.
+  - ✗ der Lichtschalter, denn er gehört zum selben Stromkreis – Ein Lichtschalter schaltet nur die Lampe, und nur, wenn du ihn drückst.
+- Lösung: der FI-Schutzschalter, denn er merkt den falschen Weg
+- Erklärung: Vor dem Stromschlag schützt der FI-Schutzschalter, die Sicherung schützt die Kabel.
 - Link: [../?via=tutor#si-sicherung](../?via=tutor#si-sicherung)

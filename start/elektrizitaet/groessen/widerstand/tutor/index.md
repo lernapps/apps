@@ -21,7 +21,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 ## Regeln dieser App
 
 - Erkläre Strom, Spannung und Widerstand mit dem Wasserbild (Pumpe, Rohr) und sag dazu, dass jedes Bild Grenzen hat. Elektronen und Atome kommen in dieser App nicht vor.
-- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom kommt später. Über die Steckdose sprichst du nur als Warnung: nie damit experimentieren.
+- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom folgt auf der letzten Seite. Über die Steckdose sprichst du nur als Warnung und als Beispiel für Wechselspannung: nie damit experimentieren.
 - Rechenwege auf Papier, das Ergebnis in die App. Achte auf die Einheiten: Ampere (nicht Milliampere), Volt, Ohm.
 - Bei Bauaufgaben und Messübungen gilt jeder Aufbau, der tut, was die Aufgabe sagt, nicht nur die Musterlösung. Lass die Lernenden begründen, statt zu raten.
 
@@ -78,6 +78,10 @@ Zwei Kupferkabel sind gleich dick. Das eine ist 1 m lang, das andere 10 m. Das l
 
 ### Übung
 
+Stell dir vor, du hast eine Rolle Draht und eine Zange. Du kannst ein langes oder kurzes Stück abschneiden und einen dünnen oder dicken Draht nehmen. Welcher Draht lässt am meisten Strom durch?
+**Das siehst du:** einen Stromkreis mit einer 3-V-Batterie und dem Draht oben, so lang und so dick gezeichnet, wie du ihn einstellst. Das Amperemeter (Kreis mit A) zeigt mit seinem Zeiger, wie viel Strom fließt; die Punkte mit Pfeilspitzen laufen dichter und schneller, wenn mehr Strom fließt.
+**Das bedienst du:** die zwei Regler für Länge und Dicke.
+
 - Aufgabe `draht-labor` (unten)
 
 - Aufgabe `wd-laenge` (unten)
@@ -89,7 +93,7 @@ Zwei Kupferkabel sind gleich dick. Das eine ist 1 m lang, das andere 10 m. Das l
 ### Aufgabe draht-labor
 
 - Was zu tun ist: Du stellst Länge und Dicke eines Drahts mit zwei Reglern ein, bis der Strom mindestens ein Vielfaches des Anfangsstroms ist.
-- Aufgabe: „Am Anfang zeigt das Amperemeter {I} A. Stelle Länge und Dicke des Drahts so ein, dass es mindestens {K}-mal so viel zeigt. Der Draht ist am Anfang {L} m lang und {A} mm² dick. Du kannst die Länge von 1 bis 6 m und die Dicke von 0,1 bis 0,5 mm² einstellen. Die Batterie hat 3 V.“
+- Aufgabe: „Der gestrichelte Strich auf der Skala zeigt, wo der Zeiger am Anfang stand. Stelle Länge und Dicke des Drahts so ein, dass das Amperemeter mindestens {K}-mal so viel zeigt. Der Draht ist am Anfang {L} m lang und {A} mm² dick. Du kannst die Länge von 1 bis 6 m und die Dicke von 0,1 bis 0,5 mm² einstellen. Die Batterie hat 3 V.“
 - Antwortformat: Die Länge (1 bis 6 m) und die Dicke (0,1 bis 0,5 mm²) des Drahts, mit den beiden Reglern eingestellt; dann „Prüfen“ unter dem Labor.
 - Was als richtig zählt: Der Strom ist mindestens so viel mal so groß wie am Anfang, wie die Aufgabe verlangt. Jeder Draht, der das schafft, zählt: kürzer, dicker oder beides.
 - Typische Fehler (die Meldung der App passt zu einem davon):
@@ -100,7 +104,7 @@ Zwei Kupferkabel sind gleich dick. Das eine ist 1 m lang, das andere 10 m. Das l
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
-Nr. | I | K | L | A | Lösung | F1
+Nr. | I (verdeckt) | K | L | A | Lösung | F1
 1 | 0,12 | 3 | 5 | 0,1 | 1 m lang, 0,5 mm² dick | 5 m lang, 0,1 mm² dick
 2 | 0,1 | 2 | 6 | 0,1 | 1 m lang, 0,5 mm² dick | 6 m lang, 0,1 mm² dick
 3 | 0,1 | 3 | 6 | 0,1 | 1 m lang, 0,5 mm² dick | 6 m lang, 0,1 mm² dick

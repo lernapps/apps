@@ -21,7 +21,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 ## Regeln dieser App
 
 - Erkläre Strom, Spannung und Widerstand mit dem Wasserbild (Pumpe, Rohr) und sag dazu, dass jedes Bild Grenzen hat. Elektronen und Atome kommen in dieser App nicht vor.
-- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom kommt später. Über die Steckdose sprichst du nur als Warnung: nie damit experimentieren.
+- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom folgt auf der letzten Seite. Über die Steckdose sprichst du nur als Warnung und als Beispiel für Wechselspannung: nie damit experimentieren.
 - Rechenwege auf Papier, das Ergebnis in die App. Achte auf die Einheiten: Ampere (nicht Milliampere), Volt, Ohm.
 - Bei Bauaufgaben und Messübungen gilt jeder Aufbau, der tut, was die Aufgabe sagt, nicht nur die Musterlösung. Lass die Lernenden begründen, statt zu raten.
 
@@ -59,14 +59,14 @@ kurzes **Schaltzeichen**. So lesen Menschen auf der ganzen Welt denselben Plan.
 
 - **Schaltplan**: Ein Schaltplan zeigt einen Stromkreis mit Schaltzeichen statt mit Zeichnungen der Bauteile.
 
-Bild: Vier Schaltzeichen untereinander. Batterie, zwei Striche, ein langer dünner und ein kurzer dicker. Lampe, ein Kreis mit Kreuz. Schalter offen, eine Linie mit einer Lücke, die schräg nach oben zeigt. Schalter geschlossen, eine durchgehende Linie. Bildunterschrift: Die wichtigsten Schaltzeichen. Beim offenen Schalter ist die Linie **unterbrochen**, beim geschlossenen durchgehend. Beschriftung: 1 Batterie, 2 Lampe, 3 Schalter offen, 4 Schalter geschlossen.
+Bild: Vier Schaltzeichen untereinander. Batterie, zwei Striche, ein langer dünner mit Plus und ein kurzer dicker. Lampe, ein Kreis mit Kreuz. Schalter offen, zwei Punkte, der Hebel steht schräg nach oben. Schalter geschlossen, zwei Punkte, der Hebel liegt dick auf der Linie. Bildunterschrift: Die wichtigsten Schaltzeichen. Achte beim Schalter auf die zwei Punkte: Sie zeigen, wo der Schalter sitzt. Eine Lücke ohne Punkte ist dagegen ein unterbrochenes Kabel. Beschriftung: 1 Batterie, 2 Lampe, 3 Schalter offen, 4 Schalter geschlossen.
 
 Schaltzeichen und Bauteile:
 - Bauteil | So erkennst du das Schaltzeichen
-- Batterie | zwei Striche, ein langer dünner und ein kurzer dicker
+- Batterie | zwei Striche, ein langer dünner (Pluspol, +) und ein kurzer dicker (Minuspol)
 - Lampe | ein Kreis mit einem Kreuz darin
-- Schalter offen | eine Linie mit Lücke; der Strom fließt nicht
-- Schalter geschlossen | eine durchgehende Linie; der Strom fließt
+- Schalter offen | zwei Punkte, der Hebel steht schräg nach oben ab; der Strom fließt nicht
+- Schalter geschlossen | zwei Punkte, der Hebel liegt dick auf der Linie; der Strom fließt
 
 ### Beispiel
 
@@ -84,34 +84,44 @@ eine Lücke, ist er offen, und die Lampe bleibt dunkel.
 
 - Aufgabe `sz-schalter` (unten)
 
+Stell dir vor, du baust mit einem Baukasten aus dem Physikraum: Auf einem Brett liegen eine Batterie und Kabel, und an einigen Stellen ist noch Platz für ein Bauteil. Bevor du den Strom einschaltest, überlegst du, wohin die Lampe und der Schalter müssen.
+**Das siehst du:** den Schaltplan auf dem Brett, links die Batterie mit + und 4,5 V, gestrichelte Kästen sind freie Plätze. Ein leerer Platz ist einfach ein Stück Kabel. Wenn Strom fließt, laufen Punkte mit Pfeilspitzen durch die Leitungen, und eine leuchtende Lampe wird gelb.
+**Das bedienst du:** Wähle oben ein Bauteil und tippe auf einen Platz. Mit „Strom einschalten“ testest du: Jetzt legst du Schalter um und schraubst Lampen heraus. Zum Umbauen schaltest du den Strom wieder aus. „Prüfen“ testet alle Schalterstellungen auf einmal.
+
 - Aufgabe `schaltung-bauen` (unten)
 
 ### Aufgabe sz-zuordnen
 
-- Aufgabe: Ordne jedes Schaltzeichen dem Bauteil zu.
+- Aufgabe: Was macht die Lampe in den Plänen 1, 2 und 3?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: ein Kreis mit einem Kreuz – Lampe; zwei Striche, ein langer und ein kurzer dicker – Batterie; eine Linie mit Lücke – offener Schalter
-- Erklärung: Der Kreis mit Kreuz steht für die Lampe, die zwei Striche für die Batterie, und die Lücke in der Linie zeigt einen offenen Schalter.
+- Lösung: Plan 1 – leuchtet; Plan 2 – dunkel, ein Schalter ist offen; Plan 3 – dunkel, ein Kabel ist unterbrochen
+- Erklärung: In Plan 1 ist der Kreis geschlossen. In Plan 2 steht der Hebel des Schalters ab. In Plan 3 hat das Kabel unten eine Lücke ohne Punkte, also ist es unterbrochen.
 - Link: [../?via=tutor#sz-zuordnen](../?via=tutor#sz-zuordnen)
 
 ### Aufgabe sz-offen
 
-- Aufgabe: Ein Schalter, dessen Schaltzeichen eine Lücke hat, ist geschlossen.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Die Lücke bedeutet, dass der Kreis dort unterbrochen ist. Der Schalter ist offen, und es fließt kein Strom.
+- Aufgabe: In Plan 4 liegen zwei Schalter hintereinander. Was macht die Lampe?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Sie leuchtet, weil ein Schalter geschlossen ist. – Der Strom muss durch beide Schalter. Einer genügt nicht.
+  - ✗ Sie leuchtet halb so hell, weil ein Schalter offen ist. – Ein offener Schalter unterbricht den ganzen Kreis. Halb hell gibt es dabei nicht.
+  - ✓ Sie bleibt dunkel, weil ein Schalter offen ist. – Der Hebel des unteren Schalters steht ab. Der Kreis ist dort offen, und nirgends fließt Strom.
+  - ✗ Sie bleibt dunkel, weil zwei Schalter zu viel sind. – Mit zwei geschlossenen Schaltern leuchtet sie. Hier ist einer offen.
+- Lösung: Sie bleibt dunkel, weil ein Schalter offen ist.
+- Erklärung: Liegen Schalter hintereinander, leuchtet die Lampe nur, wenn alle geschlossen sind.
 - Link: [../?via=tutor#sz-offen](../?via=tutor#sz-offen)
 
 ### Aufgabe sz-schalter
 
-- Aufgabe: Eine Lampe und ein Schalter liegen in Reihe in einem Stromkreis. Die Lampe leuchtet. Was weißt du über den Schalter?
+- Aufgabe: Tim zeichnet einen Schaltplan: die Lampe als Kreis ohne Kreuz, den geschlossenen Schalter als einfache Linie ohne Punkte. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er ist geschlossen. – Nur wenn der Schalter geschlossen ist, ist der ganze Kreis geschlossen, und der Strom kann fließen.
-  - ✗ Er ist offen. – Bei offenem Schalter ist der Kreis unterbrochen, und die Lampe bleibt dunkel.
-  - ✗ Das kann man nicht sagen. – Doch. Leuchtet die Lampe, muss der Kreis überall geschlossen sein, auch am Schalter.
-- Lösung: Er ist geschlossen.
-- Erklärung: Die Lampe leuchtet nur, wenn der Strom durch den Schalter fließen kann. Also muss er geschlossen sein.
+  - ✓ Beides ist falsch, denn so erkennt niemand Lampe und Schalter. – Die Lampe braucht das Kreuz im Kreis. Ohne die zwei Punkte sieht der Schalter aus wie ein Kabel.
+  - ✗ Nur die Lampe ist falsch, denn ein Schalter ist ein Kabel. – Der Schalter muss erkennbar sein, sonst weiß niemand, wo man ihn öffnet. Er braucht seine zwei Punkte.
+  - ✗ Nur der Schalter ist falsch, denn eine Lampe ist ein Kreis. – Ein Kreis ohne Kreuz ist kein Zeichen für eine Lampe. Das Kreuz gehört dazu.
+  - ✗ Nichts ist falsch, denn jeder malt Zeichen anders. – Schaltzeichen sind vereinbart, damit alle denselben Plan lesen.
+- Lösung: Beides ist falsch, denn so erkennt niemand Lampe und Schalter.
+- Erklärung: Schaltzeichen sind vereinbart. Die Lampe ist ein Kreis mit Kreuz, der Schalter hat zwei Punkte und einen Hebel.
 - Link: [../?via=tutor#sz-schalter](../?via=tutor#sz-schalter)
 
 ### Aufgabe schaltung-bauen

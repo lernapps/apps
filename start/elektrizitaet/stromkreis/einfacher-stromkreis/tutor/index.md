@@ -21,7 +21,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 ## Regeln dieser App
 
 - Erkläre Strom, Spannung und Widerstand mit dem Wasserbild (Pumpe, Rohr) und sag dazu, dass jedes Bild Grenzen hat. Elektronen und Atome kommen in dieser App nicht vor.
-- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom kommt später. Über die Steckdose sprichst du nur als Warnung: nie damit experimentieren.
+- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom folgt auf der letzten Seite. Über die Steckdose sprichst du nur als Warnung und als Beispiel für Wechselspannung: nie damit experimentieren.
 - Rechenwege auf Papier, das Ergebnis in die App. Achte auf die Einheiten: Ampere (nicht Milliampere), Volt, Ohm.
 - Bei Bauaufgaben und Messübungen gilt jeder Aufbau, der tut, was die Aufgabe sagt, nicht nur die Musterlösung. Lass die Lernenden begründen, statt zu raten.
 
@@ -51,8 +51,8 @@ Batterie, Lampe und Kabel bilden einen Stromkreis. Er muss geschlossen sein, dam
 ### Die Idee
 
 Du drückst den Schalter, und die Lampe leuchtet. Du nimmst ein Kabel ab, und sie geht aus. Warum? Die Lampe
-bekommt nur Strom, wenn der Strom **im Kreis laufen** kann: von der Batterie durch das Kabel zur Lampe und
-wieder zurück zur Batterie.
+bekommt nur Strom, wenn der Strom **im Kreis laufen** kann: von der Batterie durch ein Kabel zur Lampe, durch die
+Lampe hindurch und durch ein zweites Kabel wieder zurück zur Batterie.
 
 ### Das merkst du dir
 
@@ -60,10 +60,22 @@ wieder zurück zur Batterie.
 
 Ein einfacher Stromkreis hat drei Teile:
 - die **Stromquelle**, zum Beispiel eine Batterie. Sie hat zwei Pole, Plus und Minus.
-- den **Verbraucher**, zum Beispiel eine Lampe. Er wandelt den Strom in Licht um.
+- den **Verbraucher**, zum Beispiel eine Lampe. Er wandelt die Energie, die der Strom bringt, in Licht und Wärme
+  um. Der Strom selbst wird dabei nicht weniger: Genauso viel Strom fließt zur Batterie zurück, wie zur Lampe hinfließt.
 - die **Leitungen**, also Kabel. Sie verbinden die Teile miteinander.
 
-Bild: Ein Rechteck aus Kabeln. Links sitzt eine Batterie, oben eine Lampe. Der Kreis ist an keiner Stelle unterbrochen. Bildunterschrift: Der Stromkreis ist **geschlossen**. Der Strom kann von der Batterie durch die Lampe und zurück fließen, die Lampe leuchtet. Beschriftung: 1 Batterie, 2 Lampe, 3 Kabel.
+Bild: Ein Rechteck aus Kabeln. Links sitzt eine Batterie, oben eine Lampe. Der Kreis ist an keiner Stelle unterbrochen. Bildunterschrift: Der Stromkreis ist **geschlossen**. Der Strom kann von der Batterie durch die Lampe und zurück fließen, die Lampe leuchtet. Beschriftung: 1 Batterie (Plus an der langen dünnen Linie, Minus an der kurzen dicken), 2 Lampe (Kreis mit Kreuz), 3 Kabel (alle Linien, die die Teile verbinden).
+
+**Merke: Zwei Anschlüsse an der Lampe**
+
+In Taschenlampen und im Physikraum gibt es oft noch Glühlampen: In ihnen leuchtet ein dünner, heißer Draht. Eine
+Glühlampe hat zwei Anschlüsse: den **Fußkontakt** ganz unten und das **Gewinde** an der Seite. Innen
+führt der Glühdraht vom einen zum anderen. Damit Strom durch den Glühdraht fließt, muss ein Kabel vom einen
+Pol der Batterie zum einen Anschluss führen und ein zweites Kabel vom anderen Anschluss zum anderen Pol. Ein
+Kabel allein reicht nie. Führen beide Kabel an denselben Anschluss oder an denselben Pol, fließt kein Strom
+durch den Glühdraht, und die Lampe bleibt dunkel.
+
+Bild: Eine Glühlampe von der Seite. Oben ein runder Glaskolben mit einem Draht darin, darunter ein Sockel mit Rillen und ganz unten ein kleiner Knopf. Gestrichelt führt ein Draht zu den Rillen, der andere zum Knopf. Bildunterschrift: Innen ist ein Ende des Glühdrahts mit dem Gewinde verbunden, das andere mit dem Fußkontakt. Beschriftung: 1 Glaskolben, 2 Glühdraht, 3 Gewinde, 4 Fußkontakt.
 
 **Merke: Unterbrochen heißt dunkel**
 
@@ -88,33 +100,34 @@ den Kreis wieder.
 
 ### Aufgabe sk-geschlossen
 
-- Aufgabe: Warum leuchtet die Lampe nicht, wenn ein Kabel im Stromkreis lose ist?
+- Aufgabe: Vier Kinder schließen je eine Glühlampe an eine Batterie an. Bei wem leuchtet die Lampe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Stromkreis ist unterbrochen, also kann kein Strom fließen. – Ein Stromkreis muss ganz geschlossen sein. Eine einzige offene Stelle genügt, und der Strom fließt nirgends mehr.
-  - ✗ Die Batterie ist dann sofort leer. – Eine Batterie entlädt sich nicht, wenn der Kreis offen ist. Es fließt ja kein Strom.
-  - ✗ Die Lampe braucht zwei Batterien. – Eine Lampe leuchtet schon mit einer passenden Batterie, wenn der Kreis geschlossen ist.
-- Lösung: Der Stromkreis ist unterbrochen, also kann kein Strom fließen.
-- Erklärung: Strom fließt nur im geschlossenen Kreis. Ein loses Kabel öffnet den Kreis an einer Stelle, und dann geht die Lampe aus.
+  - ✗ Anna: ein Kabel vom Pluspol und eins vom Minuspol, beide an den Fußkontakt. – Der Strom kommt am Fußkontakt gleich zurück und fließt nicht durch den Glühdraht. Die Lampe bleibt dunkel.
+  - ✗ Ben: ein Kabel vom Pluspol zum Gewinde, eins vom Pluspol zum Fußkontakt. – Beide Kabel kommen vom selben Pol. Es gibt keinen Weg zum Minuspol, also fließt kein Strom.
+  - ✓ Cem: ein Kabel vom Pluspol zum Fußkontakt, eins vom Gewinde zum Minuspol. – Der Strom fließt vom einen Pol durch den Glühdraht zum anderen Pol. Der Kreis ist geschlossen.
+  - ✗ Dana: ein Kabel vom Pluspol und eins vom Minuspol, beide an das Gewinde. – Der Strom kommt über das Gewinde gleich zurück und fließt nicht durch den Glühdraht. Die Lampe bleibt dunkel.
+- Lösung: Cem: ein Kabel vom Pluspol zum Fußkontakt, eins vom Gewinde zum Minuspol.
+- Erklärung: Strom fließt nur im geschlossenen Kreis, vom einen Pol durch den Glühdraht zum anderen Pol.
 - Link: [../?via=tutor#sk-geschlossen](../?via=tutor#sk-geschlossen)
 
 ### Aufgabe sk-teile
 
-- Aufgabe: Welche Teile gehören zu einem einfachen Stromkreis?
-- Antwortformat: alle richtigen Antworten wählen
+- Aufgabe: Lea hat eine Batterie, eine Glühlampe und ein einziges Kabel. Was braucht sie noch, damit die Lampe leuchtet?
+- Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ eine Stromquelle, zum Beispiel eine Batterie – Die Stromquelle liefert den Strom für den ganzen Kreis.
-  - ✓ ein Verbraucher, zum Beispiel eine Lampe – Der Verbraucher macht etwas mit dem Strom, hier Licht.
-  - ✓ Leitungen, die alles verbinden – Ohne Leitungen gibt es keinen Weg, auf dem der Strom von Teil zu Teil fließt.
-  - ✗ ein Wasserschlauch – Ein Wasserschlauch leitet Wasser. Im Stromkreis braucht man Leitungen aus Metall, zum Beispiel Kupferkabel.
-- Lösung: eine Stromquelle, zum Beispiel eine Batterie; ein Verbraucher, zum Beispiel eine Lampe; Leitungen, die alles verbinden
-- Erklärung: Stromquelle, Verbraucher und Leitungen bilden zusammen einen einfachen Stromkreis.
+  - ✗ eine zweite Batterie, denn eine allein bringt zu wenig Strom – Eine passende Batterie reicht. Es fehlt der Weg zurück zur Batterie.
+  - ✗ einen Schalter, denn ohne ihn fließt kein Strom – Ein Schalter öffnet und schließt den Kreis nur. Ohne Schalter ist der Kreis einfach immer geschlossen.
+  - ✓ ein zweites Kabel, denn der Strom muss zur Batterie zurück – Erst mit zwei Kabeln ist der Kreis geschlossen, vom einen Pol durch die Lampe zum anderen.
+  - ✗ nichts, denn ein Kabel bringt den Strom zur Lampe – Der Strom muss im Kreis fließen. Mit einem Kabel kommt er nicht zur Batterie zurück.
+- Lösung: ein zweites Kabel, denn der Strom muss zur Batterie zurück
+- Erklärung: Ein einfacher Stromkreis braucht Stromquelle, Verbraucher und zwei Leitungen, die einen geschlossenen Kreis bilden.
 - Link: [../?via=tutor#sk-teile](../?via=tutor#sk-teile)
 
 ### Aufgabe sk-offen
 
-- Aufgabe: In einem offenen Stromkreis leuchtet die Lampe weiter, nur schwächer.
+- Aufgabe: Im Kabel von der Lampe zurück zur Batterie fließt weniger Strom als im Kabel zur Lampe hin, weil die Lampe Strom verbraucht.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Ist der Kreis offen, fließt gar kein Strom. Die Lampe leuchtet dann überhaupt nicht.
+- Erklärung: Die Lampe verbraucht keinen Strom, sondern Energie. Hin und zurück fließt gleich viel Strom.
 - Link: [../?via=tutor#sk-offen](../?via=tutor#sk-offen)

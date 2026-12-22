@@ -29,7 +29,7 @@
 <h2>Regeln dieser App</h2>
 <ul>
 <li>Erkläre Strom, Spannung und Widerstand mit dem Wasserbild (Pumpe, Rohr) und sag dazu, dass jedes Bild Grenzen hat. Elektronen und Atome kommen in dieser App nicht vor.</li>
-<li>Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom kommt später. Über die Steckdose sprichst du nur als Warnung: nie damit experimentieren.</li>
+<li>Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom folgt auf der letzten Seite. Über die Steckdose sprichst du nur als Warnung und als Beispiel für Wechselspannung: nie damit experimentieren.</li>
 <li>Rechenwege auf Papier, das Ergebnis in die App. Achte auf die Einheiten: Ampere (nicht Milliampere), Volt, Ohm.</li>
 <li>Bei Bauaufgaben und Messübungen gilt jeder Aufbau, der tut, was die Aufgabe sagt, nicht nur die Musterlösung. Lass die Lernenden begründen, statt zu raten.</li>
 </ul>
@@ -66,17 +66,18 @@ weil die Geräte im Haus <strong>parallel</strong> geschaltet sind: Jedes hat se
 <li>Wird <strong>eine</strong> Lampe herausgeschraubt, leuchten die <strong>anderen weiter</strong>.</li>
 <li>Mit einem Schalter in jedem Zweig schaltest du jede Lampe <strong>einzeln</strong>.</li>
 <li>Ein Schalter in der gemeinsamen Leitung schaltet <strong>alle</strong> zusammen.</li>
-<li>Jede Lampe leuchtet gleich hell, auch wenn du eine dazuschaltest.</li>
+<li>In der gemeinsamen Leitung fließt der Strom aller Zweige zusammen. Je mehr Zweige, desto mehr Strom fließt dort.</li>
+<li>Jede Lampe leuchtet fast gleich hell, auch wenn du eine dazuschaltest.</li>
 </ul>
 <p><strong>Merke: Vorsicht, Kurzschluss</strong></p>
 <ul>
 <li><strong>Kurzschluss</strong>: Bei einem Kurzschluss fließt der Strom über einen Weg ganz ohne Verbraucher. Das Kabel kann sehr heiß werden, deshalb ist ein Kurzschluss gefährlich.</li>
 </ul>
-<p>Verbindest du die beiden Pole der Batterie direkt mit einem Kabel, gibt es einen Kurzschluss.</p>
+<p>Verbindest du die beiden Pole der Batterie direkt mit einem Kabel, gibt es einen Kurzschluss. Das passiert auch, wenn in einer Parallelschaltung ein Zweig nur aus Kabel besteht, ohne Lampe. Dieser Zweig verbindet die Pole direkt. Fast der ganze Strom nimmt ihn, und die Lampen in den anderen Zweigen bleiben dunkel.</p>
 <h3>Beispiel</h3>
 <p><strong>Beispiel: Das Licht im Haus</strong></p>
 <p>Alle Lampen und Steckdosen im Haus sind parallel geschaltet. Fällt eine Lampe aus, leuchten die
-anderen weiter, und jede Lampe hat ihren eigenen Schalter.</p>
+anderen weiter, und jede Lampe hat ihren eigenen Schalter. In der gemeinsamen Leitung jedes Raums sitzt im Sicherungskasten eine Sicherung. Fließt dort zu viel Strom, unterbricht sie die gemeinsame Leitung, und alles im Raum geht aus. Mehr dazu auf der Seite Sicherheit.</p>
 <h3>Übung</h3>
 <ul>
 <li><p>Aufgabe <code>ps-ausfall</code> (unten)</p>
@@ -114,10 +115,17 @@ anderen weiter, und jede Lampe hat ihren eigenen Schalter.</p>
 </ul>
 <h3>Aufgabe ps-haus</h3>
 <ul>
-<li>Aufgabe: Die Lampen in einem Haus sind parallel geschaltet.</li>
-<li>Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen</li>
-<li>Lösung: Die Aussage stimmt.</li>
-<li>Erklärung: Weil die Lampen und Geräte parallel liegen, funktionieren sie unabhängig voneinander. Du kannst jede einzeln ausschalten.</li>
+<li>Aufgabe: Bei Familie Kaya gehen im Bad alle Lampen aus, wenn jemand den Föhn einschaltet. Was ist am wahrscheinlichsten passiert?</li>
+<li>Antwortformat: eine Antwort wählen</li>
+<li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
+<li>✗ Die Lampen und der Föhn hängen in Reihe, der Föhn nimmt den Lampen den Strom weg. – Im Haus ist alles parallel geschaltet. In Reihe würden die Lampen ohne Föhn auch nicht leuchten.</li>
+<li>✓ Die Lampen und der Föhn hängen parallel, aber zusammen fließt zu viel Strom, und die Sicherung schaltet ab. – Parallel addieren sich die Ströme in der gemeinsamen Leitung. Wird es zu viel, unterbricht die Sicherung die gemeinsame Leitung, und alles geht aus.</li>
+<li>✗ Die Lampen und der Föhn hängen parallel, darum leuchten die Lampen mit Föhn nur noch halb so hell. – Parallel leuchtet jede Lampe fast gleich hell, auch wenn ein Gerät dazukommt. Hier gehen sie ganz aus.</li>
+<li>✗ Die Lampen und der Föhn hängen in Reihe, und der Föhn ist eine kaputte Lampe für den Kreis. – Im Haus hängen Geräte nicht in Reihe, sonst ginge beim Ausschalten eines Geräts alles aus.</li>
+</ul>
+</li>
+<li>Lösung: Die Lampen und der Föhn hängen parallel, aber zusammen fließt zu viel Strom, und die Sicherung schaltet ab.</li>
+<li>Erklärung: Im Haus ist alles parallel geschaltet. In der gemeinsamen Leitung fließt die Summe der Ströme; zu viel davon schaltet die Sicherung ab.</li>
 <li>Link: <a href="../?via=tutor#ps-haus">../?via=tutor#ps-haus</a></li>
 </ul>
 <h3>Aufgabe schaltung-bauen</h3>
@@ -145,12 +153,12 @@ anderen weiter, und jede Lampe hat ihren eigenen Schalter.</p>
 <li>Aufgabe: Du setzt eine Lampe in den linken senkrechten Zweig und lässt den rechten Zweig leer, also ohne Lampe. Was passiert?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✓ Es gibt einen Kurzschluss, und die Lampen leuchten nicht. – Der leere Zweig ist ein Weg für den Strom ganz ohne Lampe. Der Strom nimmt diesen Weg und lässt die Lampen aus.</li>
-<li>✗ Die Lampen leuchten heller. – Die Lampen bekommen dann sogar keinen Strom mehr, weil der Strom den leeren Zweig nimmt.</li>
+<li>✓ Es gibt einen Kurzschluss, und die Lampe leuchtet nicht. – Der leere Zweig ist ein Weg für den Strom ganz ohne Lampe. Der Strom nimmt diesen Weg und lässt die Lampen aus.</li>
+<li>✗ Die Lampe leuchtet heller. – Die Lampe bekommt dann fast keinen Strom mehr, weil der Strom den leeren Zweig nimmt.</li>
 <li>✗ Es passiert nichts. – Ein leerer Zweig verändert den Stromkreis deutlich. Es ist ein Kurzschluss.</li>
 </ul>
 </li>
-<li>Lösung: Es gibt einen Kurzschluss, und die Lampen leuchten nicht.</li>
+<li>Lösung: Es gibt einen Kurzschluss, und die Lampe leuchtet nicht.</li>
 <li>Erklärung: Ein Zweig ohne Verbraucher ist ein Kurzschluss. Der Strom fließt am ganzen Verbraucher vorbei, und das kann Kabel gefährlich heiß machen.</li>
 <li>Link: <a href="../?via=tutor#be-kurzschluss">../?via=tutor#be-kurzschluss</a></li>
 </ul>

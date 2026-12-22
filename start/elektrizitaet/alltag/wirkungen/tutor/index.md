@@ -21,7 +21,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 ## Regeln dieser App
 
 - Erkläre Strom, Spannung und Widerstand mit dem Wasserbild (Pumpe, Rohr) und sag dazu, dass jedes Bild Grenzen hat. Elektronen und Atome kommen in dieser App nicht vor.
-- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom kommt später. Über die Steckdose sprichst du nur als Warnung: nie damit experimentieren.
+- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom folgt auf der letzten Seite. Über die Steckdose sprichst du nur als Warnung und als Beispiel für Wechselspannung: nie damit experimentieren.
 - Rechenwege auf Papier, das Ergebnis in die App. Achte auf die Einheiten: Ampere (nicht Milliampere), Volt, Ohm.
 - Bei Bauaufgaben und Messübungen gilt jeder Aufbau, der tut, was die Aufgabe sagt, nicht nur die Musterlösung. Lass die Lernenden begründen, statt zu raten.
 
@@ -56,20 +56,30 @@ Klingeln läuten. Diese Dinge heißen **Wirkungen des Stroms**.
 ### Das merkst du dir
 
 Wirkungen des elektrischen Stroms mit Beispielen:
-- Wirkung | Was passiert | Beispiel
-- Wärmewirkung | Der Draht wird warm oder heiß | Toaster, Föhn, Herdplatte, Glühlampe
-- Lichtwirkung | Der Strom bringt etwas zum Leuchten | LED-Lampe, Leuchtstoffröhre
-- Magnetwirkung | Der Strom erzeugt ein Magnetfeld | Klingel, Elektromagnet am Kran
+- Wirkung | Was passiert, und wo man sie nutzt
+- Wärmewirkung | Ein Draht wird warm, heiß oder glüht sogar. Toaster, Föhn, Herdplatte, Wasserkocher und die Glühlampe.
+- Lichtwirkung | Ein Bauteil leuchtet, ohne dafür heiß zu werden. LED-Lampe, Leuchtstoffröhre.
+- Magnetwirkung | Ein Draht mit Strom wirkt wie ein Magnet und zieht Eisen an. Ohne Strom ist die Wirkung weg. Klingel, Elektromagnet am Kran.
 
-Jede dieser Wirkungen kannst du nutzen. Manchmal tritt auch eine Wirkung auf, die du nicht willst: Ein dünnes
-Kabel, durch das zu viel Strom fließt, wird heiß. Das kann einen Brand auslösen.
+Wickelst du einen Draht oft um einen Eisennagel, hast du eine **Spule** mit Eisenkern. Fließt Strom hindurch, wird
+sie zum **Elektromagneten**: Sie zieht Büroklammern an, bis du den Strom abschaltest.
+
+Eine **Glühlampe** leuchtet, weil ihr dünner Draht so heiß wird, dass er glüht. Sie nutzt die Wärmewirkung und wird
+dabei selbst heiß; den größten Teil der Energie gibt sie als Wärme ab. Eine **LED** (Leuchtdiode) leuchtet direkt
+und bleibt fast kühl. Darum braucht sie für dieselbe Helligkeit viel weniger Energie.
+
+Manchmal tritt eine Wirkung auf, die du nicht willst: Fließt viel Strom durch ein dünnes Kabel, wird es heiß. Je
+dünner das Kabel und je mehr Strom, desto heißer. Das kann einen Brand auslösen. Darum haben Geräte, die viel Strom
+brauchen, wie ein Föhn, ein dickeres Kabel.
 
 ### Beispiel
 
 **Beispiel: Die elektrische Klingel**
 
-Drückst du den Klingelknopf, fließt Strom durch eine Spule. Sie wird zum **Elektromagneten**, zieht
-einen kleinen Hammer an und schlägt gegen die Glocke. Das ist die Magnetwirkung des Stroms.
+Drückst du den Klingelknopf, fließt Strom durch eine Spule. Sie wird zum **Elektromagneten** und zieht einen
+kleinen Hammer an, der gegen die Glocke schlägt. Dabei öffnet der Hammer einen Kontakt: Der Strom ist weg, die
+Spule lässt los, und der Hammer federt zurück. Jetzt ist der Kontakt wieder zu, und alles beginnt von vorn. So
+schlägt der Hammer immer wieder, solange du drückst. Das ist die Magnetwirkung des Stroms.
 
 ### Übung
 
@@ -81,28 +91,33 @@ einen kleinen Hammer an und schlägt gegen die Glocke. Das ist die Magnetwirkung
 
 ### Aufgabe wk-zuordnen
 
-- Aufgabe: Ordne jedes Gerät der Wirkung des Stroms zu, die es hauptsächlich nutzt.
+- Aufgabe: Welche Wirkung des Stroms nutzt jedes Gerät hauptsächlich?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Toaster – Wärmewirkung; LED-Taschenlampe – Lichtwirkung; Klingel – Magnetwirkung
-- Erklärung: Der Toaster erhitzt Drähte, die LED-Taschenlampe bringt eine Leuchtdiode zum Leuchten, und die Klingel nutzt einen Elektromagneten.
+- Lösung: Glühlampe – Wärmewirkung; LED-Lampe – Lichtwirkung; Nagel mit Draht umwickelt – Magnetwirkung
+- Erklärung: Die Glühlampe leuchtet, weil ihr Draht glüht, also durch Wärme. Die LED leuchtet direkt. Der umwickelte Nagel wird mit Strom zum Elektromagneten.
 - Link: [../?via=tutor#wk-zuordnen](../?via=tutor#wk-zuordnen)
 
 ### Aufgabe wk-kabel
 
-- Aufgabe: Fließt durch ein dünnes Kabel zu viel Strom, kann es heiß werden.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Das ist die Wärmewirkung des Stroms. Zu viel Strom macht ein dünnes Kabel heiß und kann einen Brand verursachen.
+- Aufgabe: Ein Föhn hat ein dickeres Kabel als eine Nachttischlampe. Warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ein dickes Kabel lässt den Strom schneller zum Föhn fließen. – Es geht nicht um Tempo. Ein dünnes Kabel würde bei viel Strom zu heiß.
+  - ✓ Der Föhn braucht mehr Strom, und ein dünnes Kabel würde dabei heiß. – Je dünner das Kabel und je mehr Strom, desto heißer wird es. Das dicke Kabel bleibt kühl genug.
+  - ✗ Der Föhn wird nass, und ein dickes Kabel lässt kein Wasser durch. – Die Dicke schützt nicht vor Wasser. Mit nassen Händen fasst du keinen Föhn an.
+  - ✗ Der Föhn wird heiß, und ein dickes Kabel kühlt ihn dabei ab. – Das Kabel kühlt den Föhn nicht. Es soll selbst nicht zu heiß werden.
+- Lösung: Der Föhn braucht mehr Strom, und ein dünnes Kabel würde dabei heiß.
+- Erklärung: Viel Strom in einem dünnen Kabel bedeutet viel Wärme. Ein dickes Kabel bleibt kühl.
 - Link: [../?via=tutor#wk-kabel](../?via=tutor#wk-kabel)
 
 ### Aufgabe wk-gluehlampe
 
-- Aufgabe: Welche Wirkung des Stroms nutzt eine Glühlampe, damit sie leuchtet?
+- Aufgabe: Eine Glühlampe und eine LED-Lampe leuchten gleich hell. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der dünne Draht in der Lampe wird so heiß, dass er glüht. – Der Draht erhitzt sich durch den Strom und sendet dabei Licht aus. Die Wärmewirkung erzeugt hier das Licht.
-  - ✗ Ein Magnet zieht ein Teil in der Lampe an. – Magnetwirkung nutzt zum Beispiel die Klingel, nicht die Glühlampe.
-  - ✗ Das Glas der Lampe wird vom Strom aufgeladen. – Das Glas ist ein Nichtleiter und leuchtet nicht selbst.
-- Lösung: Der dünne Draht in der Lampe wird so heiß, dass er glüht.
-- Erklärung: In der Glühlampe wird ein dünner Draht durch den Strom so heiß, dass er glüht und Licht abgibt.
+  - ✗ Beide werden gleich warm, weil sie gleich hell leuchten. – Die Glühlampe leuchtet durch Wärme, die LED direkt. Gleich hell heißt nicht gleich warm.
+  - ✗ Die LED wird heißer, weil sie kleiner ist und mehr leisten muss. – Die LED bleibt fast kühl. Sie nutzt die Lichtwirkung.
+  - ✓ Die Glühlampe wird viel heißer, weil ihr Draht glühen muss. – Die Glühlampe nutzt die Wärmewirkung. Den größten Teil der Energie gibt sie als Wärme ab.
+- Lösung: Die Glühlampe wird viel heißer, weil ihr Draht glühen muss.
+- Erklärung: Die Glühlampe leuchtet, weil ein Draht glüht, und wird dabei heiß. Die LED leuchtet direkt und bleibt fast kühl.
 - Link: [../?via=tutor#wk-gluehlampe](../?via=tutor#wk-gluehlampe)

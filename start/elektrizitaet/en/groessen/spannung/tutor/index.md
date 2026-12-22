@@ -21,7 +21,7 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 ## Rules of this app
 
 - Explain current, voltage and resistance with the water picture (pump, pipe) and say that every picture has limits. Electrons and atoms do not appear in this app.
-- The app is about direct current, as batteries supply it. Alternating current comes later. Talk about the socket only as a warning: never experiment with it.
+- The app is about direct current, as batteries supply it. Alternating current follows on the last page. Talk about the socket only as a warning and as an example of alternating voltage: never experiment with it.
 - Calculations on paper, the result in the app. Watch the units: amperes (not milliamperes), volts, ohms.
 - For building tasks and measuring exercises, any build that does what the task says counts, not only the model solution. Let the learners give reasons instead of guessing.
 
@@ -58,7 +58,15 @@ Why does current flow in a circuit at all? The battery drives it, like a pump dr
 
 - **Voltmeter**: A voltmeter measures the voltage. You connect it **in parallel**: with its two terminals at the two ends of the part you want to measure.
 
-Typical voltages: - AA battery: 1.5 V - flat battery: 4.5 V - car battery: 12 V - socket: 230 V
+Typical voltages:
+
+- AA battery: 1.5 V
+
+- flat battery: 4.5 V
+
+- car battery: 12 V
+
+- socket: 230 V
 
 Picture: A rectangle of wires with a battery on the left and a lamp at the top. Next to the lamp a loop branches off with a circle with the letter V, connected at both ends of the lamp. Caption: The voltmeter is **in parallel** with the lamp: it measures the voltage across the lamp. Labels: 1 battery, 2 lamp, 3 voltmeter.
 
@@ -77,6 +85,10 @@ Only experiment with batteries, never with the socket: 230 V can kill.
 A torch holds two AA batteries one behind the other. Each has 1.5 V, together they drive the current with 3 V. A voltmeter across both batteries shows 3 V.
 
 ### Practice
+
+Imagine you want to know how strongly a pump drives the water. You measure the pressure before and after a narrow piece of pipe and compare. In the same way you connect a voltmeter to two points of the circuit: it measures how large the drive between these two points is.
+**What you see:** a circuit with two resistors and four numbered points. The wire is red where the voltage against the negative terminal is high and blue where it is low. Connected, the voltmeter is a circle with V, below it its needle with a scale in volts.
+**What you do:** tap two points one after the other and switch the power on.
 
 - Exercise `spannung-messen` (below)
 

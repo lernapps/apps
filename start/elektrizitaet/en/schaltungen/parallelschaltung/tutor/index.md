@@ -21,7 +21,7 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 ## Rules of this app
 
 - Explain current, voltage and resistance with the water picture (pump, pipe) and say that every picture has limits. Electrons and atoms do not appear in this app.
-- The app is about direct current, as batteries supply it. Alternating current comes later. Talk about the socket only as a warning: never experiment with it.
+- The app is about direct current, as batteries supply it. Alternating current follows on the last page. Talk about the socket only as a warning and as an example of alternating voltage: never experiment with it.
 - Calculations on paper, the result in the app. Watch the units: amperes (not milliamperes), volts, ohms.
 - For building tasks and measuring exercises, any build that does what the task says counts, not only the model solution. Let the learners give reasons instead of guessing.
 
@@ -63,20 +63,21 @@ It follows that:
 - If **one** lamp is unscrewed, the **others keep shining**.
 - With a switch in each branch you switch each lamp **on its own**.
 - A switch in the shared wire switches **all** of them together.
-- Every lamp shines equally brightly, even if you add another.
+- In the shared wire the current of all branches flows together. The more branches, the more current flows there.
+- Every lamp shines almost equally brightly, even if you add another.
 
 **Remember: Careful, short circuit**
 
 - **Short circuit**: In a short circuit the current flows along a path with no load at all. The cable can get very hot, so a short circuit is dangerous.
 
-If you connect the two poles of the battery directly with a wire, you get a short circuit.
+If you connect the two terminals of the battery directly with a wire, you get a short circuit. That also happens if in a parallel circuit one branch is only wire, without a lamp. That branch connects the terminals directly. Almost all the current takes it, and the lamps in the other branches stay dark.
 
 ### Example
 
 **Example: The lights in a house**
 
 All the lamps and sockets in a house are connected in parallel. If one lamp fails, the others keep
-shining, and every lamp has its own switch.
+shining, and every lamp has its own switch. In the shared wire of each room there is a fuse in the fuse box. If too much current flows there, it breaks the shared wire, and everything in the room goes out. More on the page Staying safe.
 
 ### Practice
 
@@ -112,10 +113,15 @@ shining, and every lamp has its own switch.
 
 ### Exercise ps-haus
 
-- Task: The lamps in a house are connected in parallel.
-- Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: Because the lamps and devices are in parallel, they work independently of each other. You can switch each one off on its own.
+- Task: At the Kaya family's home all the lamps in the bathroom go out when someone switches on the hairdryer. What has most probably happened?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ The lamps and the hairdryer are in series, and the hairdryer takes the current away from the lamps. – Everything in a house is connected in parallel. In series the lamps would not shine without the hairdryer either.
+  - ✓ The lamps and the hairdryer are in parallel, but together too much current flows, and the fuse switches off. – In parallel the currents add up in the shared wire. If it gets too much, the fuse breaks the shared wire, and everything goes out.
+  - ✗ The lamps and the hairdryer are in parallel, so with the hairdryer the lamps shine only half as brightly. – In parallel every lamp shines almost equally brightly, even if a device is added. Here they go out completely.
+  - ✗ The lamps and the hairdryer are in series, and the hairdryer is a broken lamp for the circuit. – Devices in a house are not in series, otherwise everything would go out when one device is switched off.
+- Solution: The lamps and the hairdryer are in parallel, but together too much current flows, and the fuse switches off.
+- Explanation: Everything in a house is connected in parallel. The sum of the currents flows in the shared wire; too much of it makes the fuse switch off.
 - Link: [../?via=tutor#ps-haus](../?via=tutor#ps-haus)
 
 ### Exercise schaltung-bauen

@@ -21,7 +21,7 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 ## Rules of this app
 
 - Explain current, voltage and resistance with the water picture (pump, pipe) and say that every picture has limits. Electrons and atoms do not appear in this app.
-- The app is about direct current, as batteries supply it. Alternating current comes later. Talk about the socket only as a warning: never experiment with it.
+- The app is about direct current, as batteries supply it. Alternating current follows on the last page. Talk about the socket only as a warning and as an example of alternating voltage: never experiment with it.
 - Calculations on paper, the result in the app. Watch the units: amperes (not milliamperes), volts, ohms.
 - For building tasks and measuring exercises, any build that does what the task says counts, not only the model solution. Let the learners give reasons instead of guessing.
 
@@ -56,20 +56,30 @@ These things are called **effects of current**.
 ### What to remember
 
 Effects of electric current, with examples:
-- Effect | What happens | Example
-- Heating effect | The wire gets warm or hot | Toaster, hairdryer, hob, incandescent bulb
-- Light effect | The current makes something glow | LED lamp, fluorescent tube
-- Magnetic effect | The current creates a magnetic field | Bell, electromagnet on a crane
+- Effect | What happens, and where it is used
+- Heating effect | A wire gets warm, hot or even glows. Toaster, hairdryer, hob, kettle and the incandescent bulb.
+- Light effect | A part shines without getting hot for it. LED lamp, fluorescent tube.
+- Magnetic effect | A wire carrying current acts like a magnet and attracts iron. Without current the effect is gone. Bell, electromagnet on a crane.
 
-You can use each of these effects. Sometimes an effect occurs that you do not want: a thin cable with too
-much current flowing through it gets hot. That can start a fire.
+If you wind a wire many times round an iron nail, you have a **coil** with an iron core. When current flows through
+it, it becomes an **electromagnet**: it picks up paper clips until you switch the current off.
+
+An **incandescent bulb** shines because its thin wire gets so hot that it glows. It uses the heating effect and gets
+hot itself; it gives off most of its energy as heat. An **LED** (light-emitting diode) shines directly and stays
+almost cool. That is why it needs much less energy for the same brightness.
+
+Sometimes an effect occurs that you do not want: if a lot of current flows through a thin cable, it gets hot. The
+thinner the cable and the more current, the hotter. That can start a fire. That is why devices that need a lot of
+current, like a hairdryer, have a thicker cable.
 
 ### Example
 
 **Example: The electric bell**
 
-When you press the bell button, current flows through a coil. It becomes an **electromagnet**, pulls
-a small hammer towards it and strikes the bell. That is the magnetic effect of current.
+When you press the bell button, current flows through a coil. It becomes an **electromagnet** and pulls a small
+hammer, which strikes the bell. As it moves, the hammer opens a contact: the current stops, the coil lets go,
+and the hammer springs back. Now the contact is closed again, and everything starts over. So the hammer strikes
+again and again as long as you press. That is the magnetic effect of current.
 
 ### Practice
 
@@ -81,28 +91,33 @@ a small hammer towards it and strikes the bell. That is the magnetic effect of c
 
 ### Exercise wk-zuordnen
 
-- Task: Match each device with the effect of current it mainly uses.
+- Task: Which effect of current does each device mainly use?
 - Answer format: match each item on the left with one on the right
-- Solution: Toaster – Heating effect; LED torch – Light effect; Bell – Magnetic effect
-- Explanation: The toaster heats wires, the LED torch makes a light-emitting diode shine, and the bell uses an electromagnet.
+- Solution: Incandescent bulb – Heating effect; LED lamp – Light effect; Nail wound with wire – Magnetic effect
+- Explanation: The bulb shines because its wire glows, so through heat. The LED shines directly. The wound nail becomes an electromagnet with current.
 - Link: [../?via=tutor#wk-zuordnen](../?via=tutor#wk-zuordnen)
 
 ### Exercise wk-kabel
 
-- Task: If too much current flows through a thin cable, it can get hot.
-- Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: That is the heating effect of current. Too much current makes a thin cable hot and can cause a fire.
+- Task: A hairdryer has a thicker cable than a bedside lamp. Why?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ A thick cable lets the current flow to the hairdryer faster. – It is not about speed. A thin cable would get too hot with a lot of current.
+  - ✓ The hairdryer needs more current, and a thin cable would get hot. – The thinner the cable and the more current, the hotter it gets. The thick cable stays cool enough.
+  - ✗ The hairdryer gets wet, and a thick cable lets no water through. – The thickness does not protect against water. You never touch a hairdryer with wet hands.
+  - ✗ The hairdryer gets hot, and a thick cable cools it down. – The cable does not cool the hairdryer. It must not get too hot itself.
+- Solution: The hairdryer needs more current, and a thin cable would get hot.
+- Explanation: A lot of current in a thin cable means a lot of heat. A thick cable stays cool.
 - Link: [../?via=tutor#wk-kabel](../?via=tutor#wk-kabel)
 
 ### Exercise wk-gluehlampe
 
-- Task: Which effect of current does an incandescent bulb use to shine?
+- Task: An incandescent bulb and an LED lamp shine equally brightly. What is true?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The thin wire in the bulb gets so hot that it glows. – The wire heats up because of the current and gives off light. The heating effect creates the light here.
-  - ✗ A magnet attracts a part inside the bulb. – The magnetic effect is used by a bell, for example, not by an incandescent bulb.
-  - ✗ The glass of the bulb is charged by the current. – The glass is an insulator and does not shine by itself.
-- Solution: The thin wire in the bulb gets so hot that it glows.
-- Explanation: In an incandescent bulb a thin wire is heated by the current until it glows and gives off light.
+  - ✗ Both get equally warm, because they shine equally brightly. – The bulb shines through heat, the LED directly. Equally bright does not mean equally warm.
+  - ✗ The LED gets hotter, because it is smaller and has to work harder. – The LED stays almost cool. It uses the light effect.
+  - ✓ The bulb gets much hotter, because its wire has to glow. – The bulb uses the heating effect. It gives off most of its energy as heat.
+- Solution: The bulb gets much hotter, because its wire has to glow.
+- Explanation: The bulb shines because a wire glows, and gets hot doing so. The LED shines directly and stays almost cool.
 - Link: [../?via=tutor#wk-gluehlampe](../?via=tutor#wk-gluehlampe)

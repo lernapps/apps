@@ -21,7 +21,7 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 ## Rules of this app
 
 - Explain current, voltage and resistance with the water picture (pump, pipe) and say that every picture has limits. Electrons and atoms do not appear in this app.
-- The app is about direct current, as batteries supply it. Alternating current comes later. Talk about the socket only as a warning: never experiment with it.
+- The app is about direct current, as batteries supply it. Alternating current follows on the last page. Talk about the socket only as a warning and as an example of alternating voltage: never experiment with it.
 - Calculations on paper, the result in the app. Watch the units: amperes (not milliamperes), volts, ohms.
 - For building tasks and measuring exercises, any build that does what the task says counts, not only the model solution. Let the learners give reasons instead of guessing.
 
@@ -54,7 +54,13 @@ Two resistors hang one behind the other on a battery. You measure the current at
 
 ### What to remember
 
-In a series circuit: - The **current** is the same everywhere: $I = I_1 = I_2$. - The **voltages** add up: $U = U_1 + U_2$. - The **resistances** add up: $R = R_1 + R_2$.
+In a series circuit:
+
+- The **current** is the same everywhere: $I = I_1 = I_2$.
+
+- The **voltages** add up: $U = U_1 + U_2$.
+
+- The **resistances** add up: $R = R_1 + R_2$.
 
 - **Total resistance**: The total resistance is the resistance the whole circuit presents to the source. In a series circuit it is the sum of the single resistances.
 
@@ -73,6 +79,10 @@ The larger resistor also gets the larger share of the voltage. The current throu
 A resistor of 10 Ω and one of 30 Ω are connected in series on 12 V. The total resistance is $10 + 30 = 40$ Ω. The current is $I = \frac{12 \text{ V}}{40 \text{ Ω}} = 0.3$ A, everywhere in the circuit. Across the 10 Ω resistor there are $0.3 \cdot 10 = 3$ V, across the 30 Ω resistor $0.3 \cdot 30 = 9$ V. Together that is 12 V.
 
 ### Practice
+
+Imagine a circuit is already set up in the physics room, but the power is still off. Your teacher asks: “What will the meter show in a moment?” Only when your prediction is right is the power switched on.
+**What you see:** the circuit diagram with the battery (+ and its voltage), two resistors with their values and a meter (circle with A or V), below it its needle with a scale.
+**What you do:** write your prediction in the field and check. If it is right, the current flows, the dots with arrowheads run and the needle confirms your number. If not, everything stays off, so that the meter does not give the solution away.
 
 - Exercise `schaltung-vorhersage` (below)
 

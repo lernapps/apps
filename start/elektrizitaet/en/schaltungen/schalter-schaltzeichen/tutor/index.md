@@ -21,7 +21,7 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 ## Rules of this app
 
 - Explain current, voltage and resistance with the water picture (pump, pipe) and say that every picture has limits. Electrons and atoms do not appear in this app.
-- The app is about direct current, as batteries supply it. Alternating current comes later. Talk about the socket only as a warning: never experiment with it.
+- The app is about direct current, as batteries supply it. Alternating current follows on the last page. Talk about the socket only as a warning and as an example of alternating voltage: never experiment with it.
 - Calculations on paper, the result in the app. Watch the units: amperes (not milliamperes), volts, ohms.
 - For building tasks and measuring exercises, any build that does what the task says counts, not only the model solution. Let the learners give reasons instead of guessing.
 
@@ -59,14 +59,14 @@ If you want to write down a circuit, you do not have to draw cables and lamps. E
 
 - **Circuit diagram**: A circuit diagram shows a circuit with circuit symbols instead of drawings of the parts.
 
-Picture: Four circuit symbols one below the other. Battery, two bars, a long thin one and a short thick one. Lamp, a circle with a cross. Open switch, a line with a gap that slants upwards. Closed switch, an unbroken line. Caption: The most important circuit symbols. With the open switch the line is **broken**; with the closed switch it is unbroken. Labels: 1 battery, 2 lamp, 3 open switch, 4 closed switch.
+Picture: Four circuit symbols one below the other. Battery, two bars, a long thin one with a plus and a short thick one. Lamp, a circle with a cross. Open switch, two dots, the lever sticks up at a slant. Closed switch, two dots, the lever lies thick on the line. Caption: The most important circuit symbols. With the switch, look for the two dots: they show where the switch sits. A gap without dots is a broken wire instead. Labels: 1 battery, 2 lamp, 3 open switch, 4 closed switch.
 
 Circuit symbols and parts:
 - Part | How to recognise the circuit symbol
-- Battery | two bars, a long thin one and a short thick one
+- Battery | two bars, a long thin one (positive terminal, +) and a short thick one (negative terminal)
 - Lamp | a circle with a cross inside
-- Open switch | a line with a gap; the current does not flow
-- Closed switch | an unbroken line; the current flows
+- Open switch | two dots, the lever sticks up at a slant; the current does not flow
+- Closed switch | two dots, the lever lies thick on the line; the current flows
 
 ### Example
 
@@ -84,34 +84,44 @@ switch is open and the lamp stays dark.
 
 - Exercise `sz-schalter` (below)
 
+Imagine you are building with a kit from the physics room: a battery and wires lie on a board, and there is still room for a part in some places. Before you switch the current on, you think about where the lamp and the switch must go.
+**What you see:** the circuit diagram on the board, on the left the battery with + and 4.5 V; dashed boxes are free places. An empty place is simply a piece of wire. When current flows, dots with arrowheads run through the wires, and a lamp that shines turns yellow.
+**What you do:** choose a part at the top and tap a place. With “Switch the power on” you test: now you flip switches and unscrew lamps. To rebuild, you switch the power off again. “Check” tests all switch positions at once.
+
 - Exercise `schaltung-bauen` (below)
 
 ### Exercise sz-zuordnen
 
-- Task: Match each circuit symbol with the part.
+- Task: What does the lamp do in diagrams 1, 2 and 3?
 - Answer format: match each item on the left with one on the right
-- Solution: a circle with a cross – Lamp; two bars, a long one and a short thick one – Battery; a line with a gap – open switch
-- Explanation: The circle with a cross stands for the lamp, the two bars for the battery, and the gap in the line shows an open switch.
+- Solution: Diagram 1 – lights; Diagram 2 – dark, a switch is open; Diagram 3 – dark, a wire is broken
+- Explanation: In diagram 1 the circuit is closed. In diagram 2 the lever of the switch sticks up. In diagram 3 the bottom wire has a gap without dots, so it is broken.
 - Link: [../?via=tutor#sz-zuordnen](../?via=tutor#sz-zuordnen)
 
 ### Exercise sz-offen
 
-- Task: A switch whose circuit symbol has a gap is closed.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: The gap means that the circuit is broken there. The switch is open and no current flows.
+- Task: In diagram 4 two switches are one after the other. What does the lamp do?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ It lights, because one switch is closed. – The current has to pass through both switches. One is not enough.
+  - ✗ It lights half as brightly, because one switch is open. – An open switch breaks the whole circuit. There is no half brightness.
+  - ✓ It stays dark, because one switch is open. – The lever of the bottom switch sticks up. The circuit is open there, and no current flows anywhere.
+  - ✗ It stays dark, because two switches are too many. – With two closed switches it lights. Here one is open.
+- Solution: It stays dark, because one switch is open.
+- Explanation: If switches are one after the other, the lamp lights only when all of them are closed.
 - Link: [../?via=tutor#sz-offen](../?via=tutor#sz-offen)
 
 ### Exercise sz-schalter
 
-- Task: A lamp and a switch are in series in a circuit. The lamp is lit. What do you know about the switch?
+- Task: Tim draws a circuit diagram: the lamp as a circle without a cross, the closed switch as a plain line without dots. What is true?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It is closed. – Only when the switch is closed is the whole circuit closed, so that the current can flow.
-  - ✗ It is open. – With an open switch the circuit is broken and the lamp stays dark.
-  - ✗ You cannot tell. – Yes, you can. If the lamp is lit, the circuit must be closed everywhere, including at the switch.
-- Solution: It is closed.
-- Explanation: The lamp only lights up when the current can flow through the switch. So it must be closed.
+  - ✓ Both are wrong, because nobody can recognise the lamp and the switch this way. – The lamp needs the cross in the circle. Without the two dots the switch looks like a wire.
+  - ✗ Only the lamp is wrong, because a switch is a wire. – The switch must be recognisable, or nobody knows where to open it. It needs its two dots.
+  - ✗ Only the switch is wrong, because a lamp is a circle. – A circle without a cross is no symbol for a lamp. The cross belongs to it.
+  - ✗ Nothing is wrong, because everyone draws symbols differently. – Circuit symbols are agreed so that everyone reads the same diagram.
+- Solution: Both are wrong, because nobody can recognise the lamp and the switch this way.
+- Explanation: Circuit symbols are agreed. The lamp is a circle with a cross, the switch has two dots and a lever.
 - Link: [../?via=tutor#sz-schalter](../?via=tutor#sz-schalter)
 
 ### Exercise schaltung-bauen

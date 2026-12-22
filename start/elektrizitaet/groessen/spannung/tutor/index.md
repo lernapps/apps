@@ -21,7 +21,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 ## Regeln dieser App
 
 - Erkläre Strom, Spannung und Widerstand mit dem Wasserbild (Pumpe, Rohr) und sag dazu, dass jedes Bild Grenzen hat. Elektronen und Atome kommen in dieser App nicht vor.
-- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom kommt später. Über die Steckdose sprichst du nur als Warnung: nie damit experimentieren.
+- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom folgt auf der letzten Seite. Über die Steckdose sprichst du nur als Warnung und als Beispiel für Wechselspannung: nie damit experimentieren.
 - Rechenwege auf Papier, das Ergebnis in die App. Achte auf die Einheiten: Ampere (nicht Milliampere), Volt, Ohm.
 - Bei Bauaufgaben und Messübungen gilt jeder Aufbau, der tut, was die Aufgabe sagt, nicht nur die Musterlösung. Lass die Lernenden begründen, statt zu raten.
 
@@ -58,7 +58,15 @@ Warum fließt in einem Stromkreis überhaupt Strom? Die Batterie treibt ihn an, 
 
 - **Voltmeter**: Ein Voltmeter misst die Spannung. Du schließt es **parallel** an: mit beiden Anschlüssen an den beiden Enden des Bauteils, an dem du messen willst.
 
-Typische Spannungen: - Mignonzelle (AA-Batterie): 1,5 V - Flachbatterie: 4,5 V - Autobatterie: 12 V - Steckdose: 230 V
+Typische Spannungen:
+
+- Mignonzelle (AA-Batterie): 1,5 V
+
+- Flachbatterie: 4,5 V
+
+- Autobatterie: 12 V
+
+- Steckdose: 230 V
 
 Bild: Ein Rechteck aus Kabeln mit einer Batterie links und einer Lampe oben. Neben der Lampe zweigt eine Schleife mit einem Kreis mit dem Buchstaben V ab, der an beiden Enden der Lampe angeschlossen ist. Bildunterschrift: Das Voltmeter liegt **parallel** zur Lampe: Es misst die Spannung an der Lampe. Beschriftung: 1 Batterie, 2 Lampe, 3 Voltmeter.
 
@@ -77,6 +85,10 @@ Experimentiere nur mit Batterien, nie mit der Steckdose: 230 V sind lebensgefäh
 In einer Taschenlampe liegen zwei Mignonzellen hintereinander. Jede hat 1,5 V, zusammen treiben sie den Strom mit 3 V an. Ein Voltmeter an den beiden Enden der beiden Zellen zeigt 3 V.
 
 ### Übung
+
+Stell dir vor, du willst wissen, wie stark eine Pumpe das Wasser antreibt. Du misst den Druck vor und hinter einem engen Rohrstück und vergleichst. Genauso schließt du ein Voltmeter an zwei Punkte des Stromkreises an: Es misst, wie groß der Antrieb zwischen diesen zwei Punkten ist.
+**Das siehst du:** einen Stromkreis mit zwei Widerständen und vier nummerierten Punkten. Die Leitung ist rot, wo die Spannung gegen den Minuspol hoch ist, und blau, wo sie niedrig ist. Angeschlossen ist das Voltmeter ein Kreis mit V, darunter sein Zeiger mit Skala in Volt.
+**Das bedienst du:** Tippe nacheinander auf zwei Punkte und schalte den Strom ein.
 
 - Aufgabe `spannung-messen` (unten)
 

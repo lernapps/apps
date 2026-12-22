@@ -21,7 +21,7 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 ## Rules of this app
 
 - Explain current, voltage and resistance with the water picture (pump, pipe) and say that every picture has limits. Electrons and atoms do not appear in this app.
-- The app is about direct current, as batteries supply it. Alternating current comes later. Talk about the socket only as a warning: never experiment with it.
+- The app is about direct current, as batteries supply it. Alternating current follows on the last page. Talk about the socket only as a warning and as an example of alternating voltage: never experiment with it.
 - Calculations on paper, the result in the app. Watch the units: amperes (not milliamperes), volts, ohms.
 - For building tasks and measuring exercises, any build that does what the task says counts, not only the model solution. Let the learners give reasons instead of guessing.
 
@@ -79,6 +79,10 @@ A bulb gets hot when it shines, and its resistance grows. Its characteristic cur
 A resistor of 20 Ω is connected to 6 V. We want the current: $I = \frac{U}{R} = \frac{6 \text{ V}}{20 \text{ Ω}} = 0.3 \text{ A}$. The ammeter shows 0.3 A, that is 300 mA.
 
 ### Practice
+
+Imagine a resistor lies on your table whose printed value has rubbed off. You want to find out how large it is. For that you measure the current at several voltages and plot the pairs in a diagram.
+**What you see:** the circuit with the unknown resistor “?”, the voltmeter (circle with V) and the ammeter (circle with A), below them their two needles with scales, and an empty diagram with U to the right and I upwards.
+**What you do:** the slider for the voltage, “Record a measuring point” for each point in the diagram, and the field for the resistance.
 
 - Exercise `ohm-labor` (below)
 

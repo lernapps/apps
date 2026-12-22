@@ -21,7 +21,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 ## Regeln dieser App
 
 - Erkläre Strom, Spannung und Widerstand mit dem Wasserbild (Pumpe, Rohr) und sag dazu, dass jedes Bild Grenzen hat. Elektronen und Atome kommen in dieser App nicht vor.
-- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom kommt später. Über die Steckdose sprichst du nur als Warnung: nie damit experimentieren.
+- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom folgt auf der letzten Seite. Über die Steckdose sprichst du nur als Warnung und als Beispiel für Wechselspannung: nie damit experimentieren.
 - Rechenwege auf Papier, das Ergebnis in die App. Achte auf die Einheiten: Ampere (nicht Milliampere), Volt, Ohm.
 - Bei Bauaufgaben und Messübungen gilt jeder Aufbau, der tut, was die Aufgabe sagt, nicht nur die Musterlösung. Lass die Lernenden begründen, statt zu raten.
 
@@ -54,7 +54,13 @@ Zwei Widerstände hängen hintereinander an einer Batterie. Du misst an zwei Ste
 
 ### Das merkst du dir
 
-In einer Reihenschaltung gilt: - Die **Stromstärke** ist überall gleich: $I = I_1 = I_2$. - Die **Spannungen** addieren sich: $U = U_1 + U_2$. - Die **Widerstände** addieren sich: $R = R_1 + R_2$.
+In einer Reihenschaltung gilt:
+
+- Die **Stromstärke** ist überall gleich: $I = I_1 = I_2$.
+
+- Die **Spannungen** addieren sich: $U = U_1 + U_2$.
+
+- Die **Widerstände** addieren sich: $R = R_1 + R_2$.
 
 - **Gesamtwiderstand**: Der Gesamtwiderstand ist der Widerstand, den die ganze Schaltung für die Quelle hat. In der Reihenschaltung ist er die Summe der einzelnen Widerstände.
 
@@ -73,6 +79,10 @@ Der größere Widerstand bekommt auch die größere Teilspannung. Die Stromstär
 Ein Widerstand mit 10 Ω und einer mit 30 Ω liegen in Reihe an 12 V. Der Gesamtwiderstand ist $10 + 30 = 40$ Ω. Die Stromstärke ist $I = \frac{12 \text{ V}}{40 \text{ Ω}} = 0{,}3$ A, überall im Kreis. Am 10-Ω-Widerstand liegen $0{,}3 \cdot 10 = 3$ V, am 30-Ω-Widerstand $0{,}3 \cdot 30 = 9$ V. Zusammen sind das 12 V.
 
 ### Übung
+
+Stell dir vor, im Physikraum ist eine Schaltung schon aufgebaut, aber der Strom ist noch aus. Deine Lehrerin fragt: „Was wird das Messgerät gleich zeigen?“ Erst wenn deine Vorhersage stimmt, wird eingeschaltet.
+**Das siehst du:** den Schaltplan mit Batterie (+ und Spannung), zwei Widerständen mit ihren Werten und einem Messgerät (Kreis mit A oder V), darunter dessen Zeiger mit Skala.
+**Das bedienst du:** Schreib deine Vorhersage in das Feld und prüfe. Stimmt sie, fließt der Strom, die Punkte mit Pfeilspitzen laufen, und der Zeiger bestätigt deine Zahl. Stimmt sie nicht, bleibt alles aus, damit das Messgerät die Lösung nicht verrät.
 
 - Aufgabe `schaltung-vorhersage` (unten)
 

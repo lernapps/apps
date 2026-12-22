@@ -21,7 +21,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 ## Regeln dieser App
 
 - Erkläre Strom, Spannung und Widerstand mit dem Wasserbild (Pumpe, Rohr) und sag dazu, dass jedes Bild Grenzen hat. Elektronen und Atome kommen in dieser App nicht vor.
-- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom kommt später. Über die Steckdose sprichst du nur als Warnung: nie damit experimentieren.
+- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom folgt auf der letzten Seite. Über die Steckdose sprichst du nur als Warnung und als Beispiel für Wechselspannung: nie damit experimentieren.
 - Rechenwege auf Papier, das Ergebnis in die App. Achte auf die Einheiten: Ampere (nicht Milliampere), Volt, Ohm.
 - Bei Bauaufgaben und Messübungen gilt jeder Aufbau, der tut, was die Aufgabe sagt, nicht nur die Musterlösung. Lass die Lernenden begründen, statt zu raten.
 
@@ -50,38 +50,47 @@ Metalle leiten den Strom, Gummi, Glas und Kunststoff nicht. Daran erkennst du, w
 
 ### Die Idee
 
-Ein Kabel besteht innen aus Kupfer und außen aus Kunststoff. Warum nicht ganz aus Kupfer oder ganz aus
-Kunststoff? Weil manche Stoffe den Strom durchlassen und andere nicht.
+Du baust einen Stromkreis aus Batterie, Lampe und Kabeln und lässt an einer Stelle eine Lücke: zwei Kabelenden,
+die sich nicht berühren. Die Lampe ist aus. Jetzt hältst du verschiedene Dinge so in die Lücke, dass sie beide
+Enden berühren: eine Büroklammer, ein Radiergummi, ein Glas Wasser. Bei manchen leuchtet die Lampe, bei anderen
+nicht. Woran liegt das?
 
 ### Das merkst du dir
 
-- **Leiter**: Ein Leiter lässt den elektrischen Strom gut durch. Dazu gehören alle Metalle, zum Beispiel Kupfer, Eisen und Aluminium.
+- **Leiter**: Ein Leiter lässt den elektrischen Strom gut durch. Dazu gehören alle Metalle, zum Beispiel Kupfer, Eisen und Aluminium. Auch Graphit, der Stoff der Bleistiftmine, ist ein Leiter, obwohl er kein Metall ist.
 
-- **Nichtleiter**: Ein Nichtleiter (auch Isolator) lässt den elektrischen Strom praktisch nicht durch, zum Beispiel Kunststoff, Gummi, Glas, Holz und Porzellan.
+- **Nichtleiter**: Ein Nichtleiter (auch Isolator) lässt so wenig Strom durch, dass keine Lampe leuchtet. Beispiele sind Kunststoff, Gummi, Glas, Porzellan und trockenes Holz.
 
-Wichtige Stoffe und ob sie den Strom leiten:
-- Stoff | Leiter oder Nichtleiter?
-- Kupfer | Leiter
-- Eisen | Leiter
-- Aluminium | Leiter
-- Graphit (Bleistiftmine) | Leiter
-- Kunststoff | Nichtleiter
-- Gummi | Nichtleiter
-- Glas | Nichtleiter
-- Holz (trocken) | Nichtleiter
+**Merke: So prüfst du einen Stoff**
+
+Die Lücke im Stromkreis heißt **Prüfstrecke**. Leuchtet die Lampe, wenn der Gegenstand beide Kabelenden
+berührt, ist der Stoff zwischen den Enden ein Leiter. Bleibt sie dunkel, ist es ein Nichtleiter. Achte
+darauf, welcher Stoff die beiden Enden berührt: Nur über ihn sagt die Lampe etwas.
+
+Ergebnisse an der Prüfstrecke:
+- Stoff | Was die Lampe macht
+- Kupfer, Eisen, Aluminium (Metalle) | leuchtet hell
+- Graphit (Bleistiftmine) | leuchtet
+- Salzwasser mit viel Salz | leuchtet schwach
+- Leitungswasser | bleibt dunkel, aber ein wenig Strom fließt
+- destilliertes (ganz reines) Wasser | bleibt dunkel, fast kein Strom
+- Kunststoff, Gummi, Glas, Porzellan, trockenes Holz | bleibt dunkel
 
 **Merke: Auch Wasser kann leiten**
 
-Leitungswasser und Salzwasser leiten den Strom, weil Stoffe darin gelöst sind. Deshalb sind nasse Hände
-und Strom eine gefährliche Mischung. Mehr dazu auf der Seite „Sicherheit“.
+Leitungswasser und Salzwasser leiten den Strom, weil Salze darin gelöst sind, zum Beispiel Kochsalz. Leitungswasser
+leitet schwach: Mit einer Batterie leuchtet die Lampe nicht, an der Steckdose mit viel höherer Spannung fließt aber
+genug Strom, um dich zu verletzen. Ganz reines, destilliertes Wasser hat keine Salze und leitet kaum. Deshalb sind
+nasse Hände und Strom eine gefährliche Mischung. Mehr dazu auf der Seite Sicherheit.
 
 ### Beispiel
 
 **Beispiel: Warum ein Kabel zwei Teile hat**
 
-Der **Kupferdraht** im Inneren ist ein Leiter: In ihm fließt der Strom. Die **Hülle** aus Kunststoff ist
-ein Nichtleiter: Sie schützt dich, wenn du das Kabel anfasst, und verhindert, dass zwei Drähte sich
-berühren.
+Ein Kabel besteht innen aus Kupfer und außen aus Kunststoff. Der **Kupferdraht** im Inneren ist ein Leiter:
+In ihm fließt der Strom. Die **Hülle** aus Kunststoff ist ein Nichtleiter: Sie schützt dich, wenn du das
+Kabel anfasst. In einem Stromkabel liegen mehrere Drähte nebeneinander, jeder mit eigener Hülle, damit sie
+sich nicht berühren.
 
 ### Übung
 
@@ -93,33 +102,40 @@ berühren.
 
 ### Aufgabe ln-leiter
 
-- Aufgabe: Welche Stoffe sind Leiter?
+- Aufgabe: Ben hält nacheinander sechs Dinge in die Prüfstrecke, so dass sie beide Kabelenden berühren. Bei welchen leuchtet die Lampe?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kupfer – Kupfer ist ein Metall und leitet den Strom sehr gut. Deshalb sind Kabel innen aus Kupfer.
-  - ✓ Eisen – Auch Eisen ist ein Metall und leitet den Strom.
-  - ✗ Gummi – Gummi leitet den Strom nicht. Deshalb ist es als Hülle um Kabel und Griffe geeignet.
-  - ✗ Glas – Glas leitet den Strom nicht und gehört zu den Nichtleitern.
-- Lösung: Kupfer; Eisen
-- Erklärung: Alle Metalle sind Leiter. Gummi und Glas sind Nichtleiter.
+  - ✓ ein Schlüssel aus Eisen – Eisen ist ein Metall, und alle Metalle leiten.
+  - ✓ eine Bleistiftmine ohne Holz – Die Mine ist aus Graphit. Graphit leitet, obwohl er kein Metall ist.
+  - ✓ ein Glas mit viel Salz im Wasser – Im Salzwasser sind Salze gelöst. Die Lampe leuchtet, wenn auch schwach.
+  - ✗ ein Glas mit destilliertem Wasser – Ganz reines Wasser hat keine Salze und leitet kaum. Die Lampe bleibt dunkel.
+  - ✗ ein trockenes Holzlineal – Trockenes Holz ist ein Nichtleiter.
+  - ✗ eine Murmel aus Glas – Glas ist ein Nichtleiter.
+- Lösung: ein Schlüssel aus Eisen; eine Bleistiftmine ohne Holz; ein Glas mit viel Salz im Wasser
+- Erklärung: Es leuchtet bei Metallen, bei Graphit und bei Wasser mit gelösten Salzen. Holz, Glas und reines Wasser bleiben dunkel.
 - Link: [../?via=tutor#ln-leiter](../?via=tutor#ln-leiter)
 
 ### Aufgabe ln-huelle
 
-- Aufgabe: Aus welchem Stoff ist die Hülle eines Kabels, die dich schützt?
+- Aufgabe: Lea sagt: „Nur Metalle leiten den Strom.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kunststoff, ein Nichtleiter – Kunststoff lässt keinen Strom durch. Deshalb kannst du die Hülle gefahrlos anfassen.
-  - ✗ Kupfer, ein Leiter – Kupfer ist der Draht im Inneren. Er leitet den Strom und wäre als Hülle gefährlich.
-  - ✗ Eisen, ein Leiter – Eisen leitet den Strom und eignet sich nicht als Schutzhülle.
-- Lösung: Kunststoff, ein Nichtleiter
-- Erklärung: Die Hülle muss ein Nichtleiter sein, damit der Strom nur im Draht fließt und du geschützt bist.
+  - ✗ Lea irrt, denn auch Gummi leitet, nur schlechter als Metall. – An der Prüfstrecke bleibt die Lampe mit Gummi dunkel. Gummi ist ein Nichtleiter.
+  - ✓ Lea irrt, denn auch Graphit leitet, obwohl er kein Metall ist. – Die Bleistiftmine aus Graphit lässt die Lampe leuchten. Auch Wasser mit gelösten Salzen leitet.
+  - ✗ Lea hat recht, denn alles außer Metall ist ein Nichtleiter. – Graphit und Salzwasser sind keine Metalle und leiten doch. Schau in die Tabelle.
+  - ✗ Lea irrt, denn auch trockenes Holz leitet, weil es gewachsen ist. – Trockenes Holz ist ein Nichtleiter. Ob ein Stoff gewachsen ist, sagt nichts darüber.
+- Lösung: Lea irrt, denn auch Graphit leitet, obwohl er kein Metall ist.
+- Erklärung: Alle Metalle leiten, aber nicht nur sie. Graphit und Wasser mit gelösten Salzen leiten auch.
 - Link: [../?via=tutor#ln-huelle](../?via=tutor#ln-huelle)
 
 ### Aufgabe ln-wasser
 
-- Aufgabe: Leitungswasser leitet den elektrischen Strom.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Im Leitungswasser sind Salze gelöst, und sie lassen den Strom durch. Reines, destilliertes Wasser leitet kaum.
+- Aufgabe: Tim hält einen Bleistift so in die Prüfstrecke, dass beide Kabelenden das Holz außen berühren. Die Lampe bleibt dunkel. Was folgt daraus?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Graphit leitet nicht, denn die Lampe bleibt dunkel. – Die Kabelenden berühren die Mine gar nicht. Über den Graphit sagt der Versuch nichts.
+  - ✗ Die Batterie ist zu schwach, um durch die Mine zu kommen. – An der Mine selbst leuchtet die Lampe mit derselben Batterie. Hier liegt Holz zwischen den Enden.
+  - ✓ Trockenes Holz leitet nicht, über die Mine sagt das nichts. – Zwischen den Kabelenden liegt nur Holz, ein Nichtleiter. Berühren die Enden die Mine, leuchtet die Lampe.
+- Lösung: Trockenes Holz leitet nicht, über die Mine sagt das nichts.
+- Erklärung: Die Prüfstrecke prüft nur den Stoff, der beide Kabelenden berührt. Hier ist das Holz.
 - Link: [../?via=tutor#ln-wasser](../?via=tutor#ln-wasser)

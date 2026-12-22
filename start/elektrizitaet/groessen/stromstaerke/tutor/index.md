@@ -21,7 +21,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 ## Regeln dieser App
 
 - Erkläre Strom, Spannung und Widerstand mit dem Wasserbild (Pumpe, Rohr) und sag dazu, dass jedes Bild Grenzen hat. Elektronen und Atome kommen in dieser App nicht vor.
-- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom kommt später. Über die Steckdose sprichst du nur als Warnung: nie damit experimentieren.
+- Die App behandelt Gleichstrom, wie ihn Batterien liefern. Wechselstrom folgt auf der letzten Seite. Über die Steckdose sprichst du nur als Warnung und als Beispiel für Wechselspannung: nie damit experimentieren.
 - Rechenwege auf Papier, das Ergebnis in die App. Achte auf die Einheiten: Ampere (nicht Milliampere), Volt, Ohm.
 - Bei Bauaufgaben und Messübungen gilt jeder Aufbau, der tut, was die Aufgabe sagt, nicht nur die Musterlösung. Lass die Lernenden begründen, statt zu raten.
 
@@ -75,6 +75,10 @@ Ein Amperemeter lässt den Strom fast ungehindert durch. Schließt du es **paral
 Das Amperemeter zeigt 0,25 A. Das sind 0,25 · 1000 = 250 mA. Ein Lämpchen mit 250 mA braucht also etwas mehr Strom als das Taschenlampenlämpchen von oben.
 
 ### Übung
+
+Stell dir vor, du willst wissen, wie viel Wasser durch ein Rohr fließt. Du baust eine Wasseruhr in das Rohr ein: Alles Wasser muss durch sie hindurch, und ihr Zeiger zeigt, wie viel in jeder Sekunde fließt. Genauso baust du ein Amperemeter in den Stromkreis ein.
+**Das siehst du:** einen Schaltplan mit Batterie (+ und Spannung), einem Widerstand und drei gestrichelten Stellen für das Amperemeter. Eingebaut ist es ein Kreis mit A. Darunter erscheint sein Zeiger mit Skala in Ampere: Du liest den Wert am Zeiger ab, eine Zahl gibt es nicht. Fließt Strom, laufen Punkte mit Pfeilspitzen durch die Leitungen.
+**Das bedienst du:** Tippe auf eine Stelle, um das Amperemeter einzubauen, wähle den Widerstand und schalte den Strom ein.
 
 - Aufgabe `strom-messen` (unten)
 

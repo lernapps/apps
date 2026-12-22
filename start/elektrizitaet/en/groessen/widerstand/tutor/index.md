@@ -21,7 +21,7 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 ## Rules of this app
 
 - Explain current, voltage and resistance with the water picture (pump, pipe) and say that every picture has limits. Electrons and atoms do not appear in this app.
-- The app is about direct current, as batteries supply it. Alternating current comes later. Talk about the socket only as a warning: never experiment with it.
+- The app is about direct current, as batteries supply it. Alternating current follows on the last page. Talk about the socket only as a warning and as an example of alternating voltage: never experiment with it.
 - Calculations on paper, the result in the app. Watch the units: amperes (not milliamperes), volts, ohms.
 - For building tasks and measuring exercises, any build that does what the task says counts, not only the model solution. Let the learners give reasons instead of guessing.
 
@@ -78,6 +78,10 @@ Two copper cables are equally thick. One is 1 m long, the other 10 m. The long c
 
 ### Practice
 
+Imagine you have a coil of wire and pliers. You can cut a long or a short piece and take a thin or a thick wire. Which wire lets most current through?
+**What you see:** a circuit with a 3 V battery and the wire at the top, drawn as long and as thick as you set it. The ammeter (circle with A) shows with its needle how much current flows; the dots with arrowheads run closer together and faster when more current flows.
+**What you do:** the two sliders for length and thickness.
+
 - Exercise `draht-labor` (below)
 
 - Exercise `wd-laenge` (below)
@@ -89,7 +93,7 @@ Two copper cables are equally thick. One is 1 m long, the other 10 m. The long c
 ### Exercise draht-labor
 
 - What to do: You set the length and the thickness of a wire with two sliders until the current is at least a multiple of the starting current.
-- Task: „At the start the ammeter shows {I} A. Set the length and thickness of the wire so that it shows at least {K} times as much. The wire is {L} m long and {A} mm² thick at the start. You can set the length from 1 to 6 m and the thickness from 0.1 to 0.5 mm². The battery has 3 V.“
+- Task: „The dashed line on the scale shows where the needle stood at the start. Set the length and thickness of the wire so that the ammeter shows at least {K} times as much. The wire is {L} m long and {A} mm² thick at the start. You can set the length from 1 to 6 m and the thickness from 0.1 to 0.5 mm². The battery has 3 V.“
 - Answer format: The length (1 to 6 m) and the thickness (0.1 to 0.5 mm²) of the wire, set with the two sliders; then “Check” below the lab.
 - What counts as right: The current is at least as many times as large as at the start as the task asks. Any wire that manages it counts: shorter, thicker or both.
 - Typical mistakes (the app's message fits one of them):
@@ -100,7 +104,7 @@ Two copper cables are equally thick. One is 1 m long, the other 10 m. The long c
 - Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there.
 
 ```
-No. | I | K | L | A | Solution | F1
+No. | I (hidden) | K | L | A | Solution | F1
 1 | 0.12 | 3 | 5 | 0.1 | 1 m long, 0.5 mm² thick | 5 m long, 0.1 mm² thick
 2 | 0.1 | 2 | 6 | 0.1 | 1 m long, 0.5 mm² thick | 6 m long, 0.1 mm² thick
 3 | 0.1 | 3 | 6 | 0.1 | 1 m long, 0.5 mm² thick | 6 m long, 0.1 mm² thick
