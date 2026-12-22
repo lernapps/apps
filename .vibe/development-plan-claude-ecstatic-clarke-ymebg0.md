@@ -96,6 +96,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 2026-12-22 Owner: „Die Apps dürfen live gehen und gelistet werden.“ Katalog: Bot-PRs lernapps/apps#1819–#1822, #1742 (elektrizitaet 8486a71, enthält Runde 2), #1852–#1854 gemergt, Checks inkl. listing grün. Alle 8 Einträge = main der Apps. Ursache der fehlenden Bot-PRs bei 3 Apps: meine Plan-PRs nach dem Merge (nur .vibe) veröffentlichen nichts, die Adresse meldete den alten Commit, der Bot wartete. Behoben per Pages workflow_dispatch und Update workflow_dispatch.
 - 09:55 physik-energie: Retrospektive per PR lernapps/physik-energie#5 nach main. lernapps/tooling#401 geöffnet. lernapps/app-templates#307 angelegt.
 - 09:40 lernapps/tooling: Branch claude/physik-runde-2-regeln mit neuer Referenz hard-exercises.md, Ergänzung figures.md, Verweisen; guidance-Tests und npm run check grün. Commit/Push läuft.
 - 09:16 physik-energie: Fachprüfung Kap. 2–6 nachgeholt (keine falsche Lösung, 6 Punkte behoben). PR #4 gemergt (0c78a08), Pages grün, live geprüft; Seite des Owner-Feedbacks zeigt keine „Wärme“ mehr. Issue #2 geschlossen. Alle 8 Apps live.
@@ -161,6 +162,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] Retrospektive geschrieben
 - [x] Owner: tooling#401 prüfen und mergen (Owner hat gemergt; vorher auf seinen Einwand hin hard-exercises.md gestrichen und die Regeln an die bestehenden Stellen verteilt)
 - [ ] Owner: PR für diesen Branch (nur .vibe) gewünscht?
+- [x] Katalog: alle 8 Einträge auf den neuen Stand
 
 ### Completed
 *None yet*
@@ -171,6 +173,7 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - Was half: gemeinsame Regeln vor dem Start; Nachträge einmal an alle; Musterseite selbst bauen und bei 360 px ansehen (fand Löffel-Fachfehler, fehlende Screenreader-Werte, Stoppuhr-Startwert).
 - Was kostete: 8 parallele Sessions erschöpften das 5-Stunden-Limit zweimal; je Session 15–60 USD. Abbruch mitten im Turn, eine App lange ohne Push.
 - Fehler des Orchestrators: Die Vorgabe „sparsam“ strich die Fachprüfung bei 4 Apps; sie musste nachgeholt werden und fand bei jeder App Fehler. Die 30-%-Regel war für 2–3 Antworten zunächst unerfüllbar. Einmal `--no-verify` beim Commit benutzt, sofort zurückgenommen.
+- Plan-Commits nach dem Merge (nur .vibe) blockieren den Update-Bot, bis Pages von Hand läuft. Retrospektive vor „Veröffentlichen“ in den PR.
 - Für die nächste Runde: höchstens 3–4 Sessions parallel; Push nach jedem Schritt von Anfang an; Fachprüfung jedes geänderten Kapitels ist Pflicht, nicht Sparposten; Werte in der Zeichnung immer mit Screenreader-Text.
 
 
