@@ -244,6 +244,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 
 - 22.12.: #527 nach Nachtrag 6 (9761d6b) vom Menschen abgenommen („sehr viel besser“). Positivbeispiel in Nachtrag 6 (055db8a). G-01 neu aus zeit-und-quellen b72f6a0 (Ausschnitt-Achse) → Vorlage a55fb41. Mensch: an alle Sessions, je vier parallel, danach veröffentlichen. Welle 1: 520, 521, 522, 523 (Warteschlange scratchpad/n6-queue.txt).
 
+- Nachtrag 6: #523 fertig (3437e13, Sachfehler Dickmann/Lossa/Schmidt korrigiert), #524 gestartet. Nachtrag 7 (Subagent je Kapitel, frische Prüfer) in Regeln 4bf6cb4 und Skill 0916f86.
+
 ### Lizenzen vor Veröffentlichung gegenprüfen (Bilder-Session konnte wegen 429 nicht auf der Dateiseite prüfen)
 - aegypten: narmer-palette (PD laut Commons, Fotograf unklar, evtl. Abguss).
 - frankenreich: karl-urkunde-797, karl-duerer-bildnis, karl-denar, chlodwig-taufe-chronik.
@@ -251,6 +253,8 @@ geschichte-griechenland kopieren (Branch work, add_repo); Sonderaufgaben laut re
 - leben-im-mittelalter: schedel-augsburg, katalanischer-atlas, pest-tournai (PD aus Werkalter abgeleitet).
 
 ### Funde für Sammel-Issues (noch nicht angelegt)
+- app-templates: Recap-Links auf andere Apps zeigen IDs („geschichte/ns-ideologie (externe Seite …)“) statt Titel – #523.
+- tooling: `lernapps init`-Plan mit `<archetype>` in Aufgabentexten kollidiert mit Plan-Hook; Auto-Modus sperrt `init`/`plan done` in Sessions.
 - app-templates: `ordering` bei 360 px sehr schmal (Griff, Nummer, Pfeile) – #497.
 - app-templates/tooling: Glossarbegriff nur einmal je App definierbar (Hinweis in Skill/Doku?) – #497.
 - Skills: Flow-Maps `{ de, en }` mit „, “/„: “ brechen ohne Anführungszeichen – #497 (bekannt aus Informatik).
