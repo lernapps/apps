@@ -159,14 +159,14 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 
 ### Tasks
 - [x] Retrospektive geschrieben
-- [ ] Owner: tooling#401 prüfen und mergen
+- [x] Owner: tooling#401 prüfen und mergen (Owner hat gemergt; vorher auf seinen Einwand hin hard-exercises.md gestrichen und die Regeln an die bestehenden Stellen verteilt)
 - [ ] Owner: PR für diesen Branch (nur .vibe) gewünscht?
 
 ### Completed
 *None yet*
 
 ## Retrospective
-- Ergebnis: 8 von 8 Apps live (PRs: physik-magnete#3, physik-elektrizitaet-9-10#4, physik-radioaktivitaet#4, physik-strahlung-klima#3, elektrizitaet#108, physik-bewegung-kraft#4, physik-licht#4, physik-energie#4). Issues #2 geschlossen. Folge-Issues: elektrizitaet#109, physik-bewegung-kraft#5. Regeln dauerhaft: tooling#401 (offen). Vorlage: app-templates#307.
+- Ergebnis: 8 von 8 Apps live (PRs: physik-magnete#3, physik-elektrizitaet-9-10#4, physik-radioaktivitaet#4, physik-strahlung-klima#3, elektrizitaet#108, physik-bewegung-kraft#4, physik-licht#4, physik-energie#4). Issues #2 geschlossen. Folge-Issues: elektrizitaet#109, physik-bewegung-kraft#5. Regeln dauerhaft: tooling#401 (gemergt; verteilt auf exercises.md, exercise-needs-the-page, quiz-plausible-options, success.md, learner-check, figures.md, physics.md). Vorlage: app-templates#307.
 - Owner-Rückmeldungen nach dem Plan: 4 (Auftrag/Autonomie; „Erst die vier“; „Ja“ zum Merge; „alle mergen, sobald fertig“). Alle übrigen Checkpoints hat der Orchestrator beantwortet (vermerkt als „(Orchestrator)“).
 - Was half: gemeinsame Regeln vor dem Start; Nachträge einmal an alle; Musterseite selbst bauen und bei 360 px ansehen (fand Löffel-Fachfehler, fehlende Screenreader-Werte, Stoppuhr-Startwert).
 - Was kostete: 8 parallele Sessions erschöpften das 5-Stunden-Limit zweimal; je Session 15–60 USD. Abbruch mitten im Turn, eine App lange ohne Push.
