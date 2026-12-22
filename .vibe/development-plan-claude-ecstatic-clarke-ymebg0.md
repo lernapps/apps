@@ -89,12 +89,14 @@ Apps: physik-bewegung-kraft, elektrizitaet (Teil A, Kl. 5-8), physik-elektrizita
 - [x] Bilder der Musterseite bewegung-kraft ansehen, sobald gepusht
 - [x] 8 PRs grün: Owner um Merge-Freigabe bitten
 - [x] Nach Freigabe: mergen (Squash, `-f sha=<head>`), Pages-Lauf abwarten, Apps live prüfen
-- [ ] PR in lernapps/tooling: naiver Löser je Generator, fremder Laientest, Komponente einführen, nichts Ungenutztes
+- [x] PR in lernapps/tooling: naiver Löser je Generator, fremder Laientest, Komponente einführen, nichts Ungenutztes → lernapps/tooling#401 (offen, nicht gemergt)
+- [x] Funde an app-templates als Sammel-Issue → lernapps/app-templates#307
 
 ### Completed
 - [x] 8 Sessions gestartet (2026-12-21 11:26-11:30), Tag `physik-runde-2`
 
 ### Antworten des Orchestrators
+- 09:55 physik-energie: Retrospektive per PR lernapps/physik-energie#5 nach main. lernapps/tooling#401 geöffnet. lernapps/app-templates#307 angelegt.
 - 09:40 lernapps/tooling: Branch claude/physik-runde-2-regeln mit neuer Referenz hard-exercises.md, Ergänzung figures.md, Verweisen; guidance-Tests und npm run check grün. Commit/Push läuft.
 - 09:16 physik-energie: Fachprüfung Kap. 2–6 nachgeholt (keine falsche Lösung, 6 Punkte behoben). PR #4 gemergt (0c78a08), Pages grün, live geprüft; Seite des Owner-Feedbacks zeigt keine „Wärme“ mehr. Issue #2 geschlossen. Alle 8 Apps live.
 - 08:58 physik-licht: Fachprüfung Kap. 2–5 nachgeholt (keine falsche Lösung, 9 Punkte behoben), Diamant 24°. PR #4 gemergt (b7755fc), Pages grün, live geprüft, Issue #2 geschlossen.
