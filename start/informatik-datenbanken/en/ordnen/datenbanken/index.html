@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>What are databases for? – Storing and finding data: databases</title>
@@ -70,16 +70,16 @@ library into a database?</p>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">A card index has 3000 cards, sorted by title. Each card shows the title, author, genre, year and pages. How do you find all the crime novels?</legend>
+<label class="question-option"><input type="radio" name="frage-krimis-suchen" value="2"> <span>I take the first 100 cards; the crime novels are there.</span></label>
 <label class="question-option"><input type="radio" name="frage-krimis-suchen" value="0"> <span>I have to look at every one of the 3000 cards.</span></label>
 <label class="question-option"><input type="radio" name="frage-krimis-suchen" value="1"> <span>I only look under the letter K (crime novel is Krimi in German).</span></label>
-<label class="question-option"><input type="radio" name="frage-krimis-suchen" value="2"> <span>I take the first 100 cards; the crime novels are there.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>I take the first 100 cards; the crime novels are there.</strong></p><p>At the front are the titles starting with A. Sorting by title says nothing about the genre.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>I have to look at every one of the 3000 cards.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly. The cards are sorted by title, not by genre. A crime novel can be anywhere.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>I only look under the letter K (crime novel is Krimi in German).</strong></p><p>Under K you find titles that start with K. But a crime novel can have any title.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>I take the first 100 cards; the crime novels are there.</strong></p><p>At the front are the titles starting with A. Sorting by title says nothing about the genre.</p></li>
 </ul>
 <p class="question-explanation">A card index has only one order. If you search for something else, you have to go through all cards.</p>
 </div>
@@ -88,9 +88,9 @@ library into a database?</p>
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>I take the first 100 cards; the crime novels are there.</strong></p><p>At the front are the titles starting with A. Sorting by title says nothing about the genre.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>I have to look at every one of the 3000 cards.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly. The cards are sorted by title, not by genre. A crime novel can be anywhere.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>I only look under the letter K (crime novel is Krimi in German).</strong></p><p>Under K you find titles that start with K. But a crime novel can have any title.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>I take the first 100 cards; the crime novels are there.</strong></p><p>At the front are the titles starting with A. Sorting by title says nothing about the genre.</p></li>
 </ul>
 <p class="question-explanation">A card index has only one order. If you search for something else, you have to go through all cards.</p>
 </details>
@@ -188,17 +188,17 @@ databases.</p></div>
 <fieldset>
 <legend class="question-text">What can a DBMS do better than a card index? Choose all answers that fit.</legend>
 <label class="question-option"><input type="checkbox" name="frage-wozu-datenbank" value="0"> <span>search quickly by any feature</span></label>
-<label class="question-option"><input type="checkbox" name="frage-wozu-datenbank" value="1"> <span>let many people use it at the same time</span></label>
 <label class="question-option"><input type="checkbox" name="frage-wozu-datenbank" value="2"> <span>count and compare data</span></label>
 <label class="question-option"><input type="checkbox" name="frage-wozu-datenbank" value="3"> <span>work without power and a device</span></label>
+<label class="question-option"><input type="checkbox" name="frage-wozu-datenbank" value="1"> <span>let many people use it at the same time</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>search quickly by any feature</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Yes: it does not matter whether you search by title, genre or number of pages.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>let many people use it at the same time</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Yes: only one person at a time can search the card index.</p></li>
 <li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>count and compare data</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Yes: the crime-novel query counted all crime novels in a moment.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>work without power and a device</strong></p><p>The card index can do that. A DBMS is software and needs a computer.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>let many people use it at the same time</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Yes: only one person at a time can search the card index.</p></li>
 </ul>
 <p class="question-explanation">A DBMS searches, counts and checks large amounts of data quickly, for many people at once.</p>
 </div>
@@ -208,9 +208,9 @@ databases.</p></div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>search quickly by any feature</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Yes: it does not matter whether you search by title, genre or number of pages.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>let many people use it at the same time</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Yes: only one person at a time can search the card index.</p></li>
 <li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>count and compare data</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Yes: the crime-novel query counted all crime novels in a moment.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>work without power and a device</strong></p><p>The card index can do that. A DBMS is software and needs a computer.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>let many people use it at the same time</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Yes: only one person at a time can search the card index.</p></li>
 </ul>
 <p class="question-explanation">A DBMS searches, counts and checks large amounts of data quickly, for many people at once.</p>
 </details>
@@ -224,16 +224,16 @@ databases.</p></div>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Ben says: “The database is the software on the computer.” What is true?</legend>
-<label class="question-option"><input type="radio" name="frage-datenbank-oder-system" value="0"> <span>The database is the data; the software is the DBMS.</span></label>
-<label class="question-option"><input type="radio" name="frage-datenbank-oder-system" value="1"> <span>Ben is right; database and software are the same.</span></label>
 <label class="question-option"><input type="radio" name="frage-datenbank-oder-system" value="2"> <span>A database is a single spreadsheet file on the computer.</span></label>
+<label class="question-option"><input type="radio" name="frage-datenbank-oder-system" value="1"> <span>Ben is right; database and software are the same.</span></label>
+<label class="question-option"><input type="radio" name="frage-datenbank-oder-system" value="0"> <span>The database is the data; the software is the DBMS.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The database is the data; the software is the DBMS.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: the DBMS looks after the database, that is, the stored tables.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ben is right; database and software are the same.</strong></p><p>Many people mix them up. The data can stay even if you change the software.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>A database is a single spreadsheet file on the computer.</strong></p><p>A spreadsheet file is not a database: a database often has many tables that belong together, and a DBMS checks them.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ben is right; database and software are the same.</strong></p><p>Many people mix them up. The data can stay even if you change the software.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The database is the data; the software is the DBMS.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: the DBMS looks after the database, that is, the stored tables.</p></li>
 </ul>
 <p class="question-explanation">Database = the organised data in tables. DBMS = the software that works with them.</p>
 </div>
@@ -242,9 +242,9 @@ databases.</p></div>
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The database is the data; the software is the DBMS.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: the DBMS looks after the database, that is, the stored tables.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ben is right; database and software are the same.</strong></p><p>Many people mix them up. The data can stay even if you change the software.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>A database is a single spreadsheet file on the computer.</strong></p><p>A spreadsheet file is not a database: a database often has many tables that belong together, and a DBMS checks them.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ben is right; database and software are the same.</strong></p><p>Many people mix them up. The data can stay even if you change the software.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The database is the data; the software is the DBMS.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: the DBMS looks after the database, that is, the stored tables.</p></li>
 </ul>
 <p class="question-explanation">Database = the organised data in tables. DBMS = the software that works with them.</p>
 </details>
@@ -322,7 +322,7 @@ each book?</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"954d646","page":{"title":"What are databases for?","order":0}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"955654e","page":{"title":"What are databases for?","order":0}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

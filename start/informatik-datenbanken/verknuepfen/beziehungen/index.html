@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../assets/index-BzMyfTGG.css">
     <title>Tabellen verknüpfen mit Fremdschlüsseln – Daten speichern und finden: Datenbanken</title>
@@ -168,18 +168,18 @@ Tabelle, mit Punkt. Das ist ein Zusatz: Nicht jeder Lehrplan verlangt es.</p></d
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Ein Leser hat viele Ausleihen. In welche Tabelle gehört das Datenfeld, das beide verbindet?</legend>
-<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="0"> <span>In ausleihe, als leser_id</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="3"> <span>In beide Tabellen, als zweiter Primärschlüssel</span></label>
 <label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="1"> <span>In leser, als ausleihe_id</span></label>
 <label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="2"> <span>In ausleihe, als vorname</span></label>
-<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="3"> <span>In beide Tabellen, als zweiter Primärschlüssel</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="0"> <span>In ausleihe, als leser_id</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>In ausleihe, als leser_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Richtig: Jede Ausleihe hat genau einen Leser, also passt eine Nummer in jede Zeile von ausleihe.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>In beide Tabellen, als zweiter Primärschlüssel</strong></p><p>Ein Fremdschlüssel ist kein Primärschlüssel: In ausleihe darf dieselbe leser_id oft vorkommen.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>In leser, als ausleihe_id</strong></p><p>Ein Leser hat viele Ausleihen. In eine Zeile von leser passt aber nur eine Nummer.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>In ausleihe, als vorname</strong></p><p>Ein Vorname ist nicht eindeutig: Es kann zwei Leas geben. Der Fremdschlüssel enthält die Nummer.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>In beide Tabellen, als zweiter Primärschlüssel</strong></p><p>Ein Fremdschlüssel ist kein Primärschlüssel: In ausleihe darf dieselbe leser_id oft vorkommen.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>In ausleihe, als leser_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Richtig: Jede Ausleihe hat genau einen Leser, also passt eine Nummer in jede Zeile von ausleihe.</p></li>
 </ul>
 <p class="question-explanation">Bei einer 1:n-Beziehung steht der Fremdschlüssel auf der n-Seite und zeigt auf den Primärschlüssel der 1-Seite.</p>
 </div>
@@ -188,10 +188,10 @@ Tabelle, mit Punkt. Das ist ein Zusatz: Nicht jeder Lehrplan verlangt es.</p></d
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>In ausleihe, als leser_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Richtig: Jede Ausleihe hat genau einen Leser, also passt eine Nummer in jede Zeile von ausleihe.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>In beide Tabellen, als zweiter Primärschlüssel</strong></p><p>Ein Fremdschlüssel ist kein Primärschlüssel: In ausleihe darf dieselbe leser_id oft vorkommen.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>In leser, als ausleihe_id</strong></p><p>Ein Leser hat viele Ausleihen. In eine Zeile von leser passt aber nur eine Nummer.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>In ausleihe, als vorname</strong></p><p>Ein Vorname ist nicht eindeutig: Es kann zwei Leas geben. Der Fremdschlüssel enthält die Nummer.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>In beide Tabellen, als zweiter Primärschlüssel</strong></p><p>Ein Fremdschlüssel ist kein Primärschlüssel: In ausleihe darf dieselbe leser_id oft vorkommen.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>In ausleihe, als leser_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Richtig: Jede Ausleihe hat genau einen Leser, also passt eine Nummer in jede Zeile von ausleihe.</p></li>
 </ul>
 <p class="question-explanation">Bei einer 1:n-Beziehung steht der Fremdschlüssel auf der n-Seite und zeigt auf den Primärschlüssel der 1-Seite.</p>
 </details>
@@ -205,18 +205,18 @@ Tabelle, mit Punkt. Das ist ein Zusatz: Nicht jeder Lehrplan verlangt es.</p></d
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Welche Datenfelder der Tabelle ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben) sind Fremdschlüssel?</legend>
-<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="0"> <span>leser_id</span></label>
 <label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="1"> <span>buch_id</span></label>
-<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="2"> <span>ausleihe_id</span></label>
 <label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="3"> <span>zurueckgegeben</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="2"> <span>ausleihe_id</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="0"> <span>leser_id</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>leser_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>leser_id zeigt auf den Primärschlüssel der Tabelle leser.</p></li>
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>buch_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>buch_id zeigt auf den Primärschlüssel der Tabelle buch.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>ausleihe_id</strong></p><p>ausleihe_id ist der Primärschlüssel von ausleihe selbst. Er zeigt auf keine andere Tabelle.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>zurueckgegeben</strong></p><p>zurueckgegeben ist ein Wahrheitswert über die Ausleihe. Er zeigt auf keine Tabelle.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>ausleihe_id</strong></p><p>ausleihe_id ist der Primärschlüssel von ausleihe selbst. Er zeigt auf keine andere Tabelle.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>leser_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>leser_id zeigt auf den Primärschlüssel der Tabelle leser.</p></li>
 </ul>
 <p class="question-explanation">Ein Fremdschlüssel trägt die Nummer eines Datensatzes aus einer anderen Tabelle.</p>
 </div>
@@ -225,10 +225,10 @@ Tabelle, mit Punkt. Das ist ein Zusatz: Nicht jeder Lehrplan verlangt es.</p></d
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>leser_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>leser_id zeigt auf den Primärschlüssel der Tabelle leser.</p></li>
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>buch_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>buch_id zeigt auf den Primärschlüssel der Tabelle buch.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>ausleihe_id</strong></p><p>ausleihe_id ist der Primärschlüssel von ausleihe selbst. Er zeigt auf keine andere Tabelle.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>zurueckgegeben</strong></p><p>zurueckgegeben ist ein Wahrheitswert über die Ausleihe. Er zeigt auf keine Tabelle.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>ausleihe_id</strong></p><p>ausleihe_id ist der Primärschlüssel von ausleihe selbst. Er zeigt auf keine andere Tabelle.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>leser_id</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>leser_id zeigt auf den Primärschlüssel der Tabelle leser.</p></li>
 </ul>
 <p class="question-explanation">Ein Fremdschlüssel trägt die Nummer eines Datensatzes aus einer anderen Tabelle.</p>
 </details>
@@ -323,7 +323,7 @@ Schlüsseln, Abfragen über 3000 Bücher und zum Schluss verknüpfte Tabellen oh
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Daten speichern und finden: Datenbanken","root":"../../","repository":"lernapps/informatik-datenbanken","revision":"954d646","page":{"title":"Tabellen verknüpfen mit Fremdschlüsseln","order":11}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Daten speichern und finden: Datenbanken","root":"../../","repository":"lernapps/informatik-datenbanken","revision":"955654e","page":{"title":"Tabellen verknüpfen mit Fremdschlüsseln","order":11}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

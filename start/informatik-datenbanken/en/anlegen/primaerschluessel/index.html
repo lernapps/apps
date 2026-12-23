@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>The primary key – Storing and finding data: databases</title>
@@ -68,18 +68,18 @@ record again for sure: with a primary key.</p></div>
 <fieldset>
 <legend class="question-text">Paula from 8b borrowed a book. What must the note say so that the library finds exactly one Paula in this table?</legend>
 <div class="question-material"><div class="block-table-frame"><p class="block-table-more" aria-hidden="true" hidden>The table goes on: swipe sideways →</p><div class="block-table-view"><div class="block-table" role="region" aria-label="The table leser (vorname = first name, klasse = class)" tabindex="0"><table><caption>The table leser (vorname = first name, klasse = class)</caption><thead><tr><th scope="col">leser_id</th><th scope="col">vorname</th><th scope="col">klasse</th></tr></thead><tbody><tr><td>17</td><td>Paula</td><td>7a</td></tr><tr><td>42</td><td>Paula</td><td>8b</td></tr><tr><td>108</td><td>Noah</td><td>6a</td></tr><tr><td>231</td><td>Paula</td><td>8b</td></tr></tbody></table></div></div></div></div>
+<label class="question-option"><input type="radio" name="frage-welche-paula" value="3"> <span>by first name and class together</span></label>
 <label class="question-option"><input type="radio" name="frage-welche-paula" value="0"> <span>by the leser_id</span></label>
 <label class="question-option"><input type="radio" name="frage-welche-paula" value="1"> <span>by the first name</span></label>
 <label class="question-option"><input type="radio" name="frage-welche-paula" value="2"> <span>by the class</span></label>
-<label class="question-option"><input type="radio" name="frage-welche-paula" value="3"> <span>by first name and class together</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>by first name and class together</strong></p><p>There are two Paulas in 8b here: 42 and 231. Even together this is not unique.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>by the leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Each leser_id appears only once. If the note shows the number, it is clear which Paula it was.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>by the first name</strong></p><p>Paula appears three times in the table. The first name alone is not enough.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>by the class</strong></p><p>There are many readers in 8b; here there are already two.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>by first name and class together</strong></p><p>There are two Paulas in 8b here: 42 and 231. Even together this is not unique.</p></li>
 </ul>
 <p class="question-explanation">Only the leser_id is different in every record. By it the library can tell every person apart for sure.</p>
 </div>
@@ -88,10 +88,10 @@ record again for sure: with a primary key.</p></div>
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>by first name and class together</strong></p><p>There are two Paulas in 8b here: 42 and 231. Even together this is not unique.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>by the leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Each leser_id appears only once. If the note shows the number, it is clear which Paula it was.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>by the first name</strong></p><p>Paula appears three times in the table. The first name alone is not enough.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>by the class</strong></p><p>There are many readers in 8b; here there are already two.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>by first name and class together</strong></p><p>There are two Paulas in 8b here: 42 and 231. Even together this is not unique.</p></li>
 </ul>
 <p class="question-explanation">Only the leser_id is different in every record. By it the library can tell every person apart for sure.</p>
 </details>
@@ -138,17 +138,17 @@ buch_id.</p></div>
 <fieldset>
 <legend class="question-text">The library wants to buy several copies of popular books. Which fields are suitable as the primary key of the table buch? Choose all that fit.</legend>
 <label class="question-option"><input type="checkbox" name="frage-schluessel-buch" value="0"> <span>buch_id, a number that each copy gets</span></label>
-<label class="question-option"><input type="checkbox" name="frage-schluessel-buch" value="1"> <span>barcode, the sticker with a barcode on each copy</span></label>
-<label class="question-option"><input type="checkbox" name="frage-schluessel-buch" value="2"> <span>titel, the title of the book</span></label>
 <label class="question-option"><input type="checkbox" name="frage-schluessel-buch" value="3"> <span>seiten, the number of pages</span></label>
+<label class="question-option"><input type="checkbox" name="frage-schluessel-buch" value="2"> <span>titel, the title of the book</span></label>
+<label class="question-option"><input type="checkbox" name="frage-schluessel-buch" value="1"> <span>barcode, the sticker with a barcode on each copy</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>buch_id, a number that each copy gets</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Each copy gets its own number. It is unique, never empty and does not change.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>barcode, the sticker with a barcode on each copy</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Every sticker is different. It also identifies each copy uniquely.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>titel, the title of the book</strong></p><p>Several copies have the same title. And two books can have the same name.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>seiten, the number of pages</strong></p><p>A number is not a key just because it is a number. Many books have the same number of pages.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>titel, the title of the book</strong></p><p>Several copies have the same title. And two books can have the same name.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>barcode, the sticker with a barcode on each copy</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Every sticker is different. It also identifies each copy uniquely.</p></li>
 </ul>
 <p class="question-explanation">A primary key must be different for each copy. Only numbers that the library gives out itself manage that.</p>
 </div>
@@ -158,9 +158,9 @@ buch_id.</p></div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>buch_id, a number that each copy gets</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Each copy gets its own number. It is unique, never empty and does not change.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>barcode, the sticker with a barcode on each copy</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Every sticker is different. It also identifies each copy uniquely.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>titel, the title of the book</strong></p><p>Several copies have the same title. And two books can have the same name.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>seiten, the number of pages</strong></p><p>A number is not a key just because it is a number. Many books have the same number of pages.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>titel, the title of the book</strong></p><p>Several copies have the same title. And two books can have the same name.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>barcode, the sticker with a barcode on each copy</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Every sticker is different. It also identifies each copy uniquely.</p></li>
 </ul>
 <p class="question-explanation">A primary key must be different for each copy. Only numbers that the library gives out itself manage that.</p>
 </details>
@@ -293,7 +293,7 @@ buch_id.</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"954d646","page":{"title":"The primary key","order":4}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"955654e","page":{"title":"The primary key","order":4}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

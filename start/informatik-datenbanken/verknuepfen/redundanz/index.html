@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../assets/index-BzMyfTGG.css">
     <title>Doppelt gespeichert, schnell widersprüchlich – Daten speichern und finden: Datenbanken</title>
@@ -71,17 +71,17 @@ aufteilt.</p></div>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">In der Tabelle steht Lea zweimal, einmal mit 9b, einmal mit 8b. Was kann die Datenbank allein daraus sagen?</legend>
+<label class="question-option"><input type="radio" name="frage-welche-klasse-stimmt" value="2"> <span>Lea ist in der 8b, weil das die Zeile mit der größeren Nummer ist.</span></label>
 <label class="question-option"><input type="radio" name="frage-welche-klasse-stimmt" value="0"> <span>Nichts Sicheres. Beide Angaben stehen gleichberechtigt da.</span></label>
 <label class="question-option"><input type="radio" name="frage-welche-klasse-stimmt" value="1"> <span>Lea ist in der 9b, weil die 9b zuerst steht.</span></label>
-<label class="question-option"><input type="radio" name="frage-welche-klasse-stimmt" value="2"> <span>Lea ist in der 8b, weil das die Zeile mit der größeren Nummer ist.</span></label>
 <label class="question-option"><input type="radio" name="frage-welche-klasse-stimmt" value="3"> <span>Es gibt zwei verschiedene Leas.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Lea ist in der 8b, weil das die Zeile mit der größeren Nummer ist.</strong></p><p>Die Nummer nr zählt nur die Ausleihen. Welche Klasse heute stimmt, kann die Datenbank daraus nicht ablesen.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Nichts Sicheres. Beide Angaben stehen gleichberechtigt da.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Genau: Die Datenbank weiß nicht, welche Zeile neuer ist. Die Daten widersprechen sich.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Lea ist in der 9b, weil die 9b zuerst steht.</strong></p><p>Die Reihenfolge der Zeilen sagt nichts darüber, welche Angabe stimmt.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Lea ist in der 8b, weil das die Zeile mit der größeren Nummer ist.</strong></p><p>Die Nummer nr zählt nur die Ausleihen. Welche Klasse heute stimmt, kann die Datenbank daraus nicht ablesen.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>Es gibt zwei verschiedene Leas.</strong></p><p>Das kann die Datenbank nicht ausschließen, sie weiß es aber auch nicht. Genau das ist das Problem.</p></li>
 </ul>
 <p class="question-explanation">Wenn eine Angabe mehrfach gespeichert ist und sich die Kopien unterscheiden, weiß niemand mehr, welche stimmt.</p>
@@ -91,9 +91,9 @@ aufteilt.</p></div>
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Lea ist in der 8b, weil das die Zeile mit der größeren Nummer ist.</strong></p><p>Die Nummer nr zählt nur die Ausleihen. Welche Klasse heute stimmt, kann die Datenbank daraus nicht ablesen.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Nichts Sicheres. Beide Angaben stehen gleichberechtigt da.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Genau: Die Datenbank weiß nicht, welche Zeile neuer ist. Die Daten widersprechen sich.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Lea ist in der 9b, weil die 9b zuerst steht.</strong></p><p>Die Reihenfolge der Zeilen sagt nichts darüber, welche Angabe stimmt.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Lea ist in der 8b, weil das die Zeile mit der größeren Nummer ist.</strong></p><p>Die Nummer nr zählt nur die Ausleihen. Welche Klasse heute stimmt, kann die Datenbank daraus nicht ablesen.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>Es gibt zwei verschiedene Leas.</strong></p><p>Das kann die Datenbank nicht ausschließen, sie weiß es aber auch nicht. Genau das ist das Problem.</p></li>
 </ul>
 <p class="question-explanation">Wenn eine Angabe mehrfach gespeichert ist und sich die Kopien unterscheiden, weiß niemand mehr, welche stimmt.</p>
@@ -214,16 +214,16 @@ deine Abfrage auch auf einer anderen Liste, die du nicht siehst.</p></div>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Tom meint: „Wenn Leas Klasse in vielen Zeilen steht, ist das doch sicherer.“ Was stimmt?</legend>
-<label class="question-option"><input type="radio" name="frage-kopie-sicherer" value="0"> <span>Nein. Jede Kopie muss man bei einer Änderung mitändern, sonst widersprechen sich die Daten.</span></label>
 <label class="question-option"><input type="radio" name="frage-kopie-sicherer" value="1"> <span>Ja. Geht eine Zeile verloren, steht die Klasse noch in einer anderen.</span></label>
 <label class="question-option"><input type="radio" name="frage-kopie-sicherer" value="2"> <span>Ja. Dann findet eine Abfrage die Klasse schneller.</span></label>
+<label class="question-option"><input type="radio" name="frage-kopie-sicherer" value="0"> <span>Nein. Jede Kopie muss man bei einer Änderung mitändern, sonst widersprechen sich die Daten.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Nein. Jede Kopie muss man bei einer Änderung mitändern, sonst widersprechen sich die Daten.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Genau: Mehr Kopien heißt mehr Stellen, an denen man eine Änderung vergessen kann.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Ja. Geht eine Zeile verloren, steht die Klasse noch in einer anderen.</strong></p><p>Gegen Verlust hilft eine Sicherungskopie an einem anderen Ort, nicht eine Kopie in derselben Tabelle.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Ja. Dann findet eine Abfrage die Klasse schneller.</strong></p><p>Eine Abfrage findet Leas Klasse in der Tabelle leser genauso schnell: Dort steht sie einmal.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Nein. Jede Kopie muss man bei einer Änderung mitändern, sonst widersprechen sich die Daten.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Genau: Mehr Kopien heißt mehr Stellen, an denen man eine Änderung vergessen kann.</p></li>
 </ul>
 <p class="question-explanation">Redundanz macht Daten nicht sicherer, sondern anfällig für Widersprüche.</p>
 </div>
@@ -232,9 +232,9 @@ deine Abfrage auch auf einer anderen Liste, die du nicht siehst.</p></div>
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Nein. Jede Kopie muss man bei einer Änderung mitändern, sonst widersprechen sich die Daten.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Genau: Mehr Kopien heißt mehr Stellen, an denen man eine Änderung vergessen kann.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Ja. Geht eine Zeile verloren, steht die Klasse noch in einer anderen.</strong></p><p>Gegen Verlust hilft eine Sicherungskopie an einem anderen Ort, nicht eine Kopie in derselben Tabelle.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Ja. Dann findet eine Abfrage die Klasse schneller.</strong></p><p>Eine Abfrage findet Leas Klasse in der Tabelle leser genauso schnell: Dort steht sie einmal.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Nein. Jede Kopie muss man bei einer Änderung mitändern, sonst widersprechen sich die Daten.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Genau: Mehr Kopien heißt mehr Stellen, an denen man eine Änderung vergessen kann.</p></li>
 </ul>
 <p class="question-explanation">Redundanz macht Daten nicht sicherer, sondern anfällig für Widersprüche.</p>
 </details>
@@ -287,7 +287,7 @@ klären wir als Nächstes.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Daten speichern und finden: Datenbanken","root":"../../","repository":"lernapps/informatik-datenbanken","revision":"954d646","page":{"title":"Doppelt gespeichert, schnell widersprüchlich","order":10}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Daten speichern und finden: Datenbanken","root":"../../","repository":"lernapps/informatik-datenbanken","revision":"955654e","page":{"title":"Doppelt gespeichert, schnell widersprüchlich","order":10}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

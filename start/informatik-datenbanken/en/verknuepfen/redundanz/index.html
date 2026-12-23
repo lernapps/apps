@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>Stored twice, soon contradictory – Storing and finding data: databases</title>
@@ -70,17 +70,17 @@ harm when the same fact is in many records, and how class 9b splits the list.</p
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">In the table, Lea is there twice, once with 9b, once with 8b. What can the database tell from that alone?</legend>
+<label class="question-option"><input type="radio" name="frage-welche-klasse-stimmt" value="2"> <span>Lea is in 8b, because that row has the higher number.</span></label>
 <label class="question-option"><input type="radio" name="frage-welche-klasse-stimmt" value="0"> <span>Nothing for sure. Both facts are there with the same right.</span></label>
 <label class="question-option"><input type="radio" name="frage-welche-klasse-stimmt" value="1"> <span>Lea is in 9b, because 9b comes first.</span></label>
-<label class="question-option"><input type="radio" name="frage-welche-klasse-stimmt" value="2"> <span>Lea is in 8b, because that row has the higher number.</span></label>
 <label class="question-option"><input type="radio" name="frage-welche-klasse-stimmt" value="3"> <span>There are two different people called Lea.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Lea is in 8b, because that row has the higher number.</strong></p><p>The number nr only counts the loans. The database cannot tell from it which class is right today.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Nothing for sure. Both facts are there with the same right.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: the database does not know which row is newer. The data contradict each other.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Lea is in 9b, because 9b comes first.</strong></p><p>The order of the rows says nothing about which fact is right.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Lea is in 8b, because that row has the higher number.</strong></p><p>The number nr only counts the loans. The database cannot tell from it which class is right today.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>There are two different people called Lea.</strong></p><p>The database cannot rule it out, but it does not know it either. That is exactly the problem.</p></li>
 </ul>
 <p class="question-explanation">When a fact is stored several times and the copies differ, nobody knows any more which one is right.</p>
@@ -90,9 +90,9 @@ harm when the same fact is in many records, and how class 9b splits the list.</p
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Lea is in 8b, because that row has the higher number.</strong></p><p>The number nr only counts the loans. The database cannot tell from it which class is right today.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Nothing for sure. Both facts are there with the same right.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: the database does not know which row is newer. The data contradict each other.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Lea is in 9b, because 9b comes first.</strong></p><p>The order of the rows says nothing about which fact is right.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Lea is in 8b, because that row has the higher number.</strong></p><p>The number nr only counts the loans. The database cannot tell from it which class is right today.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>There are two different people called Lea.</strong></p><p>The database cannot rule it out, but it does not know it either. That is exactly the problem.</p></li>
 </ul>
 <p class="question-explanation">When a fact is stored several times and the copies differ, nobody knows any more which one is right.</p>
@@ -211,16 +211,16 @@ runs on another list that you do not see.</p></div>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Tom says: “If Lea's class is in many rows, that is safer.” What is right?</legend>
-<label class="question-option"><input type="radio" name="frage-kopie-sicherer" value="0"> <span>No. You have to change every copy when something changes, or the data contradict each other.</span></label>
 <label class="question-option"><input type="radio" name="frage-kopie-sicherer" value="1"> <span>Yes. If a row gets lost, the class is still in another one.</span></label>
 <label class="question-option"><input type="radio" name="frage-kopie-sicherer" value="2"> <span>Yes. Then a query finds the class faster.</span></label>
+<label class="question-option"><input type="radio" name="frage-kopie-sicherer" value="0"> <span>No. You have to change every copy when something changes, or the data contradict each other.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>No. You have to change every copy when something changes, or the data contradict each other.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: more copies means more places where you can forget a change.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Yes. If a row gets lost, the class is still in another one.</strong></p><p>A backup in another place helps against loss, not a copy in the same table.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Yes. Then a query finds the class faster.</strong></p><p>A query finds Lea's class in the table leser just as fast: it is stored there once.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>No. You have to change every copy when something changes, or the data contradict each other.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: more copies means more places where you can forget a change.</p></li>
 </ul>
 <p class="question-explanation">Redundancy does not make data safer; it makes them open to contradictions.</p>
 </div>
@@ -229,9 +229,9 @@ runs on another list that you do not see.</p></div>
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>No. You have to change every copy when something changes, or the data contradict each other.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: more copies means more places where you can forget a change.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Yes. If a row gets lost, the class is still in another one.</strong></p><p>A backup in another place helps against loss, not a copy in the same table.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Yes. Then a query finds the class faster.</strong></p><p>A query finds Lea's class in the table leser just as fast: it is stored there once.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>No. You have to change every copy when something changes, or the data contradict each other.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: more copies means more places where you can forget a change.</p></li>
 </ul>
 <p class="question-explanation">Redundancy does not make data safer; it makes them open to contradictions.</p>
 </details>
@@ -284,7 +284,7 @@ that out next.</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"954d646","page":{"title":"Stored twice, soon contradictory","order":10}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"955654e","page":{"title":"Stored twice, soon contradictory","order":10}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>Linking tables with foreign keys – Storing and finding data: databases</title>
@@ -166,18 +166,18 @@ key and the primary key. Each field has its table in front, with a dot. This is 
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">One reader has many loans. Which table gets the field that links the two?</legend>
-<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="0"> <span>In ausleihe, as leser_id</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="3"> <span>In both tables, as a second primary key</span></label>
 <label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="1"> <span>In leser, as ausleihe_id</span></label>
 <label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="2"> <span>In ausleihe, as vorname</span></label>
-<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="3"> <span>In both tables, as a second primary key</span></label>
+<label class="question-option"><input type="radio" name="frage-wo-fremdschluessel" value="0"> <span>In ausleihe, as leser_id</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>In ausleihe, as leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: each loan has exactly one reader, so one number fits in each row of ausleihe.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>In both tables, as a second primary key</strong></p><p>A foreign key is not a primary key: the same leser_id may appear many times in ausleihe.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>In leser, as ausleihe_id</strong></p><p>A reader has many loans. But only one number fits in one row of leser.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>In ausleihe, as vorname</strong></p><p>A first name is not unique: there can be two Leas. The foreign key holds the number.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>In both tables, as a second primary key</strong></p><p>A foreign key is not a primary key: the same leser_id may appear many times in ausleihe.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>In ausleihe, as leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: each loan has exactly one reader, so one number fits in each row of ausleihe.</p></li>
 </ul>
 <p class="question-explanation">In a one-to-many relationship the foreign key is on the many side and refers to the primary key of the one side.</p>
 </div>
@@ -186,10 +186,10 @@ key and the primary key. Each field has its table in front, with a dot. This is 
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>In ausleihe, as leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: each loan has exactly one reader, so one number fits in each row of ausleihe.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>In both tables, as a second primary key</strong></p><p>A foreign key is not a primary key: the same leser_id may appear many times in ausleihe.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>In leser, as ausleihe_id</strong></p><p>A reader has many loans. But only one number fits in one row of leser.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>In ausleihe, as vorname</strong></p><p>A first name is not unique: there can be two Leas. The foreign key holds the number.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>In both tables, as a second primary key</strong></p><p>A foreign key is not a primary key: the same leser_id may appear many times in ausleihe.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>In ausleihe, as leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: each loan has exactly one reader, so one number fits in each row of ausleihe.</p></li>
 </ul>
 <p class="question-explanation">In a one-to-many relationship the foreign key is on the many side and refers to the primary key of the one side.</p>
 </details>
@@ -203,18 +203,18 @@ key and the primary key. Each field has its table in front, with a dot. This is 
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Which fields of the table ausleihe (ausleihe_id, leser_id, buch_id, zurueckgegeben) are foreign keys?</legend>
-<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="0"> <span>leser_id</span></label>
 <label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="1"> <span>buch_id</span></label>
-<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="2"> <span>ausleihe_id</span></label>
 <label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="3"> <span>zurueckgegeben</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="2"> <span>ausleihe_id</span></label>
+<label class="question-option"><input type="checkbox" name="frage-welche-fremdschluessel" value="0"> <span>leser_id</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>leser_id refers to the primary key of the table leser.</p></li>
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>buch_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>buch_id refers to the primary key of the table buch.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>ausleihe_id</strong></p><p>ausleihe_id is the primary key of ausleihe itself. It refers to no other table.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>zurueckgegeben</strong></p><p>zurueckgegeben is a Boolean about the loan. It refers to no table.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>ausleihe_id</strong></p><p>ausleihe_id is the primary key of ausleihe itself. It refers to no other table.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>leser_id refers to the primary key of the table leser.</p></li>
 </ul>
 <p class="question-explanation">A foreign key holds the number of a record from another table.</p>
 </div>
@@ -223,10 +223,10 @@ key and the primary key. Each field has its table in front, with a dot. This is 
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>leser_id refers to the primary key of the table leser.</p></li>
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>buch_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>buch_id refers to the primary key of the table buch.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>ausleihe_id</strong></p><p>ausleihe_id is the primary key of ausleihe itself. It refers to no other table.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>zurueckgegeben</strong></p><p>zurueckgegeben is a Boolean about the loan. It refers to no table.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>ausleihe_id</strong></p><p>ausleihe_id is the primary key of ausleihe itself. It refers to no other table.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>leser_id</strong> <span class="question-badge question-badge-right">right answer</span></p><p>leser_id refers to the primary key of the table leser.</p></li>
 </ul>
 <p class="question-explanation">A foreign key holds the number of a record from another table.</p>
 </details>
@@ -321,7 +321,7 @@ queries over 3000 books and finally linked tables without contradictions. Thank 
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"954d646","page":{"title":"Linking tables with foreign keys","order":11}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"955654e","page":{"title":"Linking tables with foreign keys","order":11}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

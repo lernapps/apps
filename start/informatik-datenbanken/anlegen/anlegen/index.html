@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../assets/index-BzMyfTGG.css">
     <title>Eine Tabelle anlegen – Daten speichern und finden: Datenbanken</title>
@@ -153,18 +153,18 @@ Datensatz an, dessen Schlüssel es schon gibt.</p></div>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Die Tabelle wunsch hat die Datenfelder wunsch_id (INTEGER), titel (VARCHAR) und preis (DECIMAL(5,2)). Welche Anweisung trägt den Wunsch 3, „Torjäger“ für 9,90 € richtig ein?</legend>
-<label class="question-option"><input type="radio" name="frage-insert-richtig" value="0"> <span>INSERT INTO wunsch VALUES (3, 'Torjäger', 9.90);</span></label>
-<label class="question-option"><input type="radio" name="frage-insert-richtig" value="1"> <span>INSERT INTO wunsch VALUES ('Torjäger', 3, 9.90);</span></label>
-<label class="question-option"><input type="radio" name="frage-insert-richtig" value="2"> <span>INSERT INTO wunsch VALUES (3, 'Torjäger', 9,90);</span></label>
 <label class="question-option"><input type="radio" name="frage-insert-richtig" value="3"> <span>INSERT INTO wunsch VALUES (3, Torjäger, 9.90);</span></label>
+<label class="question-option"><input type="radio" name="frage-insert-richtig" value="1"> <span>INSERT INTO wunsch VALUES ('Torjäger', 3, 9.90);</span></label>
+<label class="question-option"><input type="radio" name="frage-insert-richtig" value="0"> <span>INSERT INTO wunsch VALUES (3, 'Torjäger', 9.90);</span></label>
+<label class="question-option"><input type="radio" name="frage-insert-richtig" value="2"> <span>INSERT INTO wunsch VALUES (3, 'Torjäger', 9,90);</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES (3, 'Torjäger', 9.90);</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Die Werte stehen in der Reihenfolge der Datenfelder, der Text in Anführungszeichen, der Preis mit Punkt.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES ('Torjäger', 3, 9.90);</strong></p><p>Die Reihenfolge stimmt nicht: Zuerst kommt wunsch_id, eine ganze Zahl. 'Torjäger' ist keine Zahl.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES (3, 'Torjäger', 9,90);</strong></p><p>Mit 9,90 liest die Datenbank zwei Werte, 9 und 90, also vier statt drei. Kommazahlen stehen mit Punkt.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES (3, Torjäger, 9.90);</strong></p><p>Ohne Anführungszeichen hält die Datenbank Torjäger für den Namen einer Spalte. Text steht in '…'.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES ('Torjäger', 3, 9.90);</strong></p><p>Die Reihenfolge stimmt nicht: Zuerst kommt wunsch_id, eine ganze Zahl. 'Torjäger' ist keine Zahl.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES (3, 'Torjäger', 9.90);</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Die Werte stehen in der Reihenfolge der Datenfelder, der Text in Anführungszeichen, der Preis mit Punkt.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES (3, 'Torjäger', 9,90);</strong></p><p>Mit 9,90 liest die Datenbank zwei Werte, 9 und 90, also vier statt drei. Kommazahlen stehen mit Punkt.</p></li>
 </ul>
 <p class="question-explanation">Bei VALUES zählt die Reihenfolge der Datenfelder. Text braucht einfache Anführungszeichen, Kommazahlen einen Punkt.</p>
 </div>
@@ -173,10 +173,10 @@ Datensatz an, dessen Schlüssel es schon gibt.</p></div>
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES (3, 'Torjäger', 9.90);</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Die Werte stehen in der Reihenfolge der Datenfelder, der Text in Anführungszeichen, der Preis mit Punkt.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES ('Torjäger', 3, 9.90);</strong></p><p>Die Reihenfolge stimmt nicht: Zuerst kommt wunsch_id, eine ganze Zahl. 'Torjäger' ist keine Zahl.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES (3, 'Torjäger', 9,90);</strong></p><p>Mit 9,90 liest die Datenbank zwei Werte, 9 und 90, also vier statt drei. Kommazahlen stehen mit Punkt.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES (3, Torjäger, 9.90);</strong></p><p>Ohne Anführungszeichen hält die Datenbank Torjäger für den Namen einer Spalte. Text steht in '…'.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES ('Torjäger', 3, 9.90);</strong></p><p>Die Reihenfolge stimmt nicht: Zuerst kommt wunsch_id, eine ganze Zahl. 'Torjäger' ist keine Zahl.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES (3, 'Torjäger', 9.90);</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Die Werte stehen in der Reihenfolge der Datenfelder, der Text in Anführungszeichen, der Preis mit Punkt.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>INSERT INTO wunsch VALUES (3, 'Torjäger', 9,90);</strong></p><p>Mit 9,90 liest die Datenbank zwei Werte, 9 und 90, also vier statt drei. Kommazahlen stehen mit Punkt.</p></li>
 </ul>
 <p class="question-explanation">Bei VALUES zählt die Reihenfolge der Datenfelder. Text braucht einfache Anführungszeichen, Kommazahlen einen Punkt.</p>
 </details>
@@ -248,7 +248,7 @@ brauchen wir Bedingungen.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Daten speichern und finden: Datenbanken","root":"../../","repository":"lernapps/informatik-datenbanken","revision":"954d646","page":{"title":"Eine Tabelle anlegen","order":5}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Daten speichern und finden: Datenbanken","root":"../../","repository":"lernapps/informatik-datenbanken","revision":"955654e","page":{"title":"Eine Tabelle anlegen","order":5}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

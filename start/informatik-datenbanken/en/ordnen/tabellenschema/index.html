@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>From the model to the table schema – Storing and finding data: databases</title>
@@ -64,16 +64,16 @@ it.</p></div>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">The box Book with the attributes titel, autor, genre, jahr and seiten becomes the table buch. What does each attribute become?</legend>
-<label class="question-option"><input type="radio" name="frage-attribut-wird" value="0"> <span>a column of the table</span></label>
 <label class="question-option"><input type="radio" name="frage-attribut-wird" value="1"> <span>a row of the table</span></label>
 <label class="question-option"><input type="radio" name="frage-attribut-wird" value="2"> <span>a table of its own</span></label>
+<label class="question-option"><input type="radio" name="frage-attribut-wird" value="0"> <span>a column of the table</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>a column of the table</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: each attribute becomes a column, and each book fills a row.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>a row of the table</strong></p><p>A row is one single book with all its values. The attributes are at the top as columns.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>a table of its own</strong></p><p>An entity gets a table of its own, not an attribute.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>a column of the table</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: each attribute becomes a column, and each book fills a row.</p></li>
 </ul>
 <p class="question-explanation">Entity → table, attribute → column, object → row.</p>
 </div>
@@ -82,9 +82,9 @@ it.</p></div>
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>a column of the table</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: each attribute becomes a column, and each book fills a row.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>a row of the table</strong></p><p>A row is one single book with all its values. The attributes are at the top as columns.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>a table of its own</strong></p><p>An entity gets a table of its own, not an attribute.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>a column of the table</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Exactly: each attribute becomes a column, and each book fills a row.</p></li>
 </ul>
 <p class="question-explanation">Entity → table, attribute → column, object → row.</p>
 </details>
@@ -216,16 +216,16 @@ to calculate with it.</p></div>
 <fieldset>
 <legend class="question-text">A book costs 12.95 euros. How is the price written in a field of type DECIMAL(5,2)?</legend>
 <label class="question-option"><input type="radio" name="frage-preis-schreiben" value="0"> <span>12.95</span></label>
-<label class="question-option"><input type="radio" name="frage-preis-schreiben" value="1"> <span>12,95</span></label>
 <label class="question-option"><input type="radio" name="frage-preis-schreiben" value="2"> <span>'12,95 €'</span></label>
+<label class="question-option"><input type="radio" name="frage-preis-schreiben" value="1"> <span>12,95</span></label>
 <label class="question-option"><input type="radio" name="frage-preis-schreiben" value="3"> <span>1295</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>12.95</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: in SQL with a point, without the currency.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>12,95</strong></p><p>In SQL a comma separates two values. A decimal number is written with a point.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>'12,95 €'</strong></p><p>That would be text. The database cannot calculate with text.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>12,95</strong></p><p>In SQL a comma separates two values. A decimal number is written with a point.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>1295</strong></p><p>That would be 1295 euros, and DECIMAL(5,2) allows at most 999.99.</p></li>
 </ul>
 <p class="question-explanation">In SQL, decimal numbers are written with a point: 12.95.</p>
@@ -236,8 +236,8 @@ to calculate with it.</p></div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>12.95</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Right: in SQL with a point, without the currency.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>12,95</strong></p><p>In SQL a comma separates two values. A decimal number is written with a point.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>'12,95 €'</strong></p><p>That would be text. The database cannot calculate with text.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>12,95</strong></p><p>In SQL a comma separates two values. A decimal number is written with a point.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>1295</strong></p><p>That would be 1295 euros, and DECIMAL(5,2) allows at most 999.99.</p></li>
 </ul>
 <p class="question-explanation">In SQL, decimal numbers are written with a point: 12.95.</p>
@@ -291,7 +291,7 @@ to calculate with it.</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"954d646","page":{"title":"From the model to the table schema","order":3}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenbanken","app":"Storing and finding data: databases","root":"../../../en/","repository":"lernapps/informatik-datenbanken","revision":"955654e","page":{"title":"From the model to the table schema","order":3}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
