@@ -1,4 +1,5 @@
-// The kind of one update (update.yml, job `classify`; plan .vibe/development-plan-feat-serve-copies.md, KD-10): what
+// The kind of one update (update.yml, job `classify`; plan .vibe/development-plan-feat-serve-copies.md, KD-10). An app
+// whose source is a repo of lernapps is "auto" without a look. For every other app: what
 // `lernapps update` would have made of the entry's commit, compared with the app's new commit (scripts/update-kind.mjs).
 // When the new commit pins another @lernapps/tooling than the entry's commit, this installs that tooling, runs its
 // `lernapps update` on a checkout of the entry's commit and compares the tree it leaves with the new commit; otherwise
@@ -73,6 +74,9 @@ function tagAliases(pin) {
 }
 
 function classify() {
+  // Apps of our own organisation merge without a review, whatever changed: we trust the contributors. The source comes
+  // from the entry on main (scripts/update-plan.mjs), not from the app.
+  if (source.startsWith("https://github.com/lernapps/")) return verdict("auto", []);
   const app = join(temp, "app");
   const clone = git(temp, "clone", "--quiet", "--filter=blob:none", "--no-checkout", source, app);
   if (clone.status !== 0) return verdict("review", [`git clone ${source}: ${clone.stderr.trim()}`]);

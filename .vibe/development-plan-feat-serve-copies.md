@@ -46,6 +46,8 @@ Once the copies are live, the copyright lines of the licences are fixed in the a
 - **Consequence**: Renovate's updates in the app repos arrive in the copies without anyone's hand; content, code and licence changes always get a human look.
 - **Lock files** (confirmed 2026-10-21): a version bump also changes `package-lock.json`. Allowed when it changes only entries of the bumped packages and their dependencies, and every `resolved` points to `https://registry.npmjs.org/`; otherwise no automatic merge.
 
+**Changed 2026-12-23** (owner): updates of apps whose `source` is a repo of `lernapps` are merged automatically whatever changed; the contributors are trusted. KD-10 applies to all other apps.
+
 ### KD-11: Reserved ids (2026-10-21)
 An id may not be a top-level path of the root site (today in `gh-pages`: `about`, `brand`, `en`, `features`, `imprint`, `join`, `privacy`, `pr-preview`, and its files) nor the name of a repo of the organisation (`apps`, `docs`, `tooling`, `app-templates`, `pflanzen`, `map`, `.github`, `lernapps.github.io`, …), unless that repo is the entry's own `source` (as for `elektrizitaet`). The listing validation checks the first against a list in lernapps/apps and the second against the organisation's repos.
 
