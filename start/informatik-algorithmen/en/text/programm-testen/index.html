@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-CecWY233.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-EvRBsjs4.js"></script>
     <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>Testing a program – Algorithms and programs</title>
     <meta name="description" content="Checking programs with good test cases: different cases and edge cases that show a mistake." />
@@ -62,15 +62,15 @@
 <fieldset>
 <legend class="question-text">Kiko should go up to the corner, turn right and go into the goal. Ben tested with board A, and it works. Which board shows that his program still has a mistake?</legend>
 <div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-testen-einstieg-en.svg" alt="Python program with line numbers: 1 for i in range(4):; 2 indented forward(); 3 right(); 4 forward()" loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own rendering after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own rendering after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Ben&#39;s program</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-testen-a.svg" alt="Board A: a corridor, Kiko on the left faces right. After 4 squares the corridor ends, the goal is one square below." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Board A</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-testen-b.svg" alt="Board B: a corridor, Kiko on the left faces right. After 5 squares the corridor ends, the goal is one square below." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Board B</p></figcaption></figure><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-testen-c.svg" alt="Board C: a room with two rows, Kiko in the lower row on the left faces right. After 4 squares comes the wall, the goal is one square below." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own drawing, Kiko after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Board C</p></figcaption></figure></div>
-<label class="question-option"><input type="radio" name="frage-welches-feld-zeigt-fehler" value="0"> <span>Board A</span></label>
 <label class="question-option"><input type="radio" name="frage-welches-feld-zeigt-fehler" value="1"> <span>Board B</span></label>
+<label class="question-option"><input type="radio" name="frage-welches-feld-zeigt-fehler" value="0"> <span>Board A</span></label>
 <label class="question-option"><input type="radio" name="frage-welches-feld-zeigt-fehler" value="2"> <span>Board C</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>Board A</strong></p><p>Ben has already tested with A. A second test with A shows nothing new.</p></li>
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Board B</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Here the corridor is 5 squares long. Kiko turns after 4 squares and walks into the wall.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Board A</strong></p><p>Ben has already tested with A. A second test with A shows nothing new.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Board C</strong></p><p>Here too the corner comes after 4 squares. The room looks different but tests the same as A.</p></li>
 </ul>
 <p class="question-explanation">The program always counts exactly 4 squares. A good test case has a corridor of a different length.</p>
@@ -80,8 +80,8 @@
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>Board A</strong></p><p>Ben has already tested with A. A second test with A shows nothing new.</p></li>
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Board B</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Here the corridor is 5 squares long. Kiko turns after 4 squares and walks into the wall.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Board A</strong></p><p>Ben has already tested with A. A second test with A shows nothing new.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Board C</strong></p><p>Here too the corner comes after 4 squares. The room looks different but tests the same as A.</p></li>
 </ul>
 <p class="question-explanation">The program always counts exactly 4 squares. A good test case has a corridor of a different length.</p>
@@ -147,18 +147,18 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Kiko should go up to the wall. But the program always makes it go exactly 3 squares. Which test cases show the mistake?</legend>
-<label class="question-option"><input type="checkbox" name="frage-testfaelle-waehlen" value="0"> <span>a corridor with 3 free squares</span></label>
-<label class="question-option"><input type="checkbox" name="frage-testfaelle-waehlen" value="1"> <span>a corridor with 5 free squares</span></label>
 <label class="question-option"><input type="checkbox" name="frage-testfaelle-waehlen" value="2"> <span>a corridor with 1 free square</span></label>
 <label class="question-option"><input type="checkbox" name="frage-testfaelle-waehlen" value="3"> <span>the same corridor with 3 squares again</span></label>
+<label class="question-option"><input type="checkbox" name="frage-testfaelle-waehlen" value="0"> <span>a corridor with 3 free squares</span></label>
+<label class="question-option"><input type="checkbox" name="frage-testfaelle-waehlen" value="1"> <span>a corridor with 5 free squares</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>a corridor with 3 free squares</strong></p><p>Here the fixed 3 happens to fit. Kiko then stands in front of the wall.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>a corridor with 5 free squares</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Kiko stops 2 squares before the wall.</p></li>
 <li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>a corridor with 1 free square</strong> <span class="question-badge question-badge-right">right answer</span></p><p>An edge case. Kiko wants to go on although the wall comes after just one square.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>the same corridor with 3 squares again</strong></p><p>A test case that tests the same thing finds nothing new.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>a corridor with 3 free squares</strong></p><p>Here the fixed 3 happens to fit. Kiko then stands in front of the wall.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>a corridor with 5 free squares</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Kiko stops 2 squares before the wall.</p></li>
 </ul>
 <p class="question-explanation">Every corridor that is not exactly 3 squares long shows the mistake.</p>
 </div>
@@ -167,10 +167,10 @@
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>a corridor with 3 free squares</strong></p><p>Here the fixed 3 happens to fit. Kiko then stands in front of the wall.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>a corridor with 5 free squares</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Kiko stops 2 squares before the wall.</p></li>
 <li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>a corridor with 1 free square</strong> <span class="question-badge question-badge-right">right answer</span></p><p>An edge case. Kiko wants to go on although the wall comes after just one square.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>the same corridor with 3 squares again</strong></p><p>A test case that tests the same thing finds nothing new.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>a corridor with 3 free squares</strong></p><p>Here the fixed 3 happens to fit. Kiko then stands in front of the wall.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>a corridor with 5 free squares</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Kiko stops 2 squares before the wall.</p></li>
 </ul>
 <p class="question-explanation">Every corridor that is not exactly 3 squares long shows the mistake.</p>
 </details>
@@ -285,7 +285,7 @@
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithms and programs","root":"../../../en/","repository":"lernapps/informatik-algorithmen","revision":"666616d","page":{"title":"Testing a program","order":14}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithms and programs","root":"../../../en/","repository":"lernapps/informatik-algorithmen","revision":"525c385","page":{"title":"Testing a program","order":14}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

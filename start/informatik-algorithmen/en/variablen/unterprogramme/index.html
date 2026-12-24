@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-CecWY233.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-EvRBsjs4.js"></script>
     <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>Subroutines – Algorithms and programs</title>
     <meta name="description" content="Teaching Kiko a new command: defining and calling subroutines." />
@@ -64,16 +64,16 @@
 <div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-up-einstieg-en.svg" alt="Python program with line numbers: 1 def stufe():; 2 indented forward(); 3 indented left(); 4 indented forward(); 5 indented right(); 6 (empty line); 7 stufe(); 8 stufe()" loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own rendering after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own rendering after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Lea&#39;s program</p></figcaption></figure></div>
 <label class="question-option"><input type="radio" name="frage-was-macht-aufruf" value="0"> <span>Kiko learns the command “stufe” here.</span></label>
 <label class="question-option"><input type="radio" name="frage-was-macht-aufruf" value="1"> <span>Nothing, because “stufe” is not one of Kiko's commands.</span></label>
-<label class="question-option"><input type="radio" name="frage-was-macht-aufruf" value="2"> <span>Kiko only does line 2.</span></label>
 <label class="question-option"><input type="radio" name="frage-was-macht-aufruf" value="3"> <span>Kiko carries out lines 2 to 5, so one whole step.</span></label>
+<label class="question-option"><input type="radio" name="frage-was-macht-aufruf" value="2"> <span>Kiko only does line 2.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info" data-option="0"><p class="question-info-head"><strong>Kiko learns the command “stufe” here.</strong></p><p>Kiko already learned the command in lines 1 to 5. Line 7 uses it.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Nothing, because “stufe” is not one of Kiko's commands.</strong></p><p>Since line 1 it is one. “def” teaches Kiko the command.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Kiko only does line 2.</strong></p><p>All indented lines under “def stufe():” belong to the command.</p></li>
 <li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>Kiko carries out lines 2 to 5, so one whole step.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The call “stufe()” jumps into the new command and then back to line 8.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Kiko only does line 2.</strong></p><p>All indented lines under “def stufe():” belong to the command.</p></li>
 </ul>
 <p class="question-explanation">Each call of “stufe()” carries out all lines of the new command. Two calls: two steps.</p>
 </div>
@@ -84,8 +84,8 @@
 <ul class="question-infos">
 <li class="question-info" data-option="0"><p class="question-info-head"><strong>Kiko learns the command “stufe” here.</strong></p><p>Kiko already learned the command in lines 1 to 5. Line 7 uses it.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Nothing, because “stufe” is not one of Kiko's commands.</strong></p><p>Since line 1 it is one. “def” teaches Kiko the command.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Kiko only does line 2.</strong></p><p>All indented lines under “def stufe():” belong to the command.</p></li>
 <li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>Kiko carries out lines 2 to 5, so one whole step.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The call “stufe()” jumps into the new command and then back to line 8.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Kiko only does line 2.</strong></p><p>All indented lines under “def stufe():” belong to the command.</p></li>
 </ul>
 <p class="question-explanation">Each call of “stufe()” carries out all lines of the new command. Two calls: two steps.</p>
 </details>
@@ -175,18 +175,18 @@
 <fieldset>
 <legend class="question-text">Selin wants to write the program more briefly. Which lines are worth making a subroutine?</legend>
 <div class="question-material"><figure class="block-figure"><div class="block-image-credit"><img src="../../../images/kiko-up-teil-en.svg" alt="Python program with line numbers: 1 forward(); 2 left(); 3 forward(); 4 right(); 5 forward(); 6 left(); 7 forward(); 8 right()" loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own rendering after lernapps.net/coding. Licence: CC-BY-4.0." aria-label="Source: own rendering after lernapps.net/coding. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>A long program</p></figcaption></figure></div>
-<label class="question-option"><input type="radio" name="frage-teil-finden" value="0"> <span>lines 1 and 2</span></label>
-<label class="question-option"><input type="radio" name="frage-teil-finden" value="1"> <span>lines 1 to 4</span></label>
 <label class="question-option"><input type="radio" name="frage-teil-finden" value="2"> <span>only line 8</span></label>
+<label class="question-option"><input type="radio" name="frage-teil-finden" value="1"> <span>lines 1 to 4</span></label>
 <label class="question-option"><input type="radio" name="frage-teil-finden" value="3"> <span>all 8 lines</span></label>
+<label class="question-option"><input type="radio" name="frage-teil-finden" value="0"> <span>lines 1 and 2</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>lines 1 and 2</strong></p><p>What follows is not “forward(), left()” again but “forward(), right()”. The pattern is longer.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>lines 1 to 4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Lines 5 to 8 are exactly the same four commands. With a subroutine two calls are enough.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>only line 8</strong></p><p>A single command is not worth a new command.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>lines 1 to 4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Lines 5 to 8 are exactly the same four commands. With a subroutine two calls are enough.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>all 8 lines</strong></p><p>Then you'd have a subroutine that is called only once. It doesn't get shorter.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>lines 1 and 2</strong></p><p>What follows is not “forward(), left()” again but “forward(), right()”. The pattern is longer.</p></li>
 </ul>
 <p class="question-explanation">Look for the part that repeats. It becomes the subroutine, here a step of the stairs.</p>
 </div>
@@ -195,10 +195,10 @@
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>lines 1 and 2</strong></p><p>What follows is not “forward(), left()” again but “forward(), right()”. The pattern is longer.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>lines 1 to 4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Lines 5 to 8 are exactly the same four commands. With a subroutine two calls are enough.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>only line 8</strong></p><p>A single command is not worth a new command.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>lines 1 to 4</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Lines 5 to 8 are exactly the same four commands. With a subroutine two calls are enough.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>all 8 lines</strong></p><p>Then you'd have a subroutine that is called only once. It doesn't get shorter.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>lines 1 and 2</strong></p><p>What follows is not “forward(), left()” again but “forward(), right()”. The pattern is longer.</p></li>
 </ul>
 <p class="question-explanation">Look for the part that repeats. It becomes the subroutine, here a step of the stairs.</p>
 </details>
@@ -278,7 +278,7 @@
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithms and programs","root":"../../../en/","repository":"lernapps/informatik-algorithmen","revision":"666616d","page":{"title":"Subroutines","order":17}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-algorithmen","app":"Algorithms and programs","root":"../../../en/","repository":"lernapps/informatik-algorithmen","revision":"525c385","page":{"title":"Subroutines","order":17}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
