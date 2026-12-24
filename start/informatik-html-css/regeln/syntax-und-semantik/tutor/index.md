@@ -43,6 +43,14 @@ Jede Computersprache hat Schreib- und Bauregeln (Syntax) und eine Bedeutung (Sem
 
 ### Drei Sätze im Klassenchat
 
+Bild: Acht Personen vor Bücherregalen: eine Lehrerin und sieben Jugendliche. Rechts steht ein Holzkasten mit Karteikarten auf dem Tisch. Bildunterschrift: Die Klasse 9b mit Frau Berg. Die Zahlen gehören zu den Namen darunter. Beschriftungen: 1 Frau Berg, 2 Jona, 3 Selin, 4 Mia, 5 Tom, 6 Ben, 7 Ali, 8 Lea
+
+Das ist die Klasse 9b: Jona, Selin, Mia, Tom, Ben, Ali und Lea. Frau Berg ist ihre Klassenlehrerin und unterrichtet Informatik. Am Samstag ist Schulfest. Vorher baut die 9b die Webseite dafür.
+
+**Frau Berg:** Auf die Seite kommen das Programm, die Stände mit den Preisen und der Bücherflohmarkt der Bibliothek.
+
+**Ben:** Und ich schreibe schon mal den ersten Entwurf!
+
 **Ben:** Waffel 2,50 € kostet eine.
 
 **Ali:** Ein Saft kostet 1,50 €.
@@ -51,7 +59,7 @@ Jede Computersprache hat Schreib- und Bauregeln (Syntax) und eine Bedeutung (Sem
 
 **Selin:** Nur einer davon gehört so auf unsere Seite.
 
-Die Klasse 9b (alle 14 Jahre alt) baut mit ihrer Klassenlehrerin Frau Berg die Webseite für das Schulfest. Hier lernst du zwei Wörter für jede Computersprache: Syntax und Semantik. Du kennst schon den Quelltext, den ein Programm genau liest. Sortiere zuerst die drei Sätze:
+Die Klasse 9b schreibt ihre Webseite als Quelltext. Das ist Text, den ein Programm genau liest. Hier lernst du zwei Wörter für jede Computersprache: Syntax und Semantik. Sortiere zuerst die drei Sätze:
 
 - Aufgabe `saetze-sortieren` (unten)
 
@@ -61,7 +69,7 @@ Die Klasse 9b (alle 14 Jahre alt) baut mit ihrer Klassenlehrerin Frau Berg die W
 
 - **Semantik**: Die Bedeutung dessen, was dasteht. Ein Bedeutungsfehler heißt: Der Quelltext ist richtig gebaut, sagt aber etwas anderes, als du meinst.
 
-Hier hört der Vergleich mit dem Chat auf: Menschen verstehen auch Bens Satz. Ein Programm nicht. Eine Computersprache ist eine **formale Sprache**: Ihre Regeln stehen fest und sind eindeutig, darum kann ein Programm sie lesen. In HTML gehört zur Syntax, dass jedes Element mit Start-Tag und End-Tag richtig verschachtelt ist. Zur Semantik gehört, was ein Element bedeutet: h1 ist eine Überschrift der obersten Stufe, p ein Absatz, li ein Punkt einer Liste.
+Hier hört der Vergleich mit dem Chat auf: Menschen verstehen auch Bens Satz. Ein Programm nicht. Eine Computersprache ist eine **formale Sprache**: Ihre Regeln stehen fest und sind eindeutig, darum kann ein Programm sie lesen. HTML ist eine **Auszeichnungssprache**: Sie beschreibt, was auf der Seite steht, und ist keine Programmiersprache. Ein Browser liest den Quelltext und zeigt die Seite. In HTML gehört zur Syntax, dass jedes Element mit Start-Tag und End-Tag richtig verschachtelt ist. Zur Semantik gehört, was ein Element bedeutet: h1 ist eine Überschrift der obersten Stufe, p ein Absatz, li ein Punkt einer Liste.
 
 Ein Element besteht aus Start-Tag, Inhalt und End-Tag mit Schrägstrich. Hier steckt das Element li ganz in ul: Elemente werden verschachtelt wie Kästen und überkreuzen sich nie.:
 

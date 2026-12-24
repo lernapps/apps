@@ -57,7 +57,7 @@ Wenn du ein Produkt aus gleichen Faktoren oder eine sehr große Zahl kurz aufsch
 
 - **Exponent**: Der Exponent sagt, wie oft die Basis als Faktor steht. In $2^3$ ist 3 der Exponent.
 
-- **Quadratzahl**: Eine Quadratzahl ist das Quadrat einer natürlichen Zahl, zum Beispiel $7^2 = 49$. Die ersten Quadratzahlen sind 1, 4, 9, 16, 25, 36, 49, 64, 81 und 100. Später brauchst du auch 121, 144, 169, 196, 225, 256 und 400.
+- **Quadratzahl**: Eine Quadratzahl ist das Quadrat einer natürlichen Zahl, zum Beispiel $7^2 = 49$. Die ersten Quadratzahlen sind 1, 4, 9, 16, 25, 36, 49, 64, 81 und 100.
 
 - **Zehnerpotenz**: Eine Zehnerpotenz hat die Basis 10, zum Beispiel $10^3 = 10 \cdot 10 \cdot 10 = 1000$. Der Exponent zählt die Nullen.
 

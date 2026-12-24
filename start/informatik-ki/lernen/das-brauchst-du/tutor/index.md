@@ -53,15 +53,10 @@ In diesem Kapitel trainierst du eine Maschine mit Beispielen. Dafür brauchst du
 - **Daten interpretieren:** Ich kann Daten in ihrem Zusammenhang deuten, zum Beispiel erkennen, ob die Zahl
   21 ein Alter, eine Temperatur oder eine Uhrzeit ist.
 
-### Ein Beispiel aus dem Tierheim
+### Ein Beispiel für Daten und Deutung
 
 Auf einem Zettel im Tierheim steht nur „klein“. Das sind **Daten**. Erst wenn du weißt, dass es um die Größe
-des Hundes Waldi geht, wird daraus eine **Information**: Waldi ist klein.
-
-Auf den Tierkarten in diesem Kapitel stehen solche Daten: Ohren, Schnauze, Größe und Pupillen. Du deutest
-sie im Zusammenhang, wie bei Waldis Karte. Auf der nächsten Seite suchst du zuerst KI in deinem Alltag.
-
-Interaktiv: Waldis Karte: ein gezeichneter Hund mit hängenden Ohren, langer Schnauze, klein, mit runden Pupillen.
+eines Hundes geht, wird daraus eine **Information**: Der Hund ist klein.
 
 - Aufgabe `was-heisst-vier` (unten)
 

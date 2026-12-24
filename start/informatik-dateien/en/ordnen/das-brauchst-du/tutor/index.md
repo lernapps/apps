@@ -41,15 +41,12 @@ This page is a recap: it goes over something the child should already know, and 
 
 A short reminder: storage, cut and paste, the tree, bits and bytes.
 
-In this chapter you will tidy up Mia's tablet. For this you need four things that you have already learnt.
-Read each part and ask yourself: can I do this already?
-
 ### Computer components
 
-Picture: A tablet made of glass. Inside you can see a grey chip, a green bar and an orange box. Caption: The glass computer: a tablet made of glass. The orange box (3) is the storage. Labels: 1 processor: calculates, 2 memory: holds what is being worked on right now, 3 storage: keeps things, even without power. This is where Mia's files are.
+Here is what you have already learnt and what you need. Read each part and ask yourself: can I do this already?
 
 Can you do this already? I can name the main components of a computer and describe what they do. One of
-them matters for this chapter: what Mia saves is kept in **storage**. It stays there even when the tablet
+them matters here: what you save is kept in **storage**. It stays there even when the tablet
 is off.
 
 ### Using application software
@@ -60,26 +57,15 @@ Can you do this already? I can use the basic functions of programs, such as open
 - **Cut** remembers something so that you can put it somewhere else.
 - **Paste** puts it back down in a new place.
 
-In this chapter you will cut files and paste them into a folder.
-
 ### Trees
 
-Picture: A tree. At the top it says 6b. Three lines lead down to the rooms 13, 22 and 9. Below each room there are two children in boxes with a dashed border. Caption: The room plan of Mia's class trip to Seeberg: the children of class 6b, among them Mia and her friends Selin and Jona. Labels: 1 root: the top node, 2 edge: a line between two nodes, 3 node: a box in the tree, 4 leaf: a node with no nodes below it
-
 Can you do this already? I can show information with levels as a tree with a root, nodes, edges and
-leaves. Mia's tablet will soon be a tree just like this.
+leaves.
 
 ### Bits and bytes
 
 Can you do this already? I can explain the units bit, byte, kilobyte, megabyte and gigabyte and use them
-to compare amounts of data. You will need them on the page “Comparing storage locations”.
-
-The units, as we count in this app:
-- Unit | as much as
-- 1 byte | 8 bits
-- 1 kilobyte (KB) | 1000 bytes
-- 1 megabyte (MB) | 1000 kilobytes
-- 1 gigabyte (GB) | 1000 megabytes
+to compare amounts of data.
 
 Is any of this missing for you? Then look at the page of that building block first, at the top of this
-page. Otherwise, let's start: Mia is looking for her speech.
+page.

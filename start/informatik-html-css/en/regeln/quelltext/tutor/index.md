@@ -39,19 +39,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 This page is a recap: it goes over something the child should already know, and has at most two exercises to check it. Explain with the content of the page and ask whether the child has understood it. They can practise it in other apps; which ones, it says here: https://lernapps.net/apps/map/informatik/c/textbasierte-programmierung/
 
-Class 9b and their task: a web page for the school fair. And briefly: what is source code?
-
-### Class 9b builds a web page
-
-Picture: Eight people in front of bookshelves: a teacher and seven teenagers. On the right, a wooden box with index cards stands on the table. Caption: Class 9b with Frau Berg. The numbers go with the names below. Labels: 1 Frau Berg, 2 Jona, 3 Selin, 4 Mia, 5 Tom, 6 Ben, 7 Ali, 8 Lea
-
-This is class 9b: Jona, Selin, Mia, Tom, Ben, Ali and Lea are 14 years old. Frau Berg is their class teacher and teaches computing. The school fair is on Saturday. Class 9b runs the till, and before that they build the web page for the fair.
-
-**Frau Berg:** The page will show the programme, the stands with their prices and the library's book sale. Mia, you look after the book sale.
-
-**Selin:** I'll make sure everything gets finished.
-
-**Ben:** And I'll write the first draft right away!
+A short reminder: what is source code?
 
 ### Source code is text for a program
 
@@ -64,5 +52,3 @@ preis = 2.50
 anzahl = 4
 print(preis * anzahl)
 ```
-
-A web page has source code too. It is written in **HTML**, a **markup language**: it describes what is on the page and is not a programming language. The look comes later with **CSS**. A browser, the program you use to look at web pages, reads the source code and shows the page.

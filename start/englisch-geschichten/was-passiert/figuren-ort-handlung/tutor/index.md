@@ -53,7 +53,7 @@ Mr Hill hat in der Geschichtenecke zwei Bilder aufgehängt: einen **Geschichtenb
 
 **Das kannst du danach:** Du findest in einer Geschichte heraus, wer vorkommt, wo und wann sie spielt und was passiert. Du schreibst es in die story map und hängst die Ereignisse an den Berg.
 
-Diese Wörter sind neu auf dem Klassenzimmer-Poster.
+Mr Hill sammelt neue Wörter auf dem Klassenzimmer-Poster. Diese sind neu.
 
 Vokabeln (Englisch – Deutsch): Klassenzimmer-Poster · Neue Wörter
 - character – Figur

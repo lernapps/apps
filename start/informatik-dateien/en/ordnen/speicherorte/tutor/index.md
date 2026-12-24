@@ -49,9 +49,18 @@ files with the extension .mp4. But where?
 On the pages before, you sorted files and found them by their path. On this page you will compare where
 files can be stored. First, convert the units.
 
+The units, as we count in this app:
+- Unit | as much as
+- 1 byte | 8 bits
+- 1 kilobyte (KB) | 1000 bytes
+- 1 megabyte (MB) | 1000 kilobytes
+- 1 gigabyte (GB) | 1000 megabytes
+
 - Exercise `gb-in-mb` (below)
 
 ### Three places for Mia's files
+
+Picture: A tablet made of glass. Inside you can see a grey chip, a green bar and an orange box. Caption: The glass computer: a tablet made of glass. The orange box (3) is the storage. Labels: 1 processor: calculates, 2 memory: holds what is being worked on right now, 3 storage: keeps things, even without power. This is where Mia's files are.
 
 Picture: Three pictures side by side, each with the same small tree: on the left Mia's tablet with a turquoise case, in the middle a USB stick, on the right a cloud. A dashed line leads down from the cloud to a building with lots of computers. Caption: Mia's files in three places. The small tree stands for Mia's folder tree. The numbers belong to the names below. Labels: 1 the tablet: the storage inside the device, 2 a USB stick: a small storage device you plug in, 3 the cloud: storage on the computers of a company, over the internet
 
@@ -119,7 +128,7 @@ when Mia's tablet gets lost.
   - 2048: Some devices count in 1024s. In this app we count with 1000: 2 GB = 2000 MB.
   - 2: That is the number in GB. One GB is 1000 MB. So how many MB are 2 GB?
   - 0.002: You divided. MB are smaller than GB, so you need more of them. Multiply by 1000.
-  - 200: One GB is 1000 MB, not 100. Look at the table on the page “What you need here”.
+  - 200: One GB is 1000 MB, not 100. Look at the table above on this page.
 - Link: [../?via=tutor#gb-in-mb](../?via=tutor#gb-in-mb)
 
 ### Exercise wie-viele-passen

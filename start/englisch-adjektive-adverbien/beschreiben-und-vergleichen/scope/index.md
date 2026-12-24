@@ -2,7 +2,7 @@
 
 ## Das brauchst du hier
 
-Die Seite wiederholt nur das Verb be (am, is, are) und zeigt die Anhänger und die leere Treppe, die auf den nächsten Seiten gebraucht werden. Neue Inhalte gibt es nicht, auch keine Übung.
+Die Seite wiederholt nur das Verb be (am, is, are). Neue Inhalte gibt es nicht, auch keine Übung.
 
 ## Der blaue Anhänger: Adjektive
 

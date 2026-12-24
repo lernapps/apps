@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-4JPMmELp.js"></script>
-    <link rel="stylesheet" crossorigin href="../../assets/index-BM5yQl-y.css">
+    <script type="module" crossorigin src="../../assets/index-EvRBsjs4.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/index-BzMyfTGG.css">
     <title>Die Regel finden – Muster und Zählen</title>
     <meta name="description" content="Du beschreibst ein Muster mit einer Regel, in der die Nummer des Bildes als Platzhalter steht, und rechnest damit jedes Bild aus." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -15,7 +15,7 @@
 <div class="explainer-layout">
 <aside class="explainer-sidebar">
 <details class="explainer-nav">
-<summary class="explainer-nav-toggle">Inhalt</summary>
+<summary class="explainer-nav-toggle"><span class="explainer-nav-burger" aria-hidden="true">☰</span><span>Inhalt</span></summary>
 <nav class="explainer-nav-body" aria-label="Lernweg">
 <p class="explainer-nav-overview"><a href="../../">← Übersicht</a></p>
 <ul class="explainer-nav-pages"><li class="explainer-nav-recap"><a href="../../muster/recap/" data-page-key="muster/recap">Das brauchst du hier</a></li><li><a href="../../muster/folgen/" data-page-key="muster/folgen">Muster fortsetzen</a></li><li><a href="../../muster/regel/" data-page-key="muster/regel" aria-current="page">Die Regel finden</a></li><li><a href="../../muster/quadrat-kubik/" data-page-key="muster/quadrat-kubik">Quadrat- und Kubikzahlen</a></li><li><a href="../../muster/zehnerpotenzen/" data-page-key="muster/zehnerpotenzen">Zehnerpotenzen</a></li><li><a href="../../muster/tabelle/" data-page-key="muster/tabelle">Zählen mit der Tabelle</a></li><li><a href="../../muster/baum/" data-page-key="muster/baum">Zählen mit dem Baum</a></li></ul>
@@ -42,6 +42,7 @@
 <script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧muster/regel/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"mathe-muster-zaehlen","page":{"id":"regel","title":"Die Regel finden","exercises":[{"id":"bild-zehn","section":"einstieg","numbered":false},{"id":"regel-waehlen","section":"uebung","numbered":false},{"id":"term-waehlen","section":"uebung","numbered":false},{"id":"bild-ausrechnen","section":"uebung","numbered":true},{"id":"bild-fuenfzig","section":"uebung","numbered":false},{"id":"welches-bild","section":"uebung","numbered":false}],"sections":["einstieg","darstellung","merke","uebung","weiter"]},"tutor":"muster/regel/tutor/","markdown":"muster/regel/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
+
 
 <nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Wie findest du Bild 10, ohne alle Bilder zu legen?</a></li><li><a href="#darstellung">Wie rechnest du jedes Bild aus?</a></li><li><a href="#merke">Welche Zahl setzt du in die Regel ein?</a></li><li><a href="#uebung">Übung</a></li><li><a href="#weiter">Das kannst du jetzt</a></li></ol></nav>
 <section class="explainer-section">
@@ -85,8 +86,8 @@
 addiere 1. Jedes Bild bringt 3 Plättchen mehr, darum wird die Nummer mit 3 malgenommen.</p></div>
 </div>
 <div class="explainer-block" data-block="darstellung/2" data-block-id="8ef4919d" data-block-type="text" data-block-order="5">
-<div class="block-text"><p>Die Nummer des Bildes ändert sich, darum bekommt sie einen Platzhalter. Du schreibst einen Buchstaben, zum Beispiel <math><mi>n</mi></math>. Der Platzhalter <math><mi>n</mi></math> steht für die Nummer des Bildes. Du setzt eine Zahl ein und
-rechnest aus. Eine Rechnung mit Platzhalter heißt Term, hier <math><mrow><mn>3</mn><mo>⋅</mo><mi>n</mi><mo>+</mo><mn>1</mn></mrow></math>.</p></div>
+<div class="block-text"><p>Die Nummer des Bildes ändert sich, darum bekommt sie einen Platzhalter. Du schreibst einen Buchstaben, zum Beispiel <math data-speech="n"><mi>n</mi></math>. Der Platzhalter <math data-speech="n"><mi>n</mi></math> steht für die Nummer des Bildes. Du setzt eine Zahl ein und
+rechnest aus. Eine Rechnung mit Platzhalter heißt Term, hier <math data-speech="3 mal n plus 1"><mrow><mn>3</mn><mo>⋅</mo><mi>n</mi><mo>+</mo><mn>1</mn></mrow></math>.</p></div>
 </div>
 <div class="explainer-block" data-block="darstellung/3" data-block-id="96d18d6c" data-block-type="example" data-block-order="6">
 <div class="explainer-box explainer-example">
@@ -117,18 +118,18 @@ rechnest aus. Eine Rechnung mit Platzhalter heißt Term, hier <math><mrow><mn>3<
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Eine Folge hat die Glieder 5, 9, 13, 17 (Bild 1 bis Bild 4). Welche Regel in Worten passt?</legend>
-<label class="question-option"><input type="radio" name="frage-regel-waehlen" value="0"> <span>Addiere 4 zur Nummer des Bildes</span></label>
+<label class="question-option"><input type="radio" name="frage-regel-waehlen" value="3"> <span>Rechne 5 mal die Nummer des Bildes</span></label>
 <label class="question-option"><input type="radio" name="frage-regel-waehlen" value="1"> <span>Rechne 4 mal die Nummer des Bildes und addiere 1</span></label>
 <label class="question-option"><input type="radio" name="frage-regel-waehlen" value="2"> <span>Rechne 4 mal die Nummer des Bildes</span></label>
-<label class="question-option"><input type="radio" name="frage-regel-waehlen" value="3"> <span>Rechne 5 mal die Nummer des Bildes</span></label>
+<label class="question-option"><input type="radio" name="frage-regel-waehlen" value="0"> <span>Addiere 4 zur Nummer des Bildes</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>Addiere 4 zur Nummer des Bildes</strong></p><p>Bild 2 ergäbe 6, nicht 9.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Rechne 5 mal die Nummer des Bildes</strong></p><p>Bild 2 ergäbe 10, nicht 9.</p></li>
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Rechne 4 mal die Nummer des Bildes und addiere 1</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Für Bild 1 gilt 4 · 1 + 1 = 5, für Bild 4 gilt 4 · 4 + 1 = 17.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Rechne 4 mal die Nummer des Bildes</strong></p><p>Bild 1 ergäbe 4, nicht 5.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Rechne 5 mal die Nummer des Bildes</strong></p><p>Bild 2 ergäbe 10, nicht 9.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Addiere 4 zur Nummer des Bildes</strong></p><p>Bild 2 ergäbe 6, nicht 9.</p></li>
 </ul>
 <p class="question-explanation">Mal 4, danach plus 1.</p>
 </div>
@@ -137,10 +138,10 @@ rechnest aus. Eine Rechnung mit Platzhalter heißt Term, hier <math><mrow><mn>3<
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>Addiere 4 zur Nummer des Bildes</strong></p><p>Bild 2 ergäbe 6, nicht 9.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Rechne 5 mal die Nummer des Bildes</strong></p><p>Bild 2 ergäbe 10, nicht 9.</p></li>
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Rechne 4 mal die Nummer des Bildes und addiere 1</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Für Bild 1 gilt 4 · 1 + 1 = 5, für Bild 4 gilt 4 · 4 + 1 = 17.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Rechne 4 mal die Nummer des Bildes</strong></p><p>Bild 1 ergäbe 4, nicht 5.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Rechne 5 mal die Nummer des Bildes</strong></p><p>Bild 2 ergäbe 10, nicht 9.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Addiere 4 zur Nummer des Bildes</strong></p><p>Bild 2 ergäbe 6, nicht 9.</p></li>
 </ul>
 <p class="question-explanation">Mal 4, danach plus 1.</p>
 </details>
@@ -153,19 +154,19 @@ rechnest aus. Eine Rechnung mit Platzhalter heißt Term, hier <math><mrow><mn>3<
 <div class="question" id="frage-term-waehlen" data-id="term-waehlen" data-type="single-choice">
 <form class="question-form" novalidate>
 <fieldset>
-<legend class="question-text">Welcher Term beschreibt die Folge 5, 9, 13, 17, wenn <math><mi>n</mi></math> die Nummer des Bildes ist?</legend>
-<label class="question-option"><input type="radio" name="frage-term-waehlen" value="0"> <span>5 · n</span></label>
-<label class="question-option"><input type="radio" name="frage-term-waehlen" value="1"> <span>4 · n + 1</span></label>
-<label class="question-option"><input type="radio" name="frage-term-waehlen" value="2"> <span>n + 4</span></label>
+<legend class="question-text">Welcher Term beschreibt die Folge 5, 9, 13, 17, wenn <math data-speech="n"><mi>n</mi></math> die Nummer des Bildes ist?</legend>
 <label class="question-option"><input type="radio" name="frage-term-waehlen" value="3"> <span>4 · n</span></label>
+<label class="question-option"><input type="radio" name="frage-term-waehlen" value="0"> <span>5 · n</span></label>
+<label class="question-option"><input type="radio" name="frage-term-waehlen" value="2"> <span>n + 4</span></label>
+<label class="question-option"><input type="radio" name="frage-term-waehlen" value="1"> <span>4 · n + 1</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>5 · n</strong></p><p>Für n = 2 ergibt der Term 10, nicht 9.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>4 · n + 1</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Für n = 1 ergibt der Term 5, für n = 4 ergibt er 17.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>n + 4</strong></p><p>Für n = 2 ergibt der Term 6, nicht 9.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>4 · n</strong></p><p>Für n = 1 ergibt der Term 4, nicht 5.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>5 · n</strong></p><p>Für n = 2 ergibt der Term 10, nicht 9.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>n + 4</strong></p><p>Für n = 2 ergibt der Term 6, nicht 9.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>4 · n + 1</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Für n = 1 ergibt der Term 5, für n = 4 ergibt er 17.</p></li>
 </ul>
 <p class="question-explanation">Vor n steht der Abstand 4, danach kommt 1 dazu.</p>
 </div>
@@ -174,14 +175,14 @@ rechnest aus. Eine Rechnung mit Platzhalter heißt Term, hier <math><mrow><mn>3<
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info" data-option="0"><p class="question-info-head"><strong>5 · n</strong></p><p>Für n = 2 ergibt der Term 10, nicht 9.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>4 · n + 1</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Für n = 1 ergibt der Term 5, für n = 4 ergibt er 17.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>n + 4</strong></p><p>Für n = 2 ergibt der Term 6, nicht 9.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>4 · n</strong></p><p>Für n = 1 ergibt der Term 4, nicht 5.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>5 · n</strong></p><p>Für n = 2 ergibt der Term 10, nicht 9.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>n + 4</strong></p><p>Für n = 2 ergibt der Term 6, nicht 9.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>4 · n + 1</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Für n = 1 ergibt der Term 5, für n = 4 ergibt er 17.</p></li>
 </ul>
 <p class="question-explanation">Vor n steht der Abstand 4, danach kommt 1 dazu.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"term-waehlen","text":"Welcher Term beschreibt die Folge 5, 9, 13, 17, wenn $n$ die Nummer des Bildes ist?","explanation":"Vor n steht der Abstand 4, danach kommt 1 dazu.","links":[],"type":"single-choice","options":[{"text":"5 · n","correct":false,"info":"Für n = 2 ergibt der Term 10, nicht 9."},{"text":"4 · n + 1","correct":true,"info":"Für n = 1 ergibt der Term 5, für n = 4 ergibt er 17."},{"text":"n + 4","correct":false,"info":"Für n = 2 ergibt der Term 6, nicht 9."},{"text":"4 · n","correct":false,"info":"Für n = 1 ergibt der Term 4, nicht 5."}]},"rendered":{"Welcher Term beschreibt die Folge 5, 9, 13, 17, wenn $n$ die Nummer des Bildes ist?":"Welcher Term beschreibt die Folge 5, 9, 13, 17, wenn \u003cmath>\u003cmi>n\u003c/mi>\u003c/math> die Nummer des Bildes ist?"}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"term-waehlen","text":"Welcher Term beschreibt die Folge 5, 9, 13, 17, wenn $n$ die Nummer des Bildes ist?","explanation":"Vor n steht der Abstand 4, danach kommt 1 dazu.","links":[],"type":"single-choice","options":[{"text":"5 · n","correct":false,"info":"Für n = 2 ergibt der Term 10, nicht 9."},{"text":"4 · n + 1","correct":true,"info":"Für n = 1 ergibt der Term 5, für n = 4 ergibt er 17."},{"text":"n + 4","correct":false,"info":"Für n = 2 ergibt der Term 6, nicht 9."},{"text":"4 · n","correct":false,"info":"Für n = 1 ergibt der Term 4, nicht 5."}]},"rendered":{"Welcher Term beschreibt die Folge 5, 9, 13, 17, wenn $n$ die Nummer des Bildes ist?":"Welcher Term beschreibt die Folge 5, 9, 13, 17, wenn \u003cmath data-speech=\"n\">\u003cmi>n\u003c/mi>\u003c/math> die Nummer des Bildes ist?"}}</script>
 </div>
 </div>
 <div class="explainer-block" data-block="uebung/3" data-block-id="524bfaf4" data-block-type="generated" data-block-order="12">
@@ -292,7 +293,7 @@ rechnest aus. Eine Rechnung mit Platzhalter heißt Term, hier <math><mrow><mn>3<
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"mathe-muster-zaehlen","app":"Muster und Zählen","root":"../../","repository":"lernapps/mathe-muster-zaehlen","revision":"359cd5a","page":{"title":"Die Regel finden","order":2}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"mathe-muster-zaehlen","app":"Muster und Zählen","root":"../../","repository":"lernapps/mathe-muster-zaehlen","revision":"48a5c8d","page":{"title":"Die Regel finden","order":2}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

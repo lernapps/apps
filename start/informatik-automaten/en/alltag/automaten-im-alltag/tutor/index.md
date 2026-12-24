@@ -57,7 +57,13 @@ Interactive: A cardboard juice machine with Jona's note. At the start it says �
 
 ### What the machine remembers
 
-The same button twice: once nothing comes out, once a juice. The difference is on Jona's note. The IPO picture shows what goes in and what comes out. If you look at the device as an **automaton** (a machine that remembers), what it remembers right now counts too. That is called its **state**. An input can change the state: after a coin, the note says €1 more.
+The same button twice: once nothing comes out, once a juice. The difference is on Jona's note. If you look at the device as an **automaton** (a machine that remembers), what it remembers right now counts. That is called its **state**. An input can change the state: after a coin, the note says €1 more.
+
+Interactive: The IPO picture of the juice machine: three boxes with arrows. Box I “Input” (blue): put in a coin, press the button. Box P “Process” (green): Jona checks whether there is enough money. Box O “Output” (orange): juice drops out. A dashed drawer is attached to the box Process: “storage: keeps things”, with the question “How much money is inside already?”.
+
+The IPO picture shows the way from input to output. It does not tell you whether a juice really comes out. For that it only has the box “storage”: how much money is inside already?
+
+- Exercise `eva-was-fehlt` (below)
 
 - **automaton**: An automaton (plural automata) reacts to inputs and remembers something as it does. What it does depends on the input and on what it has remembered.
 
@@ -104,6 +110,18 @@ Well done: you now know why Mia got no juice the first time, and you can tell wh
 - Solution: Only €1 is in the machine.
 - Explanation: The machine only gives a juice when €2 is inside. Mia has to put in one more coin.
 - Link: [../?via=tutor#kein-saft](../?via=tutor#kein-saft)
+
+### Exercise eva-was-fehlt
+
+- Task: Mia presses the button. What does the IPO picture tell you about whether a juice comes out?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ It depends on the money already inside. – The IPO picture only shows the way. Whether juice comes out depends on what was put in before.
+  - ✗ A juice always comes out. – Without enough money the machine gives no juice, even when the button is pressed.
+  - ✗ A juice never comes out. – When there is enough money inside, the button brings a juice.
+- Solution: It depends on the money already inside.
+- Explanation: The same button can bring a juice one time and nothing another time. What makes the difference is the state.
+- Link: [../?via=tutor#eva-was-fehlt](../?via=tutor#eva-was-fehlt)
 
 ### Exercise immer-gleich
 

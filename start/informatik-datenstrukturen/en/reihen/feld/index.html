@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-DDAyjs91.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../../assets/index-BwO9kFvM.css">
+    <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>Lockers with numbers – Networks and rows of data</title>
     <meta name="description" content="The array: data of the same kind in a row, element, index from 0 and length. Reading and writing with feld[i]." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -45,6 +45,7 @@
 <script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧reihen/feld/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-datenstrukturen","page":{"id":"feld","title":"Lockers with numbers","exercises":[{"id":"viertes-fach","section":"einstieg","numbered":false},{"id":"index-von-6","section":"beispiel","numbered":false},{"id":"feld-anlegen","section":"beispiel","numbered":false},{"id":"wert-lesen","section":"uebung","numbered":true},{"id":"letzter-index","section":"uebung","numbered":false},{"id":"feld-laenger","section":"uebung","numbered":false}],"sections":["einstieg","idee","beispiel","unplugged","uebung"]},"tutor":"reihen/feld/tutor/","markdown":"reihen/feld/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
 </div>
 </div>
+
 
 <nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">What number does the fourth locker have?</a></li><li><a href="#idee">Array, element, index</a></li><li><a href="#beispiel">The array in a program</a></li><li><a href="#unplugged">An array made of boxes</a></li><li><a href="#uebung">Practice</a></li></ol></nav>
 <section class="explainer-section">
@@ -168,16 +169,16 @@ feld[<span class="hljs-number">1</span>] = <span class="hljs-number">9</span>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Which line stores the numbers 3, 5, 2 and 6 as an array?</legend>
-<label class="question-option"><input type="radio" name="frage-feld-anlegen" value="0"> <span>feld = [3, 5, 2, 6]</span></label>
 <label class="question-option"><input type="radio" name="frage-feld-anlegen" value="1"> <span>feld = (3 5 2 6)</span></label>
 <label class="question-option"><input type="radio" name="frage-feld-anlegen" value="2"> <span>feld[4] = 3, 5, 2, 6</span></label>
+<label class="question-option"><input type="radio" name="frage-feld-anlegen" value="0"> <span>feld = [3, 5, 2, 6]</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>feld = [3, 5, 2, 6]</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Square brackets, values separated by commas.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>feld = (3 5 2 6)</strong></p><p>An array goes in square brackets, with commas.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>feld[4] = 3, 5, 2, 6</strong></p><p>feld[4] means a single locker.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>feld = [3, 5, 2, 6]</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Square brackets, values separated by commas.</p></li>
 </ul>
 <p class="question-explanation">feld = [3, 5, 2, 6] creates an array of length 4: feld[0] is 3, feld[3] is 6.</p>
 </div>
@@ -186,9 +187,9 @@ feld[<span class="hljs-number">1</span>] = <span class="hljs-number">9</span>
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>feld = [3, 5, 2, 6]</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Square brackets, values separated by commas.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>feld = (3 5 2 6)</strong></p><p>An array goes in square brackets, with commas.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>feld[4] = 3, 5, 2, 6</strong></p><p>feld[4] means a single locker.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>feld = [3, 5, 2, 6]</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Square brackets, values separated by commas.</p></li>
 </ul>
 <p class="question-explanation">feld = [3, 5, 2, 6] creates an array of length 4: feld[0] is 3, feld[3] is 6.</p>
 </details>
@@ -316,7 +317,7 @@ note in, the old note comes out: a box always holds exactly one value.</li>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"812dffc","page":{"title":"Lockers with numbers","order":6}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"19e221d","page":{"title":"Lockers with numbers","order":6}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

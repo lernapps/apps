@@ -20,11 +20,9 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=eva-was-fehlt`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/alltag/das-brauchst-du/?via=tutor#eva-was-fehlt`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -41,24 +39,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/informatik/c/eva-prinzip/
 
-Kurz wiederholt: das EVA-Prinzip, am Saftautomaten der 6b, und was es nicht sagt.
+Kurz wiederholt: das EVA-Prinzip.
 
-Kannst du das schon? „Ich kann das EVA-Prinzip (Eingabe, Verarbeitung, Ausgabe) erklären und Geräte und Vorgänge den drei Phasen zuordnen.“ Die Klasse 6b plant für ihr Schulfest einen Saftautomaten aus einem Karton. Jona, Selin und Mia sind alle elf. Jona will im Karton sitzen und der Automat sein, Mia will kaufen, Selin schreibt alles auf. Ein Saft soll 2 € kosten. So sieht der Automat im EVA-Bild aus:
-
-Interaktiv: Das EVA-Bild des Saftautomaten: drei Kästen mit Pfeilen. Kasten E „Eingabe“ (blau): Münze einwerfen, Knopf drücken. Kasten V „Verarbeitung“ (grün): Jona prüft, ob das Geld reicht. Kasten A „Ausgabe“ (orange): Saft fällt heraus. An den Kasten Verarbeitung ist eine gestrichelte Schublade angehängt: „Speicher – hebt auf“, mit der Frage „Wie viel Geld ist schon drin?“.
-
-Das EVA-Bild zeigt den Weg von der Eingabe zur Ausgabe. Es sagt aber nicht, ob beim Knopf wirklich ein Saft kommt. Dafür muss Jona wissen, was schon passiert ist: wie viel Geld schon drin ist. Das EVA-Bild hat dafür nur den Kasten „Speicher“. Es zeigt nicht, wie sich das Gemerkte bei jeder Eingabe ändert. Um dieses Gedächtnis geht es auf den nächsten Seiten.
-
-- Aufgabe `eva-was-fehlt` (unten)
-
-### Aufgabe eva-was-fehlt
-
-- Aufgabe: Mia drückt den Knopf. Was sagt dir das EVA-Bild darüber, ob ein Saft herauskommt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das hängt vom Geld ab, das schon drin ist. – Das EVA-Bild zeigt nur den Weg. Ob Saft kommt, hängt davon ab, was vorher eingeworfen wurde.
-  - ✗ Es kommt immer ein Saft. – Ohne genug Geld gibt der Automat keinen Saft, auch wenn der Knopf gedrückt wird.
-  - ✗ Es kommt nie ein Saft. – Wenn genug Geld drin ist, bringt der Knopf einen Saft.
-- Lösung: Das hängt vom Geld ab, das schon drin ist.
-- Erklärung: Derselbe Knopf kann einmal Saft bringen und einmal nicht. Was den Unterschied macht, lernst du auf der nächsten Seite.
-- Link: [../?via=tutor#eva-was-fehlt](../?via=tutor#eva-was-fehlt)
+Kannst du das schon? „Ich kann das EVA-Prinzip (Eingabe, Verarbeitung, Ausgabe) erklären und Geräte und Vorgänge den drei Phasen zuordnen.“ Ein Gerät nimmt etwas auf (Eingabe), arbeitet damit (Verarbeitung) und gibt etwas heraus (Ausgabe).

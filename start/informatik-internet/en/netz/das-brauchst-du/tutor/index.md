@@ -43,17 +43,6 @@ This page is a recap: it goes over something the child should already know, and 
 
 A short recap: hardware and software, before the network starts.
 
-### In the class 7b chat
-
-The children of class 7b write here, all aged 12: Jona, Selin, Mia, Ben, Lea, Tom and Ali. Ms Berg is their
-class teacher.
-
-**Ms Berg:** Next Friday is our project day: “We play the internet”. Bring envelopes!
-
-**Ben:** Good idea. I want to know how the page about our school trip gets onto my phone.
-
-**Mia:** My photos from the trip are on it too. I uploaded them from my tablet.
-
 ### Can you do this already?
 
 For this chapter you need the building block **hardware and software**: “I can tell hardware from

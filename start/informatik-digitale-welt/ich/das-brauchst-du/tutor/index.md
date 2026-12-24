@@ -20,11 +20,9 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=nur-katzen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/ich/das-brauchst-du/?via=tutor#nur-katzen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -54,31 +52,3 @@ Dinge aus anderen Kapiteln. Prüfe dich kurz selbst:
   Empfehlungen, Sprach- oder Bilderkennung.
 - **Maschinelles Lernen:** Ich kann an einem Beispiel erklären, dass ein KI-System aus Beispieldaten
   Muster lernt, statt dass jemand jede Regel programmiert.
-
-### Jonas Smartphone und der Trainingsbeutel
-
-Bild: Links Jona mit einem Smartphone in der Hand. Rechts ein Stoffbeutel, aus dem zwei Tierkarten ragen. Bildunterschrift: Jona mit dem Smartphone und daneben der Trainingsbeutel. Beschriftungen: A Smartphone, B Trainingsbeutel
-
-Jona ist 11 und geht in die Klasse 6b, wie Selin und Mia. Jonas Smartphone ist ein **Informatiksystem**: In
-ihm arbeitet ein Computer nach Programmen. Manche Programme darin nutzen **KI**, etwa die Foto-App, die
-Tiere erkennt.
-
-So eine KI hat aus vielen Beispielen gelernt. Stell dir einen Stoffbeutel voller Tierkarten vor, den
-**Trainingsbeutel**. Auf jeder Karte steht, ob ein Hund oder eine Katze darauf ist. Die Maschine findet
-Muster in diesen Beispielen. Darum gilt: **Was in den Beutel kommt, bestimmt, was herauskommt.**
-
-- Aufgabe `nur-katzen` (unten)
-
-Jetzt geht es los: Im ersten Fall sucht Selin ein Bild für ein Plakat. Wem gehört eigentlich ein Bild aus dem Netz?
-
-### Aufgabe nur-katzen
-
-- Aufgabe: Im Trainingsbeutel sind nur Karten mit Katzen. Was passiert, wenn die Maschine einen Hund sieht?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie nennt ihn wahrscheinlich eine Katze. – Sie kennt nur Katzen als Beispiele. Etwas anderes kann sie nicht sagen.
-  - ✗ Sie erkennt ihn als Hund. – Dafür bräuchte sie Hunde als Beispiele im Beutel. Es sind aber nur Katzen drin.
-  - ✗ Sie fragt einen Menschen, was das ist. – Die Maschine fragt nicht von selbst. Sie antwortet mit dem, was sie aus den Beispielen gelernt hat.
-- Lösung: Sie nennt ihn wahrscheinlich eine Katze.
-- Erklärung: Was in den Beutel kommt, bestimmt, was herauskommt. Mit nur Katzen als Beispielen sagt die Maschine immer „Katze“.
-- Link: [../?via=tutor#nur-katzen](../?via=tutor#nur-katzen)

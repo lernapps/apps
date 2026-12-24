@@ -41,44 +41,24 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 This page is a recap: it goes over something the child should already know, and has at most two exercises to check it. Explain with the content of the page and ask whether the child has understood it. They can practise it in other apps; which ones, it says here: https://lernapps.net/apps/map/informatik/c/baum/
 
-A short recap: the tree as a data structure with root, nodes, edges and leaves. The start of the gallery of data structures.
+A short recap: the tree as a data structure with root, nodes, edges and leaves.
 
 ### Can you do this already?
 
-**Remember: Class 7b chat**
-
-**Jona:** Look what I found: Ms Berg's room plan from Seeberg, last year in 6b!
-
-**Mia:** Haha, the tree! Room 22, Selin and me.
-
-**Selin:** I bet we'll need that again.
-
-Jona, Selin and Mia are 12 and in class 7b. Ms Berg is their class teacher. Last year, in 6b, the class went
-on a school trip to Seeberg. In this chapter you build networks. They start with the tree. Check yourself
-quickly:
+In this chapter you build networks. They start with the tree. Check yourself quickly:
 
 - **Trees:** I can show hierarchical information as a tree with a root, nodes, edges and leaves.
 
-### The room tree from Seeberg
-
-Picture: A tree. At the top it says 6b. Three lines lead down to the rooms 13, 22 and 9. Below room 13 are Jona and Tom, below 22 Selin and Mia, below 9 Ben and Ali. The boxes at the very bottom have a dashed border. Caption: Ms Berg's room plan as a tree. The numbers 1 to 4 show the parts of the tree. Labels: 1 root: the top node, light blue, 2 edge: a line between two nodes, 3 node: a box in the tree, 4 leaf: a node with no nodes below it, dashed
+### A tree as an example
 
 Every node except the root hangs from exactly one node above it. That is why exactly **one** path leads from
 the root to each node, and a tree always has one edge fewer than nodes.
 
 - Exercise `weg-zu-mia` (below)
 
-### The gallery begins
-
-Picture: Four picture frames. The first holds a small tree with a light blue root and dashed leaves. The other three frames are empty, with a question mark. Caption: The gallery of data structures. The tree is already hanging; you will fill the empty frames in this app.
-
-For each structure in the gallery you ask: **how do I find an element?** In a tree that is easy: you go
-down from the root, and there is only one path. But what if a path leads back round in a loop? The bus map
-on the next page shows you.
-
 ### Exercise weg-zu-mia
 
-- Task: How many paths lead from the root 6b to Mia in the room tree?
+- Task: Ms Berg's room tree: below the root 6b hang the rooms 13, 22 and 9. Below room 22 hang Selin and Mia. How many paths lead from the root 6b to Mia?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ exactly one – From 6b to room 22, and from there to Mia. There is no other path.

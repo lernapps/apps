@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-CLaiKe9D.js"></script>
-    <link rel="stylesheet" crossorigin href="../../assets/index-CJAeHjik.css">
+    <script type="module" crossorigin src="../../assets/index-CecWY233.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/index-BzMyfTGG.css">
     <title>Zusammenfassen: nur das Wichtigste – Geschichten lesen, erzählen und weiterschreiben</title>
     <meta name="description" content="Mr Hill gibt jedem Kind einen Zettel. Du lernst, das Wichtigste einer Geschichte in wenigen Sätzen zusammenzufassen." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -41,6 +41,7 @@
 <script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧was-passiert/zusammenfassung/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"englisch-geschichten","page":{"id":"zusammenfassung","title":"Zusammenfassen: nur das Wichtigste","exercises":[{"id":"zusammen-start","section":"einstieg","numbered":false},{"id":"zusammen-beste","section":"uebung","numbered":false},{"id":"zusammen-zuordnen","section":"uebung","numbered":false},{"id":"zusammen-ordnen","section":"uebung","numbered":false},{"id":"zusammen-kuerzen","section":"uebung","numbered":false},{"id":"zusammen-hoeren","section":"uebung","numbered":false},{"id":"zusammen-nachsprechen","section":"anwenden","numbered":false},{"id":"zusammen-schreiben","section":"anwenden","numbered":false}],"sections":["einstieg","neu","uebung","anwenden","weiter"]},"tutor":"was-passiert/zusammenfassung/tutor/","markdown":"was-passiert/zusammenfassung/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
+
 
 <nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Ein Zettel mit drei Sätzen</a></li><li><a href="#neu">Nur das, was am Geschichtenberg hängt</a></li><li><a href="#uebung">Finde und schreibe das Wichtigste</a></li><li><a href="#anwenden">Selbst sagen und zusammenfassen</a></li><li><a href="#weiter">Wie es weitergeht</a></li></ol></nav>
 <section class="explainer-section">
@@ -196,12 +197,13 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Das ist die Zusammenfassung einer anderen Geschichte. Ordne die drei Sätze in der Reihenfolge der Geschichte.</legend>
-<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
-<ul class="question-pairs">
-<li><label><span>A girl found it in the garden.</span> <select name="frage-zusammen-ordnen-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option></select></label></li>
-<li><label><span>He looked for it everywhere.</span> <select name="frage-zusammen-ordnen-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option></select></label></li>
-<li><label><span>Peter lost his shoe at school.</span> <select name="frage-zusammen-ordnen-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option></select></label></li>
-</ul>
+<p class="question-hint">Bringe die Einträge in die richtige Reihenfolge. <span class="question-order-how" hidden>Ziehe am Griff ⠿ oder nutze die Pfeile.</span></p>
+<ol class="question-order">
+<li data-item="2"><button type="button" class="question-handle" aria-label="A girl found it in the garden. verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">A girl found it in the garden.</span><button type="button" class="question-move" data-move="-1" aria-label="A girl found it in the garden. nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="A girl found it in the garden. nach unten" hidden>▼</button></li>
+<li data-item="1"><button type="button" class="question-handle" aria-label="He looked for it everywhere. verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">He looked for it everywhere.</span><button type="button" class="question-move" data-move="-1" aria-label="He looked for it everywhere. nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="He looked for it everywhere. nach unten" hidden>▼</button></li>
+<li data-item="0"><button type="button" class="question-handle" aria-label="Peter lost his shoe at school. verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">Peter lost his shoe at school.</span><button type="button" class="question-move" data-move="-1" aria-label="Peter lost his shoe at school. nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Peter lost his shoe at school. nach unten" hidden>▼</button></li>
+</ol>
+<p class="question-order-status question-sr" role="status"></p>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
@@ -325,7 +327,7 @@ She got it back the next day.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"englisch-geschichten","app":"Geschichten lesen, erzählen und weiterschreiben","root":"../../","repository":"lernapps/englisch-geschichten","revision":"275071e","page":{"title":"Zusammenfassen: nur das Wichtigste","order":2}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"englisch-geschichten","app":"Geschichten lesen, erzählen und weiterschreiben","root":"../../","repository":"lernapps/englisch-geschichten","revision":"7c81d86","page":{"title":"Zusammenfassen: nur das Wichtigste","order":2}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

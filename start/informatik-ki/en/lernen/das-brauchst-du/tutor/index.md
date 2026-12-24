@@ -53,16 +53,10 @@ Check yourself quickly:
 - **Interpreting data:** I can interpret data in their context, for example tell whether the number 21 is
   an age, a temperature or a time.
 
-### An example from the animal shelter
+### An example of data and interpretation
 
 A note at the animal shelter just says “small”. That is **data**. Only when you know that it is about the
-size of the dog Waldi does it become **information**: Waldi is small. (The animals in this app have German
-names. Krümel, said “KREW-mel”, means “crumb”.)
-
-The animal cards in this chapter carry data like this: ears, snout, size and pupils. You interpret it in
-context, as with Waldi's card. On the next page you first look for AI in your everyday life.
-
-Interactive: Waldi's card: a drawn dog with floppy ears, a long snout, small, with round pupils.
+size of a dog does it become **information**: The dog is small.
 
 - Exercise `was-heisst-vier` (below)
 

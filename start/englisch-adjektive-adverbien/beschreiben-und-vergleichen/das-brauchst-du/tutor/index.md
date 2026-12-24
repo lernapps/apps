@@ -41,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/englisch/c/to-be/
 
-Das Verb be noch einmal kurz, bevor Mr Hill die Anhänger für die Ausstellung verteilt.
+Das Verb be noch einmal kurz, bevor es um Adjektive geht.
 
 ### Das solltest du schon können
 
@@ -55,17 +55,3 @@ Klassenzimmer-Poster · Die Formen von be:
 - we / they | are
 
 Nicht sicher? Wiederhole es auf der [Seite zum Verb to be](https://lernapps.net/apps/map/englisch/c/to-be/) der Lernlandkarte.
-
-### Die Ausstellung und die Anhänger
-
-Mr Hill baut im Flur der Millbrook School die Ausstellung „Our Millbrook“ auf.
-
-Zum Beschriften gibt Mr Hill den Kindern zwei Sorten Anhänger. Die **blauen** beschreiben Dinge und Personen, sie heißen **Adjektiv-Anhänger**. Die **orangefarbenen** sagen, wie jemand etwas tut, sie heißen **Adverb-Anhänger**. Die Wörter lernst du bald. Dazu kommt eine **Treppe**, auf der du Wörter steigerst (zum Beispiel big – bigger). Auf den nächsten Seiten füllst du sie.
-
-Bild: Ein blauer Anhänger, ein orangefarbener Anhänger und eine leere Treppe mit drei Stufen. Bildunterschrift: Zwei Sorten Anhänger und die leere Treppe.
-
-Klassenzimmer-Poster · Anhänger und Treppe:
-- Das Zeichen | Das macht es
-- blauer Anhänger | beschreibt ein Ding oder eine Person
-- orangefarbener Anhänger | sagt, wie jemand etwas tut
-- Treppe | steigert ein Wort in drei Stufen

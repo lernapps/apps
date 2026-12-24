@@ -47,10 +47,6 @@ Was du für dieses Kapitel können musst: Fläche und Umfang, Rechnen mit Dezima
 
 Das brauchst du für dieses Kapitel: Du rechnest mit Längen und Flächen, mit Dezimalzahlen und mit Sinus, Kosinus und Tangens. Zu jedem Thema gibt es die wichtigsten Wörter und ein Beispiel. Zwei Aufgaben auf der Seite zeigen dir, ob du bereit bist. Sie zählen nichts und werden nicht gespeichert.
 
-Außerdem brauchst du für den ganzen Kurs zwei Wörter vom Kreis.
-
-- **Radius und Durchmesser**: Beim Kreis ist der Radius $r$ der Abstand vom Mittelpunkt zum Rand. Der Durchmesser $d$ geht durch den Mittelpunkt von Rand zu Rand und ist doppelt so lang: $d = 2 \cdot r$. Ein Kreis mit $r = 3$ cm hat $d = 6$ cm.
-
 ### Fläche und Umfang: Rechteck, Quadrat
 
 Der Baustein: Ich kann Flächeninhalt und Umfang von Quadrat und Rechteck berechnen. Du brauchst es, weil du Umfang und Fläche des Kreises mit denen von Rechteck und Quadrat vergleichst.

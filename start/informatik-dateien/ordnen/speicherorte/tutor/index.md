@@ -49,9 +49,18 @@ Dateien mit der Endung .mp4. Aber wohin?
 Auf den Seiten davor hast du Dateien geordnet und über ihren Pfad gefunden. Auf dieser Seite vergleichst
 du, wo Dateien liegen können. Rechne dafür zuerst um.
 
+Die Einheiten, wie wir in dieser App rechnen:
+- Einheit | so viel
+- 1 Byte | 8 Bit
+- 1 Kilobyte (KB) | 1000 Byte
+- 1 Megabyte (MB) | 1000 Kilobyte
+- 1 Gigabyte (GB) | 1000 Megabyte
+
 - Aufgabe `gb-in-mb` (unten)
 
 ### Drei Orte für Mias Dateien
+
+Bild: Ein Tablet aus Glas. Innen sieht man einen grauen Chip, einen grünen Riegel und ein oranges Kästchen. Bildunterschrift: Der gläserne Computer: ein Tablet aus Glas. Das orange Kästchen (3) ist der Festspeicher. Beschriftungen: 1 Prozessor: rechnet, 2 Arbeitsspeicher: hält, woran gerade gearbeitet wird, 3 Festspeicher: hebt auf, auch ohne Strom. Hier liegen Mias Dateien.
 
 Bild: Drei Bilder nebeneinander, auf jedem derselbe kleine Baum: links Mias Tablet mit türkiser Hülle, in der Mitte ein USB-Stick, rechts eine Wolke. Von der Wolke führt eine gestrichelte Linie nach unten zu einem Haus mit vielen Rechnern. Bildunterschrift: Mias Dateien an drei Orten. Der kleine Baum steht für Mias Ordnerbaum. Die Zahlen gehören zu den Namen darunter. Beschriftungen: 1 das Tablet: der Festspeicher im Gerät, 2 ein USB-Stick: ein kleiner Speicher zum Anstecken, 3 die Cloud: Speicher auf Rechnern einer Firma, über das Internet
 
@@ -118,7 +127,7 @@ späteren Kapitel, wenn Mias Tablet verloren geht.
   - 2048: Manche Geräte rechnen mit 1024. In dieser App rechnen wir mit 1000: 2 GB = 2000 MB.
   - 2: Das ist die Zahl in GB. Ein GB sind 1000 MB. Wie viele MB sind dann 2 GB?
   - 0.002: Du hast geteilt. MB sind kleiner als GB, also brauchst du mehr davon. Rechne mal 1000.
-  - 200: Ein GB sind 1000 MB, nicht 100. Schau in die Tabelle auf der Seite „Das brauchst du hier“.
+  - 200: Ein GB sind 1000 MB, nicht 100. Schau in die Tabelle oben auf dieser Seite.
 - Link: [../?via=tutor#gb-in-mb](../?via=tutor#gb-in-mb)
 
 ### Aufgabe wie-viele-passen

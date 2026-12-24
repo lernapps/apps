@@ -41,15 +41,13 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Festspeicher, Ausschneiden und Einfügen, der Baum, Bit und Byte.
 
-In diesem Kapitel räumst du Mias Tablet auf. Dafür brauchst du vier Dinge, die du schon gelernt hast. Lies
-jeden Teil und frag dich: Kann ich das schon?
-
 ### Bestandteile eines Computers
 
-Bild: Ein Tablet aus Glas. Innen sieht man einen grauen Chip, einen grünen Riegel und ein oranges Kästchen. Bildunterschrift: Der gläserne Computer: ein Tablet aus Glas. Das orange Kästchen (3) ist der Festspeicher. Beschriftungen: 1 Prozessor: rechnet, 2 Arbeitsspeicher: hält, woran gerade gearbeitet wird, 3 Festspeicher: hebt auf, auch ohne Strom. Hier liegen Mias Dateien.
+Hier steht, was du schon gelernt hast und was du brauchst. Lies
+jeden Teil und frag dich: Kann ich das schon?
 
 Kannst du das schon? Ich kann die wichtigsten Bestandteile eines Computers benennen und ihre Aufgaben
-beschreiben. Für dieses Kapitel ist einer wichtig: Was Mia speichert, liegt im **Festspeicher**. Dort
+beschreiben. Wichtig ist einer: Was man speichert, liegt im **Festspeicher**. Dort
 bleibt es, auch wenn das Tablet aus ist.
 
 ### Programme bedienen
@@ -61,26 +59,14 @@ sicher nutzen.
 - **Ausschneiden** merkt sich etwas, damit du es woanders hinlegen kannst.
 - **Einfügen** legt es an einer neuen Stelle wieder hin.
 
-In diesem Kapitel schneidest du Dateien aus und fügst sie in einem Ordner ein.
-
 ### Baum als Datenstruktur
 
-Bild: Ein Baum. Oben steht 6b. Drei Linien führen nach unten zu den Zimmern 13, 22 und 9. Unter jedem Zimmer stehen zwei Kinder in Kästchen mit gestricheltem Rand. Bildunterschrift: Der Zimmerplan von Mias Klassenfahrt an den Seeberg: die Kinder der 6b, unter ihnen Mia und ihre Freunde Selin und Jona. Beschriftungen: 1 Wurzel: der oberste Knoten, 2 Kante: eine Linie zwischen zwei Knoten, 3 Knoten: ein Kästchen im Baum, 4 Blatt: ein Knoten ohne Knoten darunter
-
 Kannst du das schon? Ich kann hierarchische Informationen als Baum mit Wurzel, Knoten, Kanten und
-Blättern darstellen. Mias Tablet wird gleich genauso ein Baum.
+Blättern darstellen.
 
 ### Bit und Byte
 
 Kannst du das schon? Ich kann die Einheiten Bit, Byte, Kilobyte, Megabyte und Gigabyte erklären und
-Datenmengen damit vergleichen. Du brauchst sie auf der Seite „Speicherorte vergleichen“.
+Datenmengen damit vergleichen.
 
-Die Einheiten, wie wir in dieser App rechnen:
-- Einheit | so viel
-- 1 Byte | 8 Bit
-- 1 Kilobyte (KB) | 1000 Byte
-- 1 Megabyte (MB) | 1000 Kilobyte
-- 1 Gigabyte (GB) | 1000 Megabyte
-
-Fehlt dir etwas davon? Dann schau zuerst auf der Seite des Bausteins nach, oben auf dieser Seite. Sonst
-geht es los: Mia sucht ihr Referat.
+Fehlt dir etwas davon? Dann schau zuerst auf der Seite des Bausteins nach, oben auf dieser Seite.

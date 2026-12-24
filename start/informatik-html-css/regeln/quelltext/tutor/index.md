@@ -39,19 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/informatik/c/textbasierte-programmierung/
 
-Die Klasse 9b und ihr Auftrag: eine Webseite für das Schulfest. Dazu kurz: Was ist ein Quelltext?
-
-### Die Klasse 9b baut eine Webseite
-
-Bild: Acht Personen vor Bücherregalen: eine Lehrerin und sieben Jugendliche. Rechts steht ein Holzkasten mit Karteikarten auf dem Tisch. Bildunterschrift: Die Klasse 9b mit Frau Berg. Die Zahlen gehören zu den Namen darunter. Beschriftungen: 1 Frau Berg, 2 Jona, 3 Selin, 4 Mia, 5 Tom, 6 Ben, 7 Ali, 8 Lea
-
-Das ist die Klasse 9b: Jona, Selin, Mia, Tom, Ben, Ali und Lea sind 14 Jahre alt. Frau Berg ist ihre Klassenlehrerin und unterrichtet Informatik. Am Samstag ist Schulfest. Die 9b macht die Kasse, und vorher baut sie die Webseite für das Fest.
-
-**Frau Berg:** Auf die Seite kommen das Programm, die Stände mit den Preisen und der Bücherflohmarkt der Bibliothek. Mia, du kümmerst dich um den Flohmarkt.
-
-**Selin:** Ich kümmere mich darum, dass alles fertig wird.
-
-**Ben:** Und ich schreibe schon mal den ersten Entwurf!
+Kurz wiederholt: Was ist ein Quelltext?
 
 ### Ein Quelltext ist Text für ein Programm
 
@@ -64,5 +52,3 @@ preis = 2.50
 anzahl = 4
 print(preis * anzahl)
 ```
-
-Auch eine Webseite hat einen Quelltext. Er ist in **HTML** geschrieben, einer **Auszeichnungssprache**: Sie beschreibt, was auf der Seite steht, und ist keine Programmiersprache. Das Aussehen kommt später mit **CSS** dazu. Ein Browser, also das Programm, mit dem du Webseiten ansiehst, liest den Quelltext und zeigt die Seite.

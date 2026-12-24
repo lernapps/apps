@@ -49,14 +49,17 @@ The graph as a network of nodes and edges: a bus network, a friendship network m
 
 **Jona:** Here is the bus map. Each line is a direct ride with no stop in between.
 
-**Mia:** Looks like our room tree from Seeberg!
+**Mia:** Looks like Ms Berg's room tree from the school trip!
+
+A tree is a network of nodes (the boxes) and edges (the lines) in which exactly one path leads from the top to each node.
 
 - Exercise `busnetz-baum` (below)
 
 ### Nodes, edges, paths
 
-On this page you will learn to show networks like the bus network as a **graph**. You already know the
-tree: it has nodes and edges, and exactly one path leads from the root to each leaf. In the bus network
+Picture: A tree. At the top it says 6b. Three lines lead down to the rooms 13, 22 and 9. Below room 13 are Jona and Tom, below 22 Selin and Mia, below 9 Ben and Ali. The boxes at the very bottom have a dashed border. Caption: Ms Berg's room plan as a tree. The numbers 1 to 4 show the parts of the tree. Labels: 1 root: the top node, light blue, 2 edge: a line between two nodes, 3 node: a box in the tree, 4 leaf: a node with no nodes below it, dashed
+
+Networks like the bus network are called a **graph**. In the bus network
 there is no root, and some rides lead back to the start.
 
 - **graph**: A graph is made of nodes and edges. An edge connects two nodes. Any node may be connected to any other node.
@@ -70,7 +73,7 @@ there is no root, and some rides lead back to the start.
 **Remember: Remember**
 
 A tree is a graph in which all nodes are joined up and there is **no cycle**. That is why in a tree exactly one path leads to each node, and in a
-graph there are often several. Careful: the word graph here does not mean a chart like in maths, but a network.
+graph there are often several. A tree with n nodes has n − 1 edges. Careful: the word graph here does not mean a chart like in maths, but a network.
 
 ### A friendship network made of string
 
@@ -116,7 +119,7 @@ Next, Jona, Selin and Mia link their pages. A link only goes one way, like a one
 - Task: Mia is right. The bus network is a tree.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: Station, Market, School, Park and back to Station: this ride goes round in a loop. That is not possible in a tree: there, exactly one path leads from the root to each node.
+- Explanation: Station, Market, School, Park and back to Station: this ride goes round in a loop. That is not possible in a tree: there, exactly one path leads from the top to each node.
 - The app's hint: Can you get from the station back to the station without using a line twice?
 - Link: [../?via=tutor#busnetz-baum](../?via=tutor#busnetz-baum)
 
@@ -247,7 +250,7 @@ No. | Liste | Solution | F1 | F2
 - Answer format: choose “true” or “false”
 - Solution: The statement is true.
 - Explanation: A tree always has one edge fewer than nodes, so 4 edges for 5 nodes. A fifth edge makes a cycle.
-- The app's hint: Remember the room tree: how many edges does a tree have compared with its nodes?
+- The app's hint: Read the Remember box again: how many edges does a tree have compared with its nodes?
 - Link: [../?via=tutor#fuenf-kanten](../?via=tutor#fuenf-kanten)
 
 ### Exercise kein-baum

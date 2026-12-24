@@ -46,7 +46,8 @@ The card game with the training bag: dog or cat? Find a rule from examples and t
 Picture: Jona and Mia stand on the left, Selin on the right. In the middle there is a blue cloth bag with a yellow paw on a table. Two animal cards stick out of the top. Caption: From the left: Jona, Mia, the training bag and Selin.
 
 First, class 6b tries it themselves, with no computer. Mia leads the game. She puts six
-animal cards into a cloth bag, the **training bag**. Each card says whether the animal is a dog or a cat.
+animal cards into a cloth bag, the **training bag**. Each card says whether the animal is a dog or a cat. The
+animals have German names. Krümel, said “KREW-mel”, means “crumb”.
 
 Here you find a rule from examples yourself and test it.
 

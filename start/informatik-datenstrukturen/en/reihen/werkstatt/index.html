@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-DDAyjs91.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../../assets/index-BwO9kFvM.css">
+    <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>Going through every locker – Networks and rows of data</title>
     <meta name="description" content="Going through an array with a count-controlled loop: len(feld) and for i in range(len(feld)). Four tasks in the coding workshop." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -45,6 +45,7 @@
 <script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧reihen/werkstatt/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-datenstrukturen","page":{"id":"werkstatt","title":"Going through every locker","exercises":[{"id":"wie-oft","section":"einstieg","numbered":false},{"id":"summe-lesen","section":"uebung","numbered":false},{"id":"tauschen-ordnen","section":"uebung","numbered":false},{"id":"zu-weit","section":"uebung","numbered":false}],"sections":["einstieg","idee","werkstatt","uebung","galerie"]},"tutor":"reihen/werkstatt/tutor/","markdown":"reihen/werkstatt/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
 </div>
 </div>
+
 
 <nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">How often does the loop run?</a></li><li><a href="#idee">The loop over an array</a></li><li><a href="#werkstatt">In the coding workshop</a></li><li><a href="#uebung">Practice</a></li><li><a href="#galerie">The gallery is complete</a></li></ol></nav>
 <section class="explainer-section">
@@ -166,12 +167,13 @@ summe = <span class="hljs-number">0</span>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">The first and the last locker should swap their numbers. Put the lines in the right order.</legend>
-<p class="question-hint">Give each entry its place: 1 for the first.</p>
-<ul class="question-pairs">
-<li><label><span>feld[len(feld) - 1] = merk</span> <select name="frage-tauschen-ordnen-2" data-item="2"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option></select></label></li>
-<li><label><span>merk = feld[0]</span> <select name="frage-tauschen-ordnen-0" data-item="0"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option></select></label></li>
-<li><label><span>feld[0] = feld[len(feld) - 1]</span> <select name="frage-tauschen-ordnen-1" data-item="1"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option></select></label></li>
-</ul>
+<p class="question-hint">Put the entries in the right order. <span class="question-order-how" hidden>Drag the handle ⠿ or use the arrows.</span></p>
+<ol class="question-order">
+<li data-item="2"><button type="button" class="question-handle" aria-label="Move feld[len(feld) - 1] = merk: with the up and down arrow keys" hidden>⠿</button><span class="question-order-text">feld[len(feld) - 1] = merk</span><button type="button" class="question-move" data-move="-1" aria-label="Move feld[len(feld) - 1] = merk up" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Move feld[len(feld) - 1] = merk down" hidden>▼</button></li>
+<li data-item="0"><button type="button" class="question-handle" aria-label="Move merk = feld[0]: with the up and down arrow keys" hidden>⠿</button><span class="question-order-text">merk = feld[0]</span><button type="button" class="question-move" data-move="-1" aria-label="Move merk = feld[0] up" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Move merk = feld[0] down" hidden>▼</button></li>
+<li data-item="1"><button type="button" class="question-handle" aria-label="Move feld[0] = feld[len(feld) - 1]: with the up and down arrow keys" hidden>⠿</button><span class="question-order-text">feld[0] = feld[len(feld) - 1]</span><button type="button" class="question-move" data-move="-1" aria-label="Move feld[0] = feld[len(feld) - 1] up" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Move feld[0] = feld[len(feld) - 1] down" hidden>▼</button></li>
+</ol>
+<p class="question-order-status question-sr" role="status"></p>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
@@ -195,16 +197,16 @@ summe = <span class="hljs-number">0</span>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">The array is feld = [5, 8, 1]. What happens with feld[len(feld)]?</legend>
+<label class="question-option"><input type="radio" name="frage-zu-weit" value="2"> <span>It gives the 3.</span></label>
 <label class="question-option"><input type="radio" name="frage-zu-weit" value="0"> <span>The program reports an error.</span></label>
 <label class="question-option"><input type="radio" name="frage-zu-weit" value="1"> <span>It gives the 1.</span></label>
-<label class="question-option"><input type="radio" name="frage-zu-weit" value="2"> <span>It gives the 3.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>It gives the 3.</strong></p><p>3 is the length, not an element. There is no 3 in the array.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The program reports an error.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>len(feld) is 3. The indices only go from 0 to 2; there is no locker 3. Python reports IndexError.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>It gives the 1.</strong></p><p>The 1 is feld[2], the last element. For that you write feld[len(feld) - 1].</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>It gives the 3.</strong></p><p>3 is the length, not an element. There is no 3 in the array.</p></li>
 </ul>
 <p class="question-explanation">An array of length 3 has the indices 0, 1 and 2. Reading feld[len(feld)] reaches one locker too far.</p>
 </div>
@@ -213,9 +215,9 @@ summe = <span class="hljs-number">0</span>
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>It gives the 3.</strong></p><p>3 is the length, not an element. There is no 3 in the array.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The program reports an error.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>len(feld) is 3. The indices only go from 0 to 2; there is no locker 3. Python reports IndexError.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>It gives the 1.</strong></p><p>The 1 is feld[2], the last element. For that you write feld[len(feld) - 1].</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>It gives the 3.</strong></p><p>3 is the length, not an element. There is no 3 in the array.</p></li>
 </ul>
 <p class="question-explanation">An array of length 3 has the indices 0, 1 and 2. Reading feld[len(feld)] reaches one locker too far.</p>
 </details>
@@ -229,7 +231,7 @@ summe = <span class="hljs-number">0</span>
 <figure class="block-figure"><div class="block-image-credit block-image-fill"><img src="../../../images/galerie-4.svg" alt="Four picture frames: a tree, a graph with cycles, a hypertext of three pages with arrows, and a row of four lockers numbered 0 to 3." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0." aria-label="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>The gallery of data structures. The array in the fourth frame is new.</p></figcaption></figure>
 </div>
 <div class="explainer-block" data-block="galerie/2" data-block-id="fd744a59" data-block-type="table" data-block-order="13">
-<div class="block-table" role="region" aria-label="How do I find an element?" tabindex="0"><table><caption>How do I find an element?</caption><thead><tr><th scope="col">Structure</th><th scope="col">How you find an element</th></tr></thead><tbody><tr><td>tree</td><td>From the root downwards: there is exactly one path.</td></tr><tr><td>graph</td><td>Follow the edges from a node and remember where you have been. Take the path with the fewest edges.</td></tr><tr><td>hypertext</td><td>Start at the home page and follow the links in their direction.</td></tr><tr><td>array</td><td>Directly by the index, with no path: feld[i].</td></tr></tbody></table></div>
+<div class="block-table-frame"><p class="block-table-more" aria-hidden="true" hidden>The table goes on: swipe sideways →</p><div class="block-table-view"><div class="block-table" role="region" aria-label="How do I find an element?" tabindex="0"><table><caption>How do I find an element?</caption><thead><tr><th scope="col">Structure</th><th scope="col">How you find an element</th></tr></thead><tbody><tr><td>tree</td><td>From the root downwards: there is exactly one path.</td></tr><tr><td>graph</td><td>Follow the edges from a node and remember where you have been. Take the path with the fewest edges.</td></tr><tr><td>hypertext</td><td>Start at the home page and follow the links in their direction.</td></tr><tr><td>array</td><td>Directly by the index, with no path: feld[i].</td></tr></tbody></table></div></div></div>
 </div>
 <div class="explainer-block" data-block="galerie/3" data-block-id="70b33dc3" data-block-type="text" data-block-order="14">
 <div class="block-text"><p>Looking back: in the first chapter you built networks where you follow paths. In this chapter the data
@@ -277,7 +279,7 @@ stands in a row, and the index takes you straight to the element.</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"812dffc","page":{"title":"Going through every locker","order":7}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"19e221d","page":{"title":"Going through every locker","order":7}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

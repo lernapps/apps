@@ -20,11 +20,9 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=eva-was-fehlt`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/alltag/das-brauchst-du/?via=tutor#eva-was-fehlt`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -41,24 +39,6 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 This page is a recap: it goes over something the child should already know, and has at most two exercises to check it. Explain with the content of the page and ask whether the child has understood it. They can practise it in other apps; which ones, it says here: https://lernapps.net/apps/map/informatik/c/eva-prinzip/
 
-A short reminder: the IPO model, shown with class 6b's juice machine, and what it does not tell you.
+A short reminder: the IPO model.
 
-Can you do this already? “I can explain the IPO model (input, process, output) and sort devices and steps into its three stages.” Class 6b is planning a juice machine made from a cardboard box for their school fair. Jona, Selin and Mia are all eleven. Jona wants to sit in the box and be the machine, Mia wants to buy, and Selin writes everything down. A juice is going to cost €2. This is how the machine looks in the IPO picture:
-
-Interactive: The IPO picture of the juice machine: three boxes with arrows. Box I “Input” (blue): put in a coin, press the button. Box P “Process” (green): Jona checks whether there is enough money. Box O “Output” (orange): juice drops out. A dashed drawer is attached to the box Process: “storage: keeps things”, with the question “How much money is inside already?”.
-
-The IPO picture shows the way from input to output. But it does not tell you whether a juice really comes out when you press the button. For that, Jona has to know what has happened before: how much money is inside already. The IPO picture only has the box “storage” for that. It does not show how what is kept changes with each input. The next pages are about this memory.
-
-- Exercise `eva-was-fehlt` (below)
-
-### Exercise eva-was-fehlt
-
-- Task: Mia presses the button. What does the IPO picture tell you about whether a juice comes out?
-- Answer format: choose one answer
-- Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It depends on the money already inside. – The IPO picture only shows the way. Whether juice comes out depends on what was put in before.
-  - ✗ A juice always comes out. – Without enough money the machine gives no juice, even when the button is pressed.
-  - ✗ A juice never comes out. – When there is enough money inside, the button brings a juice.
-- Solution: It depends on the money already inside.
-- Explanation: The same button can bring a juice one time and nothing another time. What makes the difference is on the next page.
-- Link: [../?via=tutor#eva-was-fehlt](../?via=tutor#eva-was-fehlt)
+Can you do this already? “I can explain the IPO model (input, process, output) and sort devices and steps into its three stages.” A device takes something in (input), works with it (process) and gives something out (output).

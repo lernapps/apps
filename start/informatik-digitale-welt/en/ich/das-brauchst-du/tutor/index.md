@@ -20,11 +20,9 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=nur-katzen`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/ich/das-brauchst-du/?via=tutor#nur-katzen`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -54,31 +52,3 @@ from other chapters. Check yourself quickly:
   example recommendations, speech or image recognition.
 - **Machine learning:** I can explain with an example that an AI system learns patterns from example data,
   instead of someone programming every rule.
-
-### Jona's smartphone and the training bag
-
-Picture: On the left Jona with a smartphone in hand. On the right a cloth bag with two animal cards sticking out. Caption: Jona with a smartphone, and next to it the training bag. Labels: A smartphone, B training bag
-
-Jona is 11 and in class 6b, like Selin and Mia. Jona's smartphone is a **computer system**: a computer inside
-it works by following programs. Some programs on it use **AI**, such as the photo app that recognises
-animals.
-
-An AI like this has learned from many examples. Imagine a cloth bag full of animal cards, the **training
-bag**. Each card says whether it shows a dog or a cat. The machine finds patterns in these examples. So:
-**What goes into the bag decides what comes out.**
-
-- Exercise `nur-katzen` (below)
-
-Now it starts: in the first case Selin looks for a picture for a poster. Who does a picture from the internet actually belong to?
-
-### Exercise nur-katzen
-
-- Task: The training bag only holds cards with cats. What happens when the machine sees a dog?
-- Answer format: choose one answer
-- Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It probably calls it a cat. – It only knows cats as examples. It cannot say anything else.
-  - ✗ It recognises it as a dog. – For that it would need dogs as examples in the bag. But there are only cats in it.
-  - ✗ It asks a person what it is. – The machine does not ask by itself. It answers with what it learned from the examples.
-- Solution: It probably calls it a cat.
-- Explanation: What goes into the bag decides what comes out. With only cats as examples, the machine always says “cat”.
-- Link: [../?via=tutor#nur-katzen](../?via=tutor#nur-katzen)

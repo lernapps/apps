@@ -53,6 +53,20 @@ On this page you learn about opportunities and risks of AI and judge how Jona sh
 
 - Exercise `was-lernt-jona` (below)
 
+### Jona's smartphone and the training bag
+
+Picture: On the left Jona with a smartphone in hand. On the right a cloth bag with two animal cards sticking out. Caption: Jona with a smartphone, and next to it the training bag. Labels: A smartphone, B training bag
+
+Jona's smartphone is a **computer system**: a computer inside
+it works by following programs. Some programs on it use **AI**, such as the photo app that recognises
+animals.
+
+An AI like this has learned from many examples. Imagine a cloth bag full of animal cards, the **training
+bag**. Each card says whether it shows a dog or a cat. The machine finds patterns in these examples. So:
+**What goes into the bag decides what comes out.**
+
+- Exercise `nur-katzen` (below)
+
 ### Opportunities and risks
 
 A chat AI has learned from a huge number of example texts, as with the training bag. It finds patterns in them and writes new texts
@@ -106,6 +120,18 @@ meet cases like these every day. Explain one of your judgements to an adult at h
 - Solution: almost nothing
 - Explanation: Homework is there for practice. If the AI does everything, you do not practise.
 - Link: [../?via=tutor#was-lernt-jona](../?via=tutor#was-lernt-jona)
+
+### Exercise nur-katzen
+
+- Task: The training bag only holds cards with cats. What happens when the machine sees a dog?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ It probably calls it a cat. – It only knows cats as examples. It cannot say anything else.
+  - ✗ It recognises it as a dog. – For that it would need dogs as examples in the bag. But there are only cats in it.
+  - ✗ It asks a person what it is. – The machine does not ask by itself. It answers with what it learned from the examples.
+- Solution: It probably calls it a cat.
+- Explanation: What goes into the bag decides what comes out. With only cats as examples, the machine always says “cat”.
+- Link: [../?via=tutor#nur-katzen](../?via=tutor#nur-katzen)
 
 ### Exercise was-jona-tun-soll
 

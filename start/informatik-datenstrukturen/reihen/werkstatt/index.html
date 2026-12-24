@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-DDAyjs91.js"></script>
+    <script type="module" crossorigin src="../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../assets/index-BwO9kFvM.css">
+    <link rel="stylesheet" crossorigin href="../../assets/index-BzMyfTGG.css">
     <title>Durch alle Fächer gehen – Netze und Reihen von Daten</title>
     <meta name="description" content="Ein Feld mit einer Zählschleife durchlaufen: len(feld) und for i in range(len(feld)). Vier Aufgaben in der Programmierwerkstatt." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -45,6 +45,7 @@
 <script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧reihen/werkstatt/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-datenstrukturen","page":{"id":"werkstatt","title":"Durch alle Fächer gehen","exercises":[{"id":"wie-oft","section":"einstieg","numbered":false},{"id":"summe-lesen","section":"uebung","numbered":false},{"id":"tauschen-ordnen","section":"uebung","numbered":false},{"id":"zu-weit","section":"uebung","numbered":false}],"sections":["einstieg","idee","werkstatt","uebung","galerie"]},"tutor":"reihen/werkstatt/tutor/","markdown":"reihen/werkstatt/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
+
 
 <nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Wie oft läuft die Schleife?</a></li><li><a href="#idee">Die Schleife über ein Feld</a></li><li><a href="#werkstatt">In der Programmierwerkstatt</a></li><li><a href="#uebung">Übung</a></li><li><a href="#galerie">Die Galerie ist voll</a></li></ol></nav>
 <section class="explainer-section">
@@ -166,12 +167,13 @@ summe = <span class="hljs-number">0</span>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Das erste und das letzte Fach sollen ihre Zahlen tauschen. Bring die Zeilen in die richtige Reihenfolge.</legend>
-<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
-<ul class="question-pairs">
-<li><label><span>feld[len(feld) - 1] = merk</span> <select name="frage-tauschen-ordnen-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option></select></label></li>
-<li><label><span>merk = feld[0]</span> <select name="frage-tauschen-ordnen-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option></select></label></li>
-<li><label><span>feld[0] = feld[len(feld) - 1]</span> <select name="frage-tauschen-ordnen-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option></select></label></li>
-</ul>
+<p class="question-hint">Bringe die Einträge in die richtige Reihenfolge. <span class="question-order-how" hidden>Ziehe am Griff ⠿ oder nutze die Pfeile.</span></p>
+<ol class="question-order">
+<li data-item="2"><button type="button" class="question-handle" aria-label="feld[len(feld) - 1] = merk verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">feld[len(feld) - 1] = merk</span><button type="button" class="question-move" data-move="-1" aria-label="feld[len(feld) - 1] = merk nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="feld[len(feld) - 1] = merk nach unten" hidden>▼</button></li>
+<li data-item="0"><button type="button" class="question-handle" aria-label="merk = feld[0] verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">merk = feld[0]</span><button type="button" class="question-move" data-move="-1" aria-label="merk = feld[0] nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="merk = feld[0] nach unten" hidden>▼</button></li>
+<li data-item="1"><button type="button" class="question-handle" aria-label="feld[0] = feld[len(feld) - 1] verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">feld[0] = feld[len(feld) - 1]</span><button type="button" class="question-move" data-move="-1" aria-label="feld[0] = feld[len(feld) - 1] nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="feld[0] = feld[len(feld) - 1] nach unten" hidden>▼</button></li>
+</ol>
+<p class="question-order-status question-sr" role="status"></p>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
@@ -195,16 +197,16 @@ summe = <span class="hljs-number">0</span>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Das Feld ist feld = [5, 8, 1]. Was passiert bei feld[len(feld)]?</legend>
+<label class="question-option"><input type="radio" name="frage-zu-weit" value="2"> <span>Es liefert die 3.</span></label>
 <label class="question-option"><input type="radio" name="frage-zu-weit" value="0"> <span>Das Programm meldet einen Fehler.</span></label>
 <label class="question-option"><input type="radio" name="frage-zu-weit" value="1"> <span>Es liefert die 1.</span></label>
-<label class="question-option"><input type="radio" name="frage-zu-weit" value="2"> <span>Es liefert die 3.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Es liefert die 3.</strong></p><p>3 ist die Länge, kein Element. Im Feld steht keine 3.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Das Programm meldet einen Fehler.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht. Python meldet IndexError.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Es liefert die 1.</strong></p><p>Die 1 ist feld[2], das letzte Element. Dafür schreibt man feld[len(feld) - 1].</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Es liefert die 3.</strong></p><p>3 ist die Länge, kein Element. Im Feld steht keine 3.</p></li>
 </ul>
 <p class="question-explanation">Ein Feld der Länge 3 hat die Indizes 0, 1 und 2. Wer feld[len(feld)] liest, greift ein Fach zu weit.</p>
 </div>
@@ -213,9 +215,9 @@ summe = <span class="hljs-number">0</span>
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Es liefert die 3.</strong></p><p>3 ist die Länge, kein Element. Im Feld steht keine 3.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Das Programm meldet einen Fehler.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>len(feld) ist 3. Die Indizes gehen nur von 0 bis 2, ein Fach 3 gibt es nicht. Python meldet IndexError.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Es liefert die 1.</strong></p><p>Die 1 ist feld[2], das letzte Element. Dafür schreibt man feld[len(feld) - 1].</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Es liefert die 3.</strong></p><p>3 ist die Länge, kein Element. Im Feld steht keine 3.</p></li>
 </ul>
 <p class="question-explanation">Ein Feld der Länge 3 hat die Indizes 0, 1 und 2. Wer feld[len(feld)] liest, greift ein Fach zu weit.</p>
 </details>
@@ -229,7 +231,7 @@ summe = <span class="hljs-number">0</span>
 <figure class="block-figure"><div class="block-image-credit block-image-fill"><img src="../../images/galerie-4.svg" alt="Vier Bilderrahmen: ein Baum, ein Graph mit Kreisen, ein Hypertext aus drei Seiten mit Pfeilen und eine Reihe aus vier Fächern mit den Nummern 0 bis 3." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung, Oliver Jägle. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung, Oliver Jägle. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Die Galerie der Datenstrukturen. Neu ist das Feld im vierten Rahmen.</p></figcaption></figure>
 </div>
 <div class="explainer-block" data-block="galerie/2" data-block-id="fd744a59" data-block-type="table" data-block-order="13">
-<div class="block-table" role="region" aria-label="Wie finde ich ein Element?" tabindex="0"><table><caption>Wie finde ich ein Element?</caption><thead><tr><th scope="col">Struktur</th><th scope="col">So findest du ein Element</th></tr></thead><tbody><tr><td>Baum</td><td>Von der Wurzel aus nach unten: Es gibt genau einen Weg.</td></tr><tr><td>Graph</td><td>Von einem Knoten aus den Kanten folgen und merken, wo du schon warst. Nimm den Weg mit den wenigsten Kanten.</td></tr><tr><td>Hypertext</td><td>Bei der Startseite beginnen und den Links in ihrer Richtung folgen.</td></tr><tr><td>Feld</td><td>Direkt über den Index, ohne Weg: feld[i].</td></tr></tbody></table></div>
+<div class="block-table-frame"><p class="block-table-more" aria-hidden="true" hidden>Die Tabelle geht weiter: seitlich wischen →</p><div class="block-table-view"><div class="block-table" role="region" aria-label="Wie finde ich ein Element?" tabindex="0"><table><caption>Wie finde ich ein Element?</caption><thead><tr><th scope="col">Struktur</th><th scope="col">So findest du ein Element</th></tr></thead><tbody><tr><td>Baum</td><td>Von der Wurzel aus nach unten: Es gibt genau einen Weg.</td></tr><tr><td>Graph</td><td>Von einem Knoten aus den Kanten folgen und merken, wo du schon warst. Nimm den Weg mit den wenigsten Kanten.</td></tr><tr><td>Hypertext</td><td>Bei der Startseite beginnen und den Links in ihrer Richtung folgen.</td></tr><tr><td>Feld</td><td>Direkt über den Index, ohne Weg: feld[i].</td></tr></tbody></table></div></div></div>
 </div>
 <div class="explainer-block" data-block="galerie/3" data-block-id="70b33dc3" data-block-type="text" data-block-order="14">
 <div class="block-text"><p>Rückblick: Im ersten Kapitel hast du Netze gebaut, in denen du Wegen folgst. In diesem Kapitel stehen die Daten
@@ -277,7 +279,7 @@ in einer Reihe, und der Index führt dich direkt zum Element.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"812dffc","page":{"title":"Durch alle Fächer gehen","order":7}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"19e221d","page":{"title":"Durch alle Fächer gehen","order":7}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

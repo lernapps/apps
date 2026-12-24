@@ -41,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/englisch/c/personalpronomen/
 
-Die englischen Pronomen noch einmal kurz, bevor Mr Hill den Zeitstrahl aufhängt.
+Die englischen Pronomen noch einmal kurz, bevor die Karten am Zeitstrahl hängen.
 
 ### Das solltest du schon können
 
@@ -58,17 +58,3 @@ Klassenzimmer-Poster · Die Pronomen:
 - they | sie (mehrere)
 
 Nicht sicher? Wiederhole es auf der [Seite zu den Personalpronomen](https://lernapps.net/apps/map/englisch/c/personalpronomen/) der Lernlandkarte.
-
-### Wer hängt die Karten auf?
-
-**Sophie** kommt aus Deutschland und wohnt bei der Familie Parker, mit **Ellie** und **Peter**. **Amir** ist ein Freund, **Mr Hill** der Englischlehrer.
-
-An der Wand hängen das **Klassenzimmer-Poster** (Wörter und Formen) und der **Schulkalender** (Zeitangaben und Geburtstage).
-
-### Der leere Zeitstrahl
-
-Mr Hill hängt einen langen Streifen an die Wand, den **Zeitstrahl**. Links liegt das, was früher war, rechts das, was später kommt. In der Mitte steht **now**, das heißt „jetzt“.
-
-Bild: Ein Zeitstrahl von links nach rechts. Links steht früher, rechts später, in der Mitte steht ein roter Strich mit now. Sonst ist der Strahl leer. Bildunterschrift: Der Strahl ist noch leer. Links früher, rechts später, in der Mitte now.
-
-Die Kinder hängen jetzt Karten auf. Jede englische Zeitform bekommt ein eigenes Zeichen, das du Seite für Seite kennenlernst.

@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-DDAyjs91.js"></script>
+    <script type="module" crossorigin src="../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../assets/index-BwO9kFvM.css">
+    <link rel="stylesheet" crossorigin href="../../assets/index-BzMyfTGG.css">
     <title>Kanten mit Richtung – Netze und Reihen von Daten</title>
     <meta name="description" content="Der gerichtete Graph: verlinkte Seiten als Knoten, Verweise als Pfeile. Wege folgen der Richtung der Pfeile." />
     <meta name="lernapps-archetype" content="explainer" />
     <link rel="alternate" hreflang="de" href="../../netze/pfeile/" />
     <link rel="alternate" hreflang="en" href="../../en/netze/pfeile/" />
-    <script type="module" crossorigin src="../../assets/islands-CzGt_1pC.js"></script>
+    <script type="module" crossorigin src="../../assets/islands-igDYvJTU.js"></script>
   </head>
   <body>
     <div class="explainer-progress" role="progressbar" aria-valuenow="3" aria-valuemin="1" aria-valuemax="8" aria-label="Seite 3 von 8"><span class="explainer-progress-fill" style="width: 38%"></span></div>
@@ -46,6 +46,7 @@
 <script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧netze/pfeile/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-datenstrukturen","page":{"id":"pfeile","title":"Kanten mit Richtung","exercises":[{"id":"selin-zu-mia","section":"einstieg","numbered":false},{"id":"pfeile-lesen","section":"idee","numbered":false},{"id":"linknetz-bauen","section":"bauen","numbered":true},{"id":"pfeile-zu-selin","section":"uebung","numbered":false},{"id":"alle-erreichen","section":"uebung","numbered":false},{"id":"zurueck-zu-jona","section":"uebung","numbered":false}],"sections":["einstieg","idee","bauen","uebung"]},"tutor":"netze/pfeile/tutor/","markdown":"netze/pfeile/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
+
 
 <nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Kommt Selin zu Mia?</a></li><li><a href="#idee">Pfeile statt Linien</a></li><li><a href="#bauen">Ein Linknetz am Rechner</a></li><li><a href="#uebung">Übung</a></li></ol></nav>
 <section class="explainer-section">
@@ -208,18 +209,18 @@ die Seite, zu der er führt. Der Pfeil zeigt vom ersten zum zweiten Namen.</p></
 <fieldset>
 <legend class="question-text">Von welcher Seite aus erreichst du über Links alle anderen Seiten?</legend>
 <div class="question-material"><figure class="block-figure"><div class="block-image-credit block-image-fill"><img src="../../images/pfeile.svg" alt="Vier Kästchen: Mia, Selin, Jona und Tom. Pfeile führen von Mia zu Selin, von Selin zu Jona, von Jona zu Selin und von Jona zu Tom." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung, Oliver Jägle. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung, Oliver Jägle. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Die Links zwischen den Seiten der Kinder.</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-alle-erreichen" value="3"> <span>Tom</span></label>
+<label class="question-option"><input type="radio" name="frage-alle-erreichen" value="2"> <span>Selin</span></label>
 <label class="question-option"><input type="radio" name="frage-alle-erreichen" value="0"> <span>Mia</span></label>
 <label class="question-option"><input type="radio" name="frage-alle-erreichen" value="1"> <span>Jona</span></label>
-<label class="question-option"><input type="radio" name="frage-alle-erreichen" value="2"> <span>Selin</span></label>
-<label class="question-option"><input type="radio" name="frage-alle-erreichen" value="3"> <span>Tom</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Tom</strong></p><p>Auf Toms Seite steht noch kein Link. Von dort kommst du nirgendwohin.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Selin</strong></p><p>Von Selin kommst du über Jona zu Tom, aber nicht zu Mia.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Mia</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Mia → Selin → Jona → Tom: So kommst du zu allen drei anderen Seiten.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Jona</strong></p><p>Von Jona kommst du zu Selin und Tom, aber kein Pfeil führt zu Mia.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Selin</strong></p><p>Von Selin kommst du über Jona zu Tom, aber nicht zu Mia.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Tom</strong></p><p>Auf Toms Seite steht noch kein Link. Von dort kommst du nirgendwohin.</p></li>
 </ul>
 <p class="question-explanation">Nur von Mia aus führt für jede andere Seite ein Weg in Pfeilrichtung dorthin.</p>
 </div>
@@ -228,10 +229,10 @@ die Seite, zu der er führt. Der Pfeil zeigt vom ersten zum zweiten Namen.</p></
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Tom</strong></p><p>Auf Toms Seite steht noch kein Link. Von dort kommst du nirgendwohin.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Selin</strong></p><p>Von Selin kommst du über Jona zu Tom, aber nicht zu Mia.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Mia</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Mia → Selin → Jona → Tom: So kommst du zu allen drei anderen Seiten.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Jona</strong></p><p>Von Jona kommst du zu Selin und Tom, aber kein Pfeil führt zu Mia.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Selin</strong></p><p>Von Selin kommst du über Jona zu Tom, aber nicht zu Mia.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Tom</strong></p><p>Auf Toms Seite steht noch kein Link. Von dort kommst du nirgendwohin.</p></li>
 </ul>
 <p class="question-explanation">Nur von Mia aus führt für jede andere Seite ein Weg in Pfeilrichtung dorthin.</p>
 </details>
@@ -246,18 +247,18 @@ die Seite, zu der er führt. Der Pfeil zeigt vom ersten zum zweiten Namen.</p></
 <fieldset>
 <legend class="question-text">Tom setzt einen neuen Link. Mit welchen Links käme man danach von Toms Seite zu Jonas Seite? Mehrere sind richtig.</legend>
 <div class="question-material"><figure class="block-figure"><div class="block-image-credit block-image-fill"><img src="../../images/pfeile.svg" alt="Vier Kästchen: Mia, Selin, Jona und Tom. Pfeile führen von Mia zu Selin, von Selin zu Jona, von Jona zu Selin und von Jona zu Tom." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung, Oliver Jägle. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung, Oliver Jägle. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Die Links zwischen den Seiten der Kinder.</p></figcaption></figure></div>
-<label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="0"> <span>ein Link von Tom zu Jona</span></label>
-<label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="1"> <span>ein Link von Tom zu Selin</span></label>
-<label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="2"> <span>ein Link von Jona zu Tom</span></label>
 <label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="3"> <span>ein Link von Selin zu Tom</span></label>
+<label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="2"> <span>ein Link von Jona zu Tom</span></label>
+<label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="1"> <span>ein Link von Tom zu Selin</span></label>
+<label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="0"> <span>ein Link von Tom zu Jona</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>ein Link von Tom zu Jona</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Der neue Pfeil Tom → Jona führt direkt zu Jona.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>ein Link von Tom zu Selin</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Tom → Selin, dann Selin → Jona. Das ist ein Weg der Länge 2.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>ein Link von Jona zu Tom</strong></p><p>Diesen Link gibt es schon. Er führt von Jona zu Tom, nicht zurück.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>ein Link von Selin zu Tom</strong></p><p>Dieser Pfeil zeigt auf Tom. Von Toms Seite kämst du damit immer noch nicht weg.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>ein Link von Jona zu Tom</strong></p><p>Diesen Link gibt es schon. Er führt von Jona zu Tom, nicht zurück.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>ein Link von Tom zu Selin</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Tom → Selin, dann Selin → Jona. Das ist ein Weg der Länge 2.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>ein Link von Tom zu Jona</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Der neue Pfeil Tom → Jona führt direkt zu Jona.</p></li>
 </ul>
 <p class="question-explanation">Ein Weg von Tom aus braucht einen Pfeil, der bei Tom beginnt. Er kann direkt zu Jona führen oder über Selin.</p>
 </div>
@@ -266,10 +267,10 @@ die Seite, zu der er führt. Der Pfeil zeigt vom ersten zum zweiten Namen.</p></
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>ein Link von Tom zu Jona</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Der neue Pfeil Tom → Jona führt direkt zu Jona.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>ein Link von Tom zu Selin</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Tom → Selin, dann Selin → Jona. Das ist ein Weg der Länge 2.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>ein Link von Jona zu Tom</strong></p><p>Diesen Link gibt es schon. Er führt von Jona zu Tom, nicht zurück.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>ein Link von Selin zu Tom</strong></p><p>Dieser Pfeil zeigt auf Tom. Von Toms Seite kämst du damit immer noch nicht weg.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>ein Link von Jona zu Tom</strong></p><p>Diesen Link gibt es schon. Er führt von Jona zu Tom, nicht zurück.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>ein Link von Tom zu Selin</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Tom → Selin, dann Selin → Jona. Das ist ein Weg der Länge 2.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>ein Link von Tom zu Jona</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Der neue Pfeil Tom → Jona führt direkt zu Jona.</p></li>
 </ul>
 <p class="question-explanation">Ein Weg von Tom aus braucht einen Pfeil, der bei Tom beginnt. Er kann direkt zu Jona führen oder über Selin.</p>
 </details>
@@ -321,7 +322,7 @@ die Seite, zu der er führt. Der Pfeil zeigt vom ersten zum zweiten Namen.</p></
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"812dffc","page":{"title":"Kanten mit Richtung","order":2}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"19e221d","page":{"title":"Kanten mit Richtung","order":2}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

@@ -47,7 +47,7 @@ Bild: Jona und Mia stehen links, Selin rechts. In der Mitte steht ein blauer Sto
 
 Die Klasse 6b probiert es zuerst selbst aus, ohne Computer. Mia leitet das
 Spiel. Sie legt sechs Tierkarten in einen Stoffbeutel, den **Trainingsbeutel**. Auf jeder Karte steht, ob
-das Tier ein Hund oder eine Katze ist.
+das Tier ein Hund oder eine Katze ist. Die Tiere haben deutsche Namen, zum Beispiel Krümel.
 
 Hier findest du selbst eine Regel aus Beispielen und testest sie.
 

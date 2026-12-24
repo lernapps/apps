@@ -56,8 +56,12 @@
 <p>Here you play Mia. Press “coin” or “button”. The note in the box shows what Jona remembers right now. The drawer at the bottom shows what comes out. Press the button once at €1 and once at €2. Also try a third coin.</p>
 <p>Interactive: A cardboard juice machine with Jona&#39;s note. At the start it says “€0 paid”. What happens: - Coin at €0 or €1: Jona keeps it and remembers €1 more. - Coin at €2: the coin comes back. - Button at €0 or €1: nothing happens. - Button at €2: a juice drops out, and afterwards Jona remembers “€0 paid”. With JavaScript you press “coin” and “button” yourself.</p>
 <h3>What the machine remembers</h3>
-<p>The same button twice: once nothing comes out, once a juice. The difference is on Jona&#39;s note. The IPO picture shows what goes in and what comes out. If you look at the device as an <strong>automaton</strong> (a machine that remembers), what it remembers right now counts too. That is called its <strong>state</strong>. An input can change the state: after a coin, the note says €1 more.</p>
+<p>The same button twice: once nothing comes out, once a juice. The difference is on Jona&#39;s note. If you look at the device as an <strong>automaton</strong> (a machine that remembers), what it remembers right now counts. That is called its <strong>state</strong>. An input can change the state: after a coin, the note says €1 more.</p>
+<p>Interactive: The IPO picture of the juice machine: three boxes with arrows. Box I “Input” (blue): put in a coin, press the button. Box P “Process” (green): Jona checks whether there is enough money. Box O “Output” (orange): juice drops out. A dashed drawer is attached to the box Process: “storage: keeps things”, with the question “How much money is inside already?”.</p>
+<p>The IPO picture shows the way from input to output. It does not tell you whether a juice really comes out. For that it only has the box “storage”: how much money is inside already?</p>
 <ul>
+<li><p>Exercise <code>eva-was-fehlt</code> (below)</p>
+</li>
 <li><p><strong>automaton</strong>: An automaton (plural automata) reacts to inputs and remembers something as it does. What it does depends on the input and on what it has remembered.</p>
 </li>
 <li><p><strong>state</strong>: The state is what a machine remembers right now, for example “€1 paid”.</p>
@@ -103,6 +107,20 @@
 <li>Solution: Only €1 is in the machine.</li>
 <li>Explanation: The machine only gives a juice when €2 is inside. Mia has to put in one more coin.</li>
 <li>Link: <a href="../?via=tutor#kein-saft">../?via=tutor#kein-saft</a></li>
+</ul>
+<h3>Exercise eva-was-fehlt</h3>
+<ul>
+<li>Task: Mia presses the button. What does the IPO picture tell you about whether a juice comes out?</li>
+<li>Answer format: choose one answer</li>
+<li>Choices (✓ right, ✗ wrong, with the app&#39;s message):<ul>
+<li>✓ It depends on the money already inside. – The IPO picture only shows the way. Whether juice comes out depends on what was put in before.</li>
+<li>✗ A juice always comes out. – Without enough money the machine gives no juice, even when the button is pressed.</li>
+<li>✗ A juice never comes out. – When there is enough money inside, the button brings a juice.</li>
+</ul>
+</li>
+<li>Solution: It depends on the money already inside.</li>
+<li>Explanation: The same button can bring a juice one time and nothing another time. What makes the difference is the state.</li>
+<li>Link: <a href="../?via=tutor#eva-was-fehlt">../?via=tutor#eva-was-fehlt</a></li>
 </ul>
 <h3>Exercise immer-gleich</h3>
 <ul>

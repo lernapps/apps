@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-DDAyjs91.js"></script>
+    <script type="module" crossorigin src="../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../assets/index-BwO9kFvM.css">
+    <link rel="stylesheet" crossorigin href="../../assets/index-BzMyfTGG.css">
     <title>Ein Graph aus Seiten – Netze und Reihen von Daten</title>
     <meta name="description" content="Der Hypertext: Seiten und Verweise, Startseite und Linktext, Klickwege. Anders lesen als im Buch." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -45,6 +45,7 @@
 <script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧netze/hypertext/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-datenstrukturen","page":{"id":"hypertext","title":"Ein Graph aus Seiten","exercises":[{"id":"klicks-schwimmbad","section":"einstieg","numbered":false},{"id":"teile-hypertext","section":"uebung","numbered":false},{"id":"klickweg","section":"uebung","numbered":false},{"id":"link-zurueck","section":"uebung","numbered":false},{"id":"buch-oder-hypertext","section":"uebung","numbered":false}],"sections":["einstieg","idee","uebung"]},"tutor":"netze/hypertext/tutor/","markdown":"netze/hypertext/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
+
 
 <nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Wie viele Klicks bis zum Schwimmbad?</a></li><li><a href="#idee">Seiten und Links</a></li><li><a href="#uebung">Übung</a></li></ol></nav>
 <section class="explainer-section">
@@ -147,12 +148,13 @@
 <fieldset>
 <legend class="question-text">Tom will von der Startseite zur Bücherei. Bringe die Seiten in die Reihenfolge, in der er sie öffnet.</legend>
 <div class="question-material"><figure class="block-figure"><div class="block-image-credit block-image-fill"><img src="../../images/stadtfuehrer-de.svg" alt="Fünf Kästchen, in der Mitte die Startseite. Pfeile führen von der Startseite zu Schule und Bus, von Schule zu Bücherei, von Bus zu Schwimmbad, von Bücherei und Schwimmbad zur Startseite." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: eigene Zeichnung, Oliver Jägle. Lizenz: CC-BY-4.0." aria-label="Quelle: eigene Zeichnung, Oliver Jägle. Lizenz: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Mias Plan des Stadtführers.</p></figcaption></figure></div>
-<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
-<ul class="question-pairs">
-<li><label><span>Bücherei</span> <select name="frage-klickweg-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option></select></label></li>
-<li><label><span>Startseite</span> <select name="frage-klickweg-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option></select></label></li>
-<li><label><span>Schule</span> <select name="frage-klickweg-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option></select></label></li>
-</ul>
+<p class="question-hint">Bringe die Einträge in die richtige Reihenfolge. <span class="question-order-how" hidden>Ziehe am Griff ⠿ oder nutze die Pfeile.</span></p>
+<ol class="question-order">
+<li data-item="2"><button type="button" class="question-handle" aria-label="Bücherei verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">Bücherei</span><button type="button" class="question-move" data-move="-1" aria-label="Bücherei nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Bücherei nach unten" hidden>▼</button></li>
+<li data-item="0"><button type="button" class="question-handle" aria-label="Startseite verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">Startseite</span><button type="button" class="question-move" data-move="-1" aria-label="Startseite nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Startseite nach unten" hidden>▼</button></li>
+<li data-item="1"><button type="button" class="question-handle" aria-label="Schule verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">Schule</span><button type="button" class="question-move" data-move="-1" aria-label="Schule nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Schule nach unten" hidden>▼</button></li>
+</ol>
+<p class="question-order-status question-sr" role="status"></p>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
@@ -274,7 +276,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"812dffc","page":{"title":"Ein Graph aus Seiten","order":3}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"19e221d","page":{"title":"Ein Graph aus Seiten","order":3}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

@@ -53,6 +53,20 @@ Auf dieser Seite lernst du Chancen und Risiken von KI kennen und urteilst, wie J
 
 - Aufgabe `was-lernt-jona` (unten)
 
+### Jonas Smartphone und der Trainingsbeutel
+
+Bild: Links Jona mit einem Smartphone in der Hand. Rechts ein Stoffbeutel, aus dem zwei Tierkarten ragen. Bildunterschrift: Jona mit dem Smartphone und daneben der Trainingsbeutel. Beschriftungen: A Smartphone, B Trainingsbeutel
+
+Jonas Smartphone ist ein **Informatiksystem**: In
+ihm arbeitet ein Computer nach Programmen. Manche Programme darin nutzen **KI**, etwa die Foto-App, die
+Tiere erkennt.
+
+So eine KI hat aus vielen Beispielen gelernt. Stell dir einen Stoffbeutel voller Tierkarten vor, den
+**Trainingsbeutel**. Auf jeder Karte steht, ob ein Hund oder eine Katze darauf ist. Die Maschine findet
+Muster in diesen Beispielen. Darum gilt: **Was in den Beutel kommt, bestimmt, was herauskommt.**
+
+- Aufgabe `nur-katzen` (unten)
+
 ### Chancen und Risiken
 
 Eine Chat-KI hat aus sehr vielen Beispieltexten gelernt, wie beim Trainingsbeutel. Sie findet Muster darin und schreibt so neue
@@ -106,6 +120,18 @@ die dazu passt. Solche Fälle triffst du jeden Tag. Erklär einem Erwachsenen zu
 - Lösung: fast nichts
 - Erklärung: Hausaufgaben sind zum Üben da. Wer alles die KI machen lässt, übt selbst nicht.
 - Link: [../?via=tutor#was-lernt-jona](../?via=tutor#was-lernt-jona)
+
+### Aufgabe nur-katzen
+
+- Aufgabe: Im Trainingsbeutel sind nur Karten mit Katzen. Was passiert, wenn die Maschine einen Hund sieht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Sie nennt ihn wahrscheinlich eine Katze. – Sie kennt nur Katzen als Beispiele. Etwas anderes kann sie nicht sagen.
+  - ✗ Sie erkennt ihn als Hund. – Dafür bräuchte sie Hunde als Beispiele im Beutel. Es sind aber nur Katzen drin.
+  - ✗ Sie fragt einen Menschen, was das ist. – Die Maschine fragt nicht von selbst. Sie antwortet mit dem, was sie aus den Beispielen gelernt hat.
+- Lösung: Sie nennt ihn wahrscheinlich eine Katze.
+- Erklärung: Was in den Beutel kommt, bestimmt, was herauskommt. Mit nur Katzen als Beispielen sagt die Maschine immer „Katze“.
+- Link: [../?via=tutor#nur-katzen](../?via=tutor#nur-katzen)
 
 ### Aufgabe was-jona-tun-soll
 

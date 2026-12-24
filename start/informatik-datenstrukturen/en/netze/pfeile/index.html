@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-DDAyjs91.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../../assets/index-BwO9kFvM.css">
+    <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>Edges with a direction – Networks and rows of data</title>
     <meta name="description" content="The directed graph: linked pages as nodes, links as arrows. Paths follow the direction of the arrows." />
     <meta name="lernapps-archetype" content="explainer" />
     <link rel="alternate" hreflang="de" href="../../../netze/pfeile/" />
     <link rel="alternate" hreflang="en" href="../../../en/netze/pfeile/" />
-    <script type="module" crossorigin src="../../../assets/islands-CzGt_1pC.js"></script>
+    <script type="module" crossorigin src="../../../assets/islands-igDYvJTU.js"></script>
   </head>
   <body>
     <div class="explainer-progress" role="progressbar" aria-valuenow="3" aria-valuemin="1" aria-valuemax="8" aria-label="Page 3 of 8"><span class="explainer-progress-fill" style="width: 38%"></span></div>
@@ -46,6 +46,7 @@
 <script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧netze/pfeile/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-datenstrukturen","page":{"id":"pfeile","title":"Edges with a direction","exercises":[{"id":"selin-zu-mia","section":"einstieg","numbered":false},{"id":"pfeile-lesen","section":"idee","numbered":false},{"id":"linknetz-bauen","section":"bauen","numbered":true},{"id":"pfeile-zu-selin","section":"uebung","numbered":false},{"id":"alle-erreichen","section":"uebung","numbered":false},{"id":"zurueck-zu-jona","section":"uebung","numbered":false}],"sections":["einstieg","idee","bauen","uebung"]},"tutor":"netze/pfeile/tutor/","markdown":"netze/pfeile/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
 </div>
 </div>
+
 
 <nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">Can Selin get to Mia?</a></li><li><a href="#idee">Arrows instead of lines</a></li><li><a href="#bauen">A network of links on the computer</a></li><li><a href="#uebung">Practice</a></li></ol></nav>
 <section class="explainer-section">
@@ -208,18 +209,18 @@ arrow points from the first name to the second.</p></div>
 <fieldset>
 <legend class="question-text">From which page can you reach all the other pages by following links?</legend>
 <div class="question-material"><figure class="block-figure"><div class="block-image-credit block-image-fill"><img src="../../../images/pfeile.svg" alt="Four boxes: Mia, Selin, Jona and Tom. Arrows lead from Mia to Selin, from Selin to Jona, from Jona to Selin and from Jona to Tom." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0." aria-label="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>The links between the children&#39;s pages.</p></figcaption></figure></div>
+<label class="question-option"><input type="radio" name="frage-alle-erreichen" value="3"> <span>Tom</span></label>
+<label class="question-option"><input type="radio" name="frage-alle-erreichen" value="2"> <span>Selin</span></label>
 <label class="question-option"><input type="radio" name="frage-alle-erreichen" value="0"> <span>Mia</span></label>
 <label class="question-option"><input type="radio" name="frage-alle-erreichen" value="1"> <span>Jona</span></label>
-<label class="question-option"><input type="radio" name="frage-alle-erreichen" value="2"> <span>Selin</span></label>
-<label class="question-option"><input type="radio" name="frage-alle-erreichen" value="3"> <span>Tom</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Tom</strong></p><p>Tom's page has no link yet. From there you cannot get anywhere.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Selin</strong></p><p>From Selin you get to Tom via Jona, but not to Mia.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Mia</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Mia → Selin → Jona → Tom: that way you get to all three other pages.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Jona</strong></p><p>From Jona you get to Selin and Tom, but no arrow leads to Mia.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Selin</strong></p><p>From Selin you get to Tom via Jona, but not to Mia.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Tom</strong></p><p>Tom's page has no link yet. From there you cannot get anywhere.</p></li>
 </ul>
 <p class="question-explanation">Only from Mia does a path in the direction of the arrows lead to every other page.</p>
 </div>
@@ -228,10 +229,10 @@ arrow points from the first name to the second.</p></div>
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Tom</strong></p><p>Tom's page has no link yet. From there you cannot get anywhere.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Selin</strong></p><p>From Selin you get to Tom via Jona, but not to Mia.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Mia</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Mia → Selin → Jona → Tom: that way you get to all three other pages.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Jona</strong></p><p>From Jona you get to Selin and Tom, but no arrow leads to Mia.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Selin</strong></p><p>From Selin you get to Tom via Jona, but not to Mia.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Tom</strong></p><p>Tom's page has no link yet. From there you cannot get anywhere.</p></li>
 </ul>
 <p class="question-explanation">Only from Mia does a path in the direction of the arrows lead to every other page.</p>
 </details>
@@ -246,18 +247,18 @@ arrow points from the first name to the second.</p></div>
 <fieldset>
 <legend class="question-text">Tom adds a new link. Which links would then get you from Tom's page to Jona's page? More than one is right.</legend>
 <div class="question-material"><figure class="block-figure"><div class="block-image-credit block-image-fill"><img src="../../../images/pfeile.svg" alt="Four boxes: Mia, Selin, Jona and Tom. Arrows lead from Mia to Selin, from Selin to Jona, from Jona to Selin and from Jona to Tom." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0." aria-label="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>The links between the children&#39;s pages.</p></figcaption></figure></div>
-<label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="0"> <span>a link from Tom to Jona</span></label>
-<label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="1"> <span>a link from Tom to Selin</span></label>
-<label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="2"> <span>a link from Jona to Tom</span></label>
 <label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="3"> <span>a link from Selin to Tom</span></label>
+<label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="2"> <span>a link from Jona to Tom</span></label>
+<label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="1"> <span>a link from Tom to Selin</span></label>
+<label class="question-option"><input type="checkbox" name="frage-zurueck-zu-jona" value="0"> <span>a link from Tom to Jona</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>a link from Tom to Jona</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The new arrow Tom → Jona leads straight to Jona.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>a link from Tom to Selin</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Tom → Selin, then Selin → Jona. That is a path of length 2.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>a link from Jona to Tom</strong></p><p>This link already exists. It leads from Jona to Tom, not back.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>a link from Selin to Tom</strong></p><p>This arrow points to Tom. You still could not leave Tom's page with it.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>a link from Jona to Tom</strong></p><p>This link already exists. It leads from Jona to Tom, not back.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>a link from Tom to Selin</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Tom → Selin, then Selin → Jona. That is a path of length 2.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>a link from Tom to Jona</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The new arrow Tom → Jona leads straight to Jona.</p></li>
 </ul>
 <p class="question-explanation">A path from Tom needs an arrow that starts at Tom. It can lead straight to Jona or go via Selin.</p>
 </div>
@@ -266,10 +267,10 @@ arrow points from the first name to the second.</p></div>
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>a link from Tom to Jona</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The new arrow Tom → Jona leads straight to Jona.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>a link from Tom to Selin</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Tom → Selin, then Selin → Jona. That is a path of length 2.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>a link from Jona to Tom</strong></p><p>This link already exists. It leads from Jona to Tom, not back.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>a link from Selin to Tom</strong></p><p>This arrow points to Tom. You still could not leave Tom's page with it.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>a link from Jona to Tom</strong></p><p>This link already exists. It leads from Jona to Tom, not back.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>a link from Tom to Selin</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Tom → Selin, then Selin → Jona. That is a path of length 2.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>a link from Tom to Jona</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The new arrow Tom → Jona leads straight to Jona.</p></li>
 </ul>
 <p class="question-explanation">A path from Tom needs an arrow that starts at Tom. It can lead straight to Jona or go via Selin.</p>
 </details>
@@ -321,7 +322,7 @@ arrow points from the first name to the second.</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"812dffc","page":{"title":"Edges with a direction","order":2}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"19e221d","page":{"title":"Edges with a direction","order":2}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

@@ -56,8 +56,12 @@
 <p>Hier spielst du Mia. Drück „Münze“ oder „Knopf“. Auf dem Zettel im Karton steht, was Jona sich gerade merkt. Im Fach unten erscheint, was herauskommt. Drück den Knopf einmal bei 1 € und einmal bei 2 €. Wirf auch einmal eine dritte Münze ein.</p>
 <p>Interaktiv: Ein Karton-Saftautomat mit Jonas Zettel. Am Anfang steht darauf „0 € drin“. Was passiert: - Münze bei 0 € oder 1 €: Jona behält sie und merkt sich 1 € mehr. - Münze bei 2 €: Die Münze kommt zurück. - Knopf bei 0 € oder 1 €: Nichts passiert. - Knopf bei 2 €: Ein Saft fällt heraus, danach merkt sich Jona „0 € drin“. Mit JavaScript drückst du selbst „Münze“ und „Knopf“.</p>
 <h3>Was sich der Automat merkt</h3>
-<p>Zweimal derselbe Knopf: einmal kommt nichts, einmal ein Saft. Der Unterschied steht auf Jonas Zettel. Das EVA-Bild zeigt, was hineinkommt und was herauskommt. Schaust du das Gerät als <strong>Automat</strong> an, zählt auch, was es sich gerade merkt. Das heißt sein <strong>Zustand</strong>. Bei einer Eingabe kann sich der Zustand ändern: Nach einer Münze steht auf dem Zettel 1 € mehr.</p>
+<p>Zweimal derselbe Knopf: einmal kommt nichts, einmal ein Saft. Der Unterschied steht auf Jonas Zettel. Schaust du das Gerät als <strong>Automat</strong> an, zählt, was es sich gerade merkt. Das heißt sein <strong>Zustand</strong>. Bei einer Eingabe kann sich der Zustand ändern: Nach einer Münze steht auf dem Zettel 1 € mehr.</p>
+<p>Interaktiv: Das EVA-Bild des Saftautomaten: drei Kästen mit Pfeilen. Kasten E „Eingabe“ (blau): Münze einwerfen, Knopf drücken. Kasten V „Verarbeitung“ (grün): Jona prüft, ob das Geld reicht. Kasten A „Ausgabe“ (orange): Saft fällt heraus. An den Kasten Verarbeitung ist eine gestrichelte Schublade angehängt: „Speicher – hebt auf“, mit der Frage „Wie viel Geld ist schon drin?“.</p>
+<p>Das EVA-Bild zeigt den Weg von der Eingabe zur Ausgabe. Ob wirklich ein Saft kommt, sagt es nicht. Dafür hat es nur den Kasten „Speicher“: Wie viel Geld ist schon drin?</p>
 <ul>
+<li><p>Aufgabe <code>eva-was-fehlt</code> (unten)</p>
+</li>
 <li><p><strong>Automat</strong>: Ein Automat reagiert auf Eingaben und merkt sich dabei etwas. Was er tut, hängt von der Eingabe und von dem ab, was er sich gemerkt hat.</p>
 </li>
 <li><p><strong>Zustand</strong>: Der Zustand ist das, was sich ein Automat gerade merkt, zum Beispiel „1 € drin“.</p>
@@ -103,6 +107,20 @@
 <li>Lösung: Es ist erst 1 € im Automaten.</li>
 <li>Erklärung: Der Automat gibt erst einen Saft, wenn 2 € drin sind. Mia muss noch eine Münze einwerfen.</li>
 <li>Link: <a href="../?via=tutor#kein-saft">../?via=tutor#kein-saft</a></li>
+</ul>
+<h3>Aufgabe eva-was-fehlt</h3>
+<ul>
+<li>Aufgabe: Mia drückt den Knopf. Was sagt dir das EVA-Bild darüber, ob ein Saft herauskommt?</li>
+<li>Antwortformat: eine Antwort wählen</li>
+<li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
+<li>✓ Das hängt vom Geld ab, das schon drin ist. – Das EVA-Bild zeigt nur den Weg. Ob Saft kommt, hängt davon ab, was vorher eingeworfen wurde.</li>
+<li>✗ Es kommt immer ein Saft. – Ohne genug Geld gibt der Automat keinen Saft, auch wenn der Knopf gedrückt wird.</li>
+<li>✗ Es kommt nie ein Saft. – Wenn genug Geld drin ist, bringt der Knopf einen Saft.</li>
+</ul>
+</li>
+<li>Lösung: Das hängt vom Geld ab, das schon drin ist.</li>
+<li>Erklärung: Derselbe Knopf kann einmal Saft bringen und einmal nicht. Was den Unterschied macht, ist der Zustand.</li>
+<li>Link: <a href="../?via=tutor#eva-was-fehlt">../?via=tutor#eva-was-fehlt</a></li>
 </ul>
 <h3>Aufgabe immer-gleich</h3>
 <ul>

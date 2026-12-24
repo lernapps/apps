@@ -41,45 +41,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/informatik/c/baum/
 
-Kurz wiederholt: der Baum als Datenstruktur mit Wurzel, Knoten, Kanten und Blättern. Der Anfang der Galerie der Datenstrukturen.
+Kurz wiederholt: der Baum als Datenstruktur mit Wurzel, Knoten, Kanten und Blättern.
 
 ### Kannst du das schon?
 
-**Merke: Klassenchat 7b**
-
-**Jona:** Schaut mal, was ich gefunden habe: Frau Bergs Zimmerplan vom Seeberg, letztes Jahr in der 6b!
-
-**Mia:** Haha, der Baum! Zimmer 22, Selin und ich.
-
-**Selin:** Den brauchen wir bestimmt noch.
-
-Jona, Selin und Mia sind 12 und gehen in die Klasse 7b. Frau Berg ist ihre Klassenlehrerin. Letztes Jahr,
-in der 6b, war die Klasse auf Klassenfahrt am Seeberg. In diesem Kapitel baust du Netze. Sie beginnen beim
-Baum. Prüfe dich kurz selbst:
+In diesem Kapitel baust du Netze. Sie beginnen beim Baum. Prüfe dich kurz selbst:
 
 - **Baum als Datenstruktur:** Ich kann hierarchische Informationen als Baum mit Wurzel, Knoten, Kanten und
   Blättern darstellen.
 
-### Der Zimmerbaum vom Seeberg
-
-Bild: Ein Baum. Oben steht 6b. Drei Linien führen nach unten zu den Zimmern 13, 22 und 9. Unter Zimmer 13 stehen Jona und Tom, unter 22 Selin und Mia, unter 9 Ben und Ali. Die Kästchen ganz unten haben einen gestrichelten Rand. Bildunterschrift: Frau Bergs Zimmerplan als Baum. Die Zahlen 1 bis 4 zeigen die Teile des Baums. Beschriftungen: 1 Wurzel: der oberste Knoten, hellblau, 2 Kante: eine Linie zwischen zwei Knoten, 3 Knoten: ein Kästchen im Baum, 4 Blatt: ein Knoten ohne Knoten darunter, gestrichelt
+### Ein Baum als Beispiel
 
 Jeder Knoten außer der Wurzel hängt an genau einem Knoten darüber. Darum führt von der Wurzel genau **ein**
 Weg zu jedem Knoten, und ein Baum hat immer eine Kante weniger als Knoten.
 
 - Aufgabe `weg-zu-mia` (unten)
 
-### Die Galerie beginnt
-
-Bild: Vier Bilderrahmen. Im ersten ein kleiner Baum mit hellblauer Wurzel und gestrichelten Blättern. Die anderen drei Rahmen sind leer, mit einem Fragezeichen. Bildunterschrift: Die Galerie der Datenstrukturen. Der Baum hängt schon, die leeren Rahmen füllst du in dieser App.
-
-Zu jeder Struktur der Galerie fragst du: **Wie finde ich ein Element?** Im Baum ist das leicht: Du gehst von
-der Wurzel aus nach unten, es gibt nur einen Weg. Aber was ist, wenn ein Weg im Kreis zurückführt? Das zeigt
-dir der Busplan auf der nächsten Seite.
-
 ### Aufgabe weg-zu-mia
 
-- Aufgabe: Wie viele Wege führen im Zimmerbaum von der Wurzel 6b zu Mia?
+- Aufgabe: Frau Bergs Zimmerbaum: Unter der Wurzel 6b hängen die Zimmer 13, 22 und 9. Unter Zimmer 22 hängen Selin und Mia. Wie viele Wege führen von der Wurzel 6b zu Mia?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ genau einer – Von 6b zu Zimmer 22, von dort zu Mia. Einen anderen Weg gibt es nicht.

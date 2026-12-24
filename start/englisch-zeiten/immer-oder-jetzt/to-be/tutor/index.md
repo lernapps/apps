@@ -45,6 +45,10 @@ Sophie hängt die ersten Karten an den Zeitstrahl. Du lernst am, is und are für
 
 ### Wer ist wer am Zeitstrahl?
 
+Mr Hill hängt einen langen Streifen an die Wand, den **Zeitstrahl**. Links liegt das, was früher war, rechts das, was später kommt. In der Mitte steht **now**, das heißt „jetzt“. Die Kinder hängen Karten auf, und jede englische Zeitform bekommt ein eigenes Zeichen.
+
+Bild: Ein Zeitstrahl von links nach rechts. Links steht früher, rechts später, in der Mitte steht ein roter Strich mit now. Sonst ist der Strahl leer. Bildunterschrift: Der Strahl ist noch leer. Links früher, rechts später, in der Mitte now.
+
 Bild: Sophie, Ellie, Amir und Peter stehen im Klassenzimmer. In einer Sprechblase über Sophie steht „I am Sophie. I am eleven.“. Bildunterschrift: Sophie spricht.
 
 Sophie hängt die erste Karte an den Zeitstrahl: „I am Sophie. I am eleven.“ Eleven ist die Zahl elf. Jede Karte sagt, wer jemand ist.

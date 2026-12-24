@@ -45,7 +45,7 @@ Drei Dinge aus früheren Klassen, die du für Dreisatz und Maßstab brauchst: Re
 
 ### Das brauchst du für dieses Kapitel
 
-Mia, Ben, Elif und Jonas (alle 12 Jahre alt) planen mit ihrer Klasse eine Klassenfahrt in eine Jugendherberge. Jonas kauft Postkarten, Elif liest einen Stadtplan. Wenn du dabei mitrechnen willst, musst du drei Dinge sicher können. Zwei Übungen zeigen dir am Ende, ob es klappt.
+Wenn du bei Dreisatz und Maßstab mitrechnen willst, musst du drei Dinge sicher können. Zwei Übungen zeigen dir am Ende, ob es klappt.
 
 ### Vorrangregeln und Rechengesetze
 

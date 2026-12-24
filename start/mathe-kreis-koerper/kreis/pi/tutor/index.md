@@ -43,6 +43,8 @@ Der Umfang eines Kreises ist immer gleich oft so lang wie sein Durchmesser. Du s
 
 ### Wie oft passt der Durchmesser in den Umfang?
 
+- **Radius und Durchmesser**: Beim Kreis ist der Radius $r$ der Abstand vom Mittelpunkt zum Rand. Der Durchmesser $d$ geht durch den Mittelpunkt von Rand zu Rand und ist doppelt so lang: $d = 2 \cdot r$. Ein Kreis mit $r = 3$ cm hat $d = 6$ cm.
+
 Wenn du wissen willst, wie lang der Rand eines Kreises ist, musst du ihn nicht abrollen und messen. Zwischen Rand und Durchmesser gibt es eine feste Beziehung. Du findest sie, indem du einige runde Dinge misst.
 
 Auf dem Schulhof misst du vier runde Dinge. Den Umfang U legst du mit einer Schnur und misst die Schnur. Den Durchmesser d misst du quer durch den Kreis. Wie oft der Durchmesser in den Umfang passt, rechnest du mit einer Division: U : d.

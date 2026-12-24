@@ -3,11 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-DDAyjs91.js"></script>
+    <script type="module" crossorigin src="../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../assets/index-BwO9kFvM.css">
+    <link rel="stylesheet" crossorigin href="../../assets/index-BzMyfTGG.css">
     <title>Selbsteinschätzung – Netze und Reihen von Daten</title>
-    <meta name="description" content="Die Klasse 7b plant im Klassenchat: Wie kommt man mit dem Bus zum Schwimmbad? Wer kennt wen? Und wie baut man einen Stadtführer, in dem man von Seite zu Seite klickt? Dafür lernst du Netze aus Knoten und Kanten kennen: den Graphen und den Hypertext. Zwei Jahre später, in der 9b, stehen die Daten in einer Reihe: in nummerierten Schließfächern und in einem Feld, das du in der Programmierwerkstatt durchläufst. Jede Struktur legst du erst ohne Rechner und baust sie dann am Rechner. Für die Klassen 7 bis 10." />
+    <meta name="description" content="Jona, Selin und Mia aus der Klasse 7b planen im Klassenchat Busfahrten, Freundschaften und einen Stadtführer. Ihre Lehrerin ist Frau Berg: Auf der Klassenfahrt hat sie die Zimmer als Zimmerbaum gezeichnet. Du lernst Netze aus Knoten und Kanten kennen, den Graphen und den Hypertext. Zwei Jahre später, in der 9b, stehen die Daten in einer Reihe: in Schließfächern und in einem Feld, das du in der Programmierwerkstatt durchläufst. Jede Struktur legst du erst ohne Rechner aus und baust sie dann am Rechner (Klassen 7 bis 10)." />
     <meta name="lernapps-archetype" content="explainer" />
     <link rel="alternate" hreflang="de" href="../../reihen/einschaetzung/" />
     <link rel="alternate" hreflang="en" href="../../en/reihen/einschaetzung/" />
@@ -108,12 +108,13 @@ summe = <span class="hljs-number">0</span>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Das erste und das letzte Fach sollen ihre Zahlen tauschen. Bring die Zeilen in die richtige Reihenfolge.</legend>
-<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
-<ul class="question-pairs">
-<li><label><span>feld[len(feld) - 1] = merk</span> <select name="frage-a7-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option></select></label></li>
-<li><label><span>feld[0] = feld[len(feld) - 1]</span> <select name="frage-a7-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option></select></label></li>
-<li><label><span>merk = feld[0]</span> <select name="frage-a7-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option></select></label></li>
-</ul>
+<p class="question-hint">Bringe die Einträge in die richtige Reihenfolge. <span class="question-order-how" hidden>Ziehe am Griff ⠿ oder nutze die Pfeile.</span></p>
+<ol class="question-order">
+<li data-item="2"><button type="button" class="question-handle" aria-label="feld[len(feld) - 1] = merk verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">feld[len(feld) - 1] = merk</span><button type="button" class="question-move" data-move="-1" aria-label="feld[len(feld) - 1] = merk nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="feld[len(feld) - 1] = merk nach unten" hidden>▼</button></li>
+<li data-item="1"><button type="button" class="question-handle" aria-label="feld[0] = feld[len(feld) - 1] verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">feld[0] = feld[len(feld) - 1]</span><button type="button" class="question-move" data-move="-1" aria-label="feld[0] = feld[len(feld) - 1] nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="feld[0] = feld[len(feld) - 1] nach unten" hidden>▼</button></li>
+<li data-item="0"><button type="button" class="question-handle" aria-label="merk = feld[0] verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">merk = feld[0]</span><button type="button" class="question-move" data-move="-1" aria-label="merk = feld[0] nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="merk = feld[0] nach unten" hidden>▼</button></li>
+</ol>
+<p class="question-order-status question-sr" role="status"></p>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
@@ -183,7 +184,7 @@ summe = <span class="hljs-number">0</span>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"812dffc"}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"19e221d"}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

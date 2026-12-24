@@ -6,7 +6,7 @@ Die App erklärt die englischen Zeitformen auf einem Zeitstrahl für Kinder im e
 
 ### Das brauchst du hier
 
-Die Seite wiederholt nur die Personalpronomen als Subjekt (I, you, he, she, it, we, they) und zeigt den leeren Zeitstrahl, an dem die Zeichen der nächsten Seiten hängen. Links liegt das Frühere, rechts das Spätere, in der Mitte steht now. Neue Inhalte gibt es nicht, auch keine Übung.
+Die Seite wiederholt nur die Personalpronomen als Subjekt (I, you, he, she, it, we, they). Neue Inhalte gibt es nicht, auch keine Übung.
 
 ### Wer bist du? Das Verb be
 

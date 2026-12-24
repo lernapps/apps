@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-DDAyjs91.js"></script>
+    <script type="module" crossorigin src="../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../assets/index-BwO9kFvM.css">
+    <link rel="stylesheet" crossorigin href="../../assets/index-BzMyfTGG.css">
     <title>Fächer mit Nummern – Netze und Reihen von Daten</title>
     <meta name="description" content="Das Feld (Array): gleichartige Daten in einer Reihe, Element, Index ab 0 und Länge. Lesen und Schreiben mit feld[i]." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -45,6 +45,7 @@
 <script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧reihen/feld/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"informatik-datenstrukturen","page":{"id":"feld","title":"Fächer mit Nummern","exercises":[{"id":"viertes-fach","section":"einstieg","numbered":false},{"id":"index-von-6","section":"beispiel","numbered":false},{"id":"feld-anlegen","section":"beispiel","numbered":false},{"id":"wert-lesen","section":"uebung","numbered":true},{"id":"letzter-index","section":"uebung","numbered":false},{"id":"feld-laenger","section":"uebung","numbered":false}],"sections":["einstieg","idee","beispiel","unplugged","uebung"]},"tutor":"reihen/feld/tutor/","markdown":"reihen/feld/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
+
 
 <nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#einstieg">Welche Nummer hat das vierte Fach?</a></li><li><a href="#idee">Feld, Element, Index</a></li><li><a href="#beispiel">Das Feld im Programm</a></li><li><a href="#unplugged">Ein Feld aus Schachteln</a></li><li><a href="#uebung">Übung</a></li></ol></nav>
 <section class="explainer-section">
@@ -168,16 +169,16 @@ feld[<span class="hljs-number">1</span>] = <span class="hljs-number">9</span>
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Welche Zeile speichert die Zahlen 3, 5, 2 und 6 als Feld?</legend>
-<label class="question-option"><input type="radio" name="frage-feld-anlegen" value="0"> <span>feld = [3, 5, 2, 6]</span></label>
 <label class="question-option"><input type="radio" name="frage-feld-anlegen" value="1"> <span>feld = (3 5 2 6)</span></label>
 <label class="question-option"><input type="radio" name="frage-feld-anlegen" value="2"> <span>feld[4] = 3, 5, 2, 6</span></label>
+<label class="question-option"><input type="radio" name="frage-feld-anlegen" value="0"> <span>feld = [3, 5, 2, 6]</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>feld = [3, 5, 2, 6]</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Eckige Klammern, Werte mit Komma getrennt.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>feld = (3 5 2 6)</strong></p><p>Ein Feld steht in eckigen Klammern, mit Kommas.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>feld[4] = 3, 5, 2, 6</strong></p><p>feld[4] meint ein einzelnes Fach.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>feld = [3, 5, 2, 6]</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Eckige Klammern, Werte mit Komma getrennt.</p></li>
 </ul>
 <p class="question-explanation">feld = [3, 5, 2, 6] legt ein Feld der Länge 4 an: feld[0] ist 3, feld[3] ist 6.</p>
 </div>
@@ -186,9 +187,9 @@ feld[<span class="hljs-number">1</span>] = <span class="hljs-number">9</span>
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>feld = [3, 5, 2, 6]</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Eckige Klammern, Werte mit Komma getrennt.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>feld = (3 5 2 6)</strong></p><p>Ein Feld steht in eckigen Klammern, mit Kommas.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>feld[4] = 3, 5, 2, 6</strong></p><p>feld[4] meint ein einzelnes Fach.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>feld = [3, 5, 2, 6]</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Eckige Klammern, Werte mit Komma getrennt.</p></li>
 </ul>
 <p class="question-explanation">feld = [3, 5, 2, 6] legt ein Feld der Länge 4 an: feld[0] ist 3, feld[3] ist 6.</p>
 </details>
@@ -316,7 +317,7 @@ Hineinlegen kommt der alte Zettel heraus: Ein Fach hat immer genau einen Wert.</
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"812dffc","page":{"title":"Fächer mit Nummern","order":6}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Netze und Reihen von Daten","root":"../../","repository":"lernapps/informatik-datenstrukturen","revision":"19e221d","page":{"title":"Fächer mit Nummern","order":6}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

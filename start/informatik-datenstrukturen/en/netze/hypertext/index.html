@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-DDAyjs91.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../../assets/index-BwO9kFvM.css">
+    <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>A graph made of pages – Networks and rows of data</title>
     <meta name="description" content="Hypertext: pages and links, home page and link text, click paths. Reading differently from a book." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -45,6 +45,7 @@
 <script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧netze/hypertext/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-datenstrukturen","page":{"id":"hypertext","title":"A graph made of pages","exercises":[{"id":"klicks-schwimmbad","section":"einstieg","numbered":false},{"id":"teile-hypertext","section":"uebung","numbered":false},{"id":"klickweg","section":"uebung","numbered":false},{"id":"link-zurueck","section":"uebung","numbered":false},{"id":"buch-oder-hypertext","section":"uebung","numbered":false}],"sections":["einstieg","idee","uebung"]},"tutor":"netze/hypertext/tutor/","markdown":"netze/hypertext/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
 </div>
 </div>
+
 
 <nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">How many clicks to the pool?</a></li><li><a href="#idee">Pages and links</a></li><li><a href="#uebung">Practice</a></li></ol></nav>
 <section class="explainer-section">
@@ -147,12 +148,13 @@ built.</p></div>
 <fieldset>
 <legend class="question-text">Tom wants to get from the home page to the library. Put the pages in the order he opens them.</legend>
 <div class="question-material"><figure class="block-figure"><div class="block-image-credit block-image-fill"><img src="../../../images/stadtfuehrer-en.svg" alt="Five boxes, the home page in the middle. Arrows lead from the home page to School and Bus, from School to Library, from Bus to Pool, and from Library and Pool to the home page." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0." aria-label="Source: own drawing, Oliver Jägle. Licence: CC-BY-4.0.">© CC-BY-4.0</span></div><figcaption><p>Mia&#39;s plan of the town guide.</p></figcaption></figure></div>
-<p class="question-hint">Give each entry its place: 1 for the first.</p>
-<ul class="question-pairs">
-<li><label><span>Library</span> <select name="frage-klickweg-2" data-item="2"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option></select></label></li>
-<li><label><span>home page</span> <select name="frage-klickweg-0" data-item="0"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option></select></label></li>
-<li><label><span>School</span> <select name="frage-klickweg-1" data-item="1"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option></select></label></li>
-</ul>
+<p class="question-hint">Put the entries in the right order. <span class="question-order-how" hidden>Drag the handle ⠿ or use the arrows.</span></p>
+<ol class="question-order">
+<li data-item="2"><button type="button" class="question-handle" aria-label="Move Library: with the up and down arrow keys" hidden>⠿</button><span class="question-order-text">Library</span><button type="button" class="question-move" data-move="-1" aria-label="Move Library up" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Move Library down" hidden>▼</button></li>
+<li data-item="0"><button type="button" class="question-handle" aria-label="Move home page: with the up and down arrow keys" hidden>⠿</button><span class="question-order-text">home page</span><button type="button" class="question-move" data-move="-1" aria-label="Move home page up" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Move home page down" hidden>▼</button></li>
+<li data-item="1"><button type="button" class="question-handle" aria-label="Move School: with the up and down arrow keys" hidden>⠿</button><span class="question-order-text">School</span><button type="button" class="question-move" data-move="-1" aria-label="Move School up" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Move School down" hidden>▼</button></li>
+</ol>
+<p class="question-order-status question-sr" role="status"></p>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
@@ -274,7 +276,7 @@ built.</p></div>
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"812dffc","page":{"title":"A graph made of pages","order":3}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-datenstrukturen","app":"Networks and rows of data","root":"../../../en/","repository":"lernapps/informatik-datenstrukturen","revision":"19e221d","page":{"title":"A graph made of pages","order":3}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

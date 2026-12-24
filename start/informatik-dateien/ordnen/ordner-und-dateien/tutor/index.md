@@ -47,17 +47,20 @@ Bild: Mia mit Brille und lila Jacke schaut ratlos auf ihr Tablet mit türkiser H
 
 Mia hat gestern ihr Referat für das Fach Deutsch geschrieben und gespeichert. Heute findet sie es nicht.
 
-Auf dieser Seite lernst du, wie du Dateien so ablegst, dass du sie wiederfindest. Dafür brauchst du den
-Baum wieder.
+Auf dieser Seite lernst du, wie du Dateien so ablegst, dass du sie wiederfindest. Dafür brauchst du einen
+Baum, unten erklärt.
 
 - Aufgabe `was-hilft` (unten)
 
 ### Mias Ordnerbaum
 
 Mia macht für alles, was zusammengehört, einen **Ordner**: einen für die Schule, einen für Fotos, einen
-für Musik. Danach sieht ihr Tablet aus wie ein Baum: oben die Wurzel (hellblau), das ist das Tablet selbst.
-Darunter die Ordner (mit gelbem Ordner-Zeichen). Ganz unten die **Dateien** mit gestricheltem Rand, das
-sind die Blätter. Im Ordner Fotos steckt noch ein Ordner: Seeberg, für die Fotos der Klassenfahrt.
+für Musik. Danach sieht ihr Tablet aus wie ein Baum. Ein Kästchen im Baum heißt **Knoten**. Oben die Wurzel
+(hellblau), das ist das Tablet selbst. Darunter die Ordner (gelb). Ganz unten die
+**Dateien** mit gestricheltem Rand, das sind die **Blätter**: Knoten ohne Knoten darunter. Im Ordner Fotos
+liegt der Ordner Seeberg.
+
+Bild: Ein Baum. Oben steht 6b. Drei Linien führen nach unten zu den Zimmern 13, 22 und 9. Unter jedem Zimmer stehen zwei Kinder in Kästchen mit gestricheltem Rand. Bildunterschrift: Zimmerplan der Klassenfahrt an den Seeberg: Mia, Selin, Jona und die anderen der 6b. Beschriftungen: 1 Wurzel: der oberste Knoten, 2 Kante: eine Linie zwischen zwei Knoten, 3 Knoten: ein Kästchen im Baum, 4 Blatt: ein Knoten ohne Knoten darunter
 
 Interaktiv: Mias Ordnerbaum. Oben die Wurzel „Mias Tablet“. Darunter drei Ordner: Schule, Fotos und Musik. Im Ordner Schule liegt referat.txt. Im Ordner Fotos liegen der Ordner Seeberg und party.jpg; im Ordner Seeberg liegt see.jpg. Im Ordner Musik liegt lied.mp3. Die Dateien haben einen gestrichelten Rand; ihr Name steht in zwei Zeilen, oben der Name, darunter die Endung.
 

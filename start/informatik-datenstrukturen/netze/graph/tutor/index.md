@@ -49,14 +49,17 @@ Der Graph als Netz aus Knoten und Kanten: Busnetz, Freundesnetz aus Fäden, Weg,
 
 **Jona:** Hier ist der Busplan. Jede Linie ist eine direkte Fahrt ohne Halt dazwischen.
 
-**Mia:** Sieht aus wie unser Zimmerbaum vom Seeberg!
+**Mia:** Sieht aus wie Frau Bergs Zimmerbaum von der Klassenfahrt!
+
+Ein Baum ist ein Netz aus Knoten (den Kästchen) und Kanten (den Strichen), in dem von oben genau ein Weg zu jedem Knoten führt.
 
 - Aufgabe `busnetz-baum` (unten)
 
 ### Knoten, Kanten, Wege
 
-Auf dieser Seite lernst du, Netze wie das Busnetz als **Graph** darzustellen. Den Baum kennst du schon: Er
-hat Knoten und Kanten, und von der Wurzel führt genau ein Weg zu jedem Blatt. Im Busnetz gibt es keine
+Bild: Ein Baum. Oben steht 6b. Drei Linien führen nach unten zu den Zimmern 13, 22 und 9. Unter Zimmer 13 stehen Jona und Tom, unter 22 Selin und Mia, unter 9 Ben und Ali. Die Kästchen ganz unten haben einen gestrichelten Rand. Bildunterschrift: Frau Bergs Zimmerplan als Baum. Die Zahlen 1 bis 4 zeigen die Teile des Baums. Beschriftungen: 1 Wurzel: der oberste Knoten, hellblau, 2 Kante: eine Linie zwischen zwei Knoten, 3 Knoten: ein Kästchen im Baum, 4 Blatt: ein Knoten ohne Knoten darunter, gestrichelt
+
+Netze wie das Busnetz heißen **Graph**. Im Busnetz gibt es keine
 Wurzel, und manche Fahrten führen zurück zum Start.
 
 - **Graph**: Ein Graph besteht aus Knoten und Kanten. Eine Kante verbindet zwei Knoten. Jeder Knoten darf mit jedem anderen verbunden sein.
@@ -70,7 +73,7 @@ Wurzel, und manche Fahrten führen zurück zum Start.
 **Merke: Merke**
 
 Ein Baum ist ein Graph, in dem alle Knoten verbunden sind und es **keinen Kreis** gibt. Darum führt im Baum genau ein Weg zu jedem Knoten, im Graphen oft
-mehrere. Achtung: Das Wort Graph meint hier kein Diagramm wie in Mathe, sondern ein Netz.
+mehrere. Ein Baum mit n Knoten hat n − 1 Kanten. Achtung: Das Wort Graph meint hier kein Diagramm wie in Mathe, sondern ein Netz.
 
 ### Ein Freundesnetz aus Fäden
 
@@ -116,7 +119,7 @@ Als Nächstes verlinken Jona, Selin und Mia ihre Seiten. Ein Verweis (Link) füh
 - Aufgabe: Mia hat recht. Das Busnetz ist ein Baum.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Bahnhof, Markt, Schule, Park und wieder Bahnhof: Diese Fahrt führt im Kreis zurück. In einem Baum geht das nicht: Dort führt von der Wurzel genau ein Weg zu jedem Knoten.
+- Erklärung: Bahnhof, Markt, Schule, Park und wieder Bahnhof: Diese Fahrt führt zum Start zurück. In einem Baum geht das nicht: Dort führt von oben genau ein Weg zu jedem Knoten.
 - Tipp der App: Kommst du vom Bahnhof zum Bahnhof zurück, ohne eine Linie zweimal zu fahren?
 - Link: [../?via=tutor#busnetz-baum](../?via=tutor#busnetz-baum)
 
@@ -247,7 +250,7 @@ Nr. | Liste | Lösung | F1 | F2
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt.
 - Erklärung: Ein Baum hat immer eine Kante weniger als Knoten, bei 5 Knoten also 4 Kanten. Mit einer fünften Kante entsteht ein Kreis.
-- Tipp der App: Erinnere dich an den Zimmerbaum: Wie viele Kanten hat ein Baum im Vergleich zu seinen Knoten?
+- Tipp der App: Lies noch einmal den Merke-Kasten: Wie viele Kanten hat ein Baum im Vergleich zu seinen Knoten?
 - Link: [../?via=tutor#fuenf-kanten](../?via=tutor#fuenf-kanten)
 
 ### Aufgabe kein-baum

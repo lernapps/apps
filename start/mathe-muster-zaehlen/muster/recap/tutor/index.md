@@ -45,8 +45,7 @@ Das brauchst du für dieses Kapitel: Stellenwerte und Vorrangregeln mit Rechenge
 
 ### Das brauchst du für dieses Kapitel
 
-Mira (11) und Ben (10) richten die Spielecke ihrer Klasse ein und planen ein Fest. Dafür brauchst du
-Stellenwerte und die Rechenregeln.
+Hier brauchst du Stellenwerte und die Rechenregeln.
 
 ### Natürliche Zahlen im Stellenwertsystem
 

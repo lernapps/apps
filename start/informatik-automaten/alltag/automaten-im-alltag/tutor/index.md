@@ -57,7 +57,13 @@ Interaktiv: Ein Karton-Saftautomat mit Jonas Zettel. Am Anfang steht darauf „0
 
 ### Was sich der Automat merkt
 
-Zweimal derselbe Knopf: einmal kommt nichts, einmal ein Saft. Der Unterschied steht auf Jonas Zettel. Das EVA-Bild zeigt, was hineinkommt und was herauskommt. Schaust du das Gerät als **Automat** an, zählt auch, was es sich gerade merkt. Das heißt sein **Zustand**. Bei einer Eingabe kann sich der Zustand ändern: Nach einer Münze steht auf dem Zettel 1 € mehr.
+Zweimal derselbe Knopf: einmal kommt nichts, einmal ein Saft. Der Unterschied steht auf Jonas Zettel. Schaust du das Gerät als **Automat** an, zählt, was es sich gerade merkt. Das heißt sein **Zustand**. Bei einer Eingabe kann sich der Zustand ändern: Nach einer Münze steht auf dem Zettel 1 € mehr.
+
+Interaktiv: Das EVA-Bild des Saftautomaten: drei Kästen mit Pfeilen. Kasten E „Eingabe“ (blau): Münze einwerfen, Knopf drücken. Kasten V „Verarbeitung“ (grün): Jona prüft, ob das Geld reicht. Kasten A „Ausgabe“ (orange): Saft fällt heraus. An den Kasten Verarbeitung ist eine gestrichelte Schublade angehängt: „Speicher – hebt auf“, mit der Frage „Wie viel Geld ist schon drin?“.
+
+Das EVA-Bild zeigt den Weg von der Eingabe zur Ausgabe. Ob wirklich ein Saft kommt, sagt es nicht. Dafür hat es nur den Kasten „Speicher“: Wie viel Geld ist schon drin?
+
+- Aufgabe `eva-was-fehlt` (unten)
 
 - **Automat**: Ein Automat reagiert auf Eingaben und merkt sich dabei etwas. Was er tut, hängt von der Eingabe und von dem ab, was er sich gemerkt hat.
 
@@ -104,6 +110,18 @@ Gut gemacht: Du weißt jetzt, warum Mia beim ersten Mal keinen Saft bekam, und d
 - Lösung: Es ist erst 1 € im Automaten.
 - Erklärung: Der Automat gibt erst einen Saft, wenn 2 € drin sind. Mia muss noch eine Münze einwerfen.
 - Link: [../?via=tutor#kein-saft](../?via=tutor#kein-saft)
+
+### Aufgabe eva-was-fehlt
+
+- Aufgabe: Mia drückt den Knopf. Was sagt dir das EVA-Bild darüber, ob ein Saft herauskommt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Das hängt vom Geld ab, das schon drin ist. – Das EVA-Bild zeigt nur den Weg. Ob Saft kommt, hängt davon ab, was vorher eingeworfen wurde.
+  - ✗ Es kommt immer ein Saft. – Ohne genug Geld gibt der Automat keinen Saft, auch wenn der Knopf gedrückt wird.
+  - ✗ Es kommt nie ein Saft. – Wenn genug Geld drin ist, bringt der Knopf einen Saft.
+- Lösung: Das hängt vom Geld ab, das schon drin ist.
+- Erklärung: Derselbe Knopf kann einmal Saft bringen und einmal nicht. Was den Unterschied macht, ist der Zustand.
+- Link: [../?via=tutor#eva-was-fehlt](../?via=tutor#eva-was-fehlt)
 
 ### Aufgabe immer-gleich
 

@@ -43,6 +43,14 @@ Every computer language has rules for writing and building (syntax) and a meanin
 
 ### Three sentences in the class chat
 
+Picture: Eight people in front of bookshelves: a teacher and seven teenagers. On the right, a wooden box with index cards stands on the table. Caption: Class 9b with Frau Berg. The numbers go with the names below. Labels: 1 Frau Berg, 2 Jona, 3 Selin, 4 Mia, 5 Tom, 6 Ben, 7 Ali, 8 Lea
+
+This is class 9b: Jona, Selin, Mia, Tom, Ben, Ali and Lea. Frau Berg is their class teacher and teaches computing. The school fair is on Saturday. Before that, class 9b builds the web page for it.
+
+**Frau Berg:** The page will show the programme, the stands with their prices and the library's book sale.
+
+**Ben:** And I'll write the first draft right away!
+
 **Ben:** Waffle €2.50 costs one.
 
 **Ali:** A juice costs €1.50.
@@ -51,7 +59,7 @@ Every computer language has rules for writing and building (syntax) and a meanin
 
 **Selin:** Only one of these belongs on our page like that.
 
-Class 9b (all 14 years old) builds the web page for the school fair with their class teacher Frau Berg. Here you learn two words for any computer language: syntax and semantics. You already know source code, which a program reads exactly. Sort the three sentences first:
+Class 9b writes its web page as source code. That is text that a program reads exactly. Here you learn two words for any computer language: syntax and semantics. Sort the three sentences first:
 
 - Exercise `saetze-sortieren` (below)
 
@@ -61,7 +69,7 @@ Class 9b (all 14 years old) builds the web page for the school fair with their c
 
 - **semantics**: The meaning of what is written. A semantic error means: the source code is built correctly but says something other than what you mean.
 
-This is where the comparison with the chat ends: people understand Ben's sentence too. A program does not. A computer language is a **formal language**: its rules are fixed and clear, so a program can read it. In HTML, syntax means that every element is nested correctly with an opening tag and a closing tag. Semantics is what an element means: h1 is a heading of the top level, p a paragraph, li an item of a list.
+This is where the comparison with the chat ends: people understand Ben's sentence too. A program does not. A computer language is a **formal language**: its rules are fixed and clear, so a program can read it. HTML is a **markup language**: it describes what is on the page and is not a programming language. A browser reads the source code and shows the page. In HTML, syntax means that every element is nested correctly with an opening tag and a closing tag. Semantics is what an element means: h1 is a heading of the top level, p a paragraph, li an item of a list.
 
 An element is made of an opening tag, content and a closing tag with a slash. Here the element li sits completely inside ul: elements are nested like boxes and never cross.:
 

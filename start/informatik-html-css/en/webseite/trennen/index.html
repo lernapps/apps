@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-DxIJgXPH.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-D90Bb-wr.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../../../assets/index-CJAeHjik.css">
+    <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>Separating content from presentation – Languages for computers: HTML and CSS</title>
     <meta name="description" content="Why the content goes in HTML and the look in CSS: one style for many pages, for every device." />
     <meta name="lernapps-archetype" content="explainer" />
     <link rel="alternate" hreflang="de" href="../../../webseite/trennen/" />
     <link rel="alternate" hreflang="en" href="../../../en/webseite/trennen/" />
-    <script type="module" crossorigin src="../../../assets/islands-xCzQcsWe.js"></script>
+    <script type="module" crossorigin src="../../../assets/islands-dy09IAUH.js"></script>
   </head>
   <body>
     <div class="explainer-progress" role="progressbar" aria-valuenow="7" aria-valuemin="1" aria-valuemax="7" aria-label="Page 7 of 7"><span class="explainer-progress-fill" style="width: 100%"></span></div>
@@ -46,6 +46,7 @@
 <script type="application/json" class="explainer-tutor-prompt">{"start":"Load ⟦base⟧webseite/trennen/tutor/⟦query⟧ and be my tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../../en/","storage":"informatik-html-css","page":{"id":"trennen","title":"Separating content from presentation","exercises":[{"id":"wie-viele-stellen","section":"einstieg","numbered":false},{"id":"was-macht-welcher-teil","section":"uebung","numbered":false},{"id":"nur-ordentlicher","section":"uebung","numbered":false},{"id":"wohin-link","section":"uebung","numbered":false},{"id":"gruen-machen","section":"uebung","numbered":false}],"sections":["einstieg","erklaerung","beispiel","uebung","werkstatt","rueckblick"]},"tutor":"webseite/trennen/tutor/","markdown":"webseite/trennen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"I need help with a learning unit. I will tell you in a moment what it is about.","go":"Learn with {name}","done":"✓ Copied – now paste it into {name}","copy":"Copy the text","copied":"The prompt is copied. Paste it into the chat of your AI assistant.","failed":"Copying did not work. Try again."}</script>
 </div>
 </div>
+
 
 <nav class="explainer-toc" aria-label="On this page"><p class="explainer-toc-title">On this page</p><ol><li><a href="#einstieg">One style for two pages</a></li><li><a href="#erklaerung">Why separate?</a></li><li><a href="#beispiel">The same page, two styles</a></li><li><a href="#uebung">Practice</a></li><li><a href="#werkstatt">Try it yourself in the workshop</a></li><li><a href="#rueckblick">Looking back</a></li></ol></nav>
 <section class="explainer-section">
@@ -225,13 +226,14 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Frau Berg wants green headings on both pages. In which order do you go?</legend>
-<p class="question-hint">Give each entry its place: 1 for the first.</p>
-<ul class="question-pairs">
-<li><label><span>Replace navy with green</span> <select name="frage-gruen-machen-2" data-item="2"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option></select></label></li>
-<li><label><span>Find the rule for h1</span> <select name="frage-gruen-machen-1" data-item="1"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option></select></label></li>
-<li><label><span>Reload both pages</span> <select name="frage-gruen-machen-3" data-item="3"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option></select></label></li>
-<li><label><span>Open stil.css</span> <select name="frage-gruen-machen-0" data-item="0"><option value="">please choose</option><option value="0">Place 1</option><option value="1">Place 2</option><option value="2">Place 3</option><option value="3">Place 4</option></select></label></li>
-</ul>
+<p class="question-hint">Put the entries in the right order. <span class="question-order-how" hidden>Drag the handle ⠿ or use the arrows.</span></p>
+<ol class="question-order">
+<li data-item="2"><button type="button" class="question-handle" aria-label="Move Replace navy with green: with the up and down arrow keys" hidden>⠿</button><span class="question-order-text">Replace navy with green</span><button type="button" class="question-move" data-move="-1" aria-label="Move Replace navy with green up" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Move Replace navy with green down" hidden>▼</button></li>
+<li data-item="1"><button type="button" class="question-handle" aria-label="Move Find the rule for h1: with the up and down arrow keys" hidden>⠿</button><span class="question-order-text">Find the rule for h1</span><button type="button" class="question-move" data-move="-1" aria-label="Move Find the rule for h1 up" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Move Find the rule for h1 down" hidden>▼</button></li>
+<li data-item="3"><button type="button" class="question-handle" aria-label="Move Reload both pages: with the up and down arrow keys" hidden>⠿</button><span class="question-order-text">Reload both pages</span><button type="button" class="question-move" data-move="-1" aria-label="Move Reload both pages up" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Move Reload both pages down" hidden>▼</button></li>
+<li data-item="0"><button type="button" class="question-handle" aria-label="Move Open stil.css: with the up and down arrow keys" hidden>⠿</button><span class="question-order-text">Open stil.css</span><button type="button" class="question-move" data-move="-1" aria-label="Move Open stil.css up" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Move Open stil.css down" hidden>▼</button></li>
+</ol>
+<p class="question-order-status question-sr" role="status"></p>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
@@ -308,7 +310,7 @@
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Languages for computers: HTML and CSS","root":"../../../en/","repository":"lernapps/informatik-html-css","revision":"a0a8aa3","page":{"title":"Separating content from presentation","order":6}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-html-css","app":"Languages for computers: HTML and CSS","root":"../../../en/","repository":"lernapps/informatik-html-css","revision":"5629272","page":{"title":"Separating content from presentation","order":6}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
