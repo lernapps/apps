@@ -65,7 +65,7 @@ Die meisten Fehler in der Prozentrechnung passieren, bevor du überhaupt rechnes
 
 - **Prozentwert**: Der Prozentwert $W$ ist der Teil vom Ganzen. Er hat dieselbe Einheit wie der Grundwert (€, Schüler, Personen) und ist meist kleiner als der Grundwert.
 
-- **Prozentsatz**: Der Prozentsatz $p\,\%$ ist der Anteil in Hundertsteln. Er ist die Zahl mit dem %-Zeichen.
+- **Prozentsatz**: Prozent heißt Hundertstel: 12 % sind 12 von 100, also $\frac{12}{100} = 0{,}12$. Der Prozentsatz $p\,\%$ ist der Anteil in Hundertsteln. Er ist die Zahl mit dem %-Zeichen.
 
 Die drei Größen und woran du sie erkennst:
 - Größe | Bedeutung und Erkennung

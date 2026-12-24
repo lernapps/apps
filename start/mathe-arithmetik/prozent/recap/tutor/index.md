@@ -73,7 +73,7 @@ Wenn du dich vertan hast, übe den Baustein „Natürliche Zahlen im Stellenwert
 
 ### Bruchbegriff
 
-Wenn du verstehen willst, was 12 % bedeuten, brauchst du Brüche: 12 % sind 12 von 100 gleichen Teilen. Ein **Bruch** beschreibt einen Teil eines Ganzen. Der **Nenner** unten sagt, in wie viele gleiche Teile das Ganze geteilt ist. Der **Zähler** oben sagt, wie viele dieser Teile gemeint sind. **Kürzen** heißt, Zähler und Nenner durch dieselbe Zahl zu teilen: $\frac{6}{8} = \frac{3}{4}$.
+Ein **Bruch** beschreibt einen Teil eines Ganzen. Der **Nenner** unten sagt, in wie viele gleiche Teile das Ganze geteilt ist. Der **Zähler** oben sagt, wie viele dieser Teile gemeint sind. **Kürzen** heißt, Zähler und Nenner durch dieselbe Zahl zu teilen: $\frac{6}{8} = \frac{3}{4}$.
 
 **Beispiel: Drei Achtel einer Pizza**
 
@@ -85,7 +85,7 @@ Wenn du mit Prozentsätzen rechnest, brauchst du Dezimalzahlen. Dafür wandelst 
 
 **Beispiel: Drei Viertel und ein Drittel**
 
-$\frac{3}{4} = 3 : 4 = 0{,}75$. Die Rechnung bricht ab. $\frac{1}{3} = 1 : 3$ ergibt 0,333… Die 3 wiederholt sich immer weiter: Das ist die **Periode**. Ein **Hundertstel** ist $\frac{1}{100}$ = 0,01. Prozent heißt Hundertstel: 12 % sind $\frac{12}{100}$ = 0,12.
+$\frac{3}{4} = 3 : 4 = 0{,}75$. Die Rechnung bricht ab. $\frac{1}{3} = 1 : 3$ ergibt 0,333… Die 3 wiederholt sich immer weiter: Das ist die **Periode**. Ein **Hundertstel** ist $\frac{1}{100}$ = 0,01.
 
 - Aufgabe `recap-anteil` (unten)
 
