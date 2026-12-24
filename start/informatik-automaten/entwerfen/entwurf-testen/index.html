@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../assets/index-BzMyfTGG.css">
     <title>Entwürfe testen und verbessern – Automaten und Zustände</title>
@@ -85,15 +85,15 @@
 <fieldset>
 <legend class="question-text">Warum hat Mias Testfolge „Zeit um, Zeit um“ den Fehler nicht gefunden?</legend>
 <label class="question-option"><input type="radio" name="frage-warum-nicht-gefunden" value="0"> <span>Ihre Folge läuft nie über den Pfeil nach dem Knopf. Genau der ist falsch.</span></label>
-<label class="question-option"><input type="radio" name="frage-warum-nicht-gefunden" value="1"> <span>Ihre Folge war zu kurz.</span></label>
 <label class="question-option"><input type="radio" name="frage-warum-nicht-gefunden" value="2"> <span>Testfolgen können keine Fehler finden.</span></label>
+<label class="question-option"><input type="radio" name="frage-warum-nicht-gefunden" value="1"> <span>Ihre Folge war zu kurz.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Ihre Folge läuft nie über den Pfeil nach dem Knopf. Genau der ist falsch.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ohne „Knopf“ bleibt die Ampel bei „Autos grün“. Den Pfeil „jemand wartet – Zeit um“ benutzt die Folge nie.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ihre Folge war zu kurz.</strong></p><p>Länge allein hilft nicht: Auch zehnmal „Zeit um“ bleibt bei „Autos grün“. Es kommt darauf an, über welche Pfeile eine Folge läuft.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Testfolgen können keine Fehler finden.</strong></p><p>Jonas Testfolge hat den Fehler gefunden.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ihre Folge war zu kurz.</strong></p><p>Länge allein hilft nicht: Auch zehnmal „Zeit um“ bleibt bei „Autos grün“. Es kommt darauf an, über welche Pfeile eine Folge läuft.</p></li>
 </ul>
 <p class="question-explanation">Eine Testfolge prüft nur die Pfeile, über die sie läuft. Mias Folge hat den Knopf nie benutzt.</p>
 </div>
@@ -103,8 +103,8 @@
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Ihre Folge läuft nie über den Pfeil nach dem Knopf. Genau der ist falsch.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ohne „Knopf“ bleibt die Ampel bei „Autos grün“. Den Pfeil „jemand wartet – Zeit um“ benutzt die Folge nie.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ihre Folge war zu kurz.</strong></p><p>Länge allein hilft nicht: Auch zehnmal „Zeit um“ bleibt bei „Autos grün“. Es kommt darauf an, über welche Pfeile eine Folge läuft.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Testfolgen können keine Fehler finden.</strong></p><p>Jonas Testfolge hat den Fehler gefunden.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ihre Folge war zu kurz.</strong></p><p>Länge allein hilft nicht: Auch zehnmal „Zeit um“ bleibt bei „Autos grün“. Es kommt darauf an, über welche Pfeile eine Folge läuft.</p></li>
 </ul>
 <p class="question-explanation">Eine Testfolge prüft nur die Pfeile, über die sie läuft. Mias Folge hat den Knopf nie benutzt.</p>
 </details>
@@ -999,17 +999,17 @@
 <fieldset>
 <legend class="question-text">Die Schranke am Parkhaus startet bei „Schranke zu“. Eingaben: Ticket, Auto. Welche Testfolge läuft allein über alle vier Übergänge?</legend>
 <label class="question-option"><input type="radio" name="frage-gute-testfolge" value="0"> <span>Ticket, Ticket, Auto, Auto</span></label>
+<label class="question-option"><input type="radio" name="frage-gute-testfolge" value="3"> <span>Auto, Auto, Auto</span></label>
 <label class="question-option"><input type="radio" name="frage-gute-testfolge" value="1"> <span>Ticket, Auto</span></label>
 <label class="question-option"><input type="radio" name="frage-gute-testfolge" value="2"> <span>Ticket, Auto, Ticket, Auto</span></label>
-<label class="question-option"><input type="radio" name="frage-gute-testfolge" value="3"> <span>Auto, Auto, Auto</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Ticket, Ticket, Auto, Auto</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>zu – Ticket → offen, offen – Ticket → offen, offen – Auto → zu, zu – Auto → zu: jeder Übergang einmal.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Auto, Auto, Auto</strong></p><p>Die Schranke bleibt zu. Die Folge prüft nur einen Übergang.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Ticket, Auto</strong></p><p>Das ist der Normalfall. Was bei einem zweiten Ticket oder einem Auto vor der geschlossenen Schranke passiert, prüft sie nicht.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Ticket, Auto, Ticket, Auto</strong></p><p>Sie ist länger, läuft aber zweimal über dieselben zwei Übergänge.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Auto, Auto, Auto</strong></p><p>Die Schranke bleibt zu. Die Folge prüft nur einen Übergang.</p></li>
 </ul>
 <p class="question-explanation">Eine gute Testfolge kommt in jeden Zustand und probiert dort jede Eingabe aus, auch die, bei denen sich nichts ändern soll. Denn eine Testfolge prüft nur die Übergänge, über die sie läuft: Enden alle Testfolgen richtig, kann ein ungeprüfter Übergang trotzdem falsch sein.</p>
 </div>
@@ -1019,9 +1019,9 @@
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Ticket, Ticket, Auto, Auto</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>zu – Ticket → offen, offen – Ticket → offen, offen – Auto → zu, zu – Auto → zu: jeder Übergang einmal.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Auto, Auto, Auto</strong></p><p>Die Schranke bleibt zu. Die Folge prüft nur einen Übergang.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Ticket, Auto</strong></p><p>Das ist der Normalfall. Was bei einem zweiten Ticket oder einem Auto vor der geschlossenen Schranke passiert, prüft sie nicht.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Ticket, Auto, Ticket, Auto</strong></p><p>Sie ist länger, läuft aber zweimal über dieselben zwei Übergänge.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Auto, Auto, Auto</strong></p><p>Die Schranke bleibt zu. Die Folge prüft nur einen Übergang.</p></li>
 </ul>
 <p class="question-explanation">Eine gute Testfolge kommt in jeden Zustand und probiert dort jede Eingabe aus, auch die, bei denen sich nichts ändern soll. Denn eine Testfolge prüft nur die Übergänge, über die sie läuft: Enden alle Testfolgen richtig, kann ein ungeprüfter Übergang trotzdem falsch sein.</p>
 </details>
@@ -1076,7 +1076,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-automaten","app":"Automaten und Zustände","root":"../../","repository":"lernapps/informatik-automaten","revision":"9b12030","page":{"title":"Entwürfe testen und verbessern","order":4}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-automaten","app":"Automaten und Zustände","root":"../../","repository":"lernapps/informatik-automaten","revision":"6ed4579","page":{"title":"Entwürfe testen und verbessern","order":4}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

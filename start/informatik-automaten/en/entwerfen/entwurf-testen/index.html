@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>Testing and improving designs – Automata and states</title>
@@ -85,15 +85,15 @@
 <fieldset>
 <legend class="question-text">Why did Mia's test sequence “time up, time up” not find the mistake?</legend>
 <label class="question-option"><input type="radio" name="frage-warum-nicht-gefunden" value="0"> <span>Her sequence never passes the arrow after the button. That is the wrong one.</span></label>
-<label class="question-option"><input type="radio" name="frage-warum-nicht-gefunden" value="1"> <span>Her sequence was too short.</span></label>
 <label class="question-option"><input type="radio" name="frage-warum-nicht-gefunden" value="2"> <span>Test sequences cannot find mistakes.</span></label>
+<label class="question-option"><input type="radio" name="frage-warum-nicht-gefunden" value="1"> <span>Her sequence was too short.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Her sequence never passes the arrow after the button. That is the wrong one.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Without “button” the lights stay at “cars green”. The sequence never uses the arrow “someone waiting – time up”.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Her sequence was too short.</strong></p><p>Length alone does not help: ten times “time up” still stays at “cars green”. What matters is which arrows a sequence passes.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Test sequences cannot find mistakes.</strong></p><p>Jona's test sequence found the mistake.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Her sequence was too short.</strong></p><p>Length alone does not help: ten times “time up” still stays at “cars green”. What matters is which arrows a sequence passes.</p></li>
 </ul>
 <p class="question-explanation">A test sequence only checks the arrows it passes. Mia's sequence never used the button.</p>
 </div>
@@ -103,8 +103,8 @@
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Her sequence never passes the arrow after the button. That is the wrong one.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>Without “button” the lights stay at “cars green”. The sequence never uses the arrow “someone waiting – time up”.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Her sequence was too short.</strong></p><p>Length alone does not help: ten times “time up” still stays at “cars green”. What matters is which arrows a sequence passes.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Test sequences cannot find mistakes.</strong></p><p>Jona's test sequence found the mistake.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Her sequence was too short.</strong></p><p>Length alone does not help: ten times “time up” still stays at “cars green”. What matters is which arrows a sequence passes.</p></li>
 </ul>
 <p class="question-explanation">A test sequence only checks the arrows it passes. Mia's sequence never used the button.</p>
 </details>
@@ -999,17 +999,17 @@
 <fieldset>
 <legend class="question-text">The car park barrier starts at “barrier closed”. Inputs: ticket, car. Which test sequence on its own passes all four transitions?</legend>
 <label class="question-option"><input type="radio" name="frage-gute-testfolge" value="0"> <span>ticket, ticket, car, car</span></label>
+<label class="question-option"><input type="radio" name="frage-gute-testfolge" value="3"> <span>car, car, car</span></label>
 <label class="question-option"><input type="radio" name="frage-gute-testfolge" value="1"> <span>ticket, car</span></label>
 <label class="question-option"><input type="radio" name="frage-gute-testfolge" value="2"> <span>ticket, car, ticket, car</span></label>
-<label class="question-option"><input type="radio" name="frage-gute-testfolge" value="3"> <span>car, car, car</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>ticket, ticket, car, car</strong> <span class="question-badge question-badge-right">right answer</span></p><p>closed – ticket → open, open – ticket → open, open – car → closed, closed – car → closed: every transition once.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>car, car, car</strong></p><p>The barrier stays closed. The sequence checks only one transition.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>ticket, car</strong></p><p>That is the usual case. It does not check what happens with a second ticket or with a car at the closed barrier.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>ticket, car, ticket, car</strong></p><p>It is longer, but it passes the same two transitions twice.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>car, car, car</strong></p><p>The barrier stays closed. The sequence checks only one transition.</p></li>
 </ul>
 <p class="question-explanation">A good test sequence gets into every state and tries every input there, also those that should change nothing. A test sequence only checks the transitions it passes: if all test sequences end right, a transition no test passes can still be wrong.</p>
 </div>
@@ -1019,9 +1019,9 @@
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>ticket, ticket, car, car</strong> <span class="question-badge question-badge-right">right answer</span></p><p>closed – ticket → open, open – ticket → open, open – car → closed, closed – car → closed: every transition once.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>car, car, car</strong></p><p>The barrier stays closed. The sequence checks only one transition.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>ticket, car</strong></p><p>That is the usual case. It does not check what happens with a second ticket or with a car at the closed barrier.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>ticket, car, ticket, car</strong></p><p>It is longer, but it passes the same two transitions twice.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>car, car, car</strong></p><p>The barrier stays closed. The sequence checks only one transition.</p></li>
 </ul>
 <p class="question-explanation">A good test sequence gets into every state and tries every input there, also those that should change nothing. A test sequence only checks the transitions it passes: if all test sequences end right, a transition no test passes can still be wrong.</p>
 </details>
@@ -1076,7 +1076,7 @@
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-automaten","app":"Automata and states","root":"../../../en/","repository":"lernapps/informatik-automaten","revision":"9b12030","page":{"title":"Testing and improving designs","order":4}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-automaten","app":"Automata and states","root":"../../../en/","repository":"lernapps/informatik-automaten","revision":"6ed4579","page":{"title":"Testing and improving designs","order":4}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>

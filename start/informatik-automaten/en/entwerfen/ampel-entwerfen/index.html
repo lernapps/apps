@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../../../assets/index-D90Bb-wr.js"></script>
+    <script type="module" crossorigin src="../../../assets/index-DxKb_s5g.js"></script>
     <link rel="modulepreload" crossorigin href="../../../assets/tasks-CBGadfPz-g2Z2Af0S.js">
     <link rel="stylesheet" crossorigin href="../../../assets/index-BzMyfTGG.css">
     <title>Designing traffic lights – Automata and states</title>
@@ -66,18 +66,18 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">What are the inputs of the crossing?</legend>
-<label class="question-option"><input type="checkbox" name="frage-ampel-eingaben" value="0"> <span>Someone presses the button.</span></label>
-<label class="question-option"><input type="checkbox" name="frage-ampel-eingaben" value="1"> <span>The time is up.</span></label>
 <label class="question-option"><input type="checkbox" name="frage-ampel-eingaben" value="2"> <span>The cars have green.</span></label>
 <label class="question-option"><input type="checkbox" name="frage-ampel-eingaben" value="3"> <span>The WAIT light comes on.</span></label>
+<label class="question-option"><input type="checkbox" name="frage-ampel-eingaben" value="0"> <span>Someone presses the button.</span></label>
+<label class="question-option"><input type="checkbox" name="frage-ampel-eingaben" value="1"> <span>The time is up.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Someone presses the button.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The button press comes from outside and happens in a moment. That is an input.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>The time is up.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>A small timer reports “time up”. For the automaton this is an input like the button.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>The cars have green.</strong></p><p>That stays like this for a while. It is part of a state, not an input.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>The WAIT light comes on.</strong></p><p>The lights do this themselves when someone presses. That is an output.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Someone presses the button.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The button press comes from outside and happens in a moment. That is an input.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>The time is up.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>A small timer reports “time up”. For the automaton this is an input like the button.</p></li>
 </ul>
 <p class="question-explanation">Inputs come from outside and set off a transition. Here they are the button and “time up”.</p>
 </div>
@@ -86,10 +86,10 @@
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Someone presses the button.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The button press comes from outside and happens in a moment. That is an input.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>The time is up.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>A small timer reports “time up”. For the automaton this is an input like the button.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>The cars have green.</strong></p><p>That stays like this for a while. It is part of a state, not an input.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>The WAIT light comes on.</strong></p><p>The lights do this themselves when someone presses. That is an output.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Someone presses the button.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>The button press comes from outside and happens in a moment. That is an input.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>The time is up.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>A small timer reports “time up”. For the automaton this is an input like the button.</p></li>
 </ul>
 <p class="question-explanation">Inputs come from outside and set off a transition. Here they are the button and “time up”.</p>
 </details>
@@ -176,15 +176,15 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Jona says: “For the cars, ‘someone waiting’ is just the same as ‘cars green’. One state is enough.” What happens if class 9b uses only one state?</legend>
-<label class="question-option"><input type="radio" name="frage-warum-wartet" value="0"> <span>The lights forget the button press or switch to amber without it.</span></label>
 <label class="question-option"><input type="radio" name="frage-warum-wartet" value="1"> <span>Nothing, the lights are the same.</span></label>
+<label class="question-option"><input type="radio" name="frage-warum-wartet" value="0"> <span>The lights forget the button press or switch to amber without it.</span></label>
 <label class="question-option"><input type="radio" name="frage-warum-wartet" value="2"> <span>The lights show red for everyone.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The lights forget the button press or switch to amber without it.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>At “time up” the lights must know whether someone pressed. They can only remember that in a state of their own.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Nothing, the lights are the same.</strong></p><p>The lights are the same, but what happens next is different. A state is what the automaton remembers, not what you see.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The lights forget the button press or switch to amber without it.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>At “time up” the lights must know whether someone pressed. They can only remember that in a state of their own.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>The lights show red for everyone.</strong></p><p>The task gives no reason for that. The problem is the missing memory of the button.</p></li>
 </ul>
 <p class="question-explanation">If the same input leads to different things in two situations, they are two states, even if they look the same to the cars.</p>
@@ -194,8 +194,8 @@
 </div>
 <details class="explainer-solution"><summary>Solution</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The lights forget the button press or switch to amber without it.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>At “time up” the lights must know whether someone pressed. They can only remember that in a state of their own.</p></li>
 <li class="question-info" data-option="1"><p class="question-info-head"><strong>Nothing, the lights are the same.</strong></p><p>The lights are the same, but what happens next is different. A state is what the automaton remembers, not what you see.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>The lights forget the button press or switch to amber without it.</strong> <span class="question-badge question-badge-right">right answer</span></p><p>At “time up” the lights must know whether someone pressed. They can only remember that in a state of their own.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>The lights show red for everyone.</strong></p><p>The task gives no reason for that. The problem is the missing memory of the button.</p></li>
 </ul>
 <p class="question-explanation">If the same input leads to different things in two situations, they are two states, even if they look the same to the cars.</p>
@@ -1004,7 +1004,7 @@
 <span class="explainer-feedback-local">Kept in this browser only</span>
 <button type="button" class="explainer-feedback-off">End</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-automaten","app":"Automata and states","root":"../../../en/","repository":"lernapps/informatik-automaten","revision":"9b12030","page":{"title":"Designing traffic lights","order":3}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"informatik-automaten","app":"Automata and states","root":"../../../en/","repository":"lernapps/informatik-automaten","revision":"6ed4579","page":{"title":"Designing traffic lights","order":3}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>An explainer on lernapps.net · <a href="https://lernapps.net/imprint/">Imprint</a> · <a href="https://lernapps.net/privacy/">Privacy</a></p></footer>
