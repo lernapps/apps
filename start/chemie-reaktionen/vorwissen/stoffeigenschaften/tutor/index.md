@@ -52,3 +52,7 @@ Du beschreibst einen Stoff mit mehreren Eigenschaften zusammen. Eine allein reic
 **Beispiel: Kupfer beschreiben**
 
 Kupfer ist rötlich glänzend und fest, geruchlos und leitet den elektrischen Strom gut. Deshalb erkennst du es an diesen Eigenschaften zusammen und nutzt es für Stromkabel.
+
+Kurztest: Zwei Pulver sind weiß und geruchlos. Weißt du damit, dass es derselbe Stoff ist?
+- Nein, ich brauche weitere Eigenschaften. ✓: Viele Stoffe sind weiß und geruchlos.
+- Ja, Farbe und Geruch reichen.: Überlege, wie viele Stoffe weiß und geruchlos sind.

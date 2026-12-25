@@ -52,3 +52,7 @@ You describe a substance with several properties together. One alone is often no
 **Example: Describing copper**
 
 Copper is reddish and shiny and solid, odourless and conducts electric current well. That is why you recognise it by these properties together and use it for power cables.
+
+Short test: Two powders are white and odourless. Does this tell you they are the same substance?
+- No, I need more properties. ✓: Many substances are white and odourless.
+- Yes, colour and smell are enough.: Think how many substances are white and odourless.

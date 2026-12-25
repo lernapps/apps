@@ -41,6 +41,8 @@ This page is a recap: it goes over something the child should already know, and 
 
 Every element has a symbol, every compound a formula. This is how you read them before you write reaction equations.
 
+Can you do this already? I can read and write the formula of a compound and say which atoms it contains and how many.
+
 ### Rule
 
 - **Compound**: A compound consists of atoms of different elements joined in a fixed ratio, for example water or carbon dioxide.
@@ -51,8 +53,8 @@ Every element has a symbol, every compound a formula. This is how you read them 
 
 The formula of water is $\ce{H2O}$: one molecule has 2 hydrogen atoms (H) and 1 oxygen atom (O). If there is no index, it is 1 atom.
 
-Some formulas and their atoms:
-- Substance | Formula | Atoms in one particle
+Formula · Some formulas and their atoms:
+- Substance | Formula | Atoms
 - water | $\ce{H2O}$ | 2 H, 1 O
 - carbon dioxide | $\ce{CO2}$ | 1 C, 2 O
 - methane | $\ce{CH4}$ | 1 C, 4 H
@@ -64,3 +66,8 @@ Some formulas and their atoms:
 **Example: Reading the formula of methane**
 
 Methane has the formula $\ce{CH4}$. C stands for carbon, H for hydrogen. The 4 says: for 1 carbon atom there are 4 hydrogen atoms. A methane molecule has 5 atoms in total.
+
+Short test: How many atoms does one particle of NH₃ have in total?
+- 4 ✓: 1 N and 3 H.
+- 3: Count the atom without an index too.
+- 2: The index 3 counts the H atoms.

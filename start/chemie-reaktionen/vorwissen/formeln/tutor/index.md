@@ -41,18 +41,20 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Jedes Element hat ein Symbol, jede Verbindung eine Formel. So liest du sie, bevor du Reaktionsgleichungen aufstellst.
 
+Kannst du das schon? Ich kann die Formel einer Verbindung lesen und schreiben und sagen, welche Atome in welcher Anzahl enthalten sind.
+
 ### Regel
 
 - **Verbindung**: Eine Verbindung besteht aus Atomen verschiedener Elemente, die in einem festen Verhältnis verbunden sind, zum Beispiel Wasser oder Kohlenstoffdioxid.
 
-- **Molekül**: Ein Molekül ist ein kleines Teilchen aus mehreren verbundenen Atomen, zum Beispiel ein Wassermolekül.
+- **Molekül**: Ein Molekül ist ein kleines Teilchen aus mehreren verbundenen Atomen, zum Beispiel ein Wasser-Molekül.
 
 - **Formel**: Eine Formel zeigt mit den Elementsymbolen, aus welchen Atomen ein Stoff besteht. Eine kleine tiefgestellte Zahl, der Index, sagt, wie viele Atome es sind.
 
 Die Formel von Wasser ist $\ce{H2O}$: ein Molekül hat 2 Wasserstoffatome (H) und 1 Sauerstoffatom (O). Steht kein Index, ist es 1 Atom.
 
-Einige Formeln und ihre Atome:
-- Stoff | Formel | Atome in einem Teilchen
+Formel · Einige Formeln und ihre Atome:
+- Stoff | Formel | Atome
 - Wasser | $\ce{H2O}$ | 2 H, 1 O
 - Kohlenstoffdioxid | $\ce{CO2}$ | 1 C, 2 O
 - Methan | $\ce{CH4}$ | 1 C, 4 H
@@ -63,4 +65,9 @@ Einige Formeln und ihre Atome:
 
 **Beispiel: Die Formel von Methan lesen**
 
-Methan hat die Formel $\ce{CH4}$. C steht für Kohlenstoff, H für Wasserstoff. Die 4 sagt: Auf 1 Kohlenstoffatom kommen 4 Wasserstoffatome. Ein Methanmolekül hat zusammen 5 Atome.
+Methan hat die Formel $\ce{CH4}$. C steht für Kohlenstoff, H für Wasserstoff. Die 4 sagt: Auf 1 Kohlenstoffatom kommen 4 Wasserstoffatome. Ein Methan-Molekül hat zusammen 5 Atome.
+
+Kurztest: Wie viele Atome hat ein Teilchen NH₃ zusammen?
+- 4 ✓: 1 N und 3 H.
+- 3: Zähle auch das Atom ohne Index.
+- 2: Der Index 3 zählt die H-Atome.

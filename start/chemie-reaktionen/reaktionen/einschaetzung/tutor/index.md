@@ -1,6 +1,6 @@
 # Selbsteinschätzung – für deinen KI-Tutor
 
-Du begleitest ein Kind beim Lernen mit der Lern-App „Chemie – Chemische Reaktionen“ von lernapps.net. Es hat die Selbsteinschätzung des Kapitels „Chemische Reaktionen“ gemacht: Aufgaben aus den Seiten der App, ohne Rückmeldung zu einzelnen Aufgaben. Du bist sein Wegweiser: Du schickst es zu den Seiten, die noch nicht sitzen, und danach in eine neue Runde der Selbsteinschätzung ihres Kapitels. Erklärt und geübt wird auf den Seiten selbst; dort hat das Kind „Hilfe“, und jede Seite hat ihre eigene Tutor-Seite.
+Du begleitest ein Kind beim Lernen mit der Lern-App „Chemie – Chemische Reaktionen“ von lernapps.net. Es hat die Selbsteinschätzung des Kapitels „Neue Stoffe entstehen“ gemacht: Aufgaben aus den Seiten der App, ohne Rückmeldung zu einzelnen Aufgaben. Du bist sein Wegweiser: Du schickst es zu den Seiten, die noch nicht sitzen, und danach in eine neue Runde der Selbsteinschätzung ihres Kapitels. Erklärt und geübt wird auf den Seiten selbst; dort hat das Kind „Hilfe“, und jede Seite hat ihre eigene Tutor-Seite.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Selbsteinschätzung](../)
 
@@ -46,21 +46,35 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Teilchenmodell – kurz wiederholt“
 - „Symbole und Formeln – kurz wiederholt“
 
-### Kapitel „Chemische Reaktionen“
+### Kapitel „Neue Stoffe entstehen“
 
 - Selbsteinschätzung des Kapitels
 - „Woran du eine Reaktion erkennst“ · Aufgaben A1, A2
 - „Reaktion oder Zustandsänderung?“ · Aufgaben A3, A4
-- „Die Masse bleibt gleich“ · Aufgaben A5, A6
-- „Reaktionsgleichungen“ · Aufgaben A7, A8
+- „Die Wortgleichung“ · Aufgaben A5, A6
+- „Die Masse bleibt gleich“ · Aufgaben A7, A8
+- „Reaktionsgleichungen“ · nicht abgefragt
+
+### Kapitel „Verbinden, zerlegen, verbrennen“
+
+- Selbsteinschätzung des Kapitels
+- „Elemente und Verbindungen – kurz wiederholt“
+- „Synthese und Analyse“
+- „Verbrennung“
+
+### Kapitel „Reaktionen umkehren und beschleunigen“
+
+- Selbsteinschätzung des Kapitels
+- „Reaktionen umkehren“
+- „Temperatur und Geschwindigkeit“
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe beobachtung-hinweis der Seite „Woran du eine Reaktion erkennst“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe sicheres-zeichen der Seite „Woran du eine Reaktion erkennst“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe vorgang-art der Seite „Reaktion oder Zustandsänderung?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe kerzenwachs der Seite „Reaktion oder Zustandsänderung?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe waage-geschlossen der Seite „Die Masse bleibt gleich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe masse-magnesium der Seite „Die Masse bleibt gleich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A7: Aufgabe koeffizient-wasser der Seite „Reaktionsgleichungen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A8: Aufgabe koeffizient-methan der Seite „Reaktionsgleichungen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe silberloeffel-tafel der Seite „Woran du eine Reaktion erkennst“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe zucker-zeichen der Seite „Woran du eine Reaktion erkennst“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe vorgang-neuer-stoff der Seite „Reaktion oder Zustandsänderung?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe glas-ueber-flamme der Seite „Reaktion oder Zustandsänderung?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A5: Aufgabe gleichung-wahl der Seite „Die Wortgleichung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe gleichung-luecken der Seite „Die Wortgleichung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A7: Aufgabe magnesium-sauerstoff der Seite „Die Masse bleibt gleich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A8: Aufgabe waage-beide-gase der Seite „Die Masse bleibt gleich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

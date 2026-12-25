@@ -45,10 +45,10 @@ Substances consist of tiny particles. You need this to understand what happens t
 
 - **Particle model**: In the particle model every substance consists of very small particles, which you imagine as balls.
 
-The three states of matter in the particle model:
-- State | Arrangement of the particles | Movement
-- solid | close together, in order | vibrate in place
-- liquid | close together, not in order | change places
+Particle · The three states of matter in the particle model:
+- State | Order | Motion
+- solid | close to­gether, in order | vibrate in place
+- liquid | close to­gether, not in order | change places
 - gaseous | far apart | move freely through the space
 
 When a substance gets warmer, its particles move faster. With enough heat they break out of their fixed order: the substance melts. With even more heat they fly apart: the substance boils.
@@ -57,4 +57,8 @@ When a substance gets warmer, its particles move faster. With enough heat they b
 
 **Example: Water is heated**
 
-Ice is solid. The water particles sit close together. At 0 °C it melts, then they are mobile and the water flows. At 100 °C it boils: the particles fly apart and it is water vapour.
+Ice is solid. The water molecules sit close together. At 0 °C it melts, then they are mobile and the water flows. At 100 °C it boils: the particles fly apart and it is water vapour.
+
+Short test: What happens to the particles when a substance gets warmer?
+- They move faster. ✓: Heat shows in the movement.
+- They get bigger.: Particles keep their size.

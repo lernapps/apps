@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=vorgang-art`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=wachs-beweis`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/reaktionen/zustandsaenderung/?via=tutor#vorgang-art`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/reaktionen/zustandsaenderung/?via=tutor#wachs-beweis`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -41,59 +41,117 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Bei einer Zustandsänderung bleibt der Stoff derselbe, bei einer chemischen Reaktion entsteht ein neuer.
 
+### Versuch
+
+Im Labor schreibst du deine Versuche in dein Laborbuch. Heute wird Wachs warm, und eine Brausetablette kommt ins Wasser. Entstehen dabei neue Stoffe?
+
+Nach dieser Seite kannst du entscheiden, ob dabei ein neuer Stoff entsteht. Klicke jeweils auf „Nächster Schritt“. Zuerst erwärmt eine Lehrkraft Wachs. Mach das nicht selbst. Wachs kann zu heiß werden und brennen.
+
+**Vermute und merk es dir:** Was liegt im Glas, wenn das Wachs wieder kalt ist?
+
+Interaktiv: Bild: Weißes, festes Kerzenwachs in einem Becherglas. Im heißen Wasserbad wird es flüssig und klar. Wieder auf dem Tisch wird es nach einer Weile fest und weiß.
+
+Zu deiner Vermutung: Im Glas ist wieder Wachs.
+
+Jetzt kommt eine Brausetablette in Wasser. **Vermute und merk es dir:** Entsteht dabei ein neuer Stoff?
+
+Interaktiv: Bild: Eine weiße Brausetablette in einem Becherglas mit Wasser. Blasen steigen auf, danach ist die Tablette nicht mehr zu sehen.
+
 ### Warum
 
-Wenn Eis schmilzt, bleibt es Wasser. Wenn Holz verbrennt, bleibt kein Holz übrig. Beides verändert einen Stoff, aber auf ganz verschiedene Weise. Auf dieser Seite lernst du, beides auseinanderzuhalten.
+Zu deiner Vermutung: Bei der Tablette entsteht ein neuer Stoff. Beide Male verändert sich etwas: Das Wachs wird flüssig, die Tablette verschwindet. Das Wachs kommt aber so zurück, wie es war. Die Tablette nicht: Es ist Gas aufgestiegen. Leitet man dieses Gas in Kalkwasser (eine klare Flüssigkeit zum Nachweisen), wird das Kalkwasser trüb. Daran erkennt man Kohlenstoffdioxid. Es war vorher weder als Gas in der Tablette noch im Wasser.
 
 ### Regel
 
-- **Zustandsänderung**: Bei einer Zustandsänderung wie Schmelzen oder Verdampfen bleibt der Stoff derselbe. Nur der Aggregatzustand ändert sich.
+- **Zustandsänderung**: Bei einer Zustandsänderung wie Schmelzen, Erstarren, Verdampfen oder Verdunsten bleibt der Stoff derselbe. Nur der Aggregatzustand ändert sich. Auch beim Sublimieren (fest wird direkt gasförmig) und Kondensieren (gasförmig wird flüssig) ist das so.
 
-Stelle dir die Frage: Ist der Stoff danach noch derselbe? Wenn ja, ist es eine Zustandsänderung. Du kannst sie meist umkehren: Wasserdampf wird beim Abkühlen wieder Wasser. Wenn ein neuer Stoff entstanden ist, war es eine chemische Reaktion.
+- **Verdunsten**: Verdunsten heißt: Eine Flüssigkeit wird an ihrer Oberfläche gasförmig, obwohl sie ihre Siedetemperatur nicht erreicht, wie bei nasser Wäsche, die trocknet. Beim Verdampfen durch Sieden ist die Siedetemperatur erreicht. Beide Male bleibt der Stoff derselbe.
+
+Frage immer: Ist nachher noch derselbe Stoff da? Wenn ja, war es eine Zustandsänderung. Wenn ein Stoff mit neuem Steckbrief da ist, war es eine chemische Reaktion. „Lässt sich umkehren“ reicht als Prüfung nicht: Manche Reaktionen lassen sich auch umkehren.
 
 ### Beispiel
 
-**Beispiel: Kerze brennt**
+**Beispiel: Eine Kerze tut beides**
 
-An einer brennenden Kerze passiert beides. Das Wachs unter der Flamme schmilzt und wird flüssig: Das ist eine Zustandsänderung, es bleibt Wachs. Das verdampfte Wachs verbrennt in der Flamme zu anderen Stoffen, zum Beispiel Kohlenstoffdioxid und Wasserdampf: Das ist eine chemische Reaktion.
+Stoff · Vorher-Nachher-Tafel: Wachs schmilzt:
+- Was | Vorher | Nachher
+- Name | Wachs | Wachs
+- Zustand | fest | flüssig
+
+Stoff · Vorher-Nachher-Tafel: Wachs verbrennt:
+- Was | Vorher | Nachher
+- Name | Wachs\ + Sauer­stoff | Kohlen­stoff­di­oxid\ + Wasser
+- Zustand | fest\ + Gas | beide Gas
+
+Unter der Flamme schmilzt das Wachs nur: Es bleibt Wachs. In der Flamme verdampft es und verbrennt mit Sauerstoff aus der Luft. Dabei entstehen neue Stoffe. An derselben Kerze laufen also eine Zustandsänderung und eine Reaktion ab.
 
 ### Übung
 
-- Aufgabe `vorgang-art` (unten)
+- Aufgabe `wachs-beweis` (unten)
 
-- Aufgabe `kerzenwachs` (unten)
+- Aufgabe `vorgang-neuer-stoff` (unten)
 
 - Aufgabe `zucker-braun` (unten)
 
-### Aufgabe vorgang-art
+- Aufgabe `steckbrief-verdunsten` (unten)
 
-- Aufgabe: Welche dieser Vorgänge sind chemische Reaktionen?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Holz verbrennt. – Beim Verbrennen entstehen neue Stoffe, zum Beispiel Kohlenstoffdioxid und Asche. Es ist eine chemische Reaktion.
-  - ✓ Wasserstoff verbrennt zu Wasser. – Aus Wasserstoff und Sauerstoff wird Wasser, ein neuer Stoff. Es ist eine chemische Reaktion.
-  - ✗ Eis schmilzt. – Geschmolzenes Eis ist weiter Wasser. Es ändert sich nur der Zustand.
-  - ✗ Wasser verdampft. – Wasserdampf ist weiter Wasser. Es ist nur eine Zustandsänderung.
-- Lösung: Holz verbrennt.; Wasserstoff verbrennt zu Wasser.
-- Erklärung: Beim Schmelzen und Verdampfen bleibt es derselbe Stoff, nur der Zustand ändert sich. Beim Verbrennen entstehen neue Stoffe.
-- Link: [../?via=tutor#vorgang-art](../?via=tutor#vorgang-art)
+- Aufgabe `glas-ueber-flamme` (unten)
 
-### Aufgabe kerzenwachs
+Nächster Eintrag im Laborbuch: Wie schreibst du eine Reaktion kurz auf? Weiter zur Wortgleichung.
 
-- Aufgabe: Kerzenwachs wird in einem Topf erwärmt und flüssig. Welche Aussage stimmt?
+### Aufgabe wachs-beweis
+
+- Aufgabe: Kerzenwachs wird in einem Topf warm und flüssig. Womit beweist du am besten, dass es eine Zustandsänderung war?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es ist eine Zustandsänderung, das Wachs bleibt Wachs. – Beim Abkühlen wird es wieder fest. Der Stoff ist derselbe geblieben.
-  - ✗ Es ist eine chemische Reaktion, weil das Wachs sich verändert. – Verändert hat sich nur der Zustand. Es ist kein neuer Stoff entstanden.
-  - ✗ Es ist eine chemische Reaktion, weil Wärme zugeführt wird. – Wärme allein zeigt keine Reaktion an. Entscheidend ist, ob ein neuer Stoff entsteht.
-- Lösung: Es ist eine Zustandsänderung, das Wachs bleibt Wachs.
-- Erklärung: Beim Schmelzen bleibt das Wachs dasselbe, nur der Zustand wechselt.
-- Link: [../?via=tutor#kerzenwachs](../?via=tutor#kerzenwachs)
+  - ✗ Es wurde beim Erwärmen kein Gas sichtbar. – Auch Reaktionen können ohne sichtbares Gas ablaufen. Vergleiche die Stoffe.
+  - ✓ Kalt ist es wieder fest und hat dieselben Eigenschaften wie vorher. – Der Steckbrief stimmt wieder: Es ist noch Wachs.
+  - ✗ Es wurde dafür Wärme gebraucht. – Auch viele Reaktionen brauchen Wärme. Wärme entscheidet nichts.
+- Lösung: Kalt ist es wieder fest und hat dieselben Eigenschaften wie vorher.
+- Erklärung: Kommt der Stoff mit demselben Steckbrief zurück, ist er derselbe geblieben.
+- Link: [../?via=tutor#wachs-beweis](../?via=tutor#wachs-beweis)
+
+### Aufgabe vorgang-neuer-stoff
+
+- Aufgabe: Bei welchen Vorgängen entsteht ein neuer Stoff?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ein Eisennagel bekommt draußen eine braune, bröckelige Schicht. – Die Schicht (Rost) hat andere Eigenschaften als Eisen. Sie ist ein neuer Stoff.
+  - ✗ Ein Stück Trockeneis wird immer kleiner und wird zu Gas, ohne zu schmelzen. – Trockeneis ist festes Kohlenstoffdioxid. Das Gas ist derselbe Stoff: Er sublimiert.
+  - ✗ Am kalten Fenster bilden sich Wassertropfen. – Wasserdampf aus der Luft kondensiert. Es bleibt Wasser.
+  - ✓ Eine Kerzenflamme verbraucht Wachs. – In der Flamme verbrennt das verdampfte Wachs zu anderen Stoffen.
+- Lösung: Ein Eisennagel bekommt draußen eine braune, bröckelige Schicht.; Eine Kerzenflamme verbraucht Wachs.
+- Erklärung: Entscheidend ist nicht, ob etwas verschwindet oder auftaucht, sondern ob nachher ein Stoff mit anderem Steckbrief da ist.
+- Link: [../?via=tutor#vorgang-neuer-stoff](../?via=tutor#vorgang-neuer-stoff)
 
 ### Aufgabe zucker-braun
 
-- Aufgabe: Wird Zucker stark erhitzt, wird er braun und riecht nach Karamell. Das ist eine Zustandsänderung.
+- Aufgabe: Zucker wird in der Pfanne erst flüssig, dann braun und riecht nach Karamell. Weil er zuerst schmilzt, ist alles zusammen nur eine Zustandsänderung.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Der braune Stoff hat andere Eigenschaften als Zucker: Farbe und Geruch sind neu, und er wird beim Abkühlen nicht wieder zu Zucker. Es ist eine chemische Reaktion.
+- Erklärung: Das Schmelzen am Anfang ist eine Zustandsänderung. Braune Farbe und neuer Geruch zeigen aber danach neue Stoffe: Das ist eine chemische Reaktion. Ein Vorgang kann beides enthalten.
+- Tipp der App: Betrachte den ganzen Vorgang: Wie sehen Farbe und Geruch am Ende aus?
 - Link: [../?via=tutor#zucker-braun](../?via=tutor#zucker-braun)
+
+### Aufgabe steckbrief-verdunsten
+
+- Aufgabe: Welcher Eintrag ins Laborbuch passt zu welchem Vorgang?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Butter wird in der Sonne weich – Schmelzen, Stoff bleibt; Wasser im Gefrierfach – Erstarren, Stoff bleibt; Holz wird zu Asche und Gasen – Neue Stoffe entstehen; Die Pfütze trocknet – Verdunsten, Stoff bleibt
+- Erklärung: Jeder Eintrag sagt, was der Vergleich der Stoffe zeigt. Ein anderer Zustand allein ist noch kein neuer Stoff.
+- Tipp der App: Frage zuerst: Ist nachher noch derselbe Stoff da? Dann: Von welchem Zustand in welchen?
+- Link: [../?via=tutor#steckbrief-verdunsten](../?via=tutor#steckbrief-verdunsten)
+
+### Aufgabe glas-ueber-flamme
+
+- Aufgabe: Die Lehrkraft hält kurz ein kaltes, trockenes Glas über eine Kerzenflamme. Innen beschlägt es mit Wassertröpfchen. Um den Docht steht flüssiges Wachs. Welche Sätze stimmen?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Das flüssige Wachs am Docht ist noch derselbe Stoff wie das feste. – Es ist nur geschmolzen. Das ist eine Zustandsänderung.
+  - ✗ Die Tröpfchen sind Wachs, das verdampft und am Glas wieder flüssig geworden ist. – Lies noch einmal, woraus die Tröpfchen bestehen. Vergleiche mit der Tafel zum Verbrennen von Wachs.
+  - ✓ Das Wasser ist erst in der Flamme als neuer Stoff entstanden. – Beim Verbrennen von Wachs entsteht Wasser. Das ist eine chemische Reaktion.
+  - ✗ Weil das Wasser am Glas nur kondensiert, läuft hier keine chemische Reaktion ab. – Kondensieren ist nur der letzte Schritt. Frage, woher das Wasser davor kommt.
+- Lösung: Das flüssige Wachs am Docht ist noch derselbe Stoff wie das feste.; Das Wasser ist erst in der Flamme als neuer Stoff entstanden.
+- Erklärung: Hier laufen beide Arten ab: Wachs schmilzt (Zustandsänderung), in der Flamme entstehen neue Stoffe, auch Wasser (Reaktion), und dieses Wasser kondensiert am kalten Glas (Zustandsänderung).
+- Tipp der App: Frage bei jedem Stoff: Woraus ist er geworden? Ist es noch derselbe Stoff wie vorher?
+- Link: [../?via=tutor#glas-ueber-flamme](../?via=tutor#glas-ueber-flamme)

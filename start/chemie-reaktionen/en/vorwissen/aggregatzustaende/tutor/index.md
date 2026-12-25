@@ -41,16 +41,20 @@ This page is a recap: it goes over something the child should already know, and 
 
 Solid, liquid, gaseous: this is how you tell whether only the state changes in a process.
 
+Can you do this already? I can name and describe the three states of matter and the changes between them.
+
 ### Rule
 
-Three properties help to sort substances:
+Three properties help to describe and tell apart substances:
 - The **state of matter** at room temperature (20 °C): solid, liquid or gaseous.
 - The **melting point**: from this temperature a solid becomes liquid.
-- The **boiling point**: from this temperature a liquid becomes gaseous.
+- The **boiling point**: from this temperature a liquid boils and becomes gaseous.
 
-- **Melting point**: The temperature at which a solid becomes liquid. For a pure substance it is always the same.
+The changes are called: melting (solid → liquid), freezing (liquid → solid), evaporating (liquid → gas), condensing (gas → liquid) and subliming (solid → gas).
 
-- **Boiling point**: The temperature at which a liquid becomes gaseous. For a pure substance it is always the same.
+- **Melting point**: The temperature at which a solid becomes liquid. For a pure substance (one single substance, not a mixture) it is always the same at normal air pressure.
+
+- **Boiling point**: The temperature at which a liquid becomes gaseous. For a pure substance it is always the same at normal air pressure.
 
 **Remember: Memory aid**
 
@@ -61,3 +65,8 @@ If room temperature (20 °C) is below the melting point, the substance is solid.
 **Example: Why is water liquid at 20 °C?**
 
 Water melts at 0 °C and boils at 100 °C. Room temperature (20 °C) lies in between. That is why water is liquid at 20 °C.
+
+Short test: A substance melts at 30 °C. What is it like at 20 °C?
+- solid ✓: 20 °C is below the melting point.
+- liquid: Compare 20 °C with the melting point.
+- gaseous: A substance is completely gaseous only above the boiling point.

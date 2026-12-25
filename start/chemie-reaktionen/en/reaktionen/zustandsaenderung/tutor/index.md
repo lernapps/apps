@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=vorgang-art`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=wachs-beweis`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/reaktionen/zustandsaenderung/?via=tutor#vorgang-art`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/reaktionen/zustandsaenderung/?via=tutor#wachs-beweis`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -41,59 +41,117 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 In a change of state the substance stays the same; in a chemical reaction a new one is formed.
 
+### Experiment
+
+In the lab you write your experiments into your lab notebook. Today wax is warmed, and an effervescent tablet goes into water. Are new substances formed?
+
+After this page you can decide whether a new substance is formed. Click “Next step” in each. First a teacher warms wax. Do not do this yourself. Wax can get too hot and catch fire.
+
+**Make a guess and remember it:** What is in the beaker when the wax is cool again?
+
+Interactive: Picture: solid white candle wax in a beaker. In a hot water bath it becomes liquid and clear. Back on the table it is solid and white again after a while.
+
+About your guess: there is wax in the beaker again.
+
+Now an effervescent tablet goes into water. **Make a guess and remember it:** Is a new substance formed?
+
+Interactive: Picture: a white effervescent tablet in a beaker of water. Bubbles rise, afterwards the tablet can no longer be seen.
+
 ### Why
 
-When ice melts, it is still water. When wood burns, no wood is left. Both change a substance, but in very different ways. On this page you learn to tell them apart.
+About your guess: the tablet forms a new substance. Both times something changes: the wax becomes liquid, the tablet disappears. But the wax comes back as it was. The tablet does not: gas has risen. If you lead this gas into limewater (a clear liquid used as a test), the limewater turns cloudy. This is how you recognise carbon dioxide. It was not there as a gas before, neither in the tablet nor in the water.
 
 ### Rule
 
-- **Change of state**: In a change of state such as melting or evaporating the substance stays the same. Only the state of matter changes.
+- **Change of state**: In a change of state such as melting, solidifying, boiling or evaporating the substance stays the same. Only the state of matter changes. The same is true for subliming (solid turns straight into gas) and condensing (gas turns liquid).
 
-Ask yourself: is the substance still the same afterwards? If so, it is a change of state. You can usually reverse it: water vapour becomes water again when it cools. If a new substance was formed, it was a chemical reaction.
+- **Evaporation**: Evaporation means: a liquid turns into gas at its surface although it has not reached its boiling point, as with wet laundry that dries. In boiling, the boiling point is reached. Both times the substance stays the same.
+
+Always ask: is it still the same substance afterwards? If so, it was a change of state. If there is a substance with a new profile, it was a chemical reaction. “Can be reversed” is not enough as a test: some reactions can be reversed too.
 
 ### Example
 
-**Example: A candle burns**
+**Example: A candle does both**
 
-Both happen at a burning candle. The wax below the flame melts and becomes liquid: that is a change of state, it stays wax. The evaporated wax burns in the flame to other substances, for example carbon dioxide and water vapour: that is a chemical reaction.
+Substance · before-and-after board: wax melts:
+- What | Before | After
+- Name | wax | wax
+- State | solid | liquid
+
+Substance · before-and-after board: wax burns:
+- What | Before | After
+- Name | wax\ + oxygen | carbon di­oxide\ + water
+- State | solid\ + gas | both gas
+
+Below the flame the wax only melts: it stays wax. In the flame it evaporates and burns with oxygen from the air. New substances are formed. So at the same candle a change of state and a reaction happen.
 
 ### Practice
 
-- Exercise `vorgang-art` (below)
+- Exercise `wachs-beweis` (below)
 
-- Exercise `kerzenwachs` (below)
+- Exercise `vorgang-neuer-stoff` (below)
 
 - Exercise `zucker-braun` (below)
 
-### Exercise vorgang-art
+- Exercise `steckbrief-verdunsten` (below)
 
-- Task: Which of these processes are chemical reactions?
-- Answer format: choose all right answers
-- Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Wood burns. – Burning forms new substances, for example carbon dioxide and ash. It is a chemical reaction.
-  - ✓ Hydrogen burns to water. – Hydrogen and oxygen become water, a new substance. It is a chemical reaction.
-  - ✗ Ice melts. – Melted ice is still water. Only the state changes.
-  - ✗ Water evaporates. – Water vapour is still water. It is only a change of state.
-- Solution: Wood burns.; Hydrogen burns to water.
-- Explanation: When melting and evaporating the substance stays the same, only the state changes. When burning, new substances are formed.
-- Link: [../?via=tutor#vorgang-art](../?via=tutor#vorgang-art)
+- Exercise `glas-ueber-flamme` (below)
 
-### Exercise kerzenwachs
+Next entry in your lab notebook: how do you write a reaction briefly? Go on to the word equation.
 
-- Task: Candle wax is warmed in a pot and becomes liquid. Which statement is right?
+### Exercise wachs-beweis
+
+- Task: Candle wax becomes warm and liquid in a pot. What proves best that it was a change of state?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It is a change of state; the wax stays wax. – When it cools it becomes solid again. The substance has stayed the same.
-  - ✗ It is a chemical reaction because the wax changes. – Only the state has changed. No new substance was formed.
-  - ✗ It is a chemical reaction because heat is supplied. – Heat alone does not show a reaction. What counts is whether a new substance is formed.
-- Solution: It is a change of state; the wax stays wax.
-- Explanation: When melting, the wax stays the same; only the state changes.
-- Link: [../?via=tutor#kerzenwachs](../?via=tutor#kerzenwachs)
+  - ✗ No gas was visible while warming. – Reactions can also happen without visible gas. Compare the substances.
+  - ✓ Cool, it is solid again with the same properties as before. – The profile fits again: it is still wax.
+  - ✗ Heat was needed for it. – Many reactions need heat too. Heat decides nothing.
+- Solution: Cool, it is solid again with the same properties as before.
+- Explanation: If the substance comes back with the same profile, it has stayed the same.
+- Link: [../?via=tutor#wachs-beweis](../?via=tutor#wachs-beweis)
+
+### Exercise vorgang-neuer-stoff
+
+- Task: In which processes is a new substance formed?
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ An iron nail left outside gets a brown, crumbly layer. – The layer (rust) has different properties from iron. It is a new substance.
+  - ✗ A piece of dry ice gets smaller and smaller and turns into gas without melting. – Dry ice is solid carbon dioxide. The gas is the same substance: it sublimes.
+  - ✗ Water drops form on a cold window. – Water vapour from the air condenses. It stays water.
+  - ✓ A candle flame uses up wax. – In the flame the evaporated wax burns to other substances.
+- Solution: An iron nail left outside gets a brown, crumbly layer.; A candle flame uses up wax.
+- Explanation: What counts is not whether something disappears or appears, but whether there is a substance with a different profile afterwards.
+- Link: [../?via=tutor#vorgang-neuer-stoff](../?via=tutor#vorgang-neuer-stoff)
 
 ### Exercise zucker-braun
 
-- Task: When sugar is heated strongly, it turns brown and smells of caramel. That is a change of state.
+- Task: In a pan sugar first becomes liquid, then brown, and smells of caramel. Because it melts first, all of it is only a change of state.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: The brown substance has different properties from sugar: colour and smell are new, and it does not turn back into sugar when it cools. It is a chemical reaction.
+- Explanation: The melting at the start is a change of state. But the brown colour and new smell show new substances afterwards: that is a chemical reaction. One process can contain both.
+- The app's hint: Look at the whole process: what are colour and smell like at the end?
 - Link: [../?via=tutor#zucker-braun](../?via=tutor#zucker-braun)
+
+### Exercise steckbrief-verdunsten
+
+- Task: Which lab notebook entry fits which process?
+- Answer format: match each item on the left with one on the right
+- Solution: Butter turns soft in the sun – Melting, same substance; Water in the freezer – Solidifying, same substance; Wood turns into ash and gases – New substances form; A puddle dries – Evaporating, same substance
+- Explanation: Each entry says what comparing the substances shows. A different state alone is not a new substance.
+- The app's hint: First ask: is it still the same substance? Then: from which state to which?
+- Link: [../?via=tutor#steckbrief-verdunsten](../?via=tutor#steckbrief-verdunsten)
+
+### Exercise glas-ueber-flamme
+
+- Task: The teacher briefly holds a cold, dry glass above a candle flame. Small drops of water appear inside. Liquid wax stands around the wick. Which sentences are true?
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The liquid wax at the wick is still the same substance as the solid wax. – It has only melted. This is a change of state.
+  - ✗ The drops are wax that evaporated and became liquid again on the glass. – Read again what the drops consist of. Compare with the board for burning wax.
+  - ✓ The water was formed as a new substance in the flame. – Burning wax forms water. This is a chemical reaction.
+  - ✗ Because the water only condenses on the glass, no chemical reaction happens here. – Condensing is only the last step. Ask where the water comes from before that.
+- Solution: The liquid wax at the wick is still the same substance as the solid wax.; The water was formed as a new substance in the flame.
+- Explanation: Both kinds happen here: wax melts (change of state), new substances including water are formed in the flame (reaction), and this water condenses on the cold glass (change of state).
+- The app's hint: Ask for each substance: what was it formed from? Is it still the same substance as before?
+- Link: [../?via=tutor#glas-ueber-flamme](../?via=tutor#glas-ueber-flamme)

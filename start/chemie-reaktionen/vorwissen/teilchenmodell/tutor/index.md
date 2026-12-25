@@ -45,11 +45,11 @@ Stoffe bestehen aus winzigen Teilchen. Das brauchst du, um zu verstehen, was bei
 
 - **Teilchenmodell**: Im Teilchenmodell besteht jeder Stoff aus sehr kleinen Teilchen, die man sich als Kugeln vorstellt.
 
-Die drei Aggregatzustände im Teilchenmodell:
-- Zustand | Anordnung der Teilchen | Beweglichkeit
-- fest | dicht an dicht, geordnet | schwingen an ihrem Platz
-- flüssig | dicht beieinander, ungeordnet | wechseln ihre Plätze
-- gasförmig | weit auseinander | bewegen sich frei durch den Raum
+Teilchen · Die drei Aggregatzustände im Teilchenmodell:
+- Zustand | Ordnung | Bewegung
+- fest | dicht an dicht, ge­ordnet | schwin­gen an ihrem Platz
+- flüssig | dicht bei­einander, unge­ordnet | wech­seln ihre Plätze
+- gas­förmig | weit aus­einander | be­wegen sich frei durch den Raum
 
 Wird ein Stoff wärmer, bewegen sich seine Teilchen schneller. Bei genug Wärme lösen sie sich aus der festen Ordnung: Der Stoff schmilzt. Noch mehr Wärme, und sie fliegen auseinander: Der Stoff siedet.
 
@@ -57,4 +57,8 @@ Wird ein Stoff wärmer, bewegen sich seine Teilchen schneller. Bei genug Wärme 
 
 **Beispiel: Wasser wird erhitzt**
 
-Eis ist fest. Die Wasserteilchen sitzen dicht an dicht. Bei 0 °C schmilzt es, dann sind sie beweglich und das Wasser fließt. Bei 100 °C siedet es: Die Teilchen fliegen auseinander, es ist Wasserdampf.
+Eis ist fest. Die Wasser-Moleküle sitzen dicht an dicht. Bei 0 °C schmilzt es, dann sind sie beweglich und das Wasser fließt. Bei 100 °C siedet es: Die Teilchen fliegen auseinander, es ist Wasserdampf.
+
+Kurztest: Was passiert mit den Teilchen, wenn ein Stoff wärmer wird?
+- Sie bewegen sich schneller. ✓: Wärme zeigt sich in der Bewegung.
+- Sie werden größer.: Teilchen behalten ihre Größe.

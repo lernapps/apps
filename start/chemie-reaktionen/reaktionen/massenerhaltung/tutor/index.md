@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=waage-geschlossen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=waage-niederschlag`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/reaktionen/massenerhaltung/?via=tutor#waage-geschlossen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/reaktionen/massenerhaltung/?via=tutor#waage-niederschlag`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -39,77 +39,131 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Masse bleibt gleich“
 
-Bei einer Reaktion bleibt die Gesamtmasse gleich. Das zeigt ein Versuch mit der Waage, und die Atome erklären es.
+Bei einer Reaktion bleibt die Gesamtmasse gleich. Das zeigt ein Versuch mit der Waage im geschlossenen Gefäß.
+
+### Versuch
+
+Im Labor steht heute eine Waage. Bei einer chemischen Reaktion entstehen neue Stoffe. Wird dabei etwas schwerer oder leichter? Das schreibst du in dein Laborbuch.
+
+Nach dieser Seite kannst du mit einem Versuch zeigen, was mit der Masse geschieht. Du kannst es auch erklären. Zuerst verbrennt eine Lehrkraft Stahlwolle. Das sind dünne Fäden aus Eisen. Mach diesen Versuch nicht selbst.
+
+**Vermute und merk es dir:** Was zeigt die Waage nach dem Verbrennen?
+
+Interaktiv: Bild: Stahlwolle in einem offenen Kolben auf einer Waage. Sie glüht und wird schwarz. Die Waage zeigt erst 120,0 g, am Ende 120,4 g.
+
+Zu deiner Vermutung: Die Waage zeigt am Ende mehr an als vorher. Der Kolben war offen: Luft konnte hinein. Nun der zweite Versuch mit geschlossenem Kolben. Hier wird nichts erhitzt: Eine Lehrkraft lässt zwei Lösungen miteinander reagieren: Calciumchlorid-Lösung und Natriumcarbonat-Lösung. Die zweite steckt in einem kleinen Röhrchen im Kolben. Das Röhrchen ist im Bild nicht gezeichnet. Alle Massen auf dieser Seite sind Beispielwerte.
+
+Interaktiv: Bild: Ein mit Stopfen verschlossener Kolben mit zwei farblosen Lösungen auf einer Waage. Beim Mischen entsteht ein weißer Feststoff. Die Waage zeigt vorher und nachher 150,0 g.
+
+**Merke: Gefahr**
+
+Erhitze nie ein verschlossenes Gefäß. Verschließe auch kein Gefäß, in dem ein Gas entsteht. Der Druck steigt, und es kann platzen. Versuche mit Feuer zeigt nur die Lehrkraft.
 
 ### Warum
 
-Wenn Holz verbrennt, bleibt nur wenig Asche übrig. Ist der Rest verschwunden? Oder ist er nur nicht mehr zu sehen? Mit einer Waage kannst du das herausfinden.
+Im offenen Kolben (einem Glasgefäß) wurde die Stahlwolle schwerer, im geschlossenen Kolben blieb die Masse gleich, obwohl auch dort ein neuer Stoff entstand. Wie passt das zusammen? Beim offenen Versuch kann Gas aus der Luft dazukommen, beim geschlossenen nicht. Das Eisen hat Sauerstoff aus der Luft aufgenommen. Dieser lag vorher nicht auf der Waage.
 
 ### Regel
 
-- **Massenerhaltung**: Bei einer chemischen Reaktion ist die Gesamtmasse der Stoffe nachher genauso groß wie vorher.
+- **Massenerhaltung**: Bei einer chemischen Reaktion ist die Masse aller Produkte zusammen so groß wie die Masse aller Ausgangsstoffe zusammen.
 
-Das gilt nur, wenn du alle beteiligten Stoffe mitwiegst. Läuft die Reaktion in einem geschlossenen Gefäß ab, kann kein Gas hinein oder hinaus, und die Waage zeigt vorher und nachher dasselbe an. In einem offenen Gefäß kann die Masse zunehmen (ein Gas aus der Luft wird aufgenommen) oder abnehmen (ein Gas entweicht).
-
-Die Erklärung steht im Teilchenmodell: Bei einer Reaktion ordnen sich die Atome neu an. Es kommen keine Atome dazu und keine gehen verloren. Jedes Atom behält seine Masse, also bleibt auch die Gesamtmasse gleich.
+Zähle deshalb **alle** Stoffe, auch die Gase. In einem offenen Gefäß zeigt die Waage mehr an, wenn ein Gas aus der Luft aufgenommen wird, und weniger, wenn ein Gas entweicht. In einem starren, geschlossenen Gefäß zeigt sie dasselbe.
 
 ### Beispiel
 
-**Beispiel: Der Versuch mit der Waage**
+**Beispiel: Brausetablette im offenen Glas**
 
-1. Du stellst eine Flasche mit Wasser und einer Brausetablette auf die Waage, verschlossen mit einem Luftballon. Die Waage zeigt eine Zahl.
-2. Du lässt die Tablette ins Wasser fallen. Sie löst sich unter Sprudeln auf, ein Gas entsteht und bläht den Ballon auf. Das ist eine Reaktion.
-3. Die Waage zeigt dieselbe Zahl wie vorher. Das Gas ist im Ballon geblieben und wird mitgewogen.
-4. Öffnest du die Flasche, entweicht das Gas, und die Waage zeigt weniger an. Die Masse ist nicht verschwunden, das Gas ist nur nicht mehr auf der Waage.
+Stoff · Vorher-Nachher-Tafel: Brausetablette in Wasser, Glas offen:
+- Was | Vorher | Nachher
+- Stoffe | Tab­lette\ + Wasser | Lösung\ + Kohlen­stoff­di­oxid
+- Gewogen | alles | Gas entweicht
+- Waage | 152,0 g | 151,2 g
+
+Die 0,8 g sind nicht verschwunden. Mit Lösung ist hier das Wasser samt den darin gelösten Stoffen gemeint. Sie sind als Gas aus dem Glas in die Luft entwichen. Die Lösung und das Gas haben zusammen so viel Masse wie Tablette und Wasser vorher.
 
 ### Übung
 
-- Aufgabe `waage-geschlossen` (unten)
+Bild: Gefahrenzeichen: rot umrandete Raute mit Ausrufezeichen. Bildunterschrift: Stoff · Silbernitrat-Lösung (0,1 mol/L) reizt Haut und Augen und schadet Wasserlebewesen. Alle Reste kommen in einen Sammelbehälter, nicht in den Ausguss.
 
-- Aufgabe `stahlwolle-offen` (unten)
+- Aufgabe `waage-niederschlag` (unten)
 
-- Aufgabe `masse-magnesium` (unten)
+- Aufgabe `kerze-waage` (unten)
 
-- Aufgabe `atome-entstehen` (unten)
+- Aufgabe `masse-aus-nichts` (unten)
 
-### Aufgabe waage-geschlossen
+- Aufgabe `magnesium-sauerstoff` (unten)
 
-- Aufgabe: In einem fest verschlossenen Gefäß läuft eine Reaktion ab, bei der ein Gas entsteht. Was zeigt die Waage vorher und nachher?
+- Aufgabe `gas-entweicht` (unten)
+
+- Aufgabe `waage-beide-gase` (unten)
+
+Masse geprüft, Eintrag fertig. Wie man Reaktionen auch mit Formeln schreibt, zeigt die Seite Reaktionsgleichungen.
+
+### Aufgabe waage-niederschlag
+
+- Aufgabe: Eine Lehrkraft stellt ein offenes Glas mit Silbernitrat-Lösung (0,1 mol/L) und ein offenes Glas mit Kochsalz-Lösung (Natriumchlorid) auf die Waage. Dann gießt sie beide zusammen und stellt auch das leere Glas zurück. Es entsteht ein weißer Feststoff, kein Gas. Was zeigt die Waage? (Mach das nicht nach.)
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dieselbe Masse. – Das Gas kann nicht entweichen. Alle Stoffe bleiben auf der Waage.
-  - ✗ Nachher weniger Masse, weil Gas leichter ist als ein Feststoff. – Auch ein Gas hat Masse. Solange es im Gefäß bleibt, wird es mitgewogen.
-  - ✗ Nachher mehr Masse, weil ein neuer Stoff entstanden ist. – Ein neuer Stoff bedeutet nicht mehr Masse. Aus den alten Stoffen wird nur Neues zusammengesetzt.
-- Lösung: Dieselbe Masse.
-- Erklärung: Im geschlossenen Gefäß bleibt die Gesamtmasse gleich.
-- Link: [../?via=tutor#waage-geschlossen](../?via=tutor#waage-geschlossen)
+  - ✗ Mehr als vorher, weil ein Feststoff entstanden ist. – Der Feststoff ist aus Stoffen entstanden, die schon auf der Waage lagen. Es kam nichts von außen dazu.
+  - ✗ Es lässt sich nicht sagen, weil die Gläser offen sind. – Ein offenes Glas ändert die Anzeige, wenn ein Stoff hinein- oder hinausgeht. Prüfe, ob das hier passiert.
+  - ✓ Dieselbe Masse wie vorher. – Kein Gas entweicht und keines wird aufgenommen. Alle Stoffe liegen noch auf der Waage.
+  - ✗ Weniger als vorher, weil sich zwei Lösungen verbraucht haben. – Verbraucht heißt nicht verschwunden. Frage, wo die Stoffe jetzt sind.
+- Lösung: Dieselbe Masse wie vorher.
+- Erklärung: Kein Stoff kommt hinein oder hinaus, deshalb bleibt die Gesamtmasse gleich, auch in offenen Gläsern.
+- Link: [../?via=tutor#waage-niederschlag](../?via=tutor#waage-niederschlag)
 
-### Aufgabe stahlwolle-offen
+### Aufgabe kerze-waage
 
-- Aufgabe: Stahlwolle verbrennt in offener Luft auf einer Waage. Nachher zeigt die Waage mehr an. Warum?
+- Aufgabe: Eine Kerze brennt auf der Waage. Die Anzeige wird kleiner. Wie passt das zur Massenerhaltung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Eisen hat Sauerstoff aus der Luft aufgenommen. – Der Sauerstoff steckt jetzt im neuen Stoff und wird mitgewogen. Die Luft lag vorher nicht auf der Waage.
-  - ✗ Aus dem Nichts sind neue Atome entstanden. – Atome entstehen bei einer Reaktion nicht neu. Das widerspräche der Massenerhaltung.
-  - ✗ Die Wärme hat eine große Masse. – Wärme macht die Masse nicht messbar größer. Die Zunahme kommt vom Sauerstoff.
-- Lösung: Das Eisen hat Sauerstoff aus der Luft aufgenommen.
-- Erklärung: Die Gesamtmasse bleibt gleich, wenn du den Sauerstoff aus der Luft mitzählst. Auf der Waage lag nur das Eisen.
-- Link: [../?via=tutor#stahlwolle-offen](../?via=tutor#stahlwolle-offen)
+  - ✗ Beim Verbrennen wird ein Teil des Wachses vernichtet. – Stoff wird nicht vernichtet. Frage, wohin die Produkte gehen.
+  - ✓ Die neuen Stoffe sind Gase und entweichen in die Luft. – Kohlenstoffdioxid und Wasserdampf verlassen die Waage.
+  - ✗ Die Flamme nimmt Sauerstoff auf, deshalb wird die Kerze leichter. – Der Sauerstoff lag nie auf der Waage. Er erklärt keine kleinere Anzeige.
+- Lösung: Die neuen Stoffe sind Gase und entweichen in die Luft.
+- Erklärung: Beim Verbrennen von Wachs entstehen Gase. Sie ziehen weg und werden nicht mitgewogen, anders als bei der Stahlwolle, deren neuer Stoff fest auf der Waage liegt.
+- Link: [../?via=tutor#kerze-waage](../?via=tutor#kerze-waage)
 
-### Aufgabe masse-magnesium
+### Aufgabe masse-aus-nichts
 
-- Aufgabe: 3 g Magnesium verbrennen mit 2 g Sauerstoff vollständig zu Magnesiumoxid. Wie viel Gramm Magnesiumoxid entstehen?
-- Antwortformat: eine Zahl eintippen (g)
-- Lösung: 5 g
-- Erklärung: Die Gesamtmasse bleibt gleich. Vorher 3 g + 2 g = 5 g, also entstehen 5 g Magnesiumoxid.
-- Typische Fehler und was die App sagt:
-  - 3: Das ist nur die Masse des Magnesiums. Der Sauerstoff steckt im Magnesiumoxid mit drin.
-- Link: [../?via=tutor#masse-magnesium](../?via=tutor#masse-magnesium)
-
-### Aufgabe atome-entstehen
-
-- Aufgabe: Bei einer chemischen Reaktion entstehen neue Atome.
+- Aufgabe: Die Waage zeigt nach dem Verbrennen von Stahlwolle mehr an. Also ist bei der Reaktion neue Masse aus dem Nichts entstanden.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Die Atome bleiben erhalten. Sie sind nach der Reaktion nur anders angeordnet. Darum entstehen neue Stoffe, aber keine neuen Atome.
-- Link: [../?via=tutor#atome-entstehen](../?via=tutor#atome-entstehen)
+- Erklärung: Das Mehr an Masse ist der Sauerstoff aus der Luft. Er ist jetzt Teil des neuen Stoffs.
+- Tipp der App: Woraus besteht die Umgebung der Stahlwolle im offenen Kolben?
+- Link: [../?via=tutor#masse-aus-nichts](../?via=tutor#masse-aus-nichts)
+
+### Aufgabe magnesium-sauerstoff
+
+- Aufgabe: 3 g Magnesium verbrennen vollständig. Dabei entstehen 5 g Magnesiumoxid. Wie viel Gramm Sauerstoff hat das Magnesium aus der Luft aufgenommen?
+- Antwortformat: eine Zahl eintippen (g)
+- Lösung: 2 g
+- Erklärung: Magnesium und Sauerstoff zusammen haben so viel Masse wie das Magnesiumoxid: 3 g + 2 g = 5 g.
+- Tipp der App: Was weißt du über die Masse vorher und nachher? Ein Teil des Produkts war schon da.
+- Typische Fehler und was die App sagt:
+  - 8: Du hast addiert. Das Magnesiumoxid ist schon die Summe aus beiden Ausgangsstoffen.
+  - 5: Das ist das ganze Produkt. Ein Teil davon war vorher Magnesium.
+- Link: [../?via=tutor#magnesium-sauerstoff](../?via=tutor#magnesium-sauerstoff)
+
+### Aufgabe gas-entweicht
+
+- Aufgabe: Eine Tablette und ein offenes Glas mit Wasser wiegen zusammen 203,5 g. Nach dem Sprudeln zeigt die Waage 202,9 g. Wie viel Gramm Gas sind entwichen?
+- Antwortformat: eine Zahl eintippen (g)
+- Lösung: 0,6 g (erlaubte Abweichung: 0,01 g)
+- Erklärung: Der Unterschied ist die Masse des Gases, das die Waage verlassen hat: 203,5 g − 202,9 g = 0,6 g.
+- Tipp der App: Vergleiche die beiden Anzeigen. Was hat das Glas verlassen?
+- Typische Fehler und was die App sagt:
+  - 0: Die Massenerhaltung gilt für alle Stoffe zusammen. Auf der Waage liegen nach dem Sprudeln nicht mehr alle.
+- Link: [../?via=tutor#gas-entweicht](../?via=tutor#gas-entweicht)
+
+### Aufgabe waage-beide-gase
+
+- Aufgabe: In einem offenen Gefäß auf der Waage läuft eine Reaktion ab. Das Gefäß mit allem darin wiegt vorher 80,0 g. Dabei nehmen die Stoffe 1,2 g Sauerstoff aus der Luft auf, und 0,5 g eines anderen Gases entweichen. Was zeigt die Waage danach?
+- Antwortformat: eine Zahl eintippen (g)
+- Lösung: 80,7 g (erlaubte Abweichung: 0,01 g)
+- Erklärung: Der Sauerstoff kommt dazu, das andere Gas geht weg: 80,0 g + 1,2 g − 0,5 g = 80,7 g. Zählst du alle Stoffe mit, bleibt die Gesamtmasse gleich.
+- Tipp der App: Rechne nacheinander. Was kommt auf die Waage dazu, was verlässt sie?
+- Typische Fehler und was die App sagt:
+  - 81.7: Du hast beide Gase addiert. Ein Gas, das entweicht, liegt nicht mehr auf der Waage.
+  - 79.3: Prüfe jede Richtung einzeln. Was aufgenommen wird, kommt auf die Waage dazu.
+- Link: [../?via=tutor#waage-beide-gase](../?via=tutor#waage-beide-gase)

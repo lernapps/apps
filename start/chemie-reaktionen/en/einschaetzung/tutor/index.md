@@ -46,21 +46,47 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - “Particle model – a short recap”
 - “Symbols and formulas – a short recap”
 
-### Chapter “Chemical reactions”
+### Chapter “New substances are formed”
 
 - self-assessment of the chapter
 - “How to recognise a reaction” · Tasks A1, A2
 - “Reaction or change of state?” · Tasks A3, A4
-- “Mass stays the same” · Tasks A5, A6
-- “Reaction equations” · Tasks A7, A8
+- “The word equation” · Tasks A5, A6
+- “Mass stays the same” · Tasks A7, A8
+- “Reaction equations” · not asked
+
+### Chapter “Combining, splitting, burning”
+
+- self-assessment of the chapter
+- “Elements and compounds – a short recap”
+- “Synthesis and decomposition” · Tasks A9, A10, A11
+- “Combustion” · Tasks A12, A13, A14
+
+### Chapter “Reversing and speeding up reactions”
+
+- self-assessment of the chapter
+- “Reversing reactions” · Tasks A15, A16, A17
+- “Temperature and rate” · Tasks A18, A19, A20
 
 ## The tasks of this self-assessment
 
-- A1: exercise beobachtung-hinweis of the page “How to recognise a reaction” (always the same task, on its page too: right may be remembered)
-- A2: exercise sicheres-zeichen of the page “How to recognise a reaction” (always the same task, on its page too: right may be remembered)
-- A3: exercise vorgang-art of the page “Reaction or change of state?” (always the same task, on its page too: right may be remembered)
-- A4: exercise kerzenwachs of the page “Reaction or change of state?” (always the same task, on its page too: right may be remembered)
-- A5: exercise waage-geschlossen of the page “Mass stays the same” (always the same task, on its page too: right may be remembered)
-- A6: exercise masse-magnesium of the page “Mass stays the same” (always the same task, on its page too: right may be remembered)
-- A7: exercise koeffizient-wasser of the page “Reaction equations” (always the same task, on its page too: right may be remembered)
-- A8: exercise koeffizient-methan of the page “Reaction equations” (always the same task, on its page too: right may be remembered)
+- A1: exercise silberloeffel-tafel of the page “How to recognise a reaction” (always the same task, on its page too: right may be remembered)
+- A2: exercise zucker-zeichen of the page “How to recognise a reaction” (always the same task, on its page too: right may be remembered)
+- A3: exercise vorgang-neuer-stoff of the page “Reaction or change of state?” (always the same task, on its page too: right may be remembered)
+- A4: exercise glas-ueber-flamme of the page “Reaction or change of state?” (always the same task, on its page too: right may be remembered)
+- A5: exercise gleichung-wahl of the page “The word equation” (always the same task, on its page too: right may be remembered)
+- A6: exercise gleichung-luecken of the page “The word equation” (always the same task, on its page too: right may be remembered)
+- A7: exercise magnesium-sauerstoff of the page “Mass stays the same” (always the same task, on its page too: right may be remembered)
+- A8: exercise waage-beide-gase of the page “Mass stays the same” (always the same task, on its page too: right may be remembered)
+- A9: exercise welche-analyse of the page “Synthesis and decomposition” (always the same task, on its page too: right may be remembered)
+- A10: exercise element-oder-verbindung of the page “Synthesis and decomposition” (always the same task, on its page too: right may be remembered)
+- A11: exercise silberoxid-sauerstoff of the page “Synthesis and decomposition” (always the same task, on its page too: right may be remembered)
+- A12: exercise loeschen-sand of the page “Combustion” (always the same task, on its page too: right may be remembered)
+- A13: exercise zuendung-zwei-wege of the page “Combustion” (always the same task, on its page too: right may be remembered)
+- A14: exercise stahlwolle-glas of the page “Combustion” (always the same task, on its page too: right may be remembered)
+- A15: exercise wasser-tropfen of the page “Reversing reactions” (always the same task, on its page too: right may be remembered)
+- A16: exercise umkehren-oder-zustand of the page “Reversing reactions” (always the same task, on its page too: right may be remembered)
+- A17: exercise dose-blau of the page “Reversing reactions” (always the same task, on its page too: right may be remembered)
+- A18: exercise teilchen-kalt of the page “Temperature and rate” (always the same task, on its page too: right may be remembered)
+- A19: exercise kette-temperatur of the page “Temperature and rate” (always the same task, on its page too: right may be remembered)
+- A20: exercise zwei-glaeser of the page “Temperature and rate” (always the same task, on its page too: right may be remembered)

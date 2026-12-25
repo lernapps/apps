@@ -46,21 +46,47 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Teilchenmodell – kurz wiederholt“
 - „Symbole und Formeln – kurz wiederholt“
 
-### Kapitel „Chemische Reaktionen“
+### Kapitel „Neue Stoffe entstehen“
 
 - Selbsteinschätzung des Kapitels
 - „Woran du eine Reaktion erkennst“ · Aufgaben A1, A2
 - „Reaktion oder Zustandsänderung?“ · Aufgaben A3, A4
-- „Die Masse bleibt gleich“ · Aufgaben A5, A6
-- „Reaktionsgleichungen“ · Aufgaben A7, A8
+- „Die Wortgleichung“ · Aufgaben A5, A6
+- „Die Masse bleibt gleich“ · Aufgaben A7, A8
+- „Reaktionsgleichungen“ · nicht abgefragt
+
+### Kapitel „Verbinden, zerlegen, verbrennen“
+
+- Selbsteinschätzung des Kapitels
+- „Elemente und Verbindungen – kurz wiederholt“
+- „Synthese und Analyse“ · Aufgaben A9, A10, A11
+- „Verbrennung“ · Aufgaben A12, A13, A14
+
+### Kapitel „Reaktionen umkehren und beschleunigen“
+
+- Selbsteinschätzung des Kapitels
+- „Reaktionen umkehren“ · Aufgaben A15, A16, A17
+- „Temperatur und Geschwindigkeit“ · Aufgaben A18, A19, A20
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe beobachtung-hinweis der Seite „Woran du eine Reaktion erkennst“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe sicheres-zeichen der Seite „Woran du eine Reaktion erkennst“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe vorgang-art der Seite „Reaktion oder Zustandsänderung?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe kerzenwachs der Seite „Reaktion oder Zustandsänderung?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe waage-geschlossen der Seite „Die Masse bleibt gleich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe masse-magnesium der Seite „Die Masse bleibt gleich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A7: Aufgabe koeffizient-wasser der Seite „Reaktionsgleichungen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A8: Aufgabe koeffizient-methan der Seite „Reaktionsgleichungen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe silberloeffel-tafel der Seite „Woran du eine Reaktion erkennst“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe zucker-zeichen der Seite „Woran du eine Reaktion erkennst“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe vorgang-neuer-stoff der Seite „Reaktion oder Zustandsänderung?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe glas-ueber-flamme der Seite „Reaktion oder Zustandsänderung?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A5: Aufgabe gleichung-wahl der Seite „Die Wortgleichung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe gleichung-luecken der Seite „Die Wortgleichung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A7: Aufgabe magnesium-sauerstoff der Seite „Die Masse bleibt gleich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A8: Aufgabe waage-beide-gase der Seite „Die Masse bleibt gleich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A9: Aufgabe welche-analyse der Seite „Synthese und Analyse“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A10: Aufgabe element-oder-verbindung der Seite „Synthese und Analyse“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A11: Aufgabe silberoxid-sauerstoff der Seite „Synthese und Analyse“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A12: Aufgabe loeschen-sand der Seite „Verbrennung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A13: Aufgabe zuendung-zwei-wege der Seite „Verbrennung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A14: Aufgabe stahlwolle-glas der Seite „Verbrennung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A15: Aufgabe wasser-tropfen der Seite „Reaktionen umkehren“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A16: Aufgabe umkehren-oder-zustand der Seite „Reaktionen umkehren“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe dose-blau der Seite „Reaktionen umkehren“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A18: Aufgabe teilchen-kalt der Seite „Temperatur und Geschwindigkeit“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A19: Aufgabe kette-temperatur der Seite „Temperatur und Geschwindigkeit“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A20: Aufgabe zwei-glaeser der Seite „Temperatur und Geschwindigkeit“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

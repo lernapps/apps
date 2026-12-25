@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=koeffizient-wasser`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=gleichung-schritte`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/reaktionen/reaktionsgleichungen/?via=tutor#koeffizient-wasser`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/reaktionen/reaktionsgleichungen/?via=tutor#gleichung-schritte`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -43,9 +43,15 @@ A reaction equation shows which substances react. There must be the same number 
 
 ### Why
 
-With a reaction equation you describe a reaction briefly and precisely: which substances go in, which come out and in which ratio.
+In the lab coal burns. It reacts with oxygen from the air. In your lab notebook you can write this in words. This is a word equation. It does not show how much oxygen belongs to how much coal. A reaction equation shows that.
 
-You need four things you have learned before: conservation of mass (the page before), reading formulas (briefly recapped on the page “Symbols and formulas”), the word equation ([how to write a reaction in words](https://lernapps.net/apps/map/chemie/c/wortgleichung/)) and Dalton's atomic model ([what atoms are and how they regroup](https://lernapps.net/apps/map/chemie/c/daltonsches-atommodell/)).
+For this you need conservation of mass and the word equation. You also need to read formulas (symbols and formulas).
+
+**What happens to the atoms in a reaction:** substances consist of tiny particles, the atoms. A molecule consists of several joined atoms. In a reaction no atom vanishes and none is newly made. The atoms only regroup. This is how Dalton's atomic model explains it.
+
+Symbols on this page: H (hydrogen), O (oxygen), C (carbon), N (nitrogen), Mg (magnesium).
+
+Picture: On the left two pairs of small balls H and one pair of large balls O. On the right two groups of one ball O and two balls H. Before and after there are four H and two O. Caption: Particles · The atoms regroup. Not to scale.
 
 ### Rule
 
@@ -53,7 +59,7 @@ You need four things you have learned before: conservation of mass (the page bef
 
 - **Coefficient**: A coefficient is the big number in front of a formula. It tells how often the formula occurs.
 
-Because of conservation of mass the atoms are kept in a reaction. So every kind of atom must occur equally often on the left and on the right. You achieve that with coefficients. You never change the indices in the formulas, otherwise it would be a different substance.
+Because of conservation of mass the atoms are kept in a reaction. So every kind of atom must occur equally often on the left and on the right. You achieve that with coefficients. You never change the indices (the small numbers) in the formulas, otherwise it would be a different substance. This is how it looks with formulas (“formula” level): hydrogen and oxygen react to form water.
 
 $\ce{2H2 + O2 -> 2H2O}$
 
@@ -67,7 +73,9 @@ $\ce{2H2 + O2 -> 2H2O}$
 
 ### Practice
 
-- Exercise `koeffizient-wasser` (below)
+- Exercise `gleichung-schritte` (below)
+
+- Exercise `koeffizient-kohlenstoffmonoxid` (below)
 
 - Exercise `koeffizient-magnesium` (below)
 
@@ -75,17 +83,28 @@ $\ce{2H2 + O2 -> 2H2O}$
 
 - Exercise `koeffizient-methan` (below)
 
-- Exercise `gleichung-schritte` (below)
+Last entry of this chapter: you can now write reactions with formulas too. Next comes combining, splitting, burning.
 
-### Exercise koeffizient-wasser
+### Exercise gleichung-schritte
 
-- Task: Which number belongs in place of x? x H₂ + O₂ → 2H₂O
+- Task: Move the steps for writing a reaction equation into the right order.
+- Answer format: put the items in the right order (the app shows them shuffled)
+- Solution: 1. Write formulas, 2. Count atoms, 3. Add numbers, 4. Check again
+- Explanation: First come the formulas, then you count, then you balance with coefficients, and finally you check.
+- The app's hint: What do you need before you can count? And what do you do at the very end?
+- Link: [../?via=tutor#gleichung-schritte](../?via=tutor#gleichung-schritte)
+
+### Exercise koeffizient-kohlenstoffmonoxid
+
+- Task: Carbon monoxide (CO) burns. Which number belongs in place of x? x CO + O₂ → 2CO₂
 - Answer format: type a number
 - Solution: 2
-- Explanation: On the right there are 2 · 2 = 4 hydrogen atoms. So you need 2 particles of H₂ on the left.
+- Explanation: On the right there are 2 carbon atoms and 4 oxygen atoms. On the left 2 CO give the 2 C and 2 O, the O₂ gives the other 2 O.
+- The app's hint: Count the oxygen atoms (O) on the right. How many of them does the O₂ on the left already bring?
 - Typical mistakes and what the app says:
-  - 1: Then there would be only 2 hydrogen atoms on the left, but 4 (2 · 2) on the right.
-- Link: [../?via=tutor#koeffizient-wasser](../?via=tutor#koeffizient-wasser)
+  - 1: Count the carbon atoms on the left and on the right. Are there equally many?
+  - 4: The number in front of CO counts for carbon and oxygen. Count each kind of atom separately.
+- Link: [../?via=tutor#koeffizient-kohlenstoffmonoxid](../?via=tutor#koeffizient-kohlenstoffmonoxid)
 
 ### Exercise koeffizient-magnesium
 
@@ -93,8 +112,9 @@ $\ce{2H2 + O2 -> 2H2O}$
 - Answer format: type a number
 - Solution: 2
 - Explanation: On the left there are 2 magnesium atoms and 2 oxygen atoms. On the right you need 2 particles of MgO for both to be right.
+- The app's hint: Count the oxygen atoms (O) on the side without x. The number in front of a formula counts for the whole formula.
 - Typical mistakes and what the app says:
-  - 1: Then there would be only 1 oxygen atom on the right, but 2 (O₂) on the left.
+  - 1: Count the oxygen atoms on the left. Are there enough on the right?
 - Link: [../?via=tutor#koeffizient-magnesium](../?via=tutor#koeffizient-magnesium)
 
 ### Exercise koeffizient-ammoniak
@@ -103,8 +123,9 @@ $\ce{2H2 + O2 -> 2H2O}$
 - Answer format: type a number
 - Solution: 3
 - Explanation: On the right there are 2 · 3 = 6 hydrogen atoms. With 3 particles of H₂ there are also 6 on the left.
+- The app's hint: Count the hydrogen atoms (H) on the side without x. The number in front of a formula counts for the whole formula.
 - Typical mistakes and what the app says:
-  - 2: Then there would be 4 hydrogen atoms on the left, but 6 (2 · 3) on the right.
+  - 2: Count the hydrogen atoms on the right. Does that match the atoms on the left?
 - Link: [../?via=tutor#koeffizient-ammoniak](../?via=tutor#koeffizient-ammoniak)
 
 ### Exercise koeffizient-methan
@@ -113,14 +134,7 @@ $\ce{2H2 + O2 -> 2H2O}$
 - Answer format: type a number
 - Solution: 2
 - Explanation: On the right there are 2 + 2 = 4 oxygen atoms. With 2 particles of O₂ there are also 4 on the left.
+- The app's hint: Count the oxygen atoms (O) on the side without x. The number in front of a formula counts for the whole formula.
 - Typical mistakes and what the app says:
-  - 1: Then there would be only 2 oxygen atoms on the left, but 4 on the right (2 in CO₂ and 2 in the water).
+  - 1: Count the oxygen atoms on the right, in both products. Are there enough on the left?
 - Link: [../?via=tutor#koeffizient-methan](../?via=tutor#koeffizient-methan)
-
-### Exercise gleichung-schritte
-
-- Task: Put the steps for writing a reaction equation in the right order.
-- Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Write down the formulas of the starting substances and products, 2. Count the atoms on the left and on the right, 3. Put coefficients in front of the formulas, 4. Count again and check
-- Explanation: First come the formulas, then you count, then you balance with coefficients, and finally you check.
-- Link: [../?via=tutor#gleichung-schritte](../?via=tutor#gleichung-schritte)

@@ -41,23 +41,47 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Colour, gas, heat or light can hint at a chemical reaction. Only a new substance is certain.
 
+### Experiment
+
+Chemistry often happens in a lab. Imagine you work there. You write what you see into your lab notebook. Today a teacher heats copper and yellow sulfur in a test tube. Is something new formed?
+
+After this page you can tell from observations whether a chemical reaction has taken place. Do not do this experiment at home.
+
+**Make a guess and remember it:** What is in the test tube at the end?
+
+Click “Next step” and watch colour and shape. Use “Back” to compare. The label “Substance” means: the picture shows what you can see with your own eyes. Boards and pictures carry such a label too.
+
+Interactive: Picture: a test tube holds yellow sulfur powder and a reddish-brown copper sheet that can be bent. When heated, the sulfur melts and the copper starts to glow. Afterwards there is a blue-black substance in the tube that breaks when bent.
+
 ### Why
 
-When wood burns, no wood is left. When effervescent powder fizzes in water, something has happened that you cannot undo. In chemistry this is called a chemical reaction. You cannot see inside the substance, but you can recognise a reaction from what you observe.
+About your guess: at the end there is a substance in the tube that was not there before. You saw the copper glow. But a hotplate glows too and stays what it is. So the glow is not enough as proof. You have to compare the substances before and after, by their properties.
 
 ### Rule
 
 - **Chemical reaction**: In a chemical reaction substances turn into other substances. The new substances have different properties from the old ones.
 
-Hints of a reaction are for example a change of colour, a rising gas, heat or light. They are only hints: a radiator also warms a substance, and boiling water bubbles without reacting.
+A change of colour, gas bubbles, heat and light are **hints**. They can also happen without a reaction. Dissolving does not change the substance either: the salt is then spread out in the water.
 
-Only one thing is certain: a new substance is formed whose properties differ from before. So always compare the properties of the substances before and after, for example colour, smell or whether they burn.
+The **proof** is a new substance. You recognise it by its profile: the properties that together describe a substance. If the profile afterwards fits none of the substances from before, a new substance has been formed.
 
 ### Example
 
-**Example: Magnesium burns**
+**Example: Your lab notebook: copper and sulfur**
 
-A silvery magnesium ribbon burns with a bright white light. Afterwards a white powder is left. You observe light, heat and a substance that looks and behaves differently from the metal before. The new white powder proves the reaction.
+Substance · before-and-after board: copper and sulfur are heated:
+- What | Before | After
+- Name | copper\ + sulfur | copper sulfide
+- Colour | red-brown\ + yellow | blue-black
+- Shape | bendy\ + powder | brittle
+
+- **Starting substance**: A starting substance is a substance that is there before the reaction and is used up in it.
+
+- **Product**: A product is a substance that is newly formed in the reaction.
+
+**Word equation** (the reaction briefly in words): copper + sulfur → copper sulfide
+
+The board answers the question: is there a substance with a different profile afterwards? Read each row from left to right. The sign + means “and”, the arrow means “react to form”: copper and sulfur react to form copper sulfide. Colour and shape fit neither copper nor sulfur. So copper sulfide is a new substance, and it was a chemical reaction.
 
 ### Practice
 
@@ -65,37 +89,87 @@ A silvery magnesium ribbon burns with a bright white light. Afterwards a white p
 
 - Exercise `gas-beweis` (below)
 
-- Exercise `sicheres-zeichen` (below)
+- Exercise `hinweis-oder-beweis` (below)
+
+- Exercise `silberloeffel-tafel` (below)
+
+- Exercise `zucker-zeichen` (below)
+
+- Exercise `mia-blasen` (below)
+
+Your first entry is done: hints observed, new substance shown. Next you check processes that look like reactions but are not: Reaction or change of state?
 
 ### Exercise beobachtung-hinweis
 
 - Task: Which observations can hint at a chemical reaction?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A solid turns black when heated. – A new colour can mean a new substance. It is a hint, but not proof yet.
+  - ✓ A solid turns black when heated. – A new colour can belong to a new substance. It is a hint, but not proof yet.
   - ✓ Gas bubbles rise when two liquids are mixed. – A new gas can be formed in a reaction. A hint at a new substance.
+  - ✗ Table salt (sodium chloride) disappears when stirred into water. – The salt is not gone, it is dissolved in the water. You can get it back by letting the water evaporate.
   - ✓ A piece of metal glows brightly and gives off heat. – Light and heat often show a reaction, for example when burning.
-  - ✗ A piece of ice lies on the table and gets smaller. – The ice melts. It stays water; no new substance is formed.
 - Solution: A solid turns black when heated.; Gas bubbles rise when two liquids are mixed.; A piece of metal glows brightly and gives off heat.
-- Explanation: Colour, gas, light and heat are hints. When ice melts, it stays the same substance.
+- Explanation: Colour, gas, light and heat are hints. When salt dissolves, it stays the same substance.
 - Link: [../?via=tutor#beobachtung-hinweis](../?via=tutor#beobachtung-hinweis)
 
 ### Exercise gas-beweis
 
-- Task: When bubbles rise while water is heated, that proves a chemical reaction.
+- Task: You open a bottle of sparkling water and bubbles rise. This proves that a new substance is being formed right now.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: Boiling forms water vapour. That is still water, just as a gas. A rising gas is only a hint, not proof.
+- Explanation: The gas was there before. It was dissolved in the water under pressure and comes out when you open the bottle. Gas bubbles are only a hint, not proof.
+- The app's hint: Was the gas already in the bottle before you opened it?
 - Link: [../?via=tutor#gas-beweis](../?via=tutor#gas-beweis)
 
-### Exercise sicheres-zeichen
+### Exercise hinweis-oder-beweis
 
-- Task: How can you be sure that a chemical reaction has taken place?
+- Task: In which cases is it proven that a new substance has been formed?
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ A grey metal wire glows in the flame. When cool it is grey and bendy again. – When cool the wire has the same profile as before. The glow was only a hint.
+  - ✓ A shiny metal sheet is black and brittle after heating, even when cool. – Colour and shape no longer fit the sheet, even when cool. That is a new profile.
+  - ✗ Water bubbles when boiling. On the cold lid the vapour turns into water again. – Bubbles and vapour look like a change. But on the lid it is the same substance.
+  - ✓ Two clear liquids are mixed. A yellow solid forms that was not there before. – None of the substances from before was yellow and solid. There is a substance with a new profile.
+- Solution: A shiny metal sheet is black and brittle after heating, even when cool.; Two clear liquids are mixed. A yellow solid forms that was not there before.
+- Explanation: Ask for each case: which substances are there afterwards, and did they have these properties before?
+- The app's hint: What is left when it is all over and cool again?
+- Link: [../?via=tutor#hinweis-oder-beweis](../?via=tutor#hinweis-oder-beweis)
+
+### Exercise silberloeffel-tafel
+
+- Task: In which board has a new substance been formed?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A new substance is formed. – That is the certain sign: the substances have turned into other substances.
-  - ✗ The substance gets warmer. – A substance can also get warmer without reacting, for example on a radiator.
-  - ✗ The substance changes its state of matter. – That is a change of state. The substance stays the same.
-- Solution: A new substance is formed.
-- Explanation: Only a new substance shows a reaction for sure. Heat or a change of state is not enough.
-- Link: [../?via=tutor#sicheres-zeichen](../?via=tutor#sicheres-zeichen)
+  - ✗ Only in A – The wire is warmer, but colour and shape are the same. Warmth alone is only a hint.
+  - ✓ Only in B – The coating has different properties from silver. A new substance has been formed.
+  - ✗ In A and in B – Not every change counts. Ask whether there is a substance with a different profile afterwards.
+  - ✗ In neither, the spoon is still a spoon – The spoon is the object. The question is about substances, including the one on its surface.
+- Solution: Only in B
+- Explanation: What counts are the properties that describe a substance. Warm or cold is not one of them.
+- Link: [../?via=tutor#silberloeffel-tafel](../?via=tutor#silberloeffel-tafel)
+
+### Exercise zucker-zeichen
+
+- Task: You heat sugar in a pan and it turns brown. Which observation shows most surely that a new substance has been formed?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ The sugar has become very hot. – A substance can get hot without reacting. Compare the properties before and after.
+  - ✗ The sugar has become liquid. – Becoming liquid is melting: a change of state. It does not show a new substance.
+  - ✓ Even after cooling it stays brown and smells different from sugar. – Colour and smell no longer fit sugar, even without the heat. That is a new profile.
+  - ✗ The pan gives off heat. – The heat comes from the hob. The question is what happened to the sugar.
+- Solution: Even after cooling it stays brown and smells different from sugar.
+- Explanation: Only comparing the properties is certain. If the profile no longer fits the starting substance, there is a new substance.
+- Link: [../?via=tutor#zucker-zeichen](../?via=tutor#zucker-zeichen)
+
+### Exercise mia-blasen
+
+- Task: When substance X was heated, bubbles rose. Mia says: “It was a reaction because bubbles rose.” Read the board. What is true?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ Mia is right: bubbles always prove a new substance. – Bubbles also rise when water boils. They are only a hint.
+  - ✗ It was no reaction, because boiling also gives bubbles. – That bubbles prove nothing does not mean there was no reaction. Read the board.
+  - ✓ It was a reaction. But the proof is colour and shape, not the bubbles. – Even when cool, colour and shape are different. That is a new profile.
+  - ✗ It was no reaction, because the substance is cool again at the end. – Cool or warm is not part of the profile. Compare the other rows.
+- Solution: It was a reaction. But the proof is colour and shape, not the bubbles.
+- Explanation: Mia can reach the right result and still give a reason that is not enough. What counts are the properties after cooling.
+- Link: [../?via=tutor#mia-blasen](../?via=tutor#mia-blasen)

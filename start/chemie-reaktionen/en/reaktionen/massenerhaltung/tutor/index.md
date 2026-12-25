@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=waage-geschlossen`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=waage-niederschlag`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/reaktionen/massenerhaltung/?via=tutor#waage-geschlossen`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/reaktionen/massenerhaltung/?via=tutor#waage-niederschlag`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -39,77 +39,131 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Mass stays the same”
 
-In a reaction the total mass stays the same. A balance experiment shows it, and atoms explain it.
+In a reaction the total mass stays the same. A balance experiment in a closed vessel shows it.
+
+### Experiment
+
+In the lab there is a balance today. In a chemical reaction new substances are formed. Does something get heavier or lighter then? You write it into your lab notebook.
+
+After this page you can show with an experiment what happens to the mass. You can also explain it. First a teacher burns steel wool. It is made of thin threads of iron. Do not do this experiment yourself.
+
+**Make a guess and remember it:** What does the balance show after burning?
+
+Interactive: Picture: steel wool in an open flask on a balance. It glows and turns black. The balance shows 120.0 g first and 120.4 g at the end.
+
+About your guess: at the end the balance shows more than before. The flask was open: air could get in. Now the second experiment with a closed flask. Nothing is heated here. A teacher lets two solutions react: calcium chloride solution and sodium carbonate solution. The second one sits in a small tube inside the flask. The tube is not drawn in the picture. All masses on this page are example values.
+
+Interactive: Picture: a flask closed with a stopper, holding two colourless solutions, on a balance. Mixing them forms a white solid. The balance shows 150.0 g before and after.
+
+**Remember: Danger**
+
+Never heat a closed vessel. Do not close a vessel in which a gas is formed either. The pressure rises and it can burst. Only the teacher shows experiments with fire.
 
 ### Why
 
-When wood burns, only a little ash is left. Has the rest vanished? Or can you just no longer see it? With a balance you can find out.
+In the open flask (a glass vessel) the steel wool got heavier, in the closed flask the mass stayed the same, although a new substance was formed there too. How does that fit? In the open experiment gas from the air can join, in the closed one it cannot. The iron took up oxygen from the air. That oxygen was not on the balance before.
 
 ### Rule
 
-- **Conservation of mass**: In a chemical reaction the total mass of the substances afterwards is just as large as before.
+- **Conservation of mass**: In a chemical reaction the mass of all products together equals the mass of all starting substances together.
 
-This holds only if you weigh all the substances involved. If the reaction takes place in a closed vessel, no gas can get in or out, and the balance shows the same before and after. In an open vessel the mass can increase (a gas from the air is taken up) or decrease (a gas escapes).
-
-The explanation lies in the particle model: in a reaction the atoms rearrange. No atoms are added and none are lost. Every atom keeps its mass, so the total mass stays the same too.
+So count **all** substances, gases too. In an open vessel the balance shows more if a gas from the air is taken up, and less if a gas escapes. In a rigid closed vessel it shows the same.
 
 ### Example
 
-**Example: The balance experiment**
+**Example: Effervescent tablet in an open glass**
 
-1. You put a bottle with water and an effervescent tablet on the balance, closed with a balloon. The balance shows a number.
-2. You let the tablet fall into the water. It dissolves with fizzing; a gas forms and inflates the balloon. That is a reaction.
-3. The balance shows the same number as before. The gas stayed in the balloon and is weighed too.
-4. If you open the bottle, the gas escapes and the balance shows less. The mass has not vanished; the gas is just no longer on the balance.
+Substance · before-and-after board: effervescent tablet in water, open glass:
+- What | Before | After
+- Sub­stances | tablet\ + water | solution\ + carbon di­oxide
+- Weighed | all | gas leaves
+- Balance | 152.0 g | 151.2 g
+
+The 0.8 g have not vanished. Solution here means the water together with the substances dissolved in it. They left the glass as gas into the air. The solution and the gas together have as much mass as the tablet and the water before.
 
 ### Practice
 
-- Exercise `waage-geschlossen` (below)
+Picture: Hazard sign: red-bordered diamond with an exclamation mark. Caption: Substance · Silver nitrate solution (0.1 mol/L) irritates skin and eyes and harms water life. All residues go into a collection container, not down the sink.
 
-- Exercise `stahlwolle-offen` (below)
+- Exercise `waage-niederschlag` (below)
 
-- Exercise `masse-magnesium` (below)
+- Exercise `kerze-waage` (below)
 
-- Exercise `atome-entstehen` (below)
+- Exercise `masse-aus-nichts` (below)
 
-### Exercise waage-geschlossen
+- Exercise `magnesium-sauerstoff` (below)
 
-- Task: A reaction that forms a gas takes place in a tightly closed vessel. What does the balance show before and after?
+- Exercise `gas-entweicht` (below)
+
+- Exercise `waage-beide-gase` (below)
+
+Mass checked, entry done. The page reaction equations shows how to write reactions with formulas.
+
+### Exercise waage-niederschlag
+
+- Task: A teacher puts an open glass of silver nitrate solution (0.1 mol/L) and an open glass of table salt (sodium chloride) solution on the balance. Then they pour one into the other and put the empty glass back too. A white solid forms, no gas. What does the balance show? (Do not copy this.)
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The same mass. – The gas cannot escape. All substances stay on the balance.
-  - ✗ Less mass afterwards, because gas is lighter than a solid. – A gas has mass too. As long as it stays in the vessel, it is weighed.
-  - ✗ More mass afterwards, because a new substance was formed. – A new substance does not mean more mass. The old substances are only put together anew.
-- Solution: The same mass.
-- Explanation: In a closed vessel the total mass stays the same.
-- Link: [../?via=tutor#waage-geschlossen](../?via=tutor#waage-geschlossen)
+  - ✗ More than before, because a solid has formed. – The solid formed from substances that were already on the balance. Nothing came from outside.
+  - ✗ It cannot be said, because the glasses are open. – An open glass changes the reading if a substance gets in or out. Check whether that happens here.
+  - ✓ The same mass as before. – No gas escapes and none is taken up. All substances are still on the balance.
+  - ✗ Less than before, because two solutions have been used up. – Used up does not mean gone. Ask where the substances are now.
+- Solution: The same mass as before.
+- Explanation: No substance gets in or out, so the total mass stays the same, even in open glasses.
+- Link: [../?via=tutor#waage-niederschlag](../?via=tutor#waage-niederschlag)
 
-### Exercise stahlwolle-offen
+### Exercise kerze-waage
 
-- Task: Steel wool burns in open air on a balance. Afterwards the balance shows more. Why?
+- Task: A candle burns on the balance. The reading gets smaller. How does this fit conservation of mass?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The iron has taken up oxygen from the air. – The oxygen is now in the new substance and is weighed. The air was not on the balance before.
-  - ✗ New atoms have appeared out of nothing. – Atoms are not newly created in a reaction. That would contradict conservation of mass.
-  - ✗ The heat has a large mass. – Heat does not measurably raise the mass. The increase comes from the oxygen.
-- Solution: The iron has taken up oxygen from the air.
-- Explanation: The total mass stays the same when you count the oxygen from the air. Only the iron was on the balance.
-- Link: [../?via=tutor#stahlwolle-offen](../?via=tutor#stahlwolle-offen)
+  - ✗ Part of the wax is destroyed by burning. – Matter is not destroyed. Ask where the products go.
+  - ✓ The new substances are gases and escape into the air. – Carbon dioxide and water vapour leave the balance.
+  - ✗ The flame takes up oxygen, so the candle gets lighter. – The oxygen was never on the balance. It does not explain a smaller reading.
+- Solution: The new substances are gases and escape into the air.
+- Explanation: Burning wax forms gases. They drift away and are not weighed, unlike steel wool, whose new substance stays on the balance as a solid.
+- Link: [../?via=tutor#kerze-waage](../?via=tutor#kerze-waage)
 
-### Exercise masse-magnesium
+### Exercise masse-aus-nichts
 
-- Task: 3 g of magnesium burn completely with 2 g of oxygen to magnesium oxide. How many grams of magnesium oxide are formed?
-- Answer format: type a number (g)
-- Solution: 5 g
-- Explanation: The total mass stays the same. Before, 3 g + 2 g = 5 g, so 5 g of magnesium oxide are formed.
-- Typical mistakes and what the app says:
-  - 3: That is only the mass of the magnesium. The oxygen is part of the magnesium oxide.
-- Link: [../?via=tutor#masse-magnesium](../?via=tutor#masse-magnesium)
-
-### Exercise atome-entstehen
-
-- Task: In a chemical reaction new atoms are created.
+- Task: After burning steel wool the balance shows more. So new mass was created out of nothing in the reaction.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: The atoms are kept. After the reaction they are just arranged differently. That is why new substances are formed, but no new atoms.
-- Link: [../?via=tutor#atome-entstehen](../?via=tutor#atome-entstehen)
+- Explanation: The extra mass is the oxygen from the air. It is now part of the new substance.
+- The app's hint: What surrounds the steel wool in the open flask?
+- Link: [../?via=tutor#masse-aus-nichts](../?via=tutor#masse-aus-nichts)
+
+### Exercise magnesium-sauerstoff
+
+- Task: 3 g of magnesium burn completely and form 5 g of magnesium oxide. How many grams of oxygen did the magnesium take from the air?
+- Answer format: type a number (g)
+- Solution: 2 g
+- Explanation: Magnesium and oxygen together have as much mass as the magnesium oxide: 3 g + 2 g = 5 g.
+- The app's hint: What do you know about the mass before and after? Part of the product was there before.
+- Typical mistakes and what the app says:
+  - 8: You added. The magnesium oxide already is the sum of both starting substances.
+  - 5: That is the whole product. Part of it was magnesium before.
+- Link: [../?via=tutor#magnesium-sauerstoff](../?via=tutor#magnesium-sauerstoff)
+
+### Exercise gas-entweicht
+
+- Task: A tablet and an open glass of water together weigh 203.5 g. After the fizzing the balance shows 202.9 g. How many grams of gas escaped?
+- Answer format: type a number (g)
+- Solution: 0.6 g (allowed difference: 0.01 g)
+- Explanation: The difference is the mass of the gas that left the balance: 203.5 g − 202.9 g = 0.6 g.
+- The app's hint: Compare the two readings. What has left the glass?
+- Typical mistakes and what the app says:
+  - 0: Conservation of mass holds for all substances together. After the fizzing not all of them are on the balance.
+- Link: [../?via=tutor#gas-entweicht](../?via=tutor#gas-entweicht)
+
+### Exercise waage-beide-gase
+
+- Task: A reaction runs in an open vessel on a balance. The vessel with everything in it weighs 80.0 g before. The substances take up 1.2 g of oxygen from the air, and 0.5 g of another gas escape. What does the balance show afterwards?
+- Answer format: type a number (g)
+- Solution: 80.7 g (allowed difference: 0.01 g)
+- Explanation: The oxygen is added, the other gas leaves: 80.0 g + 1.2 g − 0.5 g = 80.7 g. If you count all substances, the total mass stays the same.
+- The app's hint: Work step by step. What is added to the balance, what leaves it?
+- Typical mistakes and what the app says:
+  - 81.7: You added both gases. A gas that escapes is no longer on the balance.
+  - 79.3: Check each direction separately. What is taken up is added to the balance.
+- Link: [../?via=tutor#waage-beide-gase](../?via=tutor#waage-beide-gase)

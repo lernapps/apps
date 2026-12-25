@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=koeffizient-wasser`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=gleichung-schritte`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/reaktionen/reaktionsgleichungen/?via=tutor#koeffizient-wasser`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/reaktionen/reaktionsgleichungen/?via=tutor#gleichung-schritte`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -43,9 +43,15 @@ Eine Reaktionsgleichung zeigt, welche Stoffe reagieren. Auf beiden Seiten müsse
 
 ### Warum
 
-Mit einer Reaktionsgleichung beschreibst du eine Reaktion kurz und genau: Welche Stoffe gehen hinein, welche kommen heraus und in welchem Verhältnis.
+Im Labor verbrennt Kohle. Dabei reagiert sie mit Sauerstoff aus der Luft. In dein Laborbuch kannst du das in Worten schreiben. Das ist eine Wortgleichung. Wie viel Sauerstoff zu wie viel Kohle gehört, zeigt sie nicht. Das zeigt eine Reaktionsgleichung.
 
-Du brauchst dafür vier Dinge, die du vorher gelernt hast: die Massenerhaltung (die Seite davor), Formeln lesen (kurz wiederholt auf der Seite „Symbole und Formeln“), die Wortgleichung ([so schreibst du eine Reaktion in Worten auf](https://lernapps.net/apps/map/chemie/c/wortgleichung/)) und das Atommodell nach Dalton ([was Atome sind und wie sie sich neu gruppieren](https://lernapps.net/apps/map/chemie/c/daltonsches-atommodell/)).
+Dafür brauchst du die Massenerhaltung und die Wortgleichung. Du musst auch Formeln lesen können (Symbole und Formeln).
+
+**Was bei einer Reaktion mit den Atomen geschieht:** Stoffe bestehen aus winzigen Teilchen, den Atomen. Ein Molekül besteht aus mehreren verbundenen Atomen. Bei einer Reaktion verschwindet kein Atom und keins entsteht neu. Die Atome gruppieren sich nur um. So erklärt es das Atommodell von Dalton.
+
+Symbole auf dieser Seite: H (Wasserstoff), O (Sauerstoff), C (Kohlenstoff), N (Stickstoff), Mg (Magnesium).
+
+Bild: Links zwei Paare kleiner Kugeln H und ein Paar großer Kugeln O. Rechts zwei Gruppen aus je einer Kugel O und zwei Kugeln H. Vorher und nachher sind es vier H und zwei O. Bildunterschrift: Teilchen · Die Atome gruppieren sich um. Kein Maßstab.
 
 ### Regel
 
@@ -53,7 +59,7 @@ Du brauchst dafür vier Dinge, die du vorher gelernt hast: die Massenerhaltung (
 
 - **Koeffizient**: Ein Koeffizient ist die große Zahl vor einer Formel. Er sagt, wie oft die Formel vorkommt.
 
-Wegen der Massenerhaltung bleiben die Atome bei einer Reaktion erhalten. Deshalb muss jede Atomsorte links und rechts gleich oft vorkommen. Du erreichst das mit Koeffizienten. Die Indizes in den Formeln änderst du nie, sonst wäre es ein anderer Stoff.
+Wegen der Massenerhaltung bleiben die Atome bei einer Reaktion erhalten. Deshalb muss jede Atomsorte links und rechts gleich oft vorkommen. Du erreichst das mit Koeffizienten. Die Indizes (die kleinen Zahlen) in den Formeln änderst du nie, sonst wäre es ein anderer Stoff. So sieht es mit Formeln aus (Ebene „Formel“): Wasserstoff und Sauerstoff reagieren zu Wasser.
 
 $\ce{2H2 + O2 -> 2H2O}$
 
@@ -67,7 +73,9 @@ $\ce{2H2 + O2 -> 2H2O}$
 
 ### Übung
 
-- Aufgabe `koeffizient-wasser` (unten)
+- Aufgabe `gleichung-schritte` (unten)
+
+- Aufgabe `koeffizient-kohlenstoffmonoxid` (unten)
 
 - Aufgabe `koeffizient-magnesium` (unten)
 
@@ -75,17 +83,28 @@ $\ce{2H2 + O2 -> 2H2O}$
 
 - Aufgabe `koeffizient-methan` (unten)
 
-- Aufgabe `gleichung-schritte` (unten)
+Letzter Eintrag dieses Kapitels: Du kannst Reaktionen jetzt auch mit Formeln schreiben. Weiter geht es mit Verbinden, zerlegen, verbrennen.
 
-### Aufgabe koeffizient-wasser
+### Aufgabe gleichung-schritte
 
-- Aufgabe: Welche Zahl gehört an die Stelle von x? x H₂ + O₂ → 2H₂O
+- Aufgabe: Verschiebe die Schritte beim Aufstellen einer Reaktionsgleichung in die richtige Reihenfolge.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Formeln hin­schreiben, 2. Atome zählen, 3. Zahlen davor­setzen, 4. Erneut prüfen
+- Erklärung: Erst kommen die Formeln, dann zählst du, dann gleichst du mit Koeffizienten aus und zuletzt prüfst du.
+- Tipp der App: Womit kannst du erst zählen? Und was tust du ganz am Schluss?
+- Link: [../?via=tutor#gleichung-schritte](../?via=tutor#gleichung-schritte)
+
+### Aufgabe koeffizient-kohlenstoffmonoxid
+
+- Aufgabe: Kohlenstoffmonoxid (CO) verbrennt. Welche Zahl gehört an die Stelle von x? x CO + O₂ → 2CO₂
 - Antwortformat: eine Zahl eintippen
 - Lösung: 2
-- Erklärung: Rechts stehen 2 · 2 = 4 Wasserstoffatome. Links braucht man deshalb 2 Teilchen H₂.
+- Erklärung: Rechts stehen 2 Kohlenstoffatome und 4 Sauerstoffatome. Links liefern 2 CO die 2 C und 2 O, das O₂ die übrigen 2 O.
+- Tipp der App: Zähle die Sauerstoffatome (O) rechts. Wie viele davon bringt das O₂ links schon mit?
 - Typische Fehler und was die App sagt:
-  - 1: Dann stünden links nur 2 Wasserstoffatome, rechts aber 4 (2 · 2).
-- Link: [../?via=tutor#koeffizient-wasser](../?via=tutor#koeffizient-wasser)
+  - 1: Zähle die Kohlenstoffatome links und rechts. Sind es gleich viele?
+  - 4: Die Zahl vor CO zählt Kohlenstoff und Sauerstoff mit. Zähle beide Atomsorten einzeln.
+- Link: [../?via=tutor#koeffizient-kohlenstoffmonoxid](../?via=tutor#koeffizient-kohlenstoffmonoxid)
 
 ### Aufgabe koeffizient-magnesium
 
@@ -93,8 +112,9 @@ $\ce{2H2 + O2 -> 2H2O}$
 - Antwortformat: eine Zahl eintippen
 - Lösung: 2
 - Erklärung: Links sind 2 Magnesiumatome und 2 Sauerstoffatome. Rechts braucht man 2 Teilchen MgO, damit beides stimmt.
+- Tipp der App: Zähle die Sauerstoffatome (O) auf der Seite ohne x. Die Zahl vor einer Formel gilt für die ganze Formel.
 - Typische Fehler und was die App sagt:
-  - 1: Dann stünde rechts nur 1 Sauerstoffatom, links aber 2 (O₂).
+  - 1: Zähle die Sauerstoffatome links. Reichen die rechts?
 - Link: [../?via=tutor#koeffizient-magnesium](../?via=tutor#koeffizient-magnesium)
 
 ### Aufgabe koeffizient-ammoniak
@@ -103,8 +123,9 @@ $\ce{2H2 + O2 -> 2H2O}$
 - Antwortformat: eine Zahl eintippen
 - Lösung: 3
 - Erklärung: Rechts stehen 2 · 3 = 6 Wasserstoffatome. Mit 3 Teilchen H₂ sind es links ebenfalls 6.
+- Tipp der App: Zähle die Wasserstoffatome (H) auf der Seite ohne x. Die Zahl vor einer Formel gilt für die ganze Formel.
 - Typische Fehler und was die App sagt:
-  - 2: Dann wären links 4 Wasserstoffatome, rechts aber 6 (2 · 3).
+  - 2: Zähle die Wasserstoffatome rechts. Passt das zu den Atomen links?
 - Link: [../?via=tutor#koeffizient-ammoniak](../?via=tutor#koeffizient-ammoniak)
 
 ### Aufgabe koeffizient-methan
@@ -113,14 +134,7 @@ $\ce{2H2 + O2 -> 2H2O}$
 - Antwortformat: eine Zahl eintippen
 - Lösung: 2
 - Erklärung: Rechts stehen 2 + 2 = 4 Sauerstoffatome. Mit 2 Teilchen O₂ sind es links ebenfalls 4.
+- Tipp der App: Zähle die Sauerstoffatome (O) auf der Seite ohne x. Die Zahl vor einer Formel gilt für die ganze Formel.
 - Typische Fehler und was die App sagt:
-  - 1: Dann wären links nur 2 Sauerstoffatome, rechts aber 4 (2 in CO₂ und 2 im Wasser).
+  - 1: Zähle die Sauerstoffatome rechts, in beiden Produkten. Reichen die links?
 - Link: [../?via=tutor#koeffizient-methan](../?via=tutor#koeffizient-methan)
-
-### Aufgabe gleichung-schritte
-
-- Aufgabe: Bringe die Schritte beim Aufstellen einer Reaktionsgleichung in die richtige Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Formeln der Ausgangsstoffe und Produkte aufschreiben, 2. Atome links und rechts zählen, 3. Koeffizienten vor die Formeln setzen, 4. Noch einmal zählen und prüfen
-- Erklärung: Erst kommen die Formeln, dann zählst du, dann gleichst du mit Koeffizienten aus und zuletzt prüfst du.
-- Link: [../?via=tutor#gleichung-schritte](../?via=tutor#gleichung-schritte)
