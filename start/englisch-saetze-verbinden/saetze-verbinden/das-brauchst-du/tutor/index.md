@@ -41,24 +41,16 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/englisch/c/personalpronomen/, https://lernapps.net/apps/map/englisch/c/simple-present/, https://lernapps.net/apps/map/englisch/c/will-future/
 
-Pronomen, simple present und will noch einmal kurz, bevor Mr Hill die Satzstreifen-Wand aufhängt.
+Pronomen, simple present und will noch einmal kurz, bevor du Sätze verbindest.
 
 ### Das solltest du schon können
 
-Kannst du das schon? Du brauchst drei Dinge aus früheren Seiten. Erstens die **Personalpronomen** (I, he, they). Zweitens das **simple present** mit dem -s bei he, she und it. Drittens das **will-future**, also will plus Verb. Ein Satz hat ein **Subjekt** (wer?) und ein **Verb** (was passiert?). Die Tabelle ist ein Stück vom Klassenzimmer-Poster: Es sammelt Wörter und Formen.
+Kannst du das schon? Du brauchst drei Dinge aus früheren Seiten. Erstens die **Personalpronomen** (I, he, they). Zweitens das **simple present** mit dem -s bei he, she und it. Drittens das **will-future**, also will plus Verb. Ein Satz hat ein **Subjekt** (wer?) und ein **Verb** (was passiert?).
 
-Klassenzimmer-Poster · Wiederholung:
+Wiederholung:
 - Baustein | Beispiel
 - Personalpronomen | I, you, he, she, it, we, they
 - simple present mit -s | Ellie plays football.
 - will plus Verb | We will win tomorrow.
 
 Nicht sicher? Hier kannst du es nachlesen: [Personalpronomen](https://lernapps.net/apps/map/englisch/c/personalpronomen/), [simple present](https://lernapps.net/apps/map/englisch/c/simple-present/) und [will-future](https://lernapps.net/apps/map/englisch/c/will-future/).
-
-### Die Satzstreifen-Wand
-
-Mr Hill hängt ein Brett an die Rückwand des Klassenzimmers: die **Satzstreifen-Wand**. Auf jeden Streifen kommt ein ganzer Satz. Mit bunten Karten verbinden die Kinder die Streifen.
-
-Bild: Drei weiße Streifen untereinander. Auf dem ersten steht „I play football every day.“, auf dem zweiten „Ellie plays football on Saturday.“ und auf dem dritten „We will win tomorrow.“ Rechts daneben stehen kleine Hinweise: ich, sie mit -s und will. Bildunterschrift: Ein Satz, ein Streifen. Jeder Streifen hat ein Subjekt und ein Verb.
-
-Auf der nächsten Seite hängen die Kinder die erste bunte Karte zwischen zwei Streifen.

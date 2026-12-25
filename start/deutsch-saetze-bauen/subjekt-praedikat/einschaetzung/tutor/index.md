@@ -66,10 +66,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Das Prädikat finden“ · nicht abgefragt
-- „Das Subjekt finden“ · Aufgaben A1, A2
-- „Subjekt und Prädikat passen zusammen“ · nicht abgefragt
-- „Prädikate aus zwei Teilen“ · Aufgaben A3, A4
+- „Das Prädikat finden“ · Aufgaben A1, A2
+- „Das Subjekt finden“ · Aufgaben A3, A4
+- „Subjekt und Prädikat passen zusammen“ · Aufgaben A5, A6
+- „Prädikate aus zwei Teilen“ · Aufgaben A7, A8
 
 ### Kapitel „Objekte und Adverbiale“
 
@@ -100,7 +100,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe rolle-subjekt-hinten der Seite „Das Subjekt finden“
-- A2: Aufgabe rolle-subjekt-hinten der Seite „Das Subjekt finden“
-- A3: Aufgabe rolle-mehrteilig-ueben der Seite „Prädikate aus zwei Teilen“
-- A4: Aufgabe rolle-mehrteilig-ueben der Seite „Prädikate aus zwei Teilen“
+- A1: Aufgabe rolle-praedikat der Seite „Das Prädikat finden“
+- A2: Aufgabe rolle-praedikat der Seite „Das Prädikat finden“
+- A3: Aufgabe rolle-subjekt-hinten der Seite „Das Subjekt finden“
+- A4: Aufgabe rolle-subjekt-hinten der Seite „Das Subjekt finden“
+- A5: Aufgabe verbform-ueben der Seite „Subjekt und Prädikat passen zusammen“
+- A6: Aufgabe verbform-ueben der Seite „Subjekt und Prädikat passen zusammen“
+- A7: Aufgabe rolle-mehrteilig-ueben der Seite „Prädikate aus zwei Teilen“
+- A8: Aufgabe rolle-mehrteilig-ueben der Seite „Prädikate aus zwei Teilen“

@@ -53,7 +53,7 @@ An der **Satzstreifen-Wand** hängen heute zwei **Streifen**, auf jedem steht ei
 
 **Das kannst du danach:** Du machst aus zwei kurzen Sätzen einen langen, mit and, but, or, because, so oder when. Du weißt, welche Karte wozu passt.
 
-Einfache Wörter wie read, play oder go kennst du schon. Diese Wörter sind neu auf dem Poster.
+Einfache Wörter wie read, play oder go kennst du schon. Diese Wörter sind neu auf dem Klassenzimmer-Poster, das Wörter und Formen sammelt.
 
 Vokabeln (Englisch – Deutsch): Klassenzimmer-Poster · Neue Wörter
 - tired – müde
@@ -84,6 +84,8 @@ Vokabeln (Englisch – Deutsch): Klassenzimmer-Poster · Neue Wörter
 ### Die Verbindungskarten
 
 Ein **Streifen** ist ein ganzer Satz mit einem Subjekt und einem Verb. Eine **Verbindungskarte** hängt zwei Streifen aneinander. Jede Karte sagt, wie die zwei Streifen zusammengehören. Die Streifen bleiben ganze Sätze: Hinter der Karte kommt wieder ein Subjekt. Denke an das -s: Bei he, she und it endet das Verb auf -s, zum Beispiel reads, sees und goes.
+
+Bild: Drei weiße Streifen untereinander. Auf dem ersten steht „I play football every day.“, auf dem zweiten „Ellie plays football on Saturday.“ und auf dem dritten „We will win tomorrow.“ Rechts daneben stehen kleine Hinweise: ich, sie mit -s und will. Bildunterschrift: Ein Satz, ein Streifen. Jeder Streifen hat ein Subjekt und ein Verb.
 
 Bild: Oben ein Satz aus drei Teilen: ein weißer Streifen „Ellie is tired.“, eine orange Karte „so“ und ein weißer Streifen „she goes to bed early.“ Darunter sechs bunte Karten mit ihrer Bedeutung: and und, but aber, or oder, because weil, so deshalb, when wenn. Bildunterschrift: Streifen, Karte, Streifen: „Ellie is tired“ heißt Ellie ist müde, „she goes to bed early“ heißt sie geht früh ins Bett. Jede Karte hat ihre Farbe. Unter jeder Karte steht, was sie bedeutet.
 

@@ -66,18 +66,18 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Das Prädikat finden“ · nicht abgefragt
-- „Das Subjekt finden“ · Aufgaben A9, A10
-- „Subjekt und Prädikat passen zusammen“ · nicht abgefragt
-- „Prädikate aus zwei Teilen“ · Aufgaben A11, A12
+- „Das Prädikat finden“ · Aufgaben A9, A10
+- „Das Subjekt finden“ · Aufgaben A11, A12
+- „Subjekt und Prädikat passen zusammen“ · Aufgaben A13, A14
+- „Prädikate aus zwei Teilen“ · Aufgaben A15, A16
 
 ### Kapitel „Objekte und Adverbiale“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Akkusativobjekt und Dativobjekt“ · Aufgaben A13, A14
+- „Akkusativobjekt und Dativobjekt“ · Aufgaben A17, A18
 - „Das Genitivobjekt“ · nicht abgefragt
-- „Adverbiale Bestimmungen“ · Aufgaben A15, A16
+- „Adverbiale Bestimmungen“ · Aufgaben A19, A20
 - „Objekt oder Adverbiale?“ · nicht abgefragt
 
 ### Kapitel „Hauptsatz und Nebensatz“
@@ -85,17 +85,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
 - „Pfosten zählen“ · nicht abgefragt
-- „Satzreihe und Satzgefüge“ · Aufgaben A17, A18
-- „Sätze verbinden“ · Aufgaben A19, A20
+- „Satzreihe und Satzgefüge“ · Aufgaben A21, A22
+- „Sätze verbinden“ · Aufgaben A23, A24
 - „Den Nebensatz umstellen“ · nicht abgefragt
 
 ### Kapitel „Attribute und Relativsatz“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Attribute finden“ · Aufgaben A21, A22
+- „Attribute finden“ · Aufgaben A25, A26
 - „Nomen mit Attributen erweitern“ · nicht abgefragt
-- „Der Relativsatz“ · Aufgaben A23, A24
+- „Der Relativsatz“ · Aufgaben A27, A28
 - „Mit Relativsätzen beschreiben“ · nicht abgefragt
 
 ## Die Aufgaben dieser Selbsteinschätzung
@@ -108,19 +108,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A6: Aufgabe umstellen-lang der Seite „Die Umstellprobe“
 - A7: Aufgabe weglassen-ort der Seite „Die Weglassprobe“
 - A8: Aufgabe weglassen-ort der Seite „Die Weglassprobe“
-- A9: Aufgabe rolle-subjekt-hinten der Seite „Das Subjekt finden“
-- A10: Aufgabe rolle-subjekt-hinten der Seite „Das Subjekt finden“
-- A11: Aufgabe rolle-mehrteilig-ueben der Seite „Prädikate aus zwei Teilen“
-- A12: Aufgabe rolle-mehrteilig-ueben der Seite „Prädikate aus zwei Teilen“
-- A13: Aufgabe rolle-objekte der Seite „Akkusativobjekt und Dativobjekt“
-- A14: Aufgabe rolle-objekte der Seite „Akkusativobjekt und Dativobjekt“
-- A15: Aufgabe rolle-adverbiale-art der Seite „Adverbiale Bestimmungen“
-- A16: Aufgabe rolle-adverbiale-art der Seite „Adverbiale Bestimmungen“
-- A17: Aufgabe verbindung-ueben der Seite „Satzreihe und Satzgefüge“
-- A18: Aufgabe verbindung-ueben der Seite „Satzreihe und Satzgefüge“
-- A19: Aufgabe bauen-gefuege der Seite „Sätze verbinden“
-- A20: Aufgabe bauen-gefuege der Seite „Sätze verbinden“
-- A21: Aufgabe attribut-markieren der Seite „Attribute finden“
-- A22: Aufgabe attribut-markieren der Seite „Attribute finden“
-- A23: Aufgabe relativpronomen-waehlen der Seite „Der Relativsatz“
-- A24: Aufgabe relativpronomen-waehlen der Seite „Der Relativsatz“
+- A9: Aufgabe rolle-praedikat der Seite „Das Prädikat finden“
+- A10: Aufgabe rolle-praedikat der Seite „Das Prädikat finden“
+- A11: Aufgabe rolle-subjekt-hinten der Seite „Das Subjekt finden“
+- A12: Aufgabe rolle-subjekt-hinten der Seite „Das Subjekt finden“
+- A13: Aufgabe verbform-ueben der Seite „Subjekt und Prädikat passen zusammen“
+- A14: Aufgabe verbform-ueben der Seite „Subjekt und Prädikat passen zusammen“
+- A15: Aufgabe rolle-mehrteilig-ueben der Seite „Prädikate aus zwei Teilen“
+- A16: Aufgabe rolle-mehrteilig-ueben der Seite „Prädikate aus zwei Teilen“
+- A17: Aufgabe rolle-objekte der Seite „Akkusativobjekt und Dativobjekt“
+- A18: Aufgabe rolle-objekte der Seite „Akkusativobjekt und Dativobjekt“
+- A19: Aufgabe rolle-adverbiale-art der Seite „Adverbiale Bestimmungen“
+- A20: Aufgabe rolle-adverbiale-art der Seite „Adverbiale Bestimmungen“
+- A21: Aufgabe verbindung-ueben der Seite „Satzreihe und Satzgefüge“
+- A22: Aufgabe verbindung-ueben der Seite „Satzreihe und Satzgefüge“
+- A23: Aufgabe bauen-gefuege der Seite „Sätze verbinden“
+- A24: Aufgabe bauen-gefuege der Seite „Sätze verbinden“
+- A25: Aufgabe attribut-markieren der Seite „Attribute finden“
+- A26: Aufgabe attribut-markieren der Seite „Attribute finden“
+- A27: Aufgabe relativpronomen-waehlen der Seite „Der Relativsatz“
+- A28: Aufgabe relativpronomen-waehlen der Seite „Der Relativsatz“

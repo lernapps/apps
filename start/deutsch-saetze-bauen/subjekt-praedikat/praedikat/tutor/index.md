@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Sätze bauen�
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -104,7 +106,7 @@ Jetzt gibst du den Karten Rollen. Welche Karte ist das Prädikat?
   - F2: Die Probe richtig, aber den falschen Schluss gezogen, oft nach dem Sinn des Wortes statt nach der Probe.
 - Link zu Nummer n: `../?probe-konjugation=n&via=tutor#probe-konjugation`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Der warme **Toaster** hilft einem Hund. Setz „ich“ davor. Was passt? (ich Toaster · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Toaster“ geht nicht. „Toaster“ lässt sich nicht konjugieren. Es ist kein Verb.
+  - Nr. 1: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Die laute **Kuh** hilft einem Pferd. Setz „ich“ davor. Was passt? (ich Kuh · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Kuh“ geht nicht. „Kuh“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 2: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Wir bringen den Freundinnen ein **Fahrrad**. Setz „ich“ davor. Was passt? (ich Fahrrad · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Fahrrad“ geht nicht. „Fahrrad“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 3: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Drinnen **tanzen** die Lehrerinnen. Setz „ich“ davor. Was passt? (geht nicht · ich tanzen · ich tanze) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: ich tanze. Schluss: Verb. „ich tanze, du tanzt“: „tanzen“ lässt sich konjugieren. Es ist ein Verb.
   - Nr. 4: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Ihr **erwacht**. Setz „ich“ davor. Was passt? (ich erwachen · ich erwache · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: ich erwache. Schluss: Verb. „ich erwache, du erwachst“: „erwacht“ lässt sich konjugieren. Es ist ein Verb.
@@ -113,7 +115,7 @@ Jetzt gibst du den Karten Rollen. Welche Karte ist das Prädikat?
   - Nr. 7: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Fahrräder **werfen** Tanten. Setz „ich“ davor. Was passt? (ich werfe · geht nicht · ich werfen · ich wirft) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: ich werfe. Schluss: Verb. „ich werfe, du wirfst“: „werfen“ lässt sich konjugieren. Es ist ein Verb.
   - Nr. 8: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Ihr helft den **Giraffen**. Setz „ich“ davor. Was passt? (geht nicht · ich Giraffen) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Giraffen“ geht nicht. „Giraffen“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 9: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Den Frosch streichelt das **Baby**. Setz „ich“ davor. Was passt? (ich Baby · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Baby“ geht nicht. „Baby“ lässt sich nicht konjugieren. Es ist kein Verb.
-  - Nr. 10: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Das Kissen repariert **Gitarren**. Setz „ich“ davor. Was passt? (geht nicht · ich Gitarren) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Gitarren“ geht nicht. „Gitarren“ lässt sich nicht konjugieren. Es ist kein Verb.
+  - Nr. 10: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Der Lehrer repariert **Gitarren**. Setz „ich“ davor. Was passt? (geht nicht · ich Gitarren) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Gitarren“ geht nicht. „Gitarren“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 11: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Drinnen schreibt der Nachbar den **Lehrern** eine Zeitung. Setz „ich“ davor. Was passt? (ich Lehrern · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Lehrern“ geht nicht. „Lehrern“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 12: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Er ruft **Affen**. Setz „ich“ davor. Was passt? (geht nicht · ich Affen) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Affen“ geht nicht. „Affen“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 13: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Eine **Oma** ruft ein Bruder. Setz „ich“ davor. Was passt? (geht nicht · ich Oma) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Oma“ geht nicht. „Oma“ lässt sich nicht konjugieren. Es ist kein Verb.
@@ -125,10 +127,10 @@ Jetzt gibst du den Karten Rollen. Welche Karte ist das Prädikat?
   - Nr. 19: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Während eines Sommers holen leise **Babys** die Bananen. Setz „ich“ davor. Was passt? (ich Babys · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Babys“ geht nicht. „Babys“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 20: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Wir **spielen**. Setz „ich“ davor. Was passt? (ich spielen · geht nicht · ich spiele) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: ich spiele. Schluss: Verb. „ich spiele, du spielst“: „spielen“ lässt sich konjugieren. Es ist ein Verb.
   - Nr. 21: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Frösche **helfen** einem Nachbarn. Setz „ich“ davor. Was passt? (ich hilft · ich helfe · geht nicht · ich helfen) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: ich helfe. Schluss: Verb. „ich helfe, du hilfst“: „helfen“ lässt sich konjugieren. Es ist ein Verb.
-  - Nr. 22: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Den Kakao **kaufen** die Schuhe. Setz „ich“ davor. Was passt? (ich kaufe · geht nicht · ich kaufen) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: ich kaufe. Schluss: Verb. „ich kaufe, du kaufst“: „kaufen“ lässt sich konjugieren. Es ist ein Verb.
+  - Nr. 22: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Den Kakao **kaufen** die Lehrerinnen. Setz „ich“ davor. Was passt? (ich kaufe · geht nicht · ich kaufen) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: ich kaufe. Schluss: Verb. „ich kaufe, du kaufst“: „kaufen“ lässt sich konjugieren. Es ist ein Verb.
   - Nr. 23: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Tische **gefallen** den Nachbarn. Setz „ich“ davor. Was passt? (ich gefallen · ich gefällt · geht nicht · ich gefalle) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: ich gefalle. Schluss: Verb. „ich gefalle, du gefällst“: „gefallen“ lässt sich konjugieren. Es ist ein Verb.
   - Nr. 24: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Trotz eines **Gewitters** baut ihr ein Regal. Setz „ich“ davor. Was passt? (ich Gewitters · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Gewitters“ geht nicht. „Gewitters“ lässt sich nicht konjugieren. Es ist kein Verb.
-  - Nr. 25: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Das Brot kocht ein **Pferd**. Setz „ich“ davor. Was passt? (geht nicht · ich Pferd) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Pferd“ geht nicht. „Pferd“ lässt sich nicht konjugieren. Es ist kein Verb.
+  - Nr. 25: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Das Brot kocht ein **Onkel**. Setz „ich“ davor. Was passt? (geht nicht · ich Onkel) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Onkel“ geht nicht. „Onkel“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 26: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Klaviere repariert ein **Mädchen**. Setz „ich“ davor. Was passt? (ich Mädchen · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Mädchen“ geht nicht. „Mädchen“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 27: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Wir schreiben einen **Brief**. Setz „ich“ davor. Was passt? (ich Brief · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Brief“ geht nicht. „Brief“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 28: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Während der **Woche** sehen Hamster die Schwester. Setz „ich“ davor. Was passt? (ich Woche · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Woche“ geht nicht. „Woche“ lässt sich nicht konjugieren. Es ist kein Verb.
@@ -152,7 +154,7 @@ Jetzt gibst du den Karten Rollen. Welche Karte ist das Prädikat?
   - Nr. 46: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? **Bücher** schreibt ein Onkel. Setz „ich“ davor. Was passt? (ich Bücher · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Bücher“ geht nicht. „Bücher“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 47: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Morgen **schreibt** das lustige Mädchen einem Onkel das Buch. Setz „ich“ davor. Was passt? (ich schreiben · geht nicht · ich schreibe) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: ich schreibe. Schluss: Verb. „ich schreibe, du schreibst“: „schreibt“ lässt sich konjugieren. Es ist ein Verb.
   - Nr. 48: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Sie **putzt** die Stühle. Setz „ich“ davor. Was passt? (ich putzen · ich putze · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: ich putze. Schluss: Verb. „ich putze, du putzt“: „putzt“ lässt sich konjugieren. Es ist ein Verb.
-  - Nr. 49: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Trotz des Lärms füttert ein **Igel** eine Kuh. Setz „ich“ davor. Was passt? (ich Igel · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Igel“ geht nicht. „Igel“ lässt sich nicht konjugieren. Es ist kein Verb.
+  - Nr. 49: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Trotz des Lärms füttert eine **Tante** eine Kuh. Setz „ich“ davor. Was passt? (ich Tante · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Tante“ geht nicht. „Tante“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 50: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Einen Kaktus **gießt** der Opa. Setz „ich“ davor. Was passt? (geht nicht · ich gießen · ich gieße) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: ich gieße. Schluss: Verb. „ich gieße, du gießt“: „gießt“ lässt sich konjugieren. Es ist ein Verb.
   - Nr. 51: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Ich **schreibe** eine Zeitung. Setz „ich“ davor. Was passt? (ich schreibe · ich schreiben · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: ich schreibe. Schluss: Verb. „ich schreibe, du schreibst“: „schreibe“ lässt sich konjugieren. Es ist ein Verb.
   - Nr. 52: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? **Ziegen** sehen Kühe. Setz „ich“ davor. Was passt? (ich Ziegen · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Ziegen“ geht nicht. „Ziegen“ lässt sich nicht konjugieren. Es ist kein Verb.
@@ -165,7 +167,7 @@ Jetzt gibst du den Karten Rollen. Welche Karte ist das Prädikat?
   - Nr. 59: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Schnecken suchen den **Kakao**. Setz „ich“ davor. Was passt? (geht nicht · ich Kakao) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Kakao“ geht nicht. „Kakao“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 60: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Die starke Oma **kauft** der Tante Fahrräder. Setz „ich“ davor. Was passt? (ich kaufe · geht nicht · ich kaufen) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: ich kaufe. Schluss: Verb. „ich kaufe, du kaufst“: „kauft“ lässt sich konjugieren. Es ist ein Verb.
   - Nr. 61: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Den **Löwen** wäscht die Nachbarin. Setz „ich“ davor. Was passt? (geht nicht · ich Löwen) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Löwen“ geht nicht. „Löwen“ lässt sich nicht konjugieren. Es ist kein Verb.
-  - Nr. 62: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Der Tisch gibt dem Pinguin den **Apfel**. Setz „ich“ davor. Was passt? (ich Apfel · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Apfel“ geht nicht. „Apfel“ lässt sich nicht konjugieren. Es ist kein Verb.
+  - Nr. 62: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Der Lehrer gibt dem Pinguin den **Apfel**. Setz „ich“ davor. Was passt? (ich Apfel · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Apfel“ geht nicht. „Apfel“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 63: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Oben kaufen wir der **Freundin** das Klavier. Setz „ich“ davor. Was passt? (ich Freundin · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Freundin“ geht nicht. „Freundin“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 64: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? Drinnen kocht ein **Opa** Kuchen. Setz „ich“ davor. Was passt? (ich Opa · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Opa“ geht nicht. „Opa“ lässt sich nicht konjugieren. Es ist kein Verb.
   - Nr. 65: Mach die Konjugationsprobe. Welche Wortart ist das markierte Wort? **Brote** trinkt die Maus. Setz „ich“ davor. Was passt? (ich Brote · geht nicht) Schluss: Nomen · Verb · Adjektiv → Lösung: Probe: geht nicht. Schluss: Nomen. „ich Brote“ geht nicht. „Brote“ lässt sich nicht konjugieren. Es ist kein Verb.
@@ -198,7 +200,7 @@ Nr. | Karten | Lösung
 1 | Krokodile / putzen / den Tisch. | Krokodile = anderes Satzglied; putzen = Prädikat; den Tisch = anderes Satzglied
 2 | Den Rucksack / kauft / ein Freund. | Den Rucksack = anderes Satzglied; kauft = Prädikat; ein Freund = anderes Satzglied
 3 | Den Kakao / holen / die Krokodile. | Den Kakao = anderes Satzglied; holen = Prädikat; die Krokodile = anderes Satzglied
-4 | Der kleine Kakao / malt / das Bild. | Der kleine Kakao = anderes Satzglied; malt = Prädikat; das Bild = anderes Satzglied
+4 | Während einer Woche / träumen / wir. | Während einer Woche = anderes Satzglied; träumen = Prädikat; wir = anderes Satzglied
 5 | Eine Schwester / sucht / ein Bruder. | Eine Schwester = anderes Satzglied; sucht = Prädikat; ein Bruder = anderes Satzglied
 6 | Draußen / schwimmt / die kluge Katze. | Draußen = anderes Satzglied; schwimmt = Prädikat; die kluge Katze = anderes Satzglied
 7 | Den Toaster / fängt / der Elefant. | Den Toaster = anderes Satzglied; fängt = Prädikat; der Elefant = anderes Satzglied
@@ -206,10 +208,10 @@ Nr. | Karten | Lösung
 9 | Ich / singe. | Ich = anderes Satzglied; singe = Prädikat
 10 | Einen Apfel / trägt / ein Elefant. | Einen Apfel = anderes Satzglied; trägt = Prädikat; ein Elefant = anderes Satzglied
 11 | Einen Kuchen / kauft / die Nachbarin. | Einen Kuchen = anderes Satzglied; kauft = Prädikat; die Nachbarin = anderes Satzglied
-12 | Der große Schuh / isst / die Möhre. | Der große Schuh = anderes Satzglied; isst = Prädikat; die Möhre = anderes Satzglied
+12 | Die Freundinnen / helfen / dem Löwen. | Die Freundinnen = anderes Satzglied; helfen = Prädikat; dem Löwen = anderes Satzglied
 13 | Freche Freunde / winken / den Fröschen. | Freche Freunde = anderes Satzglied; winken = Prädikat; den Fröschen = anderes Satzglied
 14 | Die müden Lehrerinnen / finden / den Lehrer. | Die müden Lehrerinnen = anderes Satzglied; finden = Prädikat; den Lehrer = anderes Satzglied
-15 | Morgen / streichelt / ein lauter Onkel / einen Frosch. | Morgen = anderes Satzglied; streichelt = Prädikat; ein lauter Onkel = anderes Satzglied; einen Frosch = anderes Satzglied
+15 | Hamster / füttert / ein Onkel. | Hamster = anderes Satzglied; füttert = Prädikat; ein Onkel = anderes Satzglied
 16 | Unten / träumen / wir. | Unten = anderes Satzglied; träumen = Prädikat; wir = anderes Satzglied
 17 | Drinnen / suchen / Affen / den Freund. | Drinnen = anderes Satzglied; suchen = Prädikat; Affen = anderes Satzglied; den Freund = anderes Satzglied
 18 | Du / putzt / einen Toaster. | Du = anderes Satzglied; putzt = Prädikat; einen Toaster = anderes Satzglied
@@ -223,7 +225,7 @@ Nr. | Karten | Lösung
 26 | Die Kinder / zeigen / den Onkeln / den Esel. | Die Kinder = anderes Satzglied; zeigen = Prädikat; den Onkeln = anderes Satzglied; den Esel = anderes Satzglied
 27 | Ein Bruder / ruft / eine Maus. | Ein Bruder = anderes Satzglied; ruft = Prädikat; eine Maus = anderes Satzglied
 28 | Der Onkel / dankt / dem Bruder. | Der Onkel = anderes Satzglied; dankt = Prädikat; dem Bruder = anderes Satzglied
-29 | Du / zerbrichst. | Du = anderes Satzglied; zerbrichst = Prädikat
+29 | Du / erwachst. | Du = anderes Satzglied; erwachst = Prädikat
 30 | Ein frecher Lehrer / isst / den Kakao. | Ein frecher Lehrer = anderes Satzglied; isst = Prädikat; den Kakao = anderes Satzglied
 31 | Hier / füttert / eine Nachbarin / einen Affen. | Hier = anderes Satzglied; füttert = Prädikat; eine Nachbarin = anderes Satzglied; einen Affen = anderes Satzglied
 32 | Die Mütze / gehört / dem Nachbarn. | Die Mütze = anderes Satzglied; gehört = Prädikat; dem Nachbarn = anderes Satzglied
@@ -231,14 +233,14 @@ Nr. | Karten | Lösung
 34 | Unten / backt / das Kind / den Kakao. | Unten = anderes Satzglied; backt = Prädikat; das Kind = anderes Satzglied; den Kakao = anderes Satzglied
 35 | Die Elefanten / erschrecken. | Die Elefanten = anderes Satzglied; erschrecken = Prädikat
 36 | Die Suppen / trinkt / ein Bruder. | Die Suppen = anderes Satzglied; trinkt = Prädikat; ein Bruder = anderes Satzglied
-37 | Ein Igel / rollt. | Ein Igel = anderes Satzglied; rollt = Prädikat
+37 | Ein Regenschirm / rollt. | Ein Regenschirm = anderes Satzglied; rollt = Prädikat
 38 | Die Tomate / sieht / einen Onkel. | Die Tomate = anderes Satzglied; sieht = Prädikat; einen Onkel = anderes Satzglied
 39 | Oft / springen / die Omas. | Oft = anderes Satzglied; springen = Prädikat; die Omas = anderes Satzglied
 40 | Ein leiser Bruder / putzt / ein Bild. | Ein leiser Bruder = anderes Satzglied; putzt = Prädikat; ein Bild = anderes Satzglied
 41 | Eine Katze / füttert / ein Freund. | Eine Katze = anderes Satzglied; füttert = Prädikat; ein Freund = anderes Satzglied
 42 | Sie / bringt / den Lehrern / den Kakao. | Sie = anderes Satzglied; bringt = Prädikat; den Lehrern = anderes Satzglied; den Kakao = anderes Satzglied
 43 | Wegen des Lärms / liest / du / einen Brief. | Wegen des Lärms = anderes Satzglied; liest = Prädikat; du = anderes Satzglied; einen Brief = anderes Satzglied
-44 | Der Kakao / trägt / ein Fahrrad. | Der Kakao = anderes Satzglied; trägt = Prädikat; ein Fahrrad = anderes Satzglied
+44 | Einen Baum / gießt / der Onkel. | Einen Baum = anderes Satzglied; gießt = Prädikat; der Onkel = anderes Satzglied
 45 | Die Lehrerinnen / lachen. | Die Lehrerinnen = anderes Satzglied; lachen = Prädikat
 46 | Fahrräder / zerbrechen. | Fahrräder = anderes Satzglied; zerbrechen = Prädikat
 47 | Morgen / klettert / sie. | Morgen = anderes Satzglied; klettert = Prädikat; sie = anderes Satzglied
@@ -255,13 +257,13 @@ Nr. | Karten | Lösung
 58 | Immer / singt / eine Badewanne. | Immer = anderes Satzglied; singt = Prädikat; eine Badewanne = anderes Satzglied
 59 | Den Hut / repariert / die Schwester. | Den Hut = anderes Satzglied; repariert = Prädikat; die Schwester = anderes Satzglied
 60 | Draußen / kaufen / die Nachbarinnen / einen Toaster. | Draußen = anderes Satzglied; kaufen = Prädikat; die Nachbarinnen = anderes Satzglied; einen Toaster = anderes Satzglied
-61 | Der Opa / hilft / einem Hamster. | Der Opa = anderes Satzglied; hilft = Prädikat; einem Hamster = anderes Satzglied
+61 | Wegen einer Wolke / schreibt / ein Opa / dem Bruder / den Brief. | Wegen einer Wolke = anderes Satzglied; schreibt = Prädikat; ein Opa = anderes Satzglied; dem Bruder = anderes Satzglied; den Brief = anderes Satzglied
 62 | Manchmal / hüpfst / du. | Manchmal = anderes Satzglied; hüpfst = Prädikat; du = anderes Satzglied
 63 | Ich / winke / den Brüdern. | Ich = anderes Satzglied; winke = Prädikat; den Brüdern = anderes Satzglied
 64 | Du / kaufst / Bäume. | Du = anderes Satzglied; kaufst = Prädikat; Bäume = anderes Satzglied
 65 | Wegen eines Windes / essen / die Löwen / einen Kuchen. | Wegen eines Windes = anderes Satzglied; essen = Prädikat; die Löwen = anderes Satzglied; einen Kuchen = anderes Satzglied
 66 | Eine Zeitung / liest / ein Freund. | Eine Zeitung = anderes Satzglied; liest = Prädikat; ein Freund = anderes Satzglied
-67 | Den Affen / streicheln / Bücher. | Den Affen = anderes Satzglied; streicheln = Prädikat; Bücher = anderes Satzglied
+67 | Den Affen / streicheln / Nachbarinnen. | Den Affen = anderes Satzglied; streicheln = Prädikat; Nachbarinnen = anderes Satzglied
 ```
 
 ### Aufgabe praedikat-grundform

@@ -2,7 +2,7 @@
 
 ## Das brauchst du hier
 
-Die Seite wiederholt nur, was die Satzstreifen brauchen, und führt sie ein. Wiederholt werden die Personalpronomen als Subjekt, das simple present mit dem -s bei he, she und it und das will-future (will plus Verb). Neu ist nur das Bild vom Satzstreifen, auf dem ein Satz steht, und von der Satzstreifen-Wand in Mr Hills Klassenzimmer. Neue Inhalte gibt es nicht, auch keine Übung.
+Die Seite wiederholt nur, was die Satzstreifen brauchen. Wiederholt werden die Personalpronomen als Subjekt, das simple present mit dem -s bei he, she und it und das will-future (will plus Verb). Neue Inhalte gibt es nicht, auch keine Übung.
 
 ## Zwei Streifen, eine Karte: and, but, or, because, so, when
 
