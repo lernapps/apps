@@ -88,7 +88,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - A1: Aufgabe steckbrief-herkunft der Seite „Erbwort, Lehnwort, Fremdwort“
 - A2: Aufgabe lehnwoerter-finden der Seite „Erbwort, Lehnwort, Fremdwort“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe merkmal-zuordnen der Seite „Fremdwörter erkennen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe merkmale-mehrfach der Seite „Fremdwörter erkennen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe noch-fremd der Seite „Fremdwörter erkennen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe frueher-heute-paare der Seite „Früher und heute“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A6: Aufgabe kopf-weg der Seite „Früher und heute“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

@@ -50,8 +50,8 @@ Gesprächsregeln helfen beim Verstehen.
 **Gesprächsregeln:** Ich kann Gesprächsregeln einhalten: zuhören, ausreden lassen und nachfragen, wenn ich etwas
 nicht verstehe.
 
-Kurztest: Was hilft, wenn du etwas nicht verstanden hast?
-- nachfragen ✓: Nachfragen klärt, bevor etwas schiefgeht.
-- einfach raten: Raten führt leicht zu Fehlern.
-- schweigen und hoffen: Dann erfährt niemand, dass etwas fehlt.
-- dazwischenreden: Wer dazwischenredet, hört nicht zu.
+Kurztest: Mia erklärt ein Spiel, und du hast den letzten Schritt nicht verstanden. Was hilft, ohne sie zu unterbrechen?
+- Du fragst sofort dazwischen, sobald ein Schritt unklar ist.: Dann unterbrichst du Mia mitten in der Erklärung.
+- Du wartest ab und sagst dann nur: „Hä, wie jetzt?“: Mia weiß dann nicht, was dir fehlt.
+- Du wartest ab und fragst dann nach dem letzten Schritt. ✓: Sie kann ausreden und weiß, was sie wiederholen soll.
+- Du nickst und schaust beim Spielen bei den anderen ab.: Vielleicht machen die anderen es auch falsch.

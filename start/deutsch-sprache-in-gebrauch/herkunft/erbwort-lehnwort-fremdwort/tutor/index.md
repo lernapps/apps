@@ -47,43 +47,42 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Erkenne an Spur und Aussehen, wie ein Wort ins Deutsche kam.
 
-### Vier Wörter, eine Frage
+Du hast Wörter verschiedener Sprachen verglichen. Jetzt fragst du, **woher** die Wörter kommen, die du jeden Tag
+sagst. Das brauchst du, wenn jemand schimpft: „So viele fremde Wörter, das ist kein Deutsch mehr!“ Dann kannst du
+zeigen, dass manche Wörter von außen kamen und heute niemandem mehr auffallen.
 
-Du sprichst jeden Tag Wörter, die von weit her kommen. Du kennst das Vergleichen: „Mutter“, „mother“,
-„mater“ sehen ähnlich aus. Aber ähnlich heißt nicht immer geliehen. Manchen Wörtern merkt man die Fremde an,
-anderen nicht. Am Ende dieser Seite kannst du drei Gruppen unterscheiden. Rate zuerst:
+### Zwei Wörter auf einem Schild
 
-- Aufgabe `rate-latein` (unten)
+**Beispiel: Ein Schild (ausgedacht)**
 
-### Drei Gruppen
+„Restaurant an der Mauer“. Lies das Schild laut. Beide Nomen kamen aus anderen Sprachen ins Deutsche:
+„Restaurant“ aus dem Französischen, „Mauer“ aus dem Lateinischen („murus“).
 
-- **Erbwort**: Ein Erbwort ist geerbt: Keine andere Sprache hat es geliefert. Es war schon in der Sprache der Germanen, aus der sich das Deutsche entwickelt hat, und ist sehr alt, zum Beispiel „Vater“, „Hand“, „Haus“.
+- Aufgabe `mauer-restaurant` (unten)
 
-- **Lehnwort**: Ein Lehnwort ist geliehen: Es kam aus einer anderen Sprache und hat sich angepasst, sodass man ihm nichts Fremdes mehr anmerkt.
+### Erst geholt, dann angepasst?
 
-- **Fremdwort**: Ein Fremdwort kam aus einer anderen Sprache und ist noch fremd: Man merkt es an Aussprache, Schreibung, Betonung oder Endung.
+Zwei Fragen erklären das Schild. Die erste: **Wurde das Wort aus einer anderen Sprache geholt?** Wenn nein, war es
+schon immer da:
 
-Drei Wege ins Deutsche:
-- Wort | Was du heute merkst
-- Haus (geerbt) | nichts Fremdes
-- Mauer (lateinisch „murus“) | nichts, es hat sich angepasst
-- Restaurant (französisch) | die Aussprache ist fremd geblieben
+- **Erbwort**: Ein geerbtes Wort: Es wurde nicht aus einer anderen Sprache geholt, sondern von den germanischen und noch älteren Vorfahren des Deutschen geerbt, zum Beispiel „Vater“, „Hand“, „Haus“.
 
-**Merke: Probe: Ist es noch fremd?**
+Ähnlich heißt dabei nicht geliehen: Englisch „father“ und lateinisch „pater“ sehen „Vater“ ähnlich, weil alle drei
+von einem noch älteren Wort abstammen. Keines hat das andere geholt.
 
-Bei einem Wort aus einer anderen Sprache fragst du:
+- Aufgabe `lea-hat-recht` (unten)
 
-- **Sprich es:** Liegt die Betonung vorn wie bei deutschen Wörtern? Klingt jeder Laut deutsch?
-- **Schreib es:** Passt die Schreibung zu den deutschen Regeln?
-- **Verändere es:** Bildet es die Mehrzahl wie ein deutsches Wort („Mauern“)? (Das ist nur ein Hinweis.)
-- **Schau auf das Ende:** „-tion“ und „-ität“ bleiben fremd.
+Wurde das Wort geholt, folgt die zweite Frage: **Merkt man ihm noch etwas Fremdes an?**
 
-Alles deutsch: Lehnwort. Etwas bleibt fremd: Fremdwort.
+- **Lehnwort**: Aus einer anderen Sprache geholt und angepasst: Man merkt nichts Fremdes mehr, etwa „Mauer“ oder „Küche“ (lateinisch „coquina“).
 
-**Merke: Merke: Verwandt ist nicht geliehen**
+- **Fremdwort**: Aus einer anderen Sprache geholt und noch fremd: Aussprache, Schreibung, Betonung oder Endung verraten es, etwa „Restaurant“.
 
-Englisch „father“ und lateinisch „pater“ sehen „Vater“ ähnlich. Trotzdem ist „Vater“ ein Erbwort: Alle drei
-stammen von einem noch älteren Wort ab, keines hat das andere geholt.
+Ob etwas fremd ist, hörst und siehst du: Sprich das Wort laut. Schreib es. Bilde die Mehrzahl: „Mauern“ und
+„Küchen“ bilden sie wie deutsche Wörter, „Restaurants“ mit „-s“. Das „-s“ ist oft ein Hinweis auf fremd, kein
+Beweis.
+
+**Merke: Frag zuerst, ob das Wort geholt wurde, und dann, ob man es ihm noch anmerkt.**
 
 ### Übung
 
@@ -91,26 +90,37 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
 
 - Aufgabe `lehnwoerter-finden` (unten)
 
-- Aufgabe `lea-hat-recht` (unten)
-
 - Aufgabe `keks-warum` (unten)
 
 - Aufgabe `steckbrief-ohne-spur` (unten)
 
 - Aufgabe `fremdwoerter-im-satz` (unten)
 
-### Aufgabe rate-latein
+### Aufgabe mauer-restaurant
 
-- Aufgabe: Welches Wort haben die Deutschen aus dem Lateinischen geholt?
+- Aufgabe: Beide Wörter kamen von außen. Woran merkt man es nur dem einen noch an?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Küche – „Küche“ kommt von lateinisch „coquina“.
-  - ✗ Herz – „Herz“ ist mit dem lateinischen „cor“ nur verwandt, nicht von dort geliehen.
-  - ✗ Mutter – „Mutter“ ähnelt dem lateinischen „mater“, ist aber nur verwandt, nicht geliehen.
-  - ✗ Sonne – „Sonne“ ist germanisch und hat keine lateinische Vorlage.
-- Lösung: Küche
-- Erklärung: „Küche“ klingt ganz deutsch und kam doch aus dem Lateinischen. Solche Wörter nennt man Lehnwörter.
-- Link: [../?via=tutor#rate-latein](../?via=tutor#rate-latein)
+  - ✗ „Restaurant“ ist länger und hat mehr Silben als „Mauer“. – Auch „Fensterscheibe“ hat viele Silben und ist nicht fremd.
+  - ✓ „Restaurant“ spricht man am Ende wie im Französischen. – Die Aussprache ist fremd geblieben. „Mauer“ klingt ganz deutsch.
+  - ✗ „Mauer“ ist viel älter, darum kommt es nicht aus einer Sprache. – Das Alter ändert nichts daran, woher ein Wort kam: „Mauer“ kommt aus lateinisch „murus“.
+  - ✗ „Restaurant“ schreibt man groß, „Mauer“ dagegen ganz klein. – Beide sind Nomen und werden großgeschrieben.
+- Lösung: „Restaurant“ spricht man am Ende wie im Französischen.
+- Erklärung: Woher ein Wort kommt, sieht man ihm nicht immer an. Manche Wörter haben sich angepasst.
+- Link: [../?via=tutor#mauer-restaurant](../?via=tutor#mauer-restaurant)
+
+### Aufgabe lea-hat-recht
+
+- Aufgabe: Lea sagt: „Nase und Pforte hat das Deutsche beide geholt, sie sehen ja lateinisch aus.“ Im Wörterbuch steht: „Pforte, aus lateinisch porta“ und „Nase, verwandt mit lateinisch nasus“. Hat Lea recht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ja. Ähnliche Wörter bedeuten, dass das Deutsche sie geholt hat. – Ähnlich kann auch heißen: gemeinsame Vorfahren.
+  - ✗ Nein. Nur „Nase“ ist geliehen, „Pforte“ ist geerbt. – Vergleich „aus“ und „verwandt mit“.
+  - ✓ Nein. Nur „Pforte“ ist geliehen, „Nase“ ist geerbt. – „aus“ heißt geholt, „verwandt mit“ heißt nur: gemeinsame Vorfahren.
+  - ✗ Ja. Beide sehen lateinisch aus, also sind beide auch fremd. – Ein Fremdwort erkennt man an Aussprache oder Schreibung, nicht an der Ähnlichkeit.
+- Lösung: Nein. Nur „Pforte“ ist geliehen, „Nase“ ist geerbt.
+- Erklärung: „Pforte“ wurde geholt, „Nase“ ist geerbt.
+- Link: [../?via=tutor#lea-hat-recht](../?via=tutor#lea-hat-recht)
 
 ### Aufgabe steckbrief-herkunft
 
@@ -141,7 +151,7 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
   - Nr. 17: Fülle den Steckbrief für „Wein“ aus. Die Germanen übernahmen es früh: lateinisch „vinum“. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Lateinischen „Wein“: einsilbig, „ei“, Mehrzahl „die Weine“.
   - Nr. 18: Fülle den Steckbrief für „Ziegel“ aus. Kommt von lateinisch „tegula“, dem Dachziegel. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Lateinischen „Ziegel“: Betonung vorn, Ende „-el“ wie bei „Löffel“.
   - Nr. 19: Fülle den Steckbrief für „Streik“ aus. Kommt von englisch „strike“, im 19. Jahrhundert. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Englischen „Streik“: Schreibung „ei“, und „streiken“ wird wie „weinen“ verändert.
-  - Nr. 20: Fülle den Steckbrief für „Fenster“ aus. Die Germanen holten es aus dem Lateinischen: „fenestra“ hieß die Öffnung in der Wand. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Lateinischen „Fenster“: Betonung vorn, Ende „-er“, Mehrzahl „die Fenster“.
+  - Nr. 20: Fülle den Steckbrief für „Fenster“ aus. Es kam früh aus dem Lateinischen: „fenestra“ hieß die Öffnung in der Wand. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Lateinischen „Fenster“: Betonung vorn, Ende „-er“, Mehrzahl „die Fenster“.
   - Nr. 21: Fülle den Steckbrief für „Wasser“ aus. Sprachforscher führen „Wasser“ auf ein sehr altes germanisches Wort zurück. Englisch „water“ und niederländisch „water“ sehen ähnlich aus. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Erbwort; Aus welcher Sprache? aus keiner anderen „Wasser“ ist zweisilbig, vorn betont, Mehrzahl „die Wasser“.
   - Nr. 22: Fülle den Steckbrief für „Keller“ aus. Das lateinische Wort „cellarium“ (Vorratskammer) kam mit dem römischen Steinbau. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Lehnwort; Aus welcher Sprache? aus dem Lateinischen „Keller“: Betonung vorn, Mehrzahl „die Keller“.
   - Nr. 23: Fülle den Steckbrief für „Auge“ aus. „Auge“ ist germanisch. Englisch „eye“ und gotisch „augo“ sind ähnlich. Gruppe: Erbwort, Lehnwort, Fremdwort. Aus welcher Sprache? aus keiner anderen, aus dem Lateinischen, aus dem Französischen, aus dem Englischen. → Lösung: Gruppe: Erbwort; Aus welcher Sprache? aus keiner anderen „Auge“ wird vorn betont, Mehrzahl „die Augen“.
@@ -150,30 +160,17 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
 
 ### Aufgabe lehnwoerter-finden
 
-- Aufgabe: Welche dieser Wörter sind Lehnwörter? Aus dem Wörterbuch: „Tisch“ kommt von lateinisch „discus“, „Information“ von lateinisch „informare“, „Straße“ von lateinisch „strata“. „Stern“ ist germanisch.
+- Aufgabe: Welche dieser Wörter sind Lehnwörter? Aus dem Wörterbuch: „Tisch“ kommt von lateinisch „discus“, „Information“ von lateinisch „informatio“, „Straße“ von lateinisch „strata“. „Stern“ ist germanisch.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Tisch – Kam aus dem Lateinischen („discus“) und wird heute wie ein deutsches Wort gesprochen.
-  - ✗ Information – Achte auf die Endung und die Betonung.
+  - ✗ Information – Es ist noch fremd: Das hört man an der Betonung am Ende.
   - ✗ Stern – Es wurde nicht geholt, es ist germanisch.
   - ✓ Straße – Kam aus dem Lateinischen („strata“) und hat sich angepasst.
 - Lösung: Tisch; Straße
 - Erklärung: Lehnwörter kommen aus einer anderen Sprache und haben sich angepasst.
 - Tipp der App: Zwei Fragen: Wurde das Wort geholt? Merkt man ihm noch etwas Fremdes an?
 - Link: [../?via=tutor#lehnwoerter-finden](../?via=tutor#lehnwoerter-finden)
-
-### Aufgabe lea-hat-recht
-
-- Aufgabe: Lea sagt: „Nase und Pforte sind beide Lehnwörter, sie sehen ja lateinisch aus.“ Im Wörterbuch steht: „Pforte, aus lateinisch porta“ und „Nase, verwandt mit lateinisch nasus“. Hat Lea recht?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja. Ähnliche Wörter bedeuten, dass das Deutsche sie geholt hat. – Ähnlich kann auch heißen: gemeinsame Vorfahren.
-  - ✗ Nein. Nur „Nase“ ist geliehen, „Pforte“ ist ein Erbwort. – Vergleich „aus“ und „verwandt mit“.
-  - ✓ Nein. Nur „Pforte“ ist geliehen, „Nase“ ist ein Erbwort. – „aus“ heißt geholt, „verwandt mit“ heißt nur: gemeinsame Vorfahren.
-  - ✗ Ja. Beide sehen lateinisch aus, also sind beide Fremdwörter. – Ein Fremdwort erkennt man an Aussprache oder Schreibung, nicht an der Ähnlichkeit.
-- Lösung: Nein. Nur „Pforte“ ist geliehen, „Nase“ ist ein Erbwort.
-- Erklärung: „Pforte“ ist ein Lehnwort, „Nase“ ein Erbwort.
-- Link: [../?via=tutor#lea-hat-recht](../?via=tutor#lea-hat-recht)
 
 ### Aufgabe keks-warum
 
@@ -182,7 +179,7 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird. – Aus englisch „cakes“ wurde „Keks“ mit der Mehrzahl „Kekse“.
   - ✗ Weil es aus dem Englischen kommt, und alle Wörter aus dem Englischen sind nach einiger Zeit immer Lehnwörter. – Denk an „Team“: Es kommt auch aus dem Englischen und ist fremd geblieben.
-  - ✗ Weil es im Duden steht. – Im Duden stehen Erbwörter, Lehnwörter und Fremdwörter.
+  - ✗ Weil es im Duden steht und dort jedes Wort als Lehnwort gilt. – Im Duden stehen Erbwörter, Lehnwörter und Fremdwörter.
   - ✗ Weil es kurz ist, nur eine Silbe hat und deshalb nicht mehr fremd sein kann. – Auch „Team“ ist kurz und trotzdem fremd.
 - Lösung: Weil es aus dem Englischen kam und heute wie ein deutsches Wort gesprochen und verändert wird.
 - Erklärung: Ein Lehnwort hat sich in Aussprache, Schreibung und Veränderung angepasst.
@@ -220,13 +217,13 @@ stammen von einem noch älteren Wort ab, keines hat das andere geholt.
 
 ### Aufgabe fremdwoerter-im-satz
 
-- Aufgabe: Lies den Satz: „Im Restaurant steht am Fenster ein Computer neben der alten Mauer.“ Welche Nomen sind Fremdwörter?
+- Aufgabe: Lies den Satz: „Der Friseur stellt das Shampoo neben die Schere und den Kamm.“ Welche Nomen sind Fremdwörter?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Restaurant – Die französische Aussprache am Ende ist geblieben.
-  - ✗ Fenster – Kam aus dem Lateinischen, hat sich aber angepasst.
-  - ✓ Computer – Man spricht es englisch: „kom-pju-ter“.
-  - ✗ Mauer – Früh geholt, klingt heute ganz deutsch.
-- Lösung: Restaurant; Computer
+  - ✓ Friseur – Am Ende spricht man es französisch: „-ör“.
+  - ✗ Schere – Sprich und schreib es: nichts Fremdes.
+  - ✓ Shampoo – „Sh“ und „oo“ sind englische Schreibung.
+  - ✗ Kamm – Sprich und schreib es: nichts Fremdes.
+- Lösung: Friseur; Shampoo
 - Erklärung: Fremdwörter zeigen ihre Herkunft noch.
 - Link: [../?via=tutor#fremdwoerter-im-satz](../?via=tutor#fremdwoerter-im-satz)

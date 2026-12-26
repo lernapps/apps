@@ -41,16 +41,22 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/deutsch/c/handlung-erschliessen/
 
-Kurz wiederholt: Wer handelt, wo und wann, was geschieht, wie endet es?
+Kurz wiederholt: Wer handelt, wann und wo spielt es, was geschieht, und wie endet es?
+
+Deine kleine Cousine fragt: „Ist das ein Märchen?“ Um das zu beantworten, reicht ein Gefühl nicht. Du musst
+genau sagen können, wer in der Geschichte vorkommt, wo sie spielt und was nacheinander geschieht.
 
 Kannst du das schon? **Handlung erschließen:** Ich kann in einer Erzählung Ort, Zeit, Figuren und die
-Handlungsschritte bis zum Höhepunkt bestimmen.
+Handlungsschritte bis zum Höhepunkt bestimmen. Der **Höhepunkt** ist die Stelle, an der die Spannung am größten
+ist.
 
 Dabei helfen dir fünf Fragen: Wer handelt? Wann und wo spielt es? Was geschieht nacheinander? Wo ist es am
 spannendsten? Wie endet es? Diese Fragen brauchst du gleich wieder. Im Steckbrief des Märchens werden einige von
 ihnen zu Feldern.
 
-Kurztest: Lea findet am Samstag im Keller eine alte Kiste. Der Schlüssel passt nicht. Da hört sie hinter sich ein Knarren. Mit zitternden Händen dreht sie den Schlüssel noch einmal, und mit einem Ruck springt der Deckel auf. In der Kiste liegen Opas alte Fotos. Abends schauen alle sie zusammen an. Wo ist der Höhepunkt?
-- Mit einem Ruck springt der Deckel auf. ✓: Hier ist die Spannung am größten, und hier entscheidet sich, ob Lea die Kiste aufbekommt. Danach löst sich alles.
+Kurztest: Lea findet am Samstag im Keller eine alte Kiste. Der Schlüssel passt nicht. Da hört sie hinter sich ein Knarren. Mit zitternden Händen dreht sie den Schlüssel noch einmal, und mit einem Ruck springt der Deckel auf. In der Kiste liegen Opas alte Fotos. Abends schauen alle die Fotos an. Wo ist der Höhepunkt?
 - Lea findet im Keller eine alte Kiste.: Das ist der Anfang. Hier taucht das Problem erst auf.
+- Mit einem Ruck springt der Deckel auf. ✓: Hier ist die Spannung am größten, und hier entscheidet sich, ob Lea die Kiste aufbekommt. Danach endet die Geschichte.
 - Abends schauen alle die Fotos an.: Das ist der Schluss. Die Spannung ist schon vorbei. Der Höhepunkt ist nicht das Ende.
+
+Das war die Wiederholung. Auf der nächsten Seite lernst du den Steckbrief des Märchens kennen.

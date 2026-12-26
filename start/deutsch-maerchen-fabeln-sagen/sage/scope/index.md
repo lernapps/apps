@@ -14,8 +14,7 @@ beruft sich auf Zeugen. Sagen wurden lange mündlich erzählt; die Brüder Grimm
 Märchen und Sage werden verglichen. Beide erzählen von Übernatürlichem, etwa von Riesen, Zwergen oder Zauber; das
 gehört zu „beide“. Das Märchen spielt irgendwann und irgendwo („in einem fernen Königreich“), beginnt oft mit „Es
 war einmal“, hat Märchenzahlen wie 3, 7 und 12, sprechende Tiere und ein glückliches Ende, und es will nicht wahr
-sein. Die Sage nennt einen echten Ort, oft eine Zeit, Menschen aus der Gegend, erklärt manchmal, woher ein Ort seinen
-Namen hat, will als wahr gelten und nennt Beweise wie „noch heute sieht man …“; sie endet oft traurig oder unheimlich.
+sein. Die Sage nennt einen echten Ort, oft eine Zeit, Menschen aus der Gegend, will als wahr gelten und nennt Beweise wie „noch heute sieht man …“.
 Das Merkmal, das den Unterschied macht, ist meist der echte Ort und der Anspruch, wahr zu sein.
 
 ## Zwei Riesen
@@ -23,7 +22,7 @@ Das Merkmal, das den Unterschied macht, ist meist der echte Ort und der Anspruch
 Zwei Texte über dasselbe Wesen: die Sage „Das Riesen-Spielzeug“ der Brüder Grimm (Deutsche Sagen, 1816, Nr. 17,
 Rechtschreibung angepasst) und das für diese App geschriebene Märchen „Das Riesenkind“. In beiden trägt ein
 Riesenkind Bauern mit Pflug und Pferden in seiner Schürze nach Hause, und der Vater schickt es zurück. Die Sage nennt
-echte Orte (die Burg Nideck im Elsass, Haslach, heute Niederhaslach) und nennt mit „Mündlich von einem Förster“ den
+echte Orte (die Burg Nideck im Elsass, Haslach im Elsass) und nennt mit „Mündlich von einem Förster“ den
 Erzähler, von dem sie stammt; so will sie als wahr gelten. Das Märchen beginnt mit „Es war einmal“, nennt keinen Ort, hat einen Zauberpflug, die Zahl
 drei und die Schlussformel „Und wenn sie nicht gestorben sind …“. Die Kinder markieren die Signale und begründen,
 welcher Text die Sage ist: mit dem echten Ort und mit einem Merkmal des Märchens im anderen Text.

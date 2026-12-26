@@ -26,11 +26,11 @@ Hilf dem Kind, die Probe selbst zu machen (Spur lesen, Wort laut sprechen), stat
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=elend-frueher`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=ritter-elend`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/wandel/frueher-und-heute/?via=tutor#elend-frueher`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/wandel/frueher-und-heute/?via=tutor#ritter-elend`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -47,30 +47,32 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wörter behalten ihre Form und ändern ihre Bedeutung.
 
-### Ein Wort, zwei Zeiten
+Bisher ging es darum, woher Wörter kommen. Ein Wort kann aber auch bleiben und trotzdem etwas anderes meinen. Das
+merkst du, wenn du ein altes Märchen oder Lied liest und ein Satz plötzlich keinen Sinn mehr ergibt.
 
-Ein Wort kann seit Jahrhunderten gleich klingen und doch etwas anderes meinen. Rate, was „Elend“ vor langer
-Zeit hieß:
+### Ein seltsamer Ritter
 
-- Aufgabe `elend-frueher` (unten)
+**Beispiel: Ein Ritter von damals (ausgedacht, in heutigem Deutsch)**
+
+„Seit drei Jahren lebe ich im **Elend**. Dabei esse ich gut und schlafe in weichen Betten.“
+
+- Aufgabe `ritter-elend` (unten)
 
 ### Gleiches Wort, neuer Sinn
 
-- **Bedeutungswandel**: Ein Wort bleibt gleich, aber seine Bedeutung ändert sich mit der Zeit.
+Der Satz klingt nur heute widersprüchlich. „Elend“ hängt mit „Land“ zusammen und hieß: im anderen Land. Wer fern
+von zu Hause leben musste, hatte es oft schwer, und so kam der Sinn „große Not“ dazu und setzte sich durch.
 
 - 750 (um 750): „elend“: aus der Fremde kommend
 - 1050 (seit dem 11. Jahrhundert): auch: bedürftig, unglücklich
 - 2000 (heute): arm, in großer Not
 
-Zwei Beispiele:
-- Wort | früher, dann heute
-- Herberge | Lager für ein Heer, heute einfaches Gasthaus
-- Geselle | Gefährte, der Saal oder Zimmer teilte, heute Handwerker nach der Lehre
+- **Bedeutungswandel**: Ein Wort bleibt gleich, aber seine Bedeutung ändert sich mit der Zeit.
 
-**Merke: Merke: Die alte Bedeutung ist nicht die richtige**
+Den alten Sinn findest du oft in einem verwandten Wort. In „Herberge“ steckt noch das „Heer“: Zuerst war es ein
+Lager für ein Heer, heute ist es ein einfaches Gasthaus.
 
-Niemand muss heute „Herberge“ als Heerlager verstehen. Sprache ändert sich. Die alte Bedeutung erklärt nur,
-woher die neue kommt.
+**Merke: Die alte Bedeutung ist nicht die richtige. Sie erklärt nur, woher die neue kommt.**
 
 ### Übung
 
@@ -82,18 +84,18 @@ woher die neue kommt.
 
 - Aufgabe `alter-geselle` (unten)
 
-### Aufgabe elend-frueher
+### Aufgabe ritter-elend
 
-- Aufgabe: Was bedeutete „elend“ vor sehr langer Zeit?
+- Aufgabe: Wie kann beides wahr sein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ sehr arm an Geld – Arm sein gehört erst später dazu. Ursprünglich geht es um einen Ort.
-  - ✗ krank und lange Zeit im Bett liegend – Von Krankheit war nicht die Rede. Ursprünglich geht es um einen Ort.
-  - ✗ müde von der Arbeit – Ursprünglich geht es nicht um Arbeit, sondern um einen Ort.
-  - ✓ in der Fremde, fern von zu Hause – Das alte Wort hängt mit „Land“ zusammen: im anderen Land.
-- Lösung: in der Fremde, fern von zu Hause
-- Erklärung: Wer fern von zu Hause leben musste, hatte es schwer. Daraus wurde die heutige Bedeutung „große Not“.
-- Link: [../?via=tutor#elend-frueher](../?via=tutor#elend-frueher)
+  - ✗ Weiche Betten und gutes Essen galten damals als große Not. – Gutes Essen war auch früher nichts Schlimmes. Such den Fehler beim Wort „Elend“.
+  - ✓ „Elend“ meinte damals, fern von zu Hause in der Fremde zu sein. – Er lebt weit weg von zu Hause. Es kann ihm dort trotzdem gut gehen.
+  - ✗ Der Ritter übertreibt und meint „Elend“ nur als Scherz. – Dann müsste das Wort „Elend“ heute und damals dasselbe meinen. Es tut das aber nicht.
+  - ✗ „Elend“ war damals der Name seiner Burg. – Ein Name ist es nicht. Das Wort hat nur eine andere Bedeutung.
+- Lösung: „Elend“ meinte damals, fern von zu Hause in der Fremde zu sein.
+- Erklärung: Das Wort ist dasselbe geblieben, seine Bedeutung nicht.
+- Link: [../?via=tutor#ritter-elend](../?via=tutor#ritter-elend)
 
 ### Aufgabe frueher-heute-paare
 
@@ -119,20 +121,20 @@ woher die neue kommt.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ben hat recht, denn die erste Bedeutung eines Wortes ist die eigentliche. – Dann dürfte „elend“ nur „in der Fremde“ heißen.
-  - ✓ Die heutige Bedeutung ist richtig, die alte erklärt nur, woher sie kommt. – Wörter meinen, was die Sprechenden heute damit meinen.
+  - ✓ Ein Wort meint, was die Leute heute damit meinen; „Diener“ ist seine Vorgeschichte. – Wörter meinen, was die Sprechenden heute damit meinen.
   - ✗ Beide Bedeutungen gelten heute gleich viel, man darf frei wählen. – Heute versteht kaum jemand „Diener“, wenn du „Minister“ sagst.
   - ✗ Die heutige Bedeutung ist nur ein Fehler, an den man sich gewöhnt hat. – Bedeutungswandel ist kein Fehler.
-- Lösung: Die heutige Bedeutung ist richtig, die alte erklärt nur, woher sie kommt.
+- Lösung: Ein Wort meint, was die Leute heute damit meinen; „Diener“ ist seine Vorgeschichte.
 - Erklärung: Sprache ändert sich. Die alte Bedeutung ist nicht die richtigere.
 - Link: [../?via=tutor#alte-richtig](../?via=tutor#alte-richtig)
 
 ### Aufgabe alter-geselle
 
-- Aufgabe: In einem sehr alten Text steht: „Er war mir auf der Reise ein treuer Geselle.“ Was ist hier mit „Geselle“ gemeint?
+- Aufgabe: In einem sehr alten Text steht: „Er war mir auf der Reise ein treuer Geselle.“ Spur: In „Geselle“ steckt „Saal“. Was ist gemeint?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ ein Handwerker, der seine Lehre beendet hat – Das ist die heutige Bedeutung. Der Text ist alt.
-  - ✓ ein Gefährte, der mit einem unterwegs ist – Früher war ein Geselle jemand, mit dem man die Unterkunft teilte.
+  - ✓ ein Gefährte, der mit einem unterwegs ist – Ein Geselle war jemand, mit dem man den Saal oder das Zimmer teilte.
   - ✗ ein Lehrling, der noch nichts kann – Vom Lernen steht nichts im Satz.
   - ✗ ein Gasthaus am Weg – Ein Geselle ist eine Person.
 - Lösung: ein Gefährte, der mit einem unterwegs ist

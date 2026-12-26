@@ -43,21 +43,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine ganze Fabel lesen, ihre Merkmale markieren und die Lehre in einem eigenen Satz formulieren.
 
+Aus drei Lehren die richtige zu wählen, gelingt dir schon. Im Alltag bietet dir aber niemand drei an. Sammelt deine
+Klasse ein Fabelbuch und unter einer Fabel fehlt der Schlusssatz, musst du ihn selbst finden. Und er soll mehr sagen,
+als nur die Geschichte nachzuerzählen.
+
 ### Gleiches mit Gleichem
 
 - Aufgabe `dl-teller` (unten)
 
 ### Die Fabel
 
-Lies die Fabel. Wenn du willst, markierst du darin die Stufen der Handlungstreppe und die Lehre.
+Lies die Fabel und achte darauf, was der Fuchs tut und was ihm deshalb passiert. Wenn du willst, markierst du darin die Stufen der Handlungstreppe und die Lehre. Diese Fabel hat zwei Runden: Erst legt der Fuchs den Storch herein, dann der Storch den Fuchs.
 
 Interaktiv: Der Fuchs lud einmal den Storch zum Essen ein. Er stellte zwei flache Teller mit Suppe auf den Tisch. „Lass es dir schmecken!“, sagte der Fuchs und schleckte seinen Teller leer. Der Storch aber tippte mit seinem langen Schnabel nur auf den Teller und bekam keinen Tropfen. Hungrig ging er nach Hause. Ein paar Tage später lud der Storch den Fuchs ein. Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch. Darin lag duftendes Fleisch. Der Storch steckte seinen Schnabel in den Krug und aß sich satt. Der Fuchs aber kam mit seiner Schnauze nicht hinein und konnte nur am Rand lecken. „Warum ärgerst du dich?“, fragte der Storch. „Ich habe dich nur so bewirtet, wie du mich bewirtet hast.“ Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht.
 
-**Merke: So schreibst du eine Lehre**
-
-Eine Lehre spricht über Menschen, nicht über Tiere. Sie nennt keine Einzelheiten wie Suppe oder Krüge. Und
-sie passt zur ganzen Handlung. Frag dich: Was hat der Fuchs falsch gemacht, und was ist ihm deshalb
-passiert?
+Am Schluss steht die Lehre als eigener Satz. Ein solcher Satz spricht über Menschen, nicht über Fuchs und
+Storch, und lässt Einzelheiten wie Suppe oder Krüge weg. Trotzdem passt er zur ganzen Handlung, zum Trick und
+zur Antwort darauf. Deshalb kann man ihn auch auf ganz andere Lagen anwenden. Übrigens braucht nicht jede Fabel zwei Tiere, die miteinander reden: Manchmal steht ein Tier allein vor einem Problem.
 
 ### Übung
 
@@ -76,11 +78,11 @@ Du kannst jetzt die Merkmale einer Fabel nennen und ihre Lehre in eigenen Worten
 - Aufgabe: Der Fuchs lädt den Storch zum Essen ein und serviert die Suppe auf einem flachen Teller. Was passiert wohl?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Storch freut sich und löffelt die Suppe schnell aus. – Dafür müsste er an die Suppe herankommen. Auf einem flachen Teller geht das mit seinem Schnabel nicht.
+  - ✗ Der Fuchs merkt den Fehler und holt einen tiefen Napf. – Das wäre freundlich. Aber in Fabeln ist der Fuchs listig, nicht freundlich.
   - ✓ Der Storch bekommt mit seinem langen Schnabel kaum etwas ab. – Mit einem langen, spitzen Schnabel kann man von einem flachen Teller nicht schlürfen. Der Fuchs weiß das.
-  - ✗ Der Storch freut sich über die leckere Suppe. – Dafür müsste er an die Suppe herankommen. Auf einem flachen Teller geht das mit seinem Schnabel nicht.
-  - ✗ Der Fuchs gibt dem Storch einen Löffel. – Das wäre freundlich. Aber in Fabeln ist der Fuchs listig, nicht freundlich.
 - Lösung: Der Storch bekommt mit seinem langen Schnabel kaum etwas ab.
-- Erklärung: Lies die ganze Fabel und finde heraus, wie der Storch antwortet. Auf dieser Seite schreibst du am Ende die Lehre selbst auf.
+- Erklärung: Lies die ganze Fabel und finde heraus, wie der Storch antwortet. Auf dieser Seite schreibst du am Ende zu einer zweiten Fabel die Lehre selbst.
 - Link: [../?via=tutor#dl-teller](../?via=tutor#dl-teller)
 
 ### Aufgabe dl-markieren
@@ -93,37 +95,40 @@ Du kannst jetzt die Merkmale einer Fabel nennen und ihre Lehre in eigenen Worten
   - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
 - Link zu Nummer n: `../?dl-markieren=n&via=tutor#dl-markieren`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Markiere den Satz, in dem die Lehre steht. Der Fuchs lud einmal den Storch zum Essen ein. Er stellte zwei flache Teller mit Suppe auf den Tisch. „Lass es dir schmecken!“, sagte der Fuchs und schleckte seinen Teller leer. Der Storch aber tippte mit seinem langen Schnabel nur auf den Teller und bekam keinen Tropfen. Hungrig ging er nach Hause. Ein paar Tage später lud der Storch den Fuchs ein. Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch. Darin lag duftendes Fleisch. Der Storch steckte seinen Schnabel in den Krug und aß sich satt. Der Fuchs aber kam mit seiner Schnauze nicht hinein und konnte nur am Rand lecken. „Warum ärgerst du dich?“, fragte der Storch. „Ich habe dich nur so bewirtet, wie du mich bewirtet hast.“ Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht. → Lösung: - Z. 12: „Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht.“
-  - Nr. 2: Markiere die Aktion des Fuchses und die Reaktion des Storches. Der Fuchs lud einmal den Storch zum Essen ein. Er stellte zwei flache Teller mit Suppe auf den Tisch. „Lass es dir schmecken!“, sagte der Fuchs und schleckte seinen Teller leer. Der Storch aber tippte mit seinem langen Schnabel nur auf den Teller und bekam keinen Tropfen. Hungrig ging er nach Hause. Ein paar Tage später lud der Storch den Fuchs ein. Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch. Darin lag duftendes Fleisch. Der Storch steckte seinen Schnabel in den Krug und aß sich satt. Der Fuchs aber kam mit seiner Schnauze nicht hinein und konnte nur am Rand lecken. „Warum ärgerst du dich?“, fragte der Storch. „Ich habe dich nur so bewirtet, wie du mich bewirtet hast.“ Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht. → Lösung: - Z. 1–2: „Er stellte zwei flache Teller mit Suppe auf den Tisch.“ - Z. 6–7: „Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch.“
+  - Nr. 1: Markiere die Stelle, an der der Storch selbst sagt, warum er so handelt. Der Fuchs lud einmal den Storch zum Essen ein. Er stellte zwei flache Teller mit Suppe auf den Tisch. „Lass es dir schmecken!“, sagte der Fuchs und schleckte seinen Teller leer. Der Storch aber tippte mit seinem langen Schnabel nur auf den Teller und bekam keinen Tropfen. Hungrig ging er nach Hause. Ein paar Tage später lud der Storch den Fuchs ein. Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch. Darin lag duftendes Fleisch. Der Storch steckte seinen Schnabel in den Krug und aß sich satt. Der Fuchs aber kam mit seiner Schnauze nicht hinein und konnte nur am Rand lecken. „Warum ärgerst du dich?“, fragte der Storch. „Ich habe dich nur so bewirtet, wie du mich bewirtet hast.“ Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht. → Lösung: - Z. 11: „„Ich habe dich nur so bewirtet, wie du mich bewirtet hast.““
+  - Nr. 2: Markiere, womit der Fuchs den Storch hereinlegt und womit der Storch es ihm heimzahlt: die beiden Stellen, an denen das Essen auf den Tisch kommt. Der Fuchs lud einmal den Storch zum Essen ein. Er stellte zwei flache Teller mit Suppe auf den Tisch. „Lass es dir schmecken!“, sagte der Fuchs und schleckte seinen Teller leer. Der Storch aber tippte mit seinem langen Schnabel nur auf den Teller und bekam keinen Tropfen. Hungrig ging er nach Hause. Ein paar Tage später lud der Storch den Fuchs ein. Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch. Darin lag duftendes Fleisch. Der Storch steckte seinen Schnabel in den Krug und aß sich satt. Der Fuchs aber kam mit seiner Schnauze nicht hinein und konnte nur am Rand lecken. „Warum ärgerst du dich?“, fragte der Storch. „Ich habe dich nur so bewirtet, wie du mich bewirtet hast.“ Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht. → Lösung: - Z. 1–2: „zwei flache Teller mit Suppe“ - Z. 6–7: „zwei Krüge mit einem langen, engen Hals“
 
 ### Aufgabe dl-falsche-lehre
 
 - Aufgabe: Ein Kind schreibt als Lehre: „Füchse sollten keine Suppe kochen.“ Was ist daran falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie spricht über Tiere und eine Einzelheit, nicht über Menschen und die ganze Handlung. – Eine Lehre gilt für Menschen. Die Suppe ist nur eine Einzelheit der Geschichte.
-  - ✗ Sie ist zu kurz. – Eine Lehre darf ganz kurz sein, zum Beispiel „Wie du mir, so ich dir“.
-  - ✗ Füchse können wirklich keine Suppe kochen. – Darum geht es nicht. In der Fabel stehen die Tiere für Menschen.
-- Lösung: Sie spricht über Tiere und eine Einzelheit, nicht über Menschen und die ganze Handlung.
+  - ✗ Sie ist zu kurz, denn eine Lehre braucht einen ganzen Absatz. – Eine Lehre darf ganz kurz sein, zum Beispiel „Wie du mir, so ich dir“.
+  - ✓ Der Satz nennt Tiere und eine Einzelheit, keine Regel für Menschen. – Eine Lehre gilt für Menschen. Die Suppe ist nur eine Einzelheit der Geschichte.
+  - ✗ Sie ist unwahr, denn Füchse können wirklich keine Suppe kochen. – Darum geht es nicht. In der Fabel stehen die Tiere für Menschen.
+- Lösung: Der Satz nennt Tiere und eine Einzelheit, keine Regel für Menschen.
 - Erklärung: Eine gute Lehre lässt die Tiere und die Einzelheiten weg und sagt, was Menschen aus der Geschichte lernen können.
 - Link: [../?via=tutor#dl-falsche-lehre](../?via=tutor#dl-falsche-lehre)
 
 ### Aufgabe dl-storch-gemein
 
-- Aufgabe: Der Storch zahlt es dem Fuchs mit demselben Trick heim.
+- Aufgabe: Der Storch zahlt es dem Fuchs auf die gleiche Art heim.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt.
-- Erklärung: Der Fuchs serviert in flachen Tellern, aus denen der Storch nichts bekommt. Der Storch serviert in engen Krügen, aus denen der Fuchs nichts bekommt. Gleiches wird mit Gleichem vergolten.
+- Erklärung: Der Fuchs serviert in flachen Tellern, aus denen der Storch nichts bekommt. Der Storch serviert in engen Krügen, aus denen der Fuchs nichts bekommt. So vergalt der Storch Gleiches mit Gleichem.
 - Link: [../?via=tutor#dl-storch-gemein](../?via=tutor#dl-storch-gemein)
 
 ### Aufgabe dl-eigene-lehre
 
-- Aufgabe: Schreib die Lehre der Fabel in einem eigenen Satz auf. Nimm nicht den Satz aus dem Text.
+- Aufgabe: Für das Fabelbuch deiner Klasse fehlt unter dieser Fabel die Lehre. Tom schlägt vor: „Wer Durst hat, soll Steine in einen Krug werfen.“ Schreib Tom in drei bis vier Sätzen, warum das noch keine Lehre ist. Schlag eine bessere vor und sag, aus welchen Stellen sie folgt.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Mein Satz spricht über Menschen, nicht über Fuchs und Storch. Quelle: [/fabel/die-lehre/#text](../../../fabel/die-lehre/#text)
-  - P2 (Inhalt) Mein Satz nennt keine Einzelheiten wie Suppe, Teller oder Krüge. Quelle: [/fabel/handlungstreppe/#treppe](../../../fabel/handlungstreppe/#treppe)
-  - P3 (Inhalt) Mein Satz passt zur ganzen Handlung, zum Trick und zur Antwort darauf. Quelle: [/fabel/handlungstreppe/#treppe](../../../fabel/handlungstreppe/#treppe)
-- Musterantwort: Zum Beispiel: „Wie du mir, so ich dir.“ Oder: „Behandle andere so, wie du selbst behandelt werden willst.“ Beide Sätze sprechen über Menschen und passen zur ganzen Handlung: Wer gemein ist, bekommt es zurück.
+  - P1 (Inhalt) Toms Satz erzählt nur nach, was die Krähe tut, mit Steinen und Krug. Eine Lehre gilt für Menschen und auch in anderen Lagen. Quelle: [/fabel/die-lehre/#text](../../../fabel/die-lehre/#text)
+  - P2 (Inhalt) Mit Kraft kommt die Krähe nicht weiter: Sie stößt gegen den Krug, aber er ist zu schwer. Quelle: [/fabel/handlungstreppe/#treppe](../../../fabel/handlungstreppe/#treppe)
+  - P3 (Inhalt) Mit einem Einfall und Schritt für Schritt schafft sie es: Stein um Stein steigt das Wasser. Quelle: [/fabel/handlungstreppe/#treppe](../../../fabel/handlungstreppe/#treppe)
+  - P4 (Inhalt) Meine Lehre passt zu beidem und spricht von Menschen, zum Beispiel: Mit Nachdenken und Geduld kommt man weiter als mit Kraft, oder: Not macht erfinderisch. Quelle: [/fabel/die-lehre/#text](../../../fabel/die-lehre/#text)
+- Musterantwort: „Tom, dein Satz erzählt nur, was die Krähe macht, und hilft niemandem, der keinen Krug vor sich hat. In der Fabel kommt die Krähe mit Kraft nicht weiter, denn der Krug ist zu schwer. Erst ihr Einfall mit den Steinen hilft, Stein um Stein. Besser wäre: Mit Nachdenken und Geduld kommt man weiter als mit Kraft.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#dl-eigene-lehre](../?via=tutor#dl-eigene-lehre)

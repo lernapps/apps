@@ -47,24 +47,34 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Medium und Haltung sind zwei verschiedene Dinge.
 
-### Geschrieben, aber wie?
+Bisher ging es um einzelne Wörter. Jetzt geht es um ganze Nachrichten. Deiner Freundin schreibst du anders als
+deinem Trainer. Um das bewusst zu tun, musst du sehen, woran eine Nachricht so oder so klingt.
 
-Du tippst im Chat: „bin gleich da 🙈“. Du schreibst, und doch klingt es wie Reden. Rate, woran das liegt:
+### Getippt und gesprochen
 
-- Aufgabe `chat-raten` (unten)
+**Beispiel: Zwei Nachrichten (ausgedacht)**
+
+**Im Chat:** „bin gleich da 🙈“
+
+**Im Radio:** „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr.“
+
+- Aufgabe `chat-radio` (unten)
 
 ### Zwei Fragen
 
-- **Medium**: Die Frage: Kommt es **laut** (gesprochen, gehört) oder in **Schrift** (getippt, gedruckt)?
+Der Fund zeigt: Man muss zwei Fragen trennen. Die erste fragt nur, **auf welchem Weg** die Nachricht kommt:
 
-- **Nähe und Distanz**: Die Frage: Wie nah bin ich jemandem? Bei **Nähe** redet man locker, bei **Distanz** förmlich. Fachleute sagen Nähesprache und Distanzsprache.
+- **Medium**: Der Weg, auf dem eine Nachricht kommt: **laut** (gesprochen, gehört) oder in **Schrift** (getippt, gedruckt).
 
-Zeichen der Haltung:
-- Nähe | Distanz
-- Scherz, Emoji | keine Scherze
-- „du“, „hey“ | „Sie“, Anrede
-- Wörter fehlen | ganze Sätze
-- „komm“, „nich“ | „komme“, „nicht“
+Die zweite fragt nach der **Haltung**, also wie nah du dem anderen bist. Das hört oder liest du an den Wörtern: Scherz, Emoji, „du“,
+fehlende Wörter und Kurzformen wie „komm“ oder „nich“ ziehen zur Nähe. Anrede mit „Sie“, ganze Sätze und
+keine Scherze ziehen zur Distanz.
+
+- **Nähe und Distanz**: Die Haltung einer Nachricht: Bei **Nähe** redet man locker wie mit Vertrauten, bei **Distanz** förmlich wie mit Fremden. Fachleute sagen Nähesprache und Distanzsprache.
+
+- Aufgabe `vier-felder` (unten)
+
+Zwischen den beiden Enden liegen Stufen. So wird aus einer Frage Schritt für Schritt etwas Förmlicheres:
 
 Fünf Stufen: „Wann ist das Treffen?“:
 - Stufe | Beispiel
@@ -74,13 +84,13 @@ Fünf Stufen: „Wann ist das Treffen?“:
 - 4 | „Könnten Sie mir bitte sagen, wann es stattfindet?“
 - 5 ganz fern | „Ich bitte um Mitteilung des Zeitpunkts.“
 
-**Merke: Merke: Geschrieben heißt nicht fern**
+In den Übungen stellst du das Medium mit einem **Schalter** ein (Laut oder Schrift) und die Haltung mit einem
+**Regler** (Stufe 1 bis 5). Die beiden Fragen hängen nicht aneinander: Gehen sie über Kreuz (laut und fern, Schrift und nah), nennen wir das
+hier **Kreuzfall**. Die Stufe kann beim Reden wie beim Tippen überall liegen.
 
-Ein Chat ist Schrift, oft sehr nah. Eine Rede ist laut, oft sehr fern. Frag immer beides einzeln.
+**Merke: Geschrieben heißt nicht fern, laut heißt nicht nah. Frag immer beides einzeln.**
 
 ### Übung
-
-- Aufgabe `vier-felder` (unten)
 
 - Aufgabe `regler-naehe-schalter` (unten)
 
@@ -88,18 +98,18 @@ Ein Chat ist Schrift, oft sehr nah. Eine Rede ist laut, oft sehr fern. Frag imme
 
 - Aufgabe `radio-wird-nachricht` (unten)
 
-### Aufgabe chat-raten
+### Aufgabe chat-radio
 
-- Aufgabe: Warum klingt die Chatnachricht wie Reden?
+- Aufgabe: Die eine ist getippt, die andere gesprochen. Was fällt dir auf?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil man im Chat gar keine richtigen Buchstaben benutzt. – Die Nachricht besteht aus Buchstaben, sie ist geschrieben.
-  - ✗ Weil alle Chats laut vorgelesen werden. – Gelesen wird sie meist still.
-  - ✓ Weil man so schreibt, wie man mit Vertrauten redet. – Locker, kurz, mit Scherz: so redet man, wenn man sich nahe ist.
-  - ✗ Weil Schrift immer lockerer ist als Reden. – Ein Brief an ein Amt ist Schrift und sehr förmlich.
-- Lösung: Weil man so schreibt, wie man mit Vertrauten redet.
-- Erklärung: Das Medium ist Schrift, die Haltung ist nah. Das sind zwei verschiedene Fragen.
-- Link: [../?via=tutor#chat-raten](../?via=tutor#chat-raten)
+  - ✗ Beide klingen gleich locker, nur die Länge ist verschieden. – Lies beide laut: Zu wem würdest du den Radiosatz so sagen?
+  - ✓ Das Getippte klingt wie geredet, das Gesprochene wie geschrieben. – Der Chat klingt wie ein Gespräch, die Radiomeldung wie ein Bericht.
+  - ✗ Das Getippte klingt förmlich, weil Schrift immer förmlicher ist. – Ein Emoji und eine halbe Antwort sind nicht förmlich.
+  - ✗ Das Gesprochene klingt locker, weil Reden immer lockerer ist. – Die Radiomeldung klingt sachlich und förmlich.
+- Lösung: Das Getippte klingt wie geredet, das Gesprochene wie geschrieben.
+- Erklärung: Ob etwas getippt oder gesprochen ist, sagt noch nicht, wie es klingt.
+- Link: [../?via=tutor#chat-radio](../?via=tutor#chat-radio)
 
 ### Aufgabe vier-felder
 
@@ -184,8 +194,7 @@ Ein Chat ist Schrift, oft sehr nah. Eine Rede ist laut, oft sehr fern. Frag imme
   - Nr. 62: Tipp bei jeder Äußerung die Stufe an, die passt. Stufe 1 ist „Nähe“, Stufe 5 ist „Distanz“. 1. „Auf dem Display: wann gehts los? 🤔“ 2. „Im Briefkasten: Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „Als Text auf dem Handy des Trainers: Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: 1. „Auf dem Display: wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“, Schrift 2. „Im Briefkasten: Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“: Stufe 5 von 5, ganz bei „Distanz“, Schrift 3. „Als Text auf dem Handy des Trainers: Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“, Schrift
   - Nr. 63: Tipp bei jeder Äußerung die Stufe an, die passt. Stufe 1 ist „Nähe“, Stufe 5 ist „Distanz“. 1. „Vor der Bürotür: Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ 2. „Über den Schulhof gerufen: Nee, heute nich, muss lernen!“ 3. „Im Briefkasten: Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: 1. „Vor der Bürotür: Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“: Stufe 4 von 5, näher an „Distanz“, Laut 2. „Über den Schulhof gerufen: Nee, heute nich, muss lernen!“: Stufe 1 von 5, ganz bei „Nähe“, Laut 3. „Im Briefkasten: Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“: Stufe 5 von 5, ganz bei „Distanz“, Schrift
   - Nr. 64: Tipp bei jeder Äußerung die Stufe an, die passt. Stufe 1 ist „Nähe“, Stufe 5 ist „Distanz“. 1. „Auf dem Display: wann gehts los? 🤔“ 2. „Am Küchentisch: Kannst du kurz zumachen? Mir ist kalt.“ 3. „Im Briefkasten: Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: 1. „Auf dem Display: wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“, Schrift 2. „Am Küchentisch: Kannst du kurz zumachen? Mir ist kalt.“: Stufe 2 von 5, näher an „Nähe“, Laut 3. „Im Briefkasten: Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“: Stufe 5 von 5, ganz bei „Distanz“, Schrift
-  - Nr. 65: Tipp bei jeder Äußerung die Stufe an, die passt. Stufe 1 ist „Nähe“, Stufe 5 ist „Distanz“. 1. „Im Briefkasten: Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „Auf dem Display: wann gehts los? 🤔“ 3. „Im Zugabteil: Kannst du bitte das Fenster schließen? Es zieht.“ → Lösung: 1. „Im Briefkasten: Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“: Stufe 5 von 5, ganz bei „Distanz“, Schrift 2. „Auf dem Display: wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“, Schrift 3. „Im Zugabteil: Kannst du bitte das Fenster schließen? Es zieht.“: Stufe 3 von 5, in der Mitte, Laut
-- Hier stehen die Nummern 1 bis 65 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 64 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe nah-obwohl-schrift
 
@@ -205,10 +214,10 @@ Ein Chat ist Schrift, oft sehr nah. Eine Rede ist laut, oft sehr fern. Frag imme
 - Aufgabe: Du gibst die Radiomeldung „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr“ als Sprachnachricht an deine Freundin weiter. Was passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Du, das geht um sechs los.“ – Das Medium bleibt laut, die Haltung wird nah.
+  - ✓ „Du, die Stadt sagt, die Sitzung geht um sechs los.“ – Inhalt und Medium bleiben, die Haltung wird nah.
   - ✗ „Nach Angaben der Stadt beginnt die Sitzung um achtzehn Uhr.“ – Das ist der Radioton, gesprochen, aber fern.
   - ✗ „Kurze Meldung: Beginn achtzehn Uhr laut Stadt.“ – So meldet es das Radio, nicht du deiner Freundin.
   - ✗ „Sehr geehrte Freundin, die Sitzung beginnt um achtzehn Uhr.“ – Eine Anrede wie im Brief passt nicht zur Freundin.
-- Lösung: „Du, das geht um sechs los.“
+- Lösung: „Du, die Stadt sagt, die Sitzung geht um sechs los.“
 - Erklärung: Medium und Haltung ändern sich unabhängig voneinander.
 - Link: [../?via=tutor#radio-wird-nachricht](../?via=tutor#radio-wird-nachricht)

@@ -43,6 +43,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zwei Steckbriefe nebeneinander – was gehört zum Märchen, was zur Sage, und was zu beiden?
 
+Zwei Steckbriefe hast du jetzt, und sie ähneln sich. Das wird zum Problem, wenn du in der Bücherei ein Buch ins
+richtige Regal stellen sollst, „Märchen“ oder „Sagen“: In beiden gibt es Riesen, Geister und Zauber.
+
 ### Zwei Drachen
 
 Lies beide Sätze:
@@ -54,14 +57,15 @@ Lies beide Sätze:
 
 ### Nebeneinander
 
-Wenn zwei Textarten sich ähnlich sind, hilft ein Vergleich. Lege ihre Steckbriefe nebeneinander und frage bei
-jedem Merkmal: Gehört es zum Märchen, zur Sage oder zu **beiden**?
+Der Drache hilft dir nicht weiter, denn er steht in beiden Sätzen. Übernatürliches teilen Märchen und Sage.
+Was die zwei Sätze trennt, ist der Rest: Satz 1 spielt in einem fernen Land, also nirgends genau, und die Drei
+kennst du vom Märchen. Satz 2 nennt den Drachenfels bei Königswinter, den du auf einer Karte findest, und
+verweist auf eine Höhle, die man noch heute sehen kann. Beim Unterscheiden helfen also nur Merkmale, die nicht
+beide haben, vor allem der echte Ort und der Anspruch, wahr zu sein. Verlass dich dabei nicht auf ein
+einzelnes: Die „Bremer Stadtmusikanten“ nennen eine echte Stadt und sind doch ein Märchen, weil sie nicht wahr
+sein wollen. Die beiden Steckbriefe nebeneinander zeigen dir die Unterschiede.
 
 Interaktiv: **Märchen** – Anfang und Schluss mit festen Sätzen; meist irgendwann und irgendwo; gute und böse Figuren mit festen Rollen; Zauberei ist ganz normal; oft die Zahlen 3, 7, 12. **Sage** – an einem echten Ort, oft zu einer genannten Zeit; Menschen aus der Gegend und übernatürliche Wesen; etwas Unerklärliches geschieht; will wahr sein und nennt Beweise.
-
-**Merke: Merke**
-
-Das Übernatürliche haben beide. Den Unterschied machen meist der echte Ort und die Frage, ob die Geschichte wahr sein will.
 
 ### Übung
 
@@ -69,9 +73,9 @@ Leg jede Karte zum Märchen, zur Sage oder in die Mitte zu „beide“.
 
 - Aufgabe `ms-steckbrief` (unten)
 
-- Aufgabe `ms-sage-merkmale` (unten)
-
 - Aufgabe `ms-hameln` (unten)
+
+- Aufgabe `ms-sage-merkmale` (unten)
 
 - Aufgabe `ms-fehler` (unten)
 
@@ -82,9 +86,9 @@ Jetzt kannst du Märchen und Sage auseinanderhalten. Auf der nächsten Seite pr�
 - Aufgabe: Welcher Satz gehört zu einer Sage?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Satz 1, weil darin ein gefährlicher Drache vorkommt. – Ein Drache kommt in beiden Sätzen vor. Das Übernatürliche teilen Märchen und Sage, es entscheidet also nicht.
   - ✓ Satz 2, weil er einen echten Ort und einen Beweis nennt. – Den Drachenfels bei Königswinter gibt es wirklich, und „noch heute sehen“ ist ein Beweis. Beides spricht für die Sage.
-  - ✗ Satz 1, weil darin ein Drache vorkommt. – Ein Drache kommt in beiden Sätzen vor. Das Übernatürliche teilen Märchen und Sage, es entscheidet also nicht.
-  - ✗ Beide, weil in beiden ein Drache vorkommt. – Satz 1 hat ein „fernes Land“ und die Zahl Drei. Das sind Merkmale des Märchens.
+  - ✗ Beide, weil in beiden Sätzen ein Drache vorkommt. – Satz 1 hat ein „fernes Land“ und die Zahl Drei. Das sind Merkmale des Märchens.
 - Lösung: Satz 2, weil er einen echten Ort und einen Beweis nennt.
 - Erklärung: Auf dieser Seite legst du die Steckbriefe von Märchen und Sage nebeneinander. So findest du das Merkmal, das den Unterschied macht.
 - Link: [../?via=tutor#ms-drachen](../?via=tutor#ms-drachen)
@@ -162,8 +166,15 @@ Jetzt kannst du Märchen und Sage auseinanderhalten. Auf der nächsten Seite pr�
   - Nr. 61: Gehört jede Karte zum Märchen, zur Sage oder zu beiden? Karten: - „Etwas Übernatürliches geschieht.“ - „Der Held muss drei Aufgaben lösen.“ - „In einem fernen Königreich, vor langer Zeit …“ - „Im Kyffhäuser in Thüringen schläft Kaiser Friedrich.“ - „Riesen oder Zwerge treten auf.“ - „Die Geschichte will als wahr gelten.“ Felder: - Märchen - beide - Sage → Lösung: - „Etwas Übernatürliches geschieht.“ → beide - „Der Held muss drei Aufgaben lösen.“ → Märchen - „In einem fernen Königreich, vor langer Zeit …“ → Märchen - „Im Kyffhäuser in Thüringen schläft Kaiser Friedrich.“ → Sage - „Riesen oder Zwerge treten auf.“ → beide - „Die Geschichte will als wahr gelten.“ → Sage
   - Nr. 62: Gehört jede Karte zum Märchen, zur Sage oder zu beiden? Karten: - „Im Kyffhäuser in Thüringen schläft Kaiser Friedrich.“ - „Die Geschichte will als wahr gelten.“ - „Am Ende wird das Gute belohnt, und alle leben glücklich.“ - „Menschen aus einer bestimmten Gegend handeln.“ - „Es war einmal …“ - „Riesen oder Zwerge treten auf.“ Felder: - Märchen - beide - Sage → Lösung: - „Im Kyffhäuser in Thüringen schläft Kaiser Friedrich.“ → Sage - „Die Geschichte will als wahr gelten.“ → Sage - „Am Ende wird das Gute belohnt, und alle leben glücklich.“ → Märchen - „Menschen aus einer bestimmten Gegend handeln.“ → Sage - „Es war einmal …“ → Märchen - „Riesen oder Zwerge treten auf.“ → beide
   - Nr. 63: Gehört jede Karte zum Märchen, zur Sage oder zu beiden? Karten: - „Im Kyffhäuser in Thüringen schläft Kaiser Friedrich.“ - „Noch heute sieht man die Spuren im Stein.“ - „Am Ende wird das Gute belohnt, und alle leben glücklich.“ - „Die Geschichte will als wahr gelten.“ - „Es war einmal …“ - „Etwas Übernatürliches geschieht.“ Felder: - Märchen - beide - Sage → Lösung: - „Im Kyffhäuser in Thüringen schläft Kaiser Friedrich.“ → Sage - „Noch heute sieht man die Spuren im Stein.“ → Sage - „Am Ende wird das Gute belohnt, und alle leben glücklich.“ → Märchen - „Die Geschichte will als wahr gelten.“ → Sage - „Es war einmal …“ → Märchen - „Etwas Übernatürliches geschieht.“ → beide
-  - Nr. 64: Gehört jede Karte zum Märchen, zur Sage oder zu beiden? Karten: - „Menschen aus einer bestimmten Gegend handeln.“ - „Riesen oder Zwerge treten auf.“ - „Es war einmal …“ - „Die Geschichte will als wahr gelten.“ - „Noch heute sieht man die Spuren im Stein.“ - „Etwas Übernatürliches geschieht.“ Felder: - Märchen - beide - Sage → Lösung: - „Menschen aus einer bestimmten Gegend handeln.“ → Sage - „Riesen oder Zwerge treten auf.“ → beide - „Es war einmal …“ → Märchen - „Die Geschichte will als wahr gelten.“ → Sage - „Noch heute sieht man die Spuren im Stein.“ → Sage - „Etwas Übernatürliches geschieht.“ → beide
-- Hier stehen die Nummern 1 bis 64 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 63 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe ms-hameln
+
+- Aufgabe: „Vor langer Zeit kam in ein fernes Land ein Mann, der alle Ratten mit seiner Flöte fortlockte.“ Das ist ein Märchenanfang.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt.
+- Erklärung: „Vor langer Zeit“ und „ein fernes Land“: keine genaue Zeit und kein echter Ort. So beginnt ein Märchen. Dieselbe Geschichte als Sage nennt die Stadt und das Jahr: Hameln, 1284. Nicht der Stoff entscheidet, sondern wie erzählt wird.
+- Link: [../?via=tutor#ms-hameln](../?via=tutor#ms-hameln)
 
 ### Aufgabe ms-sage-merkmale
 
@@ -171,29 +182,21 @@ Jetzt kannst du Märchen und Sage auseinanderhalten. Auf der nächsten Seite pr�
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „In Hameln“ – Hameln ist eine echte Stadt in Niedersachsen. Ein echter Ort spricht für die Sage.
-  - ✓ „im Jahr 1284“ – Eine genaue Jahreszahl nennt die Sage oft. Ein Märchen sagt nur „vor langer Zeit“.
-  - ✓ „Bis heute darf in einer Gasse dort keine Musik gespielt werden.“ – Das ist ein Beweis, den man heute noch nachprüfen kann. Damit will die Sage wahr sein.
   - ✗ „verschwanden viele Kinder“ – Das ist das Ereignis selbst. Dass Kinder verschwinden, könnte auch in einem Märchen geschehen.
+  - ✓ „im Jahr 1284“ – Eine genaue Jahreszahl nennt die Sage oft. Ein Märchen nennt meist keine genaue Zeit.
+  - ✓ „Bis heute darf in einer Gasse dort keine Musik gespielt werden.“ – Das ist ein Beweis, den man heute noch nachprüfen kann. Damit will die Sage wahr sein.
 - Lösung: „In Hameln“; „im Jahr 1284“; „Bis heute darf in einer Gasse dort keine Musik gespielt werden.“
 - Erklärung: Ort, Jahreszahl und Beweis: Diese drei Signale machen den Text zur Sage. Das Ereignis selbst verrät die Textart nicht.
 - Link: [../?via=tutor#ms-sage-merkmale](../?via=tutor#ms-sage-merkmale)
 
-### Aufgabe ms-hameln
-
-- Aufgabe: „Im Jahr 1284 kam ein Mann nach Hameln, der alle Ratten mit seiner Flöte aus der Stadt lockte.“ Das ist ein Märchenanfang.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: „Im Jahr 1284“ und „Hameln“ sind eine genaue Zeit und eine echte Stadt. So beginnt eine Sage. Die Flöte, der die Ratten folgen, ist das Übernatürliche, das beide haben können.
-- Link: [../?via=tutor#ms-hameln](../?via=tutor#ms-hameln)
-
 ### Aufgabe ms-fehler
 
-- Aufgabe: Mia sagt: „Im Märchen vom Froschkönig kommt Zauberei vor. Also ist es eine Sage.“ Was hat Mia übersehen?
+- Aufgabe: Mia sagt: „In der Geschichte vom Froschkönig kommt Zauberei vor. Also ist es eine Sage.“ Was hat Mia übersehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zauberei kommt in Märchen und Sagen vor. Sie entscheidet nicht. – Das Übernatürliche gehört zu „beide“. Mia müsste nach einem echten Ort oder einem Beweis suchen.
   - ✗ Zauberei kommt nur in Sagen vor, nicht in Märchen. – Im Märchen ist Zauberei ganz normal, denk an den sprechenden Frosch.
-  - ✗ Mia hat recht, der Froschkönig ist eine Sage. – Der Froschkönig spielt „in den alten Zeiten“ an keinem echten Ort und will nicht wahr sein. Er ist ein Märchen.
-- Lösung: Zauberei kommt in Märchen und Sagen vor. Sie entscheidet nicht.
+  - ✗ Mia hat recht, der Froschkönig ist eine bekannte Sage. – Der Froschkönig spielt „in den alten Zeiten“ an keinem echten Ort und will nicht wahr sein. Er ist ein Märchen.
+  - ✓ Zauberei gibt es in Märchen und Sagen. Sie entscheidet nichts. – Das Übernatürliche gehört zu „beide“. Mia müsste nach einem echten Ort oder einem Beweis suchen.
+- Lösung: Zauberei gibt es in Märchen und Sagen. Sie entscheidet nichts.
 - Erklärung: Ein Merkmal, das beide Textarten haben, hilft beim Unterscheiden nicht. Such das Merkmal, das nur eine hat.
 - Link: [../?via=tutor#ms-fehler](../?via=tutor#ms-fehler)

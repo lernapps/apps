@@ -47,25 +47,33 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Fünf häufige Ursachen und wie du sie verhinderst.
 
-### Zwei Buchstaben
+Die Stelle findest du jetzt. Damit es nicht wieder passiert, brauchst du die Ursache: Nur wer weiß, was fehlte,
+weiß auch, was beim nächsten Mal hilft, zum Beispiel bei der Planung mit deiner Gruppe.
 
-Elif schreibt Noah nur „ok.“ Noah denkt: Elif ist sauer. Rate, warum:
+### Eine Verabredung, drei Pannen
 
-- Aufgabe `ok-raten` (unten)
+**Beispiel: „Wir treffen uns bei Kalle, ok?“ (ausgedacht)**
+
+- **Mia** ist neu und weiß nicht, wer Kalle ist. Sie bleibt zu Hause.
+- **Tom** tippt nebenbei und liest „bei Karla“. Er steht vor der falschen Tür.
+- **Ali** antwortet „ok.“, jetzt ist er selbst der Sender. Die anderen lesen: Er ist sauer.
+
+- Aufgabe `drei-pannen` (unten)
 
 ### Fünf Ursachen
 
-Ursachen und Hilfe:
-- Ursache | Das hilft
-- mehrdeutiges Wort | das Ding genau nennen
-- fehlendes Vorwissen | Abkürzungen und Orte erklären
-- Ton, Körpersprache | nachfragen, wie es gemeint ist
-- Nachricht unvollständig | wann, wo, was nennen
-- nicht zugehört | wiederholen lassen
+Die Pannen passen zu den drei Stellen aus dem Modell, und dort liegen die fünf häufigen Ursachen: eine beim
+Sender, zwei in der Nachricht, zwei beim Empfänger.
 
-**Merke: Merke: Nachfragen ist kein Fehler**
+Beim **Sender** fehlt oft etwas: Die **Nachricht ist unvollständig**. Dann hilft es, wann, wo und was zu nennen.
+In der **Nachricht** selbst kann ein **mehrdeutiges Wort** stehen, dann nennst du das Ding genau. Oder **Ton und
+Körpersprache** passen nicht, oder sie fehlen ganz, wie bei „ok.“ in der Schrift. Dann fragst du, wie es gemeint
+ist.
 
-Eine kurze Frage klärt oft alles. Niemand muss sich dafür schämen.
+Beim **Empfänger** fehlt manchmal **Vorwissen**: Mia weiß nicht, wer Kalle ist. Dann erklärt der Sender Abkürzungen
+und Orte. Oder er hat **nicht aufgepasst** wie Tom (nicht zugehört oder nicht genau gelesen): Dann lässt man die Sache wiederholen.
+
+**Merke: Nachfragen ist kein Fehler.** Eine kurze Frage klärt oft alles.
 
 ### Übung
 
@@ -75,22 +83,22 @@ Eine kurze Frage klärt oft alles. Niemand muss sich dafür schämen.
 
 - Aufgabe `klar-sagen` (unten)
 
-### Rette das Gespräch
+### Rette die Verabredung
 
-- Aufgabe `dialog-retten` (unten)
+- Aufgabe `verabredung-retten` (unten)
 
-### Aufgabe ok-raten
+### Aufgabe drei-pannen
 
-- Aufgabe: Warum kann „ok.“ so wirken?
+- Aufgabe: Bei derselben Verabredung gehen drei Dinge schief. Warum braucht jede Panne eine andere Hilfe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Weil man beim Schreiben den Ton nicht hört. – Ohne Stimme liest Noah den Punkt selbst als kühl.
-  - ✗ Weil „ok“ ein englisches Wort ist, das unhöflich klingt. – Die Sprache ändert nichts am Ton.
-  - ✗ Weil Noah nicht lesen kann. – Er hat die Nachricht gelesen.
-  - ✗ Weil „ok“ immer Ärger bedeutet. – Meist heißt es einfach: einverstanden.
-- Lösung: Weil man beim Schreiben den Ton nicht hört.
-- Erklärung: Ton und Körpersprache fehlen in der Schrift.
-- Link: [../?via=tutor#ok-raten](../?via=tutor#ok-raten)
+  - ✗ Weil die Nachricht jedes Mal aus anderen Wörtern besteht. – Die Verabredung ist für alle dieselbe.
+  - ✓ Weil jedes Mal etwas anderes fehlt, etwa Wissen oder Ton. – Mia fehlt Wissen, Tom Aufmerksamkeit, bei Alis Antwort der Ton.
+  - ✗ Weil alle drei absichtlich etwas falsch verstehen wollen. – Ein Missverständnis passiert meist ohne Absicht.
+  - ✗ Weil immer nur die Person schuld ist, die die Nachricht liest. – Bei „ok.“ liegt es auch daran, dass man den Ton nicht hört.
+- Lösung: Weil jedes Mal etwas anderes fehlt, etwa Wissen oder Ton.
+- Erklärung: Erst die Ursache zeigt, welche Hilfe passt.
+- Link: [../?via=tutor#drei-pannen](../?via=tutor#drei-pannen)
 
 ### Aufgabe modell-ursachen
 
@@ -102,12 +110,12 @@ Eine kurze Frage klärt oft alles. Niemand muss sich dafür schämen.
 - Link zu Nummer n: `../?modell-ursachen=n&via=tutor#modell-ursachen`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Wo geht das Gespräch schief, und warum? Ben: „Yo, habt ihr was frei?“ Ben meint: dass er ernsthaft ein Praktikum sucht die Chefin eines Ladens versteht: dass es ein Scherz ist → Lösung: Nachricht oder Sender; Ton oder Körpersprache oder die Nachricht ist unvollständig. Suchst du wirklich ein Praktikum?
-  - Nr. 2: Wo geht das Gespräch schief, und warum? Der Vater: „Wir fahren Sonntag, nicht Samstag.“ Der Vater meint: Abfahrt am Sonntag Ida versteht: Abfahrt am Samstag → Lösung: Empfänger; nicht richtig zugehört. An welchem Tag fahren wir?
-  - Nr. 3: Wo geht das Gespräch schief, und warum? Der Chorleiter: „Wir beginnen mit dem Kanon.“ Der Chorleiter meint: ein Lied, bei dem die Stimmen nacheinander einsetzen das neue Mitglied versteht: dass alle gleichzeitig singen → Lösung: Empfänger; fehlendes Vorwissen. Was ist ein Kanon?
-  - Nr. 4: Wo geht das Gespräch schief, und warum? Opa: „Um fünf, okay?“ Opa meint: dass sie um fünf den Hund ausführt Lea, die Musik hört, versteht: dass er um fünf kocht → Lösung: Sender oder Nachricht; die Nachricht ist unvollständig oder nicht richtig zugehört. Was soll um fünf passieren?
-  - Nr. 5: Wo geht das Gespräch schief, und warum? Tarik: „Jetzt gilt wieder die Hofregel.“ Tarik meint: eine Sonderregel der Gruppe Mara, die neu mitspielt, versteht: die Schulordnung → Lösung: Empfänger; fehlendes Vorwissen. Wie geht die Hofregel?
+  - Nr. 2: Wo geht das Gespräch schief, und warum? Der Vater: „Wir fahren Sonntag, nicht Samstag.“ Der Vater meint: Abfahrt am Sonntag Ida versteht: Abfahrt am Samstag → Lösung: Empfänger; nicht richtig aufgepasst. An welchem Tag fahren wir?
+  - Nr. 3: Wo geht das Gespräch schief, und warum? Der Chorleiter: „Wir beginnen mit dem Kanon.“ Der Chorleiter meint: ein Lied, bei dem die Stimmen nacheinander einsetzen das neue Mitglied versteht: dass alle gleichzeitig singen → Lösung: Empfänger oder Sender; fehlendes Vorwissen. Was ist ein Kanon?
+  - Nr. 4: Wo geht das Gespräch schief, und warum? Opa: „Um fünf, okay?“ Opa meint: dass sie um fünf den Hund ausführt Lea, die Musik hört, versteht: dass er um fünf kocht → Lösung: Sender oder Nachricht oder Empfänger; die Nachricht ist unvollständig oder nicht richtig aufgepasst. Was soll um fünf passieren?
+  - Nr. 5: Wo geht das Gespräch schief, und warum? Tarik: „Jetzt gilt wieder die Hofregel.“ Tarik meint: eine Sonderregel der Gruppe Mara, die neu mitspielt, versteht: die Schulordnung → Lösung: Empfänger oder Sender; fehlendes Vorwissen. Wie geht die Hofregel?
   - Nr. 6: Wo geht das Gespräch schief, und warum? Die Mutter: „Nimm bitte die Birne mit in den Flur.“ Die Mutter meint: die Glühbirne Jan versteht: das Obst → Lösung: Nachricht oder Sender; ein mehrdeutiges Wort. Welche Birne: die zum Essen oder die für die Lampe?
-  - Nr. 7: Wo geht das Gespräch schief, und warum? Die Lehrerin: „Kein Schwimmen nächste Woche, bringt Turnschuhe.“ Die Lehrerin meint: Sport in der Halle Ole versteht: Schwimmunterricht wie immer → Lösung: Empfänger; nicht richtig zugehört. Was brauchen wir nächste Woche?
+  - Nr. 7: Wo geht das Gespräch schief, und warum? Die Lehrerin: „Kein Schwimmen nächste Woche, bringt Turnschuhe.“ Die Lehrerin meint: Sport in der Halle Ole versteht: Schwimmunterricht wie immer → Lösung: Empfänger; nicht richtig aufgepasst. Was brauchen wir nächste Woche?
   - Nr. 8: Wo geht das Gespräch schief, und warum? Kim: „Hol mich bitte ab.“ Kim meint: um 18 Uhr an der Sporthalle der Vater versteht: sofort an der Schule → Lösung: Sender oder Nachricht; die Nachricht ist unvollständig. Wann und wo soll ich dich abholen?
   - Nr. 9: Wo geht das Gespräch schief, und warum? Die Schwester: „Du Held!“ Die Schwester meint: einen liebevollen Scherz der Bruder versteht: Spott → Lösung: Nachricht oder Sender; Ton oder Körpersprache oder ein mehrdeutiges Wort. War das ein Scherz oder ärgerst du dich?
   - Nr. 10: Wo geht das Gespräch schief, und warum? Die Tante: „Schau bitte nach dem Schloss.“ Die Tante meint: das Türschloss Nele versteht: das alte Schloss im Park → Lösung: Nachricht oder Sender; ein mehrdeutiges Wort. Welches Schloss meinst du?
@@ -116,8 +124,8 @@ Eine kurze Frage klärt oft alles. Niemand muss sich dafür schämen.
 
 - Aufgabe: Welche Ursache steckt dahinter?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Oma liest „Bring die Blätter mit“ und sammelt Laub. – mehrdeutiges Wort; Neu im Verein hört Ali: „Wir treffen uns bei Kalle.“ – fehlendes Vorwissen; „Na super“, sagt Mia und rollt mit den Augen. – Ton, Körpersprache; „Ich komme später.“ – Nachricht unvollständig; Tom tippt am Handy, während Lea den Termin nennt. – nicht zugehört
-- Erklärung: Jede Ursache hat eine eigene Hilfe aus der Tabelle.
+- Lösung: Oma liest „Bring die Blätter mit“ und sammelt Laub. – mehrdeutiges Wort; Neu in der AG hört Sara: „Bring wie immer dein Set mit.“ – fehlendes Vorwissen; Jakob liest „Toll gemacht.“ und hält Spott für ein Lob. – Ton, Körpersprache; „Ich komme später.“ – Nachricht unvollständig; Tom tippt am Handy, während Lea den Termin nennt. – nicht aufgepasst
+- Erklärung: Jede Ursache hat eine eigene Hilfe.
 - Link: [../?via=tutor#frage-zu-ursache](../?via=tutor#frage-zu-ursache)
 
 ### Aufgabe klar-sagen
@@ -133,14 +141,15 @@ Eine kurze Frage klärt oft alles. Niemand muss sich dafür schämen.
 - Erklärung: Genaue Angaben lassen wenig Platz für zwei Deutungen.
 - Link: [../?via=tutor#klar-sagen](../?via=tutor#klar-sagen)
 
-### Aufgabe dialog-retten
+### Aufgabe verabredung-retten
 
-- Aufgabe: Frau Berg schreibt an die Eltern: „Morgen bitte alles mitbringen.“ Schreib die Nachricht so um, dass niemand sie falsch verstehen kann. Nenne dann, welche Ursache du damit verhindert hast.
+- Aufgabe: Nia ist neu in der Gruppe. Im Chat steht (ausgedacht): - **Jule:** „Wir treffen uns morgen am üblichen Ort.“ - **Nia:** „ok.“ - **Jule:** „Bringt die Sachen mit!“ Jule meint den Bolzplatz am Bach um 15 Uhr, mit Ball und Wasser. Nia wartet am nächsten Tag ohne alles auf dem Schulhof. Jule sagt: „Sie hat doch ok geschrieben!“ Erkläre Jule, welche zwei Ursachen hier zusammenkamen, schreib Jules Nachricht neu und nenne eine Frage, die Nia hätte stellen können.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Deine Nachricht nennt, was, wann und wohin mitgebracht werden soll. Quelle: [/missverstaendnis/ursachen/#regel](../../../missverstaendnis/ursachen/#regel)
-  - P2 (Inhalt) Du nennst eine der fünf Ursachen. Quelle: [/missverstaendnis/ursachen/#regel](../../../missverstaendnis/ursachen/#regel)
-  - P3 (Form) Du begründest mit „weil“, warum jetzt niemand falsch versteht.
-- Musterantwort: „Bitte geben Sie Ihrem Kind morgen, Freitag, Sportschuhe und eine Trinkflasche für die Turnhalle mit.“ Verhindert habe ich eine unvollständige Nachricht, weil jetzt klar ist, was, wann und wohin.
+  - P1 (Inhalt) „Der übliche Ort“: Nia ist neu, ihr fehlt Vorwissen. Quelle: [/missverstaendnis/ursachen/#regel](../../../missverstaendnis/ursachen/#regel)
+  - P2 (Inhalt) „Die Sachen“ und die fehlende Uhrzeit: Die Nachricht ist unvollständig. Quelle: [/missverstaendnis/ursachen/#regel](../../../missverstaendnis/ursachen/#regel)
+  - P3 (Inhalt) Deine neue Nachricht nennt Bolzplatz am Bach, morgen um 15 Uhr, Ball und Wasser. Quelle: [/missverstaendnis/ursachen/#regel](../../../missverstaendnis/ursachen/#regel)
+  - P4 (Inhalt) Nias Frage zielt auf das Fehlende, etwa: „Wo ist der übliche Ort?“ Ihr „ok.“ hieß nicht, dass sie alles wusste. Quelle: [/missverstaendnis/ursachen/#regel](../../../missverstaendnis/ursachen/#regel)
+- Musterantwort: „Jule, Nia ist neu und kennt den ‚üblichen Ort‘ nicht: Ihr fehlt Vorwissen. Und ‚die Sachen‘ ist unvollständig, das kann alles sein, und die Uhrzeit fehlt. Besser: ‚Wir treffen uns morgen um 15 Uhr auf dem Bolzplatz am Bach. Bringt Ball und Wasser mit.‘ Nia hätte fragen können: ‚Wo ist der übliche Ort und welche Sachen?‘ Ihr ‚ok.‘ hieß nur, dass sie die Nachricht gelesen hat.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#dialog-retten](../?via=tutor#dialog-retten)
+- Link: [../?via=tutor#verabredung-retten](../?via=tutor#verabredung-retten)

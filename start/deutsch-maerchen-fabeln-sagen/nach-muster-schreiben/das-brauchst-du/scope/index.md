@@ -1,7 +1,7 @@
 # Das brauchst du hier
 
 Wiederholt wird „Aufbau einer Erzählung“: Eine Erzählung hat eine Einleitung (wer, wo, wann), einen Hauptteil, in
-dem die Spannung bis zum Höhepunkt steigt, und einen Schluss, in dem sich alles löst.
+dem die Spannung bis zum Höhepunkt steigt, und einen Schluss, der erzählt, wie die Geschichte endet.
 
 ## Gehört nicht dazu
 

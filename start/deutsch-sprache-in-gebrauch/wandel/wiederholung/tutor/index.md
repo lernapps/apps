@@ -50,8 +50,8 @@ Ein Wort kann mehrere Bedeutungen haben.
 **Mehrdeutige Wörter:** Ich kann erklären, dass ein Wort mehrere Bedeutungen haben kann, und am Satz erkennen,
 welche gemeint ist. Beispiel: Auf der „Bank“ im Park sitzt man, bei der „Bank“ holt man Geld.
 
-Kurztest: „Das Schloss klemmt.“ Was ist gemeint?
-- der Verschluss an einer Tür ✓: Ein Verschluss kann klemmen.
-- ein großes Gebäude für Könige: Ein Gebäude klemmt nicht.
-- ein Schlüsselbund: Das heißt nicht „Schloss“.
-- das Ende eines Briefes: Das heißt „Schluss“, nicht „Schloss“.
+Kurztest: In welchem Satz lässt sich nicht entscheiden, was „Birne“ meint?
+- „Die Birne liegt neben den Äpfeln in der Schale.“: Äpfel und Schale zeigen: das Obst.
+- „Die Birne in der Flurlampe ist seit gestern kaputt.“: Die Lampe zeigt: die Glühbirne.
+- „Bring bitte nachher noch eine Birne aus dem Keller mit.“ ✓: Im Keller kann Obst oder eine Ersatzlampe liegen.
+- „Die Birne ist noch hart und schmeckt ganz sauer.“: Hart und sauer passt nur zum Obst.

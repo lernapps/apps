@@ -54,8 +54,8 @@ sich.
 **Ableitung:** Ich kann mit Vorsilben und Nachsilben neue Wörter bilden und ihre Bedeutung erklären. Beispiel:
 „les“ + „-bar“ ergibt „lesbar“. Manche Endungen kommen aus anderen Sprachen, zum Beispiel „-ion“, „-ität“ und „-ieren“. Die Endung „-ieren“ tritt auch an deutsche Stämme: „Buchstabe“ + „-ieren“ ergibt „buchstabieren“.
 
-Kurztest: Welches Wort ist mit „Nacht“ verwandt, obwohl es anders aussieht?
-- lateinisch „nox“ ✓: Die beiden stammen von einem gemeinsamen uralten Wort ab.
-- deutsch „Nachricht“: „Nachricht“ gehört zu „nach“.
-- französisch „soir“: „soir“ heißt Abend und kommt von einem anderen Wort.
-- deutsch „Wacht“: „Wacht“ gehört zu „wachen“.
+Kurztest: „buchstabieren“ hat die fremde Endung „-ieren“ an einem deutschen Stamm. Welches Wort ist genauso gebaut?
+- „stolzieren“, denn darin steckt das deutsche Wort „stolz“. ✓: Deutscher Stamm, fremde Endung, wie bei „Buchstabe“.
+- „studieren“, denn darin steckt das deutsche Wort „Stude“.: Ein deutsches Wort „Stude“ gibt es hier nicht: „studieren“ kommt als Ganzes aus dem Lateinischen.
+- „addieren“, denn darin steckt das deutsche Wort „Ader“.: Mit „Ader“ hat es nichts zu tun: „addieren“ kommt aus dem Lateinischen.
+- „verlieren“, denn darin steckt die fremde Endung „-ieren“.: Hier ist „-ieren“ keine angehängte Endung: „verlieren“ ist ein altes deutsches Verb.

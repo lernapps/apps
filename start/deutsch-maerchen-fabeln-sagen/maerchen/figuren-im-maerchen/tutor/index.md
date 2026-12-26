@@ -43,29 +43,36 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Held oder Heldin, Gegenspieler, Helfer – die festen Rollen im Märchen, und was eine Figurenkarte über eine Figur sagt.
 
-### Wer hilft hier?
+Ein Feld des Steckbriefs fragt: Wer handelt? Das brauchst du, sobald du ein Märchen mit verteilten Stimmen vorliest
+oder spielst. Dann musst du wissen, wer freundlich klingen darf und wer gefährlich ist. Das Aussehen verrät es nicht
+immer.
+
+### Zwei alte Frauen
+
+Die erste lädt Hänsel und Gretel freundlich in ihr Häuschen aus Brot ein und gibt ihnen Pfannkuchen. Später
+sperrt sie Hänsel in einen Stall.
+
+Die zweite trifft im Wald ein armes Mädchen, das nichts zu essen hat. Sie schenkt ihm ein Töpfchen, das süßen
+Brei kocht.
 
 - Aufgabe `fm-alte-frau` (unten)
 
 ### Feste Rollen
 
-Im Steckbrief des Märchens fragt ein Feld: **Wer handelt?** Die Antwort ist fast immer gleich gebaut. Es gibt
-drei Rollen:
-
-- Der **Held** oder die **Heldin** ist gut. Er oder sie hat ein Problem oder eine Aufgabe. Oft ist es das
-  jüngste, ärmste oder kleinste Kind, über das alle lachen.
-- Der **Gegenspieler** oder die **Gegenspielerin** ist böse und will dem Helden schaden, zum Beispiel eine Hexe
-  oder eine Stiefmutter.
-- **Helfer** unterstützen den Helden. Oft sind es Tiere, Zwerge oder ein altes Männlein.
-
-Gut und Böse sind im Märchen klar getrennt. Am Ende wird das Gute belohnt und das Böse bestraft.
+Die Pfannkuchen waren eine Falle, das Töpfchen ist eine Rettung. Die Rolle einer Figur erkennst du also daran,
+was sie mit der Hauptfigur macht, und nicht daran, wie sie aussieht oder zuerst spricht. Im Märchen gibt es
+drei feste Rollen. Um den **Helden** oder die **Heldin** geht es: Diese Figur ist gut und hat ein Problem, oft
+als jüngstes oder ärmstes Kind, über das die anderen lachen. Wer ihr schaden will, ist **Gegenspieler** oder
+**Gegenspielerin**, etwa die Hexe bei Hänsel und Gretel. **Helfer** unterstützen sie, oft als Tier, Zwerg oder
+altes Männlein. Am Ende wird das Gute belohnt.
 
 - **Held, Heldin**: Die Hauptfigur, um die es in der Geschichte geht. Im Märchen ist sie gut und löst am Ende ihre Aufgabe.
 
 - **Gegenspieler, Gegenspielerin**: Die Figur, die dem Helden oder der Heldin schaden will.
 
-Eine Figur kannst du auch genauer beschreiben, mit einer **Figurenkarte**. Sie hat vier Felder: **Aussehen**
-(Wie sieht die Figur aus?), **Eigenschaften** (Wie ist sie?), **Wünsche** (Was will, hofft oder fürchtet sie?)
+Weil die Hexe getäuscht hat, trennt eine **Figurenkarte**, was man an einer Figur sieht
+und hört, von dem, was man aus ihrem Handeln erschließt. Sie hat vier Felder: **Aussehen**
+(Was kann man sehen oder hören?), **Eigenschaften** (Wie ist die Figur?), **Wünsche** (Was will, hofft oder fürchtet sie?)
 und **Beziehungen** (Zu wem steht sie wie?). Wie eine Figur *ist*, steht selten im Text. Du
 erschließt es aus dem, was sie tut. Wer jeden Tag ohne Klagen arbeitet, ist fleißig und geduldig.
 
@@ -85,22 +92,22 @@ Du kennst jetzt die Felder des Steckbriefs und die Rollen der Figuren. Auf der n
 
 ### Aufgabe fm-alte-frau
 
-- Aufgabe: Ein armes Mädchen hat nichts zu essen. Im Wald schenkt ihm eine alte Frau ein Töpfchen, das von selbst süßen Brei kocht. Welche Rolle hat die alte Frau?
+- Aufgabe: Beide sind alt, beide geben etwas zu essen. Welche ist eine Helferin?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie ist die Helferin. – Die alte Frau hilft dem Mädchen aus der Not. Helfer tauchen im Märchen oft plötzlich auf.
-  - ✗ Sie ist die Heldin. – Die Heldin ist die Figur, die ein Problem hat. Die alte Frau hat keins, sie weiß schon Bescheid.
-  - ✗ Sie ist die Gegenspielerin. – Eine Gegenspielerin will der Heldin schaden. Die alte Frau tut das Gegenteil.
-- Lösung: Sie ist die Helferin.
-- Erklärung: So beginnt das Märchen „Der süße Brei“. Auf dieser Seite lernst du die festen Rollen der Märchenfiguren kennen und beschreibst eine Figur genauer.
+  - ✗ Die Frau mit dem Häuschen, weil sie so freundlich spricht. – Freundlich wirkt sie nur am Anfang. Dann sperrt sie Hänsel ein.
+  - ✓ Die Frau mit dem Töpfchen, weil sie das Mädchen aus der Not rettet. – Mit dem Töpfchen muss das Mädchen nicht mehr hungern.
+  - ✗ Beide, weil beide zuerst etwas Gutes zu essen geben. – Die Pfannkuchen waren eine Falle. Es zählt, was danach geschieht.
+- Lösung: Die Frau mit dem Töpfchen, weil sie das Mädchen aus der Not rettet.
+- Erklärung: Die Rolle zeigt sich erst im Handeln. Das Märchen mit dem Töpfchen heißt „Der süße Brei“.
 - Link: [../?via=tutor#fm-alte-frau](../?via=tutor#fm-alte-frau)
 
 ### Aufgabe fm-rollen
 
 - Aufgabe: Welche Rolle hat jede Figur in ihrem Märchen?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Aschenputtel, das von früh bis spät arbeiten muss – Heldin; die Stiefmutter, die Aschenputtel nicht zum Fest lässt – Gegenspielerin; die Tauben, die Aschenputtel die Linsen auslesen helfen – Helfer
-- Erklärung: Aschenputtel hat das Problem, die Stiefmutter macht es ihr schwer, und die Tauben helfen ihr. So sind die Rollen in fast jedem Märchen verteilt.
+- Lösung: Hänsel, der mit seiner Schwester allein im Wald zurückbleibt – Held oder Heldin; die alte Frau im Häuschen aus Brot, die Hänsel in einen Stall sperrt – Gegenspieler oder Gegenspielerin; der Fuchs, der dem jüngsten Königssohn den Weg zum goldenen Vogel zeigt – Helfer oder Helferin
+- Erklärung: Hänsel hat das Problem: Er findet nicht nach Hause. Die alte Frau will ihm schaden, der Fuchs zeigt dem Königssohn in „Der goldene Vogel“ den Weg. Die Rolle erkennst du am Handeln, nicht an einem Wort wie „böse“.
 - Link: [../?via=tutor#fm-rollen](../?via=tutor#fm-rollen)
 
 ### Aufgabe fm-figurenkarte
@@ -183,14 +190,14 @@ Du kennst jetzt die Felder des Steckbriefs und die Rollen der Figuren. Auf der n
 
 ### Aufgabe fm-woran
 
-- Aufgabe: In einem Märchen trifft der Held im Wald eine alte Frau. Woran erkennst du, ob sie Helferin oder Gegenspielerin ist?
+- Aufgabe: Im Moor trifft die Heldin einen struppigen Wolf. Er knurrt, zeigt ihr aber den sicheren Weg und warnt sie vor dem Räuber. Welche Rolle hat er?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ An dem, was sie mit dem Helden tut. – Hilft sie ihm, ist sie Helferin. Will sie ihm schaden, ist sie Gegenspielerin. Die alte Frau im „süßen Brei“ hilft, die Hexe bei Hänsel und Gretel schadet.
-  - ✗ Daran, wie alt sie ist. – Alte Frauen gibt es in beiden Rollen. Das Alter sagt nichts über die Rolle.
-  - ✗ Daran, wie sie aussieht. – Das Aussehen kann täuschen. Auch die Hexe bei Hänsel und Gretel wirkt zuerst freundlich.
-- Lösung: An dem, was sie mit dem Helden tut.
-- Erklärung: Die Rolle einer Figur zeigt sich an ihrem Handeln. Das gilt auch für die Eigenschaften auf der Figurenkarte.
+  - ✗ Gegenspieler, weil ein knurrender Wolf im Märchen immer böse ist. – Das Knurren und das Fell sind Aussehen und Stimme. Sie sagen nichts über die Rolle.
+  - ✗ Held, weil er so mutig durch das gefährliche Moor läuft. – Um den Wolf geht es nicht. Er hat kein Problem, das er lösen muss.
+  - ✓ Helfer, weil sein Handeln der Heldin nützt. – Er zeigt den Weg und warnt sie. So handelt ein Helfer, auch wenn er knurrt.
+- Lösung: Helfer, weil sein Handeln der Heldin nützt.
+- Erklärung: Frag bei jeder Figur, was sie mit der Heldin macht.
 - Link: [../?via=tutor#fm-woran](../?via=tutor#fm-woran)
 
 ### Aufgabe fm-juengster
@@ -198,9 +205,9 @@ Du kennst jetzt die Felder des Steckbriefs und die Rollen der Figuren. Auf der n
 - Aufgabe: In einem Märchen lachen alle über den jüngsten Sohn, weil er so gutmütig ist. Welche Rolle hat er wahrscheinlich?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er ist der Held und schafft am Ende, was die anderen nicht schaffen. – Im Märchen wird oft gerade der Unterschätzte zum Helden. Sein gutes Herz bringt ihm Hilfe.
+  - ✓ Er ist der Held und schafft am Ende, was keiner schafft. – Im Märchen wird oft gerade der Unterschätzte zum Helden. Sein gutes Herz bringt ihm Hilfe.
   - ✗ Er ist der Gegenspieler, weil die anderen ihn nicht mögen. – Wer verspottet wird, ist nicht böse. Gegenspieler wollen anderen schaden. Davon steht hier nichts.
-  - ✗ Er ist ein Helfer der älteren Brüder. – Helfer tauchen meist plötzlich auf, oft als Tiere oder Zwerge. Der jüngste Sohn gehört zur Familie, um die es geht, und zieht selbst los.
-- Lösung: Er ist der Held und schafft am Ende, was die anderen nicht schaffen.
+  - ✗ Er ist ein Helfer, der den älteren Brüdern dient. – Helfer tauchen meist plötzlich auf, oft als Tiere oder Zwerge. Der jüngste Sohn gehört zur Familie, um die es geht, und zieht selbst los.
+- Lösung: Er ist der Held und schafft am Ende, was keiner schafft.
 - Erklärung: Der jüngste, ärmste oder kleinste ist im Märchen oft der Held. Das gehört zu den festen Rollen.
 - Link: [../?via=tutor#fm-juengster](../?via=tutor#fm-juengster)

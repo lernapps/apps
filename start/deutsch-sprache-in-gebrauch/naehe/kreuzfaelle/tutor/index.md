@@ -47,22 +47,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Gleicher Inhalt, andere Fassung.
 
-### Die Nachrichten im Radio
+Du kennst die zwei Fragen nach Medium und Haltung. Jetzt änderst du selbst die Haltung. Das brauchst du, wenn du einem
+Freund, deiner Trainerin und einem Amt dasselbe mitteilen willst und jede Nachricht passen soll.
 
-Im Radio hörst du: „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr.“ Rate, wie nah das ist.
+### Zweimal absagen
 
-- Aufgabe `radio-raten` (unten)
+**Beispiel: Zwei Nachrichten (ausgedacht)**
+
+**A:** „sorry, kann nicht, hab noch mathe 😩“
+
+**B:** „Leider kann ich nicht kommen, weil ich noch Mathematik lernen muss.“
+
+- Aufgabe `absage-zweimal` (unten)
 
 ### Umschreiben
 
-**Nah:** „sorry, kann nicht, hab noch mathe 😩“
+Aus A wird B, indem man nur die Haltung umstellt: Die Tatsache (keine Zeit) und der Grund (Mathe) bleiben stehen.
+Es ändern sich die Wörter („hab“ wird „habe“, „Mathe“ wird „Mathematik“) und der Satzbau. Das Medium muss sich
+dabei nicht ändern: Beide Nachrichten sind Schrift. Fern heißt nicht „möglichst lang und geschraubt“, also
+gekünstelt und umständlich.
 
-**Fern:** „Leider kann ich nicht kommen, weil ich noch Mathematik lernen muss.“
-
-**Merke: Merke: Der Inhalt bleibt, die Form ändert sich**
-
-Ändere Anrede, Wortwahl und Satzbau. Lass den Grund und die Tatsache stehen. „Fern“ heißt nicht
-„möglichst lang und geschraubt“, also gekünstelt und umständlich.
+**Merke: Der Inhalt bleibt, die Form ändert sich.**
 
 ### Übung
 
@@ -76,22 +81,22 @@ Im Radio hörst du: „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uh
 
 - Aufgabe `kreuzfall-finden` (unten)
 
-### Schreib um
+### Aus der Sprachnachricht wird ein Aushang
 
-- Aufgabe `chat-zum-brief` (unten)
+- Aufgabe `aushang-training` (unten)
 
-### Aufgabe radio-raten
+### Aufgabe absage-zweimal
 
-- Aufgabe: Wie ist die Radionachricht?
+- Aufgabe: Was ist in A und B gleich, was verschieden?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ laut und nah – Sie redet nicht wie mit Freunden.
-  - ✗ Schrift und fern – Du hörst sie, sie ist laut.
-  - ✗ Schrift und nah – Weder das eine noch das andere.
-  - ✓ laut und fern – Sie wird gesprochen, klingt aber wie ein Bericht.
-- Lösung: laut und fern
-- Erklärung: Laut kann fern sein. Gehen Medium und Haltung so über Kreuz, heißt das Kreuzfall.
-- Link: [../?via=tutor#radio-raten](../?via=tutor#radio-raten)
+  - ✗ Gleich ist nur, dass beide getippt sind. Der Inhalt ist verschieden. – Lies noch einmal: Beide sagen ab, und beide nennen denselben Grund.
+  - ✓ Gleich sind Absage und Grund. Verschieden sind Wörter und Satzbau. – Der Inhalt bleibt, die Form wechselt.
+  - ✗ B sagt mehr als A, weil B länger ist und deshalb genauer. – Länger ist nicht mehr: Absage und Grund stehen auch in A.
+  - ✗ A ist eine Absage, B ist eine Frage, ob man absagen darf. – Auch B ist eine klare Absage.
+- Lösung: Gleich sind Absage und Grund. Verschieden sind Wörter und Satzbau.
+- Erklärung: Man kann die Form wechseln, ohne den Inhalt zu ändern.
+- Link: [../?via=tutor#absage-zweimal](../?via=tutor#absage-zweimal)
 
 ### Aufgabe regler-umschalten
 
@@ -186,49 +191,37 @@ Im Radio hörst du: „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uh
   - Nr. 3: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „komm später, der dino hat meinen bus gegessen 🙈“ 2. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
   - Nr. 4: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 2. „Nee, heute nich, muss lernen!“ 3. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
   - Nr. 5: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „Hey, ich komm später, mein Bus ist weg.“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 6: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „Hey, ich komm später, mein Bus ist weg.“ 3. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 7: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „sorry, kann heute nicht, muss noch lernen 😩“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „Ich kann heute leider nicht, ich muss noch lernen.“ → Lösung: „sorry, kann heute nicht, muss noch lernen 😩“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 8: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Ich kann heute leider nicht, ich muss noch lernen.“ 2. „sorry, kann heute nicht, muss noch lernen 😩“ 3. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ → Lösung: „sorry, kann heute nicht, muss noch lernen 😩“: Stufe 2 von 5, näher an „Nähe“
+  - Nr. 6: Du sagst es am Telefon deinem Onkel, ganz locker. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „Hey, ich komm später, mein Bus ist weg.“ 3. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
+  - Nr. 7: Du sagst es am Telefon deinem Onkel, ganz locker. Welche Fassung passt? 1. „Hey, ich komm später, mein Bus ist weg.“ 2. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 3. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
+  - Nr. 8: Du sagst es am Telefon deinem Onkel, ganz locker. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „Hey, ich komm später, mein Bus ist weg.“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
   - Nr. 9: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Nee, heute nich, muss lernen!“ 2. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 3. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
   - Nr. 10: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „sorry, kann heute nicht, muss noch lernen 😩“ 2. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 3. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 11: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „Hey, ich komm später, mein Bus ist weg.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
+  - Nr. 11: Du sagst es am Telefon deinem Onkel, ganz locker. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „Hey, ich komm später, mein Bus ist weg.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
   - Nr. 12: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „komm später, der dino hat meinen bus gegessen 🙈“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 13: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Hey, ich komm später, mein Bus ist weg.“ 2. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 3. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
+  - Nr. 13: Du sagst es am Telefon deinem Onkel, ganz locker. Welche Fassung passt? 1. „Hey, ich komm später, mein Bus ist weg.“ 2. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 3. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
   - Nr. 14: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „komm später, der dino hat meinen bus gegessen 🙈“ 2. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
   - Nr. 15: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 3. „komm später, der dino hat meinen bus gegessen 🙈“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 16: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „Hey, ich komm später, mein Bus ist weg.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 17: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Hey, ich komm später, mein Bus ist weg.“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 18: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Ich kann heute leider nicht, ich muss noch lernen.“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „sorry, kann heute nicht, muss noch lernen 😩“ → Lösung: „sorry, kann heute nicht, muss noch lernen 😩“: Stufe 2 von 5, näher an „Nähe“
+  - Nr. 16: Du sagst es am Telefon deinem Onkel, ganz locker. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „Hey, ich komm später, mein Bus ist weg.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
+  - Nr. 17: Du sagst es am Telefon deinem Onkel, ganz locker. Welche Fassung passt? 1. „Hey, ich komm später, mein Bus ist weg.“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
+  - Nr. 18: Du sagst es am Telefon deinem Onkel, ganz locker. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 3. „Hey, ich komm später, mein Bus ist weg.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
   - Nr. 19: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 2. „Nee, heute nich, muss lernen!“ 3. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
   - Nr. 20: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 2. „sorry, kann heute nicht, muss noch lernen 😩“ 3. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 21: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 3. „Hey, ich komm später, mein Bus ist weg.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 22: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Ich kann heute leider nicht, ich muss noch lernen.“ 2. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 3. „sorry, kann heute nicht, muss noch lernen 😩“ → Lösung: „sorry, kann heute nicht, muss noch lernen 😩“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 23: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Hey, ich komm später, mein Bus ist weg.“ 3. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 24: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 2. „sorry, kann heute nicht, muss noch lernen 😩“ 3. „Ich kann heute leider nicht, ich muss noch lernen.“ → Lösung: „sorry, kann heute nicht, muss noch lernen 😩“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 25: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 2. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 3. „Nee, heute nich, muss lernen!“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 26: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „sorry, kann heute nicht, muss noch lernen 😩“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 27: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „Nee, heute nich, muss lernen!“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 28: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Hey, ich komm später, mein Bus ist weg.“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 29: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 2. „sorry, kann heute nicht, muss noch lernen 😩“ 3. „Ich kann heute leider nicht, ich muss noch lernen.“ → Lösung: „sorry, kann heute nicht, muss noch lernen 😩“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 30: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 2. „Ich kann heute leider nicht, ich muss noch lernen.“ 3. „sorry, kann heute nicht, muss noch lernen 😩“ → Lösung: „sorry, kann heute nicht, muss noch lernen 😩“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 31: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 3. „Hey, ich komm später, mein Bus ist weg.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 32: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „sorry, kann heute nicht, muss noch lernen 😩“ 2. „Ich kann heute leider nicht, ich muss noch lernen.“ 3. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ → Lösung: „sorry, kann heute nicht, muss noch lernen 😩“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 33: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Hey, ich komm später, mein Bus ist weg.“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 34: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Nee, heute nich, muss lernen!“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 35: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „Hey, ich komm später, mein Bus ist weg.“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 36: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 3. „Hey, ich komm später, mein Bus ist weg.“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 37: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „Hey, ich komm später, mein Bus ist weg.“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 38: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 3. „komm später, der dino hat meinen bus gegessen 🙈“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 39: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 3. „Hey, ich komm später, mein Bus ist weg.“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 40: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 2. „sorry, kann heute nicht, muss noch lernen 😩“ 3. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 41: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 2. „Ich kann heute leider nicht, ich muss noch lernen.“ 3. „sorry, kann heute nicht, muss noch lernen 😩“ → Lösung: „sorry, kann heute nicht, muss noch lernen 😩“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 42: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „komm später, der dino hat meinen bus gegessen 🙈“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 43: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Ich kann heute leider nicht, ich muss noch lernen.“ 2. „sorry, kann heute nicht, muss noch lernen 😩“ 3. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ → Lösung: „sorry, kann heute nicht, muss noch lernen 😩“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 44: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „sorry, kann heute nicht, muss noch lernen 😩“ 2. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 3. „Ich kann heute leider nicht, ich muss noch lernen.“ → Lösung: „sorry, kann heute nicht, muss noch lernen 😩“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 45: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 2. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 3. „sorry, kann heute nicht, muss noch lernen 😩“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 46: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „sorry, kann heute nicht, muss noch lernen 😩“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 47: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „sorry, kann heute nicht, muss noch lernen 😩“ 2. „Ich kann heute leider nicht, ich muss noch lernen.“ 3. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ → Lösung: „sorry, kann heute nicht, muss noch lernen 😩“: Stufe 2 von 5, näher an „Nähe“
-  - Nr. 48: Jemand aus deiner Familie soll es erfahren. Welche Fassung passt? 1. „Hey, ich komm später, mein Bus ist weg.“ 2. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 3. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
+  - Nr. 21: Du sagst es am Telefon deinem Onkel, ganz locker. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 3. „Hey, ich komm später, mein Bus ist weg.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
+  - Nr. 22: Du sagst es am Telefon deinem Onkel, ganz locker. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Hey, ich komm später, mein Bus ist weg.“ 3. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
+  - Nr. 23: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 2. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 3. „Nee, heute nich, muss lernen!“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
+  - Nr. 24: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „sorry, kann heute nicht, muss noch lernen 😩“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
+  - Nr. 25: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „Nee, heute nich, muss lernen!“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
+  - Nr. 26: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Hey, ich komm später, mein Bus ist weg.“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
+  - Nr. 27: Du sagst es am Telefon deinem Onkel, ganz locker. Welche Fassung passt? 1. „Hey, ich komm später, mein Bus ist weg.“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
+  - Nr. 28: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Nee, heute nich, muss lernen!“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
+  - Nr. 29: Du sagst es am Telefon deinem Onkel, ganz locker. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „Hey, ich komm später, mein Bus ist weg.“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „Hey, ich komm später, mein Bus ist weg.“: Stufe 2 von 5, näher an „Nähe“
+  - Nr. 30: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 3. „Hey, ich komm später, mein Bus ist weg.“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
+  - Nr. 31: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 3. „komm später, der dino hat meinen bus gegessen 🙈“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
+  - Nr. 32: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 3. „Hey, ich komm später, mein Bus ist weg.“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
+  - Nr. 33: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 2. „sorry, kann heute nicht, muss noch lernen 😩“ 3. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
+  - Nr. 34: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „komm später, der dino hat meinen bus gegessen 🙈“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „Ich komme leider später, weil mein Bus ausgefallen ist.“: Stufe 4 von 5, näher an „Distanz“
+  - Nr. 35: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 2. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ 3. „sorry, kann heute nicht, muss noch lernen 😩“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
+  - Nr. 36: Eine Lehrkraft soll es höflich erfahren. Welche Fassung passt? 1. „sorry, kann heute nicht, muss noch lernen 😩“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“ → Lösung: „Ich muss mich für heute entschuldigen, weil ich noch lernen muss.“: Stufe 4 von 5, näher an „Distanz“
 
 ### Aufgabe geschraubt
 
@@ -269,14 +262,14 @@ Im Radio hörst du: „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uh
 - Erklärung: Kreuzfall: Medium und Haltung gehen über Kreuz.
 - Link: [../?via=tutor#kreuzfall-finden](../?via=tutor#kreuzfall-finden)
 
-### Aufgabe chat-zum-brief
+### Aufgabe aushang-training
 
-- Aufgabe: Aus dem Chat: „hey, das fahrrad ist kaputt, komm später, sry 🙈“. Schreib daraus eine Nachricht an deine Trainerin oder deinen Trainer. Nimm danach die Meldung „Die Sitzung beginnt nach Angaben der Stadt um achtzehn Uhr“ und schreib auf, wie du sie einer Freundin als Sprachnachricht sagst. Nenne zwei Stellen, die du geändert hast, und warum.
+- Aufgabe: Lina schickt ihrer Freundin diese Sprachnachricht (ausgedacht): „Du, ey, Training fällt Freitag aus, die Halle ist voll nass, sag's weiter!“ Die Nachricht soll als Aushang im Verein hängen, damit auch Eltern sie lesen. Schreib den Aushang. Schreib dann: Wo standen Schalter und Regler bei Linas Nachricht, wo stehen sie beim Aushang? Nenne zwei Änderungen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Nachricht an die Trainerin oder den Trainer hat eine Anrede und ganze Sätze. Quelle: [/naehe/medium-und-haltung/#regel](../../../naehe/medium-und-haltung/#regel)
-  - P2 (Inhalt) In beiden Umschreibungen bleibt der Inhalt gleich. Quelle: [/naehe/kreuzfaelle/#regel](../../../naehe/kreuzfaelle/#regel)
-  - P3 (Form) Du nennst zwei geänderte Stellen und begründest mit „weil“.
-- Musterantwort: An den Trainer: „Hallo Herr Kaya, mein Fahrrad ist kaputt, deshalb komme ich später. Entschuldigung.“ Als Sprachnachricht: „Du, die Sitzung geht um sechs los, sagt die Stadt.“ Geändert habe ich die Anrede („Hallo Herr Kaya“), weil er kein Freund ist, und „beginnt“ in „geht los“, weil ich mit der Freundin locker rede.
+  - P1 (Inhalt) Im Aushang steht: Das Training fällt am Freitag aus, weil die Halle nass ist. Quelle: [/naehe/kreuzfaelle/#regel](../../../naehe/kreuzfaelle/#regel)
+  - P2 (Inhalt) Linas Nachricht: Schalter „laut“, Regler nah. Aushang: Schalter „Schrift“, Regler etwa Stufe 4. Quelle: [/naehe/medium-und-haltung/#regel](../../../naehe/medium-und-haltung/#regel)
+  - P3 (Inhalt) Der Aushang hat keine Nähe-Zeichen mehr: kein „ey“, „voll“ oder „sag's weiter“, dafür eine Anrede oder ganze Sätze. Quelle: [/naehe/medium-und-haltung/#regel](../../../naehe/medium-und-haltung/#regel)
+- Musterantwort: „Liebe Eltern, liebe Kinder, das Training am Freitag fällt aus, weil die Halle nass ist. Viele Grüße“ Linas Nachricht war laut und nah, der Aushang ist Schrift, etwa Stufe 4. Geändert habe ich „Du, ey“ in eine Anrede, weil auch Eltern lesen, und „voll nass“ in „nass“, weil Verstärker nah klingen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#chat-zum-brief](../?via=tutor#chat-zum-brief)
+- Link: [../?via=tutor#aushang-training](../?via=tutor#aushang-training)

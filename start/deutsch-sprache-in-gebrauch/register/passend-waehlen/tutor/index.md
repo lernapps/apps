@@ -47,25 +47,33 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Gegenüber, Ort und Anlass bestimmen die Sprache.
 
-### Zwei Anreden
+Du kennst Nähe, Distanz und Jugendsprache. Jetzt wählst du selbst, welche Sprache du nimmst. Das brauchst du jede
+Woche, wenn du deinem Bruder, deiner Trainerin oder der Schulleitung etwas sagen willst.
 
-Am Morgen sagst du zu einer Freundin „Hey!“. Zur Schulleiterin sagst du etwas anderes. Wie man nah oder fern spricht, kennst du aus „Nähe und Distanz“. Rate:
+### Dreimal dieselbe Bitte
 
-- Aufgabe `anrede-raten` (unten)
+**Beispiel: Lea braucht einen Stift (ausgedacht)**
+
+**Zum Bruder:** „Gib mal den Stift!“
+
+**Zu einem Mitschüler, den sie kaum kennt:** „Kannst du mir kurz deinen Stift leihen?“
+
+**Zu einem Besucher im Schulhaus:** „Entschuldigen Sie, dürfte ich kurz Ihren Stift leihen?“
+
+- Aufgabe `drei-bitten` (unten)
 
 ### Drei Fragen
 
-- **Sprachregister**: Die Art zu reden oder zu schreiben, die zur Situation passt.
+- **Sprachregister**: Eine Art zu reden oder zu schreiben, die zu einer Lage gehört, etwa locker unter Freunden oder förmlich im Amt.
 
-Frag vor dem Reden:
-- Frage | Näher an Distanz, wenn …
-- Wer ist es? | … du die Person kaum kennst.
-- Wo und wie? | … andere mitlesen oder es abgelegt wird.
-- Wozu? | … du etwas Wichtiges willst.
+Lea wählt das Sprachregister, und zwar nach dem Gegenüber. Meist reichen drei Fragen. **Wer ist es?** Je weniger
+du die Person kennst, desto förmlicher. **Wo und wie?** Liest jemand mit oder wird die Nachricht
+abgelegt, wird es ebenfalls förmlicher. **Wozu?** Wenn du etwas Wichtiges willst, auch. Fern heißt dabei: klare,
+ganze Sätze mit Anrede. Stufe 5 auf dem Regler ist die
+Sprache der Ämter mit festen Formeln wie „Ich bitte um …“. Geschraubt ist etwas anderes: lange, verschachtelte
+Sätze, in denen man suchen muss.
 
-**Merke: Merke: Höflich heißt nicht geschraubt**
-
-Fern bedeutet klare, ganze Sätze mit Anrede. Je länger und verschlungener, desto schlechter.
+**Merke: Wähl nach dem Gegenüber: so förmlich wie nötig, so klar wie möglich.**
 
 ### Übung
 
@@ -79,22 +87,22 @@ Fern bedeutet klare, ganze Sätze mit Anrede. Je länger und verschlungener, des
 
 - Aufgabe `praktikum-satz` (unten)
 
-### Eine Bitte, drei Fassungen
+### Jonas und die Schulleiterin
 
-- Aufgabe `drei-fassungen` (unten)
+- Aufgabe `entwuerfe-sommer` (unten)
 
-### Aufgabe anrede-raten
+### Aufgabe drei-bitten
 
-- Aufgabe: Welches Sprachregister passt, wenn du der Schulleiterin auf dem Flur begegnest?
+- Aufgabe: Lea will jedes Mal dasselbe. Wovon hängt ab, wie sie es sagt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Na, alles fit?“ – Das ist eine Anrede unter Vertrauten.
-  - ✗ „Yo!“ – Das sagt man in der Gruppe.
-  - ✗ „Ich wünsche Ihnen hiermit einen angenehmen guten Morgen.“ – Höflich gemeint, aber geschraubt: So redet man auf dem Flur nicht.
-  - ✓ „Guten Morgen, Frau Sommer.“ – Höflich, mit Namen, ohne zu lang zu sein.
-- Lösung: „Guten Morgen, Frau Sommer.“
-- Erklärung: Passend ist höflich und natürlich.
-- Link: [../?via=tutor#anrede-raten](../?via=tutor#anrede-raten)
+  - ✓ Davon, wie nah ihr die Person ist und wie gut sie sie kennt. – Je weniger sie die Person kennt, desto förmlicher wird sie.
+  - ✗ Davon, wie dringend sie den Stift in diesem Moment braucht. – Die Bitte ist jedes Mal dieselbe. Was wechselt, ist die Person.
+  - ✗ Davon, ob sie den Satz laut sagt oder auf einen Zettel schreibt. – Alle drei sind gesprochen.
+  - ✗ Davon, wie alt der Stift ist, um den sie diese Person bittet. – Der Stift ändert nichts am Ton.
+- Lösung: Davon, wie nah ihr die Person ist und wie gut sie sie kennt.
+- Erklärung: Dieselbe Bitte, drei Fassungen: Es kommt auf das Gegenüber an.
+- Link: [../?via=tutor#drei-bitten](../?via=tutor#drei-bitten)
 
 ### Aufgabe regler-situation-klar
 
@@ -148,65 +156,65 @@ Fern bedeutet klare, ganze Sätze mit Anrede. Je länger und verschlungener, des
   - Nr. 4: Du bittest eine erwachsene Person, die du nicht kennst, höflich. Welche Fassung passt? 1. „Boah, mach ma zu, zieht!“ 2. „Kannst du kurz zumachen? Mir ist kalt.“ 3. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ → Lösung: „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“: Stufe 4 von 5, näher an „Distanz“
   - Nr. 5: Du bittest eine erwachsene Person, die du nicht kennst, höflich. Welche Fassung passt? 1. „Sag mal, wann geht's los?“ 2. „wann gehts los? 🤔“ 3. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ → Lösung: „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“: Stufe 4 von 5, näher an „Distanz“
   - Nr. 6: Du schreibst an ein Amt. Welche Fassung passt? 1. „Ich kann heute leider nicht, ich muss noch lernen.“ 2. „sorry, kann heute nicht, muss noch lernen 😩“ 3. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ → Lösung: „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 7: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „komm später, der dino hat meinen bus gegessen 🙈“ 3. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
-  - Nr. 8: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Boah, mach ma zu, zieht!“ 2. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ 3. „Kannst du bitte das Fenster schließen? Es zieht.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
-  - Nr. 9: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Weißt du, wann das Treffen anfängt?“ 2. „wann gehts los? 🤔“ 3. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 7: Es geht an deinen Bruder. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „komm später, der dino hat meinen bus gegessen 🙈“ 3. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 8: Es geht an deinen Bruder. Welche Fassung passt? 1. „Boah, mach ma zu, zieht!“ 2. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ 3. „Kannst du bitte das Fenster schließen? Es zieht.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 9: Es geht an deinen Bruder. Welche Fassung passt? 1. „Weißt du, wann das Treffen anfängt?“ 2. „wann gehts los? 🤔“ 3. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 10: Du schreibst an ein Amt. Welche Fassung passt? 1. „wann gehts los? 🤔“ 2. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 3. „Sag mal, wann geht's los?“ → Lösung: „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“: Stufe 5 von 5, ganz bei „Distanz“
   - Nr. 11: Du schreibst an ein Amt. Welche Fassung passt? 1. „Weißt du, wann das Treffen anfängt?“ 2. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 3. „wann gehts los? 🤔“ → Lösung: „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 12: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 3. „komm später, der dino hat meinen bus gegessen 🙈“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 12: Es geht an deinen Bruder. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 3. „komm später, der dino hat meinen bus gegessen 🙈“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 13: Du schreibst an ein Amt. Welche Fassung passt? 1. „sorry, kann heute nicht, muss noch lernen 😩“ 2. „Ich kann heute leider nicht, ich muss noch lernen.“ 3. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ → Lösung: „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“: Stufe 5 von 5, ganz bei „Distanz“
   - Nr. 14: Du schreibst an ein Amt. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 2. „Nee, heute nich, muss lernen!“ 3. „Ich kann heute leider nicht, ich muss noch lernen.“ → Lösung: „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 15: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Boah, mach ma zu, zieht!“ 2. „Kannst du bitte das Fenster schließen? Es zieht.“ 3. „Wir bitten Sie, das Fenster zu schließen, da es zu Zugluft kommt.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 15: Es geht an deinen Bruder. Welche Fassung passt? 1. „Boah, mach ma zu, zieht!“ 2. „Kannst du bitte das Fenster schließen? Es zieht.“ 3. „Wir bitten Sie, das Fenster zu schließen, da es zu Zugluft kommt.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 16: Du schreibst an ein Amt. Welche Fassung passt? 1. „Nee, heute nich, muss lernen!“ 2. „Ich kann heute leider nicht, ich muss noch lernen.“ 3. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ → Lösung: „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“: Stufe 5 von 5, ganz bei „Distanz“
   - Nr. 17: Du schreibst an ein Amt. Welche Fassung passt? 1. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 2. „Sag mal, wann geht's los?“ 3. „Weißt du, wann das Treffen anfängt?“ → Lösung: „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 18: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „komm später, der dino hat meinen bus gegessen 🙈“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 18: Es geht an deinen Bruder. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „komm später, der dino hat meinen bus gegessen 🙈“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 19: Du bittest eine erwachsene Person, die du nicht kennst, höflich. Welche Fassung passt? 1. „Boah, mach ma zu, zieht!“ 2. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ 3. „Kannst du kurz zumachen? Mir ist kalt.“ → Lösung: „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“: Stufe 4 von 5, näher an „Distanz“
   - Nr. 20: Du schreibst an ein Amt. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 2. „Ich kann heute leider nicht, ich muss noch lernen.“ 3. „Nee, heute nich, muss lernen!“ → Lösung: „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“: Stufe 5 von 5, ganz bei „Distanz“
   - Nr. 21: Du schreibst an ein Amt. Welche Fassung passt? 1. „sorry, kann heute nicht, muss noch lernen 😩“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „Ich kann heute leider nicht, ich muss noch lernen.“ → Lösung: „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 22: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 3. „komm später, der dino hat meinen bus gegessen 🙈“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
-  - Nr. 23: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 2. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 3. „wann gehts los? 🤔“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 22: Es geht an deinen Bruder. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 3. „komm später, der dino hat meinen bus gegessen 🙈“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 23: Es geht an deinen Bruder. Welche Fassung passt? 1. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 2. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 3. „wann gehts los? 🤔“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 24: Du schreibst an ein Amt. Welche Fassung passt? 1. „Sag mal, wann geht's los?“ 2. „wann gehts los? 🤔“ 3. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ → Lösung: „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 25: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „komm später, der dino hat meinen bus gegessen 🙈“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 25: Es geht an deinen Bruder. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 2. „komm später, der dino hat meinen bus gegessen 🙈“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 26: Du bittest eine erwachsene Person, die du nicht kennst, höflich. Welche Fassung passt? 1. „wann gehts los? 🤔“ 2. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 3. „Sag mal, wann geht's los?“ → Lösung: „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“: Stufe 4 von 5, näher an „Distanz“
   - Nr. 27: Du schreibst an ein Amt. Welche Fassung passt? 1. „Sag mal, wann geht's los?“ 2. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 3. „wann gehts los? 🤔“ → Lösung: „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“: Stufe 5 von 5, ganz bei „Distanz“
   - Nr. 28: Du schreibst an ein Amt. Welche Fassung passt? 1. „Sag mal, wann geht's los?“ 2. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 3. „Weißt du, wann das Treffen anfängt?“ → Lösung: „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 29: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ 2. „Kannst du bitte das Fenster schließen? Es zieht.“ 3. „Boah, mach ma zu, zieht!“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 29: Es geht an deinen Bruder. Welche Fassung passt? 1. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ 2. „Kannst du bitte das Fenster schließen? Es zieht.“ 3. „Boah, mach ma zu, zieht!“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 30: Du bittest eine erwachsene Person, die du nicht kennst, höflich. Welche Fassung passt? 1. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 2. „Sag mal, wann geht's los?“ 3. „wann gehts los? 🤔“ → Lösung: „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 31: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 2. „wann gehts los? 🤔“ 3. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 31: Es geht an deinen Bruder. Welche Fassung passt? 1. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 2. „wann gehts los? 🤔“ 3. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 32: Du schreibst an ein Amt. Welche Fassung passt? 1. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 2. „Sag mal, wann geht's los?“ 3. „wann gehts los? 🤔“ → Lösung: „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“: Stufe 5 von 5, ganz bei „Distanz“
   - Nr. 33: Du schreibst an ein Amt. Welche Fassung passt? 1. „Nee, heute nich, muss lernen!“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „sorry, kann heute nicht, muss noch lernen 😩“ → Lösung: „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 34: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Weißt du, wann das Treffen anfängt?“ 2. „wann gehts los? 🤔“ 3. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
-  - Nr. 35: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Weißt du, wann das Treffen anfängt?“ 2. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 3. „wann gehts los? 🤔“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 34: Es geht an deinen Bruder. Welche Fassung passt? 1. „Weißt du, wann das Treffen anfängt?“ 2. „wann gehts los? 🤔“ 3. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 35: Es geht an deinen Bruder. Welche Fassung passt? 1. „Weißt du, wann das Treffen anfängt?“ 2. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 3. „wann gehts los? 🤔“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 36: Du bittest eine erwachsene Person, die du nicht kennst, höflich. Welche Fassung passt? 1. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 2. „wann gehts los? 🤔“ 3. „Sag mal, wann geht's los?“ → Lösung: „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“: Stufe 4 von 5, näher an „Distanz“
   - Nr. 37: Du schreibst an ein Amt. Welche Fassung passt? 1. „Weißt du, wann das Treffen anfängt?“ 2. „Sag mal, wann geht's los?“ 3. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ → Lösung: „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 38: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 3. „komm später, der dino hat meinen bus gegessen 🙈“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
-  - Nr. 39: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Boah, mach ma zu, zieht!“ 2. „Wir bitten Sie, das Fenster zu schließen, da es zu Zugluft kommt.“ 3. „Kannst du bitte das Fenster schließen? Es zieht.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 38: Es geht an deinen Bruder. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 3. „komm später, der dino hat meinen bus gegessen 🙈“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 39: Es geht an deinen Bruder. Welche Fassung passt? 1. „Boah, mach ma zu, zieht!“ 2. „Wir bitten Sie, das Fenster zu schließen, da es zu Zugluft kommt.“ 3. „Kannst du bitte das Fenster schließen? Es zieht.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 40: Du schreibst an ein Amt. Welche Fassung passt? 1. „wann gehts los? 🤔“ 2. „Sag mal, wann geht's los?“ 3. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ → Lösung: „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 41: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Boah, mach ma zu, zieht!“ 2. „Wir bitten Sie, das Fenster zu schließen, da es zu Zugluft kommt.“ 3. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 41: Es geht an deinen Bruder. Welche Fassung passt? 1. „Boah, mach ma zu, zieht!“ 2. „Wir bitten Sie, das Fenster zu schließen, da es zu Zugluft kommt.“ 3. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 42: Du bittest eine erwachsene Person, die du nicht kennst, höflich. Welche Fassung passt? 1. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ 2. „Kannst du kurz zumachen? Mir ist kalt.“ 3. „Boah, mach ma zu, zieht!“ → Lösung: „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“: Stufe 4 von 5, näher an „Distanz“
   - Nr. 43: Du schreibst an ein Amt. Welche Fassung passt? 1. „Weißt du, wann das Treffen anfängt?“ 2. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 3. „Sag mal, wann geht's los?“ → Lösung: „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 44: Du sagst es deinem Bruder. Welche Fassung passt? 1. „komm später, der dino hat meinen bus gegessen 🙈“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 44: Es geht an deinen Bruder. Welche Fassung passt? 1. „komm später, der dino hat meinen bus gegessen 🙈“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 45: Du bittest eine erwachsene Person, die du nicht kennst, höflich. Welche Fassung passt? 1. „Kannst du kurz zumachen? Mir ist kalt.“ 2. „Boah, mach ma zu, zieht!“ 3. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ → Lösung: „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 46: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „komm später, der dino hat meinen bus gegessen 🙈“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
-  - Nr. 47: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Kannst du bitte das Fenster schließen? Es zieht.“ 2. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ 3. „Boah, mach ma zu, zieht!“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
-  - Nr. 48: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „komm später, der dino hat meinen bus gegessen 🙈“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 46: Es geht an deinen Bruder. Welche Fassung passt? 1. „Ich komme leider später, weil mein Bus ausgefallen ist.“ 2. „komm später, der dino hat meinen bus gegessen 🙈“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 47: Es geht an deinen Bruder. Welche Fassung passt? 1. „Kannst du bitte das Fenster schließen? Es zieht.“ 2. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ 3. „Boah, mach ma zu, zieht!“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 48: Es geht an deinen Bruder. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „komm später, der dino hat meinen bus gegessen 🙈“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 49: Du bittest eine erwachsene Person, die du nicht kennst, höflich. Welche Fassung passt? 1. „Sag mal, wann geht's los?“ 2. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 3. „wann gehts los? 🤔“ → Lösung: „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“: Stufe 4 von 5, näher an „Distanz“
-  - Nr. 50: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 2. „Weißt du, wann das Treffen anfängt?“ 3. „wann gehts los? 🤔“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
-  - Nr. 51: Du sagst es deinem Bruder. Welche Fassung passt? 1. „komm später, der dino hat meinen bus gegessen 🙈“ 2. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 50: Es geht an deinen Bruder. Welche Fassung passt? 1. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 2. „Weißt du, wann das Treffen anfängt?“ 3. „wann gehts los? 🤔“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 51: Es geht an deinen Bruder. Welche Fassung passt? 1. „komm später, der dino hat meinen bus gegessen 🙈“ 2. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 52: Du schreibst an ein Amt. Welche Fassung passt? 1. „Nee, heute nich, muss lernen!“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „Ich kann heute leider nicht, ich muss noch lernen.“ → Lösung: „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 53: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Weißt du, wann das Treffen anfängt?“ 2. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 3. „wann gehts los? 🤔“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 53: Es geht an deinen Bruder. Welche Fassung passt? 1. „Weißt du, wann das Treffen anfängt?“ 2. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 3. „wann gehts los? 🤔“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 54: Du schreibst an ein Amt. Welche Fassung passt? 1. „Weißt du, wann das Treffen anfängt?“ 2. „wann gehts los? 🤔“ 3. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ → Lösung: „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 55: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 2. „Weißt du, wann das Treffen anfängt?“ 3. „wann gehts los? 🤔“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
-  - Nr. 56: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Kannst du bitte das Fenster schließen? Es zieht.“ 2. „Boah, mach ma zu, zieht!“ 3. „Wir bitten Sie, das Fenster zu schließen, da es zu Zugluft kommt.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 55: Es geht an deinen Bruder. Welche Fassung passt? 1. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 2. „Weißt du, wann das Treffen anfängt?“ 3. „wann gehts los? 🤔“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 56: Es geht an deinen Bruder. Welche Fassung passt? 1. „Kannst du bitte das Fenster schließen? Es zieht.“ 2. „Boah, mach ma zu, zieht!“ 3. „Wir bitten Sie, das Fenster zu schließen, da es zu Zugluft kommt.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 57: Du schreibst an ein Amt. Welche Fassung passt? 1. „Ich kann heute leider nicht, ich muss noch lernen.“ 2. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 3. „Nee, heute nich, muss lernen!“ → Lösung: „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“: Stufe 5 von 5, ganz bei „Distanz“
   - Nr. 58: Du schreibst an ein Amt. Welche Fassung passt? 1. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 2. „Weißt du, wann das Treffen anfängt?“ 3. „wann gehts los? 🤔“ → Lösung: „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 59: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ 2. „Boah, mach ma zu, zieht!“ 3. „Kannst du bitte das Fenster schließen? Es zieht.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
-  - Nr. 60: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „komm später, der dino hat meinen bus gegessen 🙈“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
-  - Nr. 61: Du sagst es deinem Bruder. Welche Fassung passt? 1. „komm später, der dino hat meinen bus gegessen 🙈“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 59: Es geht an deinen Bruder. Welche Fassung passt? 1. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ 2. „Boah, mach ma zu, zieht!“ 3. „Kannst du bitte das Fenster schließen? Es zieht.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 60: Es geht an deinen Bruder. Welche Fassung passt? 1. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 2. „komm später, der dino hat meinen bus gegessen 🙈“ 3. „Hiermit teile ich Ihnen mit, dass ich mich verspäten werde.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 61: Es geht an deinen Bruder. Welche Fassung passt? 1. „komm später, der dino hat meinen bus gegessen 🙈“ 2. „Ich komme ein bisschen später, mein Bus ist ausgefallen.“ 3. „Ich komme leider später, weil mein Bus ausgefallen ist.“ → Lösung: „komm später, der dino hat meinen bus gegessen 🙈“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 62: Du schreibst an ein Amt. Welche Fassung passt? 1. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ 2. „Ich kann heute leider nicht, ich muss noch lernen.“ 3. „sorry, kann heute nicht, muss noch lernen 😩“ → Lösung: „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“: Stufe 5 von 5, ganz bei „Distanz“
-  - Nr. 63: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 2. „wann gehts los? 🤔“ 3. „Weißt du, wann das Treffen anfängt?“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
-  - Nr. 64: Du sagst es deinem Bruder. Welche Fassung passt? 1. „wann gehts los? 🤔“ 2. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 3. „Weißt du, wann das Treffen anfängt?“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
-  - Nr. 65: Du sagst es deinem Bruder. Welche Fassung passt? 1. „Boah, mach ma zu, zieht!“ 2. „Kannst du bitte das Fenster schließen? Es zieht.“ 3. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 63: Es geht an deinen Bruder. Welche Fassung passt? 1. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ 2. „wann gehts los? 🤔“ 3. „Weißt du, wann das Treffen anfängt?“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 64: Es geht an deinen Bruder. Welche Fassung passt? 1. „wann gehts los? 🤔“ 2. „Ich bitte um Mitteilung, zu welchem Zeitpunkt das Treffen stattfindet.“ 3. „Weißt du, wann das Treffen anfängt?“ → Lösung: „wann gehts los? 🤔“: Stufe 1 von 5, ganz bei „Nähe“
+  - Nr. 65: Es geht an deinen Bruder. Welche Fassung passt? 1. „Boah, mach ma zu, zieht!“ 2. „Kannst du bitte das Fenster schließen? Es zieht.“ 3. „Entschuldigen Sie, dürfte ich das Fenster schließen? Es zieht.“ → Lösung: „Boah, mach ma zu, zieht!“: Stufe 1 von 5, ganz bei „Nähe“
   - Nr. 66: Du schreibst an ein Amt. Welche Fassung passt? 1. „Nee, heute nich, muss lernen!“ 2. „sorry, kann heute nicht, muss noch lernen 😩“ 3. „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“ → Lösung: „Hiermit teile ich Ihnen mit, dass ich wegen einer Prüfungsvorbereitung nicht teilnehmen kann.“: Stufe 5 von 5, ganz bei „Distanz“
   - Nr. 67: Du bittest eine erwachsene Person, die du nicht kennst, höflich. Welche Fassung passt? 1. „wann gehts los? 🤔“ 2. „Sag mal, wann geht's los?“ 3. „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“ → Lösung: „Liebe Frau Berg, könnten Sie mir bitte sagen, wann das Treffen stattfindet?“: Stufe 4 von 5, näher an „Distanz“
 
@@ -236,14 +244,14 @@ Fern bedeutet klare, ganze Sätze mit Anrede. Je länger und verschlungener, des
 - Erklärung: Förmlich und doch klar.
 - Link: [../?via=tutor#praktikum-satz](../?via=tutor#praktikum-satz)
 
-### Aufgabe drei-fassungen
+### Aufgabe entwuerfe-sommer
 
-- Aufgabe: Du kommst morgen später und willst Bescheid geben: einmal einer Freundin, einmal deiner Trainerin oder deinem Trainer, einmal der Schulleitung. Schreib die drei Nachrichten. Begründe für eine mit „weil“, warum sie so klingt.
+- Aufgabe: Jonas will der Schulleiterin Frau Sommer sagen, dass er morgen wegen eines Zahnarzttermins erst zur dritten Stunde kommt. Er hat zwei Entwürfe (ausgedacht): **1:** „hey frau sommer, komm morgen später, zahnarzt, sry“ **2:** „Hiermit erlaube ich mir, Ihnen höflichst mitzuteilen, dass meinerseits am morgigen Tage eine zahnärztliche Verhinderung vorliegt.“ Sag zu jedem Entwurf in einem Satz, warum er nicht passt. Schreib dann Jonas’ Nachricht neu.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die drei Nachrichten sind verschieden förmlich. Quelle: [/register/passend-waehlen/#regel](../../../register/passend-waehlen/#regel)
-  - P2 (Inhalt) Die Nachricht an die Schulleitung hat eine Anrede und ganze Sätze, ohne Schnörkel. Quelle: [/register/passend-waehlen/#regel](../../../register/passend-waehlen/#regel)
-  - P3 (Form) Deine Begründung nennt Gegenüber, Ort oder Zweck.
-- Musterantwort: Freundin: „komm morgen später 🙈“. Trainer: „Hallo Herr Kaya, ich komme morgen etwas später.“ Schulleitung: „Sehr geehrte Frau Sommer, morgen komme ich später, weil ich einen Arzttermin habe. Mit freundlichen Grüßen“. Die letzte ist förmlich, weil ich die Schulleiterin wenig kenne und etwas Wichtiges mitteile.
+  - P1 (Inhalt) Entwurf 1 ist zu nah: „hey“, „sry“ und fehlende Wörter passen nicht zur Schulleiterin. Quelle: [/register/passend-waehlen/#regel](../../../register/passend-waehlen/#regel)
+  - P2 (Inhalt) Entwurf 2 ist geschraubt: Frau Sommer muss suchen, was überhaupt gemeint ist. Quelle: [/register/passend-waehlen/#regel](../../../register/passend-waehlen/#regel)
+  - P3 (Inhalt) Deine Nachricht hat Anrede und Gruß, ganze Sätze und sagt: morgen erst zur dritten Stunde, wegen des Zahnarzts. Quelle: [/register/passend-waehlen/#regel](../../../register/passend-waehlen/#regel)
+- Musterantwort: „1 ist zu locker: ‚hey‘ und ‚sry‘ sagt man unter Freunden, nicht zur Schulleiterin. 2 ist geschraubt: Man muss lange lesen, bis man den Zahnarzt findet.“ Neu: „Sehr geehrte Frau Sommer, morgen komme ich wegen eines Zahnarzttermins erst zur dritten Stunde. Mit freundlichen Grüßen, Jonas“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#drei-fassungen](../?via=tutor#drei-fassungen)
+- Link: [../?via=tutor#entwuerfe-sommer](../?via=tutor#entwuerfe-sommer)

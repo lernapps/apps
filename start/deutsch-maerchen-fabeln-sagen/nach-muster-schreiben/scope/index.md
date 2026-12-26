@@ -3,7 +3,7 @@
 ## Das brauchst du hier
 
 Wiederholt wird „Aufbau einer Erzählung“: Eine Erzählung hat eine Einleitung (wer, wo, wann), einen Hauptteil, in
-dem die Spannung bis zum Höhepunkt steigt, und einen Schluss, in dem sich alles löst.
+dem die Spannung bis zum Höhepunkt steigt, und einen Schluss, der erzählt, wie die Geschichte endet.
 
 ## Die Lügengeschichte
 
@@ -21,9 +21,7 @@ Schluss.
 Die Kinder üben das Schreiben nach Muster an einer Vorlage. Eine Fabel lässt sich umbauen: andere Tiere, gleiche
 Lehre (die neuen Tiere brauchen dieselben Eigenschaften, etwa ein listiges und ein eitles Tier), oder gleiche Tiere,
 andere Lehre (dann ändert sich die Handlung). Auf der Erzählkurve ist die Fabel eine kurze, steile Kurve: Einleitung,
-ein kurzer Spannungsaufbau und die Pointe als Höhepunkt, danach ein kurzer Schluss. Zum Planen legen die Kinder
-Stichworte auf die Kurve: jedes Stichwort bekommt einen Platz, genau eines kommt an den Höhepunkt, Einleitung und
-Schluss sind belegt.
+ein kurzer Spannungsaufbau und die Pointe als Höhepunkt, danach ein kurzer Schluss.
 
 ## Deine eigene Geschichte
 
@@ -35,6 +33,10 @@ die Geschichte einen Höhepunkt? Folgt die Lehre aus der Handlung (Fabel)? Steig
 Fabel: zwei Tiere mit Eigenschaften, kaum Ort und Zeit, Ausgangslage, Aktion, Reaktion, Ergebnis, eine Lehre am Ende.
 Bei der Lügengeschichte: Ich-Erzähler, glaubwürdiger Anfang, steigende Übertreibungen bis zu etwas ganz Unmöglichem,
 Beteuerung der Wahrheit.
+Die Schreibaufgabe der Seite ist eine Lügengeschichte: die unglaublichste Ausrede fürs Zuspätkommen in der
+Schülerzeitung, sieben bis zehn Sätze, erster Satz „Mein Wecker klingelte heute wie immer um halb sieben.“ Gut ist
+sie, wenn nach dem Anfang noch Alltägliches kommt, mindestens drei Übertreibungen sich steigern, der Höhepunkt ganz
+unmöglich ist, die Erzählerin oder der Erzähler trotzdem zu spät ankommt und alles als wahr beteuert.
 
 ## Gehört nicht dazu
 

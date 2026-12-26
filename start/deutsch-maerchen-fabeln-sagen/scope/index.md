@@ -64,8 +64,7 @@ beruft sich auf Zeugen. Sagen wurden lange mündlich erzählt; die Brüder Grimm
 Märchen und Sage werden verglichen. Beide erzählen von Übernatürlichem, etwa von Riesen, Zwergen oder Zauber; das
 gehört zu „beide“. Das Märchen spielt irgendwann und irgendwo („in einem fernen Königreich“), beginnt oft mit „Es
 war einmal“, hat Märchenzahlen wie 3, 7 und 12, sprechende Tiere und ein glückliches Ende, und es will nicht wahr
-sein. Die Sage nennt einen echten Ort, oft eine Zeit, Menschen aus der Gegend, erklärt manchmal, woher ein Ort seinen
-Namen hat, will als wahr gelten und nennt Beweise wie „noch heute sieht man …“; sie endet oft traurig oder unheimlich.
+sein. Die Sage nennt einen echten Ort, oft eine Zeit, Menschen aus der Gegend, will als wahr gelten und nennt Beweise wie „noch heute sieht man …“.
 Das Merkmal, das den Unterschied macht, ist meist der echte Ort und der Anspruch, wahr zu sein.
 
 ### Zwei Riesen
@@ -73,7 +72,7 @@ Das Merkmal, das den Unterschied macht, ist meist der echte Ort und der Anspruch
 Zwei Texte über dasselbe Wesen: die Sage „Das Riesen-Spielzeug“ der Brüder Grimm (Deutsche Sagen, 1816, Nr. 17,
 Rechtschreibung angepasst) und das für diese App geschriebene Märchen „Das Riesenkind“. In beiden trägt ein
 Riesenkind Bauern mit Pflug und Pferden in seiner Schürze nach Hause, und der Vater schickt es zurück. Die Sage nennt
-echte Orte (die Burg Nideck im Elsass, Haslach, heute Niederhaslach) und nennt mit „Mündlich von einem Förster“ den
+echte Orte (die Burg Nideck im Elsass, Haslach im Elsass) und nennt mit „Mündlich von einem Förster“ den
 Erzähler, von dem sie stammt; so will sie als wahr gelten. Das Märchen beginnt mit „Es war einmal“, nennt keinen Ort, hat einen Zauberpflug, die Zahl
 drei und die Schlussformel „Und wenn sie nicht gestorben sind …“. Die Kinder markieren die Signale und begründen,
 welcher Text die Sage ist: mit dem echten Ort und mit einem Merkmal des Märchens im anderen Text.
@@ -97,7 +96,8 @@ Aktion (das eine Tier handelt), Reaktion (das andere antwortet), Ergebnis (wie e
 vorigen. Neben der obersten Stufe steht die Lehre. Die richtige Lehre folgt aus der ganzen Handlung, nicht aus einer
 Einzelheit; eine falsche Lehre widerspricht einer Stelle der Handlung oder passt nur zu einer Nebensache. Beispiele
 sind Fabeln nach Äsop, für diese App nacherzählt: Der Fuchs und der Rabe, Die Ameise und die Grille, Der Löwe und
-die Maus, Der Hase und die Schildkröte, Die Taube und die Ameise. Die Handlungsschritte zu bestimmen, wurde in der
+die Maus, Der Hase und die Schildkröte, Der Wolf und der Kranich, Die Taube und die Ameise (diese passt nicht genau
+auf vier Stufen und wird nur für die Lehre gelesen). Die Handlungsschritte zu bestimmen, wurde in der
 Wiederholung zu Kapitel 1 geübt (Handlung erschließen).
 
 ### Die Lehre einer Fabel
@@ -108,14 +108,17 @@ Fuchs Fleisch in Krügen mit engem Hals, an das der Fuchs nicht herankommt. Die 
 hereinlegt, muss damit rechnen, dass es ihm genauso ergeht.“ Die Kinder markieren Aktion, Reaktion und Lehre und
 formulieren die Lehre in einem eigenen Satz. Eine gute eigene Lehre gilt für Menschen, nennt keine Tiere und keine
 Einzelheiten wie Suppe oder Krüge, und sie folgt aus der ganzen Handlung, zum Beispiel „Wie du mir, so ich dir“ oder
-„Behandle andere so, wie du selbst behandelt werden willst.“
+„Behandle andere so, wie du selbst behandelt werden willst.“ Zum Schluss beurteilen die Kinder an einer zweiten
+Fabel, „Die Krähe und der Krug“ (nach Äsop, für diese App nacherzählt: Die durstige Krähe kann den Krug nicht
+umwerfen und wirft Kieselsteine hinein, bis das Wasser steigt), einen Vorschlag, der nur nacherzählt, und finden
+eine Lehre für Menschen, etwa dass Nachdenken und Geduld weiter führen als Kraft.
 
 ## Nach einem Muster schreiben
 
 ### Das brauchst du hier
 
 Wiederholt wird „Aufbau einer Erzählung“: Eine Erzählung hat eine Einleitung (wer, wo, wann), einen Hauptteil, in
-dem die Spannung bis zum Höhepunkt steigt, und einen Schluss, in dem sich alles löst.
+dem die Spannung bis zum Höhepunkt steigt, und einen Schluss, der erzählt, wie die Geschichte endet.
 
 ### Die Lügengeschichte
 
@@ -133,9 +136,7 @@ Schluss.
 Die Kinder üben das Schreiben nach Muster an einer Vorlage. Eine Fabel lässt sich umbauen: andere Tiere, gleiche
 Lehre (die neuen Tiere brauchen dieselben Eigenschaften, etwa ein listiges und ein eitles Tier), oder gleiche Tiere,
 andere Lehre (dann ändert sich die Handlung). Auf der Erzählkurve ist die Fabel eine kurze, steile Kurve: Einleitung,
-ein kurzer Spannungsaufbau und die Pointe als Höhepunkt, danach ein kurzer Schluss. Zum Planen legen die Kinder
-Stichworte auf die Kurve: jedes Stichwort bekommt einen Platz, genau eines kommt an den Höhepunkt, Einleitung und
-Schluss sind belegt.
+ein kurzer Spannungsaufbau und die Pointe als Höhepunkt, danach ein kurzer Schluss.
 
 ### Deine eigene Geschichte
 
@@ -147,6 +148,10 @@ die Geschichte einen Höhepunkt? Folgt die Lehre aus der Handlung (Fabel)? Steig
 Fabel: zwei Tiere mit Eigenschaften, kaum Ort und Zeit, Ausgangslage, Aktion, Reaktion, Ergebnis, eine Lehre am Ende.
 Bei der Lügengeschichte: Ich-Erzähler, glaubwürdiger Anfang, steigende Übertreibungen bis zu etwas ganz Unmöglichem,
 Beteuerung der Wahrheit.
+Die Schreibaufgabe der Seite ist eine Lügengeschichte: die unglaublichste Ausrede fürs Zuspätkommen in der
+Schülerzeitung, sieben bis zehn Sätze, erster Satz „Mein Wecker klingelte heute wie immer um halb sieben.“ Gut ist
+sie, wenn nach dem Anfang noch Alltägliches kommt, mindestens drei Übertreibungen sich steigern, der Höhepunkt ganz
+unmöglich ist, die Erzählerin oder der Erzähler trotzdem zu spät ankommt und alles als wahr beteuert.
 
 ## Gehört nicht dazu
 

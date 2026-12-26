@@ -50,8 +50,8 @@ Gesprochene und geschriebene Sprache sehen verschieden aus.
 **Gesprochen und geschrieben:** Ich kann Unterschiede zwischen gesprochener und geschriebener Sprache erkennen.
 Beispiel: Beim Reden sagt man „Ähm, also, ich komm gleich“, beim Schreiben eher „Ich komme gleich.“
 
-Kurztest: Welcher Satz klingt am meisten nach Reden?
-- „Na ja, weißt du, das war echt blöd.“ ✓: „Na ja“ und „weißt du“ hört man vor allem beim Reden.
-- „Das Ergebnis war enttäuschend.“: Ein klarer, kurzer Satz, wie man ihn schreibt.
-- „Der Vorfall wurde gemeldet.“: Das klingt wie ein Bericht.
-- „Die Sitzung wird eröffnet.“: Das sagt man förmlich bei einem Treffen.
+Kurztest: „Na ja, der Bus, der kam halt nicht, ne?“ Welche Fassung ist geschrieben und behält alles Wichtige?
+- „Na ja, der Bus kam halt leider nicht.“: „Na ja“ und „halt“ klingen weiter nach Reden.
+- „Der Bus ist nicht gekommen.“ ✓: Die Füllwörter und der doppelte Anlauf fehlen, die Nachricht bleibt.
+- „Der Bus, der kam nicht, ne.“: Der doppelte Anlauf und „ne“ sind geblieben.
+- „Es ist leider nicht gekommen.“: Jetzt fehlt, was nicht gekommen ist.

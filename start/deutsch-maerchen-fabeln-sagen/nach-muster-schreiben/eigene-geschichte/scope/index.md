@@ -8,6 +8,10 @@ die Geschichte einen Höhepunkt? Folgt die Lehre aus der Handlung (Fabel)? Steig
 Fabel: zwei Tiere mit Eigenschaften, kaum Ort und Zeit, Ausgangslage, Aktion, Reaktion, Ergebnis, eine Lehre am Ende.
 Bei der Lügengeschichte: Ich-Erzähler, glaubwürdiger Anfang, steigende Übertreibungen bis zu etwas ganz Unmöglichem,
 Beteuerung der Wahrheit.
+Die Schreibaufgabe der Seite ist eine Lügengeschichte: die unglaublichste Ausrede fürs Zuspätkommen in der
+Schülerzeitung, sieben bis zehn Sätze, erster Satz „Mein Wecker klingelte heute wie immer um halb sieben.“ Gut ist
+sie, wenn nach dem Anfang noch Alltägliches kommt, mindestens drei Übertreibungen sich steigern, der Höhepunkt ganz
+unmöglich ist, die Erzählerin oder der Erzähler trotzdem zu spät ankommt und alles als wahr beteuert.
 
 ## Gehört nicht dazu
 

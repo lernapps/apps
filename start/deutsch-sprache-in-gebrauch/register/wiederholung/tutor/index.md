@@ -53,8 +53,8 @@ Standardsprache, „Pflanzen betreiben Photosynthese“ ist Bildungssprache.
 **Gesprochene und geschriebene Sprache:** Ich kann Merkmale gesprochener und geschriebener Sprache unterscheiden. „Na ja, also …“ hört man beim Reden, ganze
 Sätze liest man eher.
 
-Kurztest: Welcher Satz passt in ein Sachbuch?
-- „Bienen sammeln Nektar und bestäuben dabei Blüten.“ ✓: Klar, genau und für alle lesbar.
-- „Bienen, die sind voll fleißig, ey.“: Das klingt nach Reden in der Gruppe.
-- „Na, die Biene halt, du weißt schon.“: Das sagt man im Gespräch, nicht im Sachbuch.
-- „Boah, Bienen, mega!“: Das ist ein Ausruf in der Gruppe.
+Kurztest: Der gesprochene Satz „Also die Bienen, die holen da halt Nektar, ne?“ soll in ein Sachbuch. Welche Fassung gelingt?
+- „Die Bienen, die holen sich da den Nektar.“: Der doppelte Anlauf und „da“ klingen noch nach Reden.
+- „Bienen holen sich Nektar und so Zeug.“: „und so Zeug“ ist ungenau und klingt nach Gespräch.
+- „Die Bienen sammeln da halt fleißig Nektar.“: „sammeln“ ist genauer, aber „da halt“ ist geblieben.
+- „Bienen sammeln in den Blüten den Nektar.“ ✓: Ganzer, genauer Satz ohne Füllwörter.

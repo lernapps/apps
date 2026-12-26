@@ -26,11 +26,11 @@ Hilf dem Kind, die Probe selbst zu machen (Spur lesen, Wort laut sprechen), stat
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=endung-raten`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=film-team`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/herkunft/fremdwoerter-erkennen/?via=tutor#endung-raten`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/herkunft/fremdwoerter-erkennen/?via=tutor#film-team`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -47,34 +47,42 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Endung, Schreibung, Aussprache und Betonung zeigen, ob ein Wort noch fremd ist.
 
-### Das Ende verrät etwas
+Auf der letzten Seite hast du gefragt, ob man einem Wort seine fremde Herkunft noch anmerkt. Jetzt prüfst du das selbst.
+Das hilft dir, wenn du ein Wort vorliest oder schreibst und es anders klingt, als es aussieht, etwa auf einer
+Einladung oder im Referat.
 
-Schau und hör genau hin:
+### Film und Team
 
-- Aufgabe `endung-raten` (unten)
+„**Film**“ und „**Team**“ kamen beide aus dem Englischen. Sprich beide laut und schau, wie sie geschrieben sind.
 
-### Woran du es merkst
+- Aufgabe `film-team` (unten)
 
-- **Anglizismus**: Ein Anglizismus ist ein Wort aus dem Englischen. Er kann ein Lehnwort sein („Streik“) oder ein Fremdwort („Team“).
+### Vier Stellen zum Prüfen
 
-Vier Stellen zum Prüfen:
+Nicht die Sprache, aus der ein Wort kam, macht es fremd, sondern eine **Stelle**, die nicht zu den deutschen
+Gewohnheiten passt. Such sie an vier Orten: Ende, Schreibung, Aussprache, Betonung. Bei „Team“ ist es die
+Aussprache: „ea“ klingt wie ein langes „i“.
+
+Wo sich ein Wort verraten kann:
 - Prüfe | Fremd klingt oder aussieht
-- Endung | „-tion“, „-ität“, „-eur“
+- Endung | „-tion“, „-ität“, „-eur“, „-ieren“
 - Schreibung | „eau“, „th“, „sh“
-- Aussprache | Buchstabe klingt anders als gewohnt („ea“ wie „i“)
+- Aussprache | ein Buchstabe klingt anders als gewohnt
 - Betonung | auf der letzten Silbe (Büro, Nation)
 
-**Merke: Merke: Ein Merkmal ist ein Hinweis, kein Beweis**
+- **Anglizismus**: Ein Wort aus dem Englischen. Es kann ein Lehnwort sein („Streik“) oder ein Fremdwort („Team“).
 
-Sieh dir „Büro“ an: Das „ü“ sieht deutsch aus. Trotzdem ist „Büro“ ein Fremdwort, denn die Betonung liegt
-am Ende, wie im Französischen („bureau“). Auch die Mehrzahl täuscht: „die Computer“ sieht deutsch aus.
-Prüfe deshalb alle vier Stellen, nicht nur eine.
+Ein Wort kann sich an mehreren Stellen zeigen, oder nur an einer. Bei „Büro“ sieht das „ü“ deutsch aus, erst die
+Betonung am Ende verrät das französische „bureau“. Umgekehrt trägt „buchstabieren“ die fremde Endung „-ieren“
+an einem deutschen Stamm, „Buchstabe“.
 
-Es gibt auch den anderen Fall: „buchstabieren“ hat eine fremde Endung an einem deutschen Stamm.
+**Merke: Ein Merkmal ist ein Hinweis, kein Beweis. Prüf alle vier Stellen.**
 
 ### Übung
 
-- Aufgabe `merkmal-zuordnen` (unten)
+- Aufgabe `merkmale-mehrfach` (unten)
+
+- Aufgabe `stelle-erklaeren` (unten)
 
 - Aufgabe `noch-fremd` (unten)
 
@@ -82,31 +90,44 @@ Es gibt auch den anderen Fall: „buchstabieren“ hat eine fremde Endung an ein
 
 - Aufgabe `anglizismen-satz` (unten)
 
-### Deine Wörter
+### Toms Rotstift
 
-- Aufgabe `anglizismen-finden` (unten)
+- Aufgabe `plakat-tom` (unten)
 
-### Aufgabe endung-raten
+### Aufgabe film-team
 
-- Aufgabe: Welches Wort zeigt an seiner Endung, dass es aus einer fremden Sprache kommt?
+- Aufgabe: Welches der beiden verrät seine Herkunft noch, und woran?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Freiheit – „-heit“ ist eine deutsche Endung: frei + heit.
-  - ✗ Wohnung – „-ung“ ist eine deutsche Endung: wohnen + ung.
-  - ✓ Station – Die Endung „-tion“ kommt aus dem Lateinischen.
-  - ✗ Lehrling – „-ling“ ist eine deutsche Endung: lehren + ling.
-- Lösung: Station
-- Erklärung: „-tion“ ist eine fremde Endung. Das ist ein Merkmal, an dem du Fremdwörter erkennst.
-- Link: [../?via=tutor#endung-raten](../?via=tutor#endung-raten)
+  - ✗ „Film“, weil es auf zwei Mitlaute endet, die man beide hört. – Das ist im Deutschen üblich: „Helm“.
+  - ✓ „Team“, weil man das „ea“ wie ein langes „i“ spricht. – So spricht man „ea“ im Deutschen nicht.
+  - ✗ Beide, weil jedes Wort aus dem Englischen fremd bleibt. – „Film“ spricht und schreibt man ganz deutsch.
+  - ✗ Keines, weil beide kurz sind und nur eine Silbe haben. – Kurz kann fremd sein.
+- Lösung: „Team“, weil man das „ea“ wie ein langes „i“ spricht.
+- Erklärung: Gleiche Herkunft, verschiedenes Ergebnis.
+- Link: [../?via=tutor#film-team](../?via=tutor#film-team)
 
-### Aufgabe merkmal-zuordnen
+### Aufgabe merkmale-mehrfach
 
-- Aufgabe: Welche Prüfstelle verrät am deutlichsten, dass das Wort fremd ist?
+- Aufgabe: Ein Wort kann sich an mehreren Stellen zeigen. Wo verrät sich „Qualität“?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ an der Endung – „-ität“ ist fremd.
+  - ✓ an der Betonung – Betont wird die letzte Silbe: Qua-li-TÄT.
+  - ✗ an der Schreibung mit „ä“ – „ä“ ist deutsch.
+  - ✗ an der Schreibung mit „th“ oder „sh“ – Fehlt hier.
+- Lösung: an der Endung; an der Betonung
+- Erklärung: Zwei Stellen zugleich: Endung und Betonung.
+- Tipp der App: Sprich das Wort laut und geh alle vier Stellen durch.
+- Link: [../?via=tutor#merkmale-mehrfach](../?via=tutor#merkmale-mehrfach)
+
+### Aufgabe stelle-erklaeren
+
+- Aufgabe: Wo verrät sich jedes Wort?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Qualität – Endung; Thema – Schreibung; Computer – Aussprache; Hotel – Betonung
-- Erklärung: Endung „-ität“, Schreibung „th“, „u“ wie „ju“ und „Hotel“ betont man am Ende.
-- Tipp der App: Sprich jedes Wort laut und geh die vier Stellen aus der Tabelle durch.
-- Link: [../?via=tutor#merkmal-zuordnen](../?via=tutor#merkmal-zuordnen)
+- Lösung: Station – an einer häufigen fremden Endung; Thema – an zwei Buchstaben am Anfang; Cousin – an der französischen Aussprache; Wein – gar nicht, obwohl es von außen kam
+- Erklärung: Jedes Wort anders.
+- Link: [../?via=tutor#stelle-erklaeren](../?via=tutor#stelle-erklaeren)
 
 ### Aufgabe noch-fremd
 
@@ -114,11 +135,11 @@ Es gibt auch den anderen Fall: „buchstabieren“ hat eine fremde Endung an ein
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Shampoo – „Sh“ und „oo“ sind englische Schreibung.
-  - ✗ Zucker – Sprich und schreib es: nichts Fremdes. Es kam über das Italienische und ist angepasst.
+  - ✗ Zucker – Ist angepasst.
   - ✓ Cousin – Die französische Aussprache ist geblieben.
-  - ✗ Schule – Aus lateinisch „schola“ wurde ein Wort, das ganz deutsch klingt.
+  - ✗ Schule – Klingt heute ganz deutsch.
 - Lösung: Shampoo; Cousin
-- Erklärung: Fremd bleibt ein Wort, wenn Schreibung oder Aussprache noch an die andere Sprache erinnern.
+- Erklärung: Fremd bleibt, was noch fremd klingt oder aussieht.
 - Link: [../?via=tutor#noch-fremd](../?via=tutor#noch-fremd)
 
 ### Aufgabe handy-spur
@@ -126,10 +147,10 @@ Es gibt auch den anderen Fall: „buchstabieren“ hat eine fremde Endung an ein
 - Aufgabe: Die Spur sagt: „Das Wort Handy ist nur im Deutschen üblich. Auf Englisch heißt das Telefon ‚mobile phone‘.“ Was heißt das für das Merkmal „sieht englisch aus“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es ist ein sicherer Beweis: Jedes Wort, das englisch aussieht, wird auch in England genau so benutzt. – Lies die Spur noch einmal: Wie nennen Engländer das Telefon?
+  - ✗ Es beweist, dass Engländer das Wort genau so benutzen wie wir. – Lies die Spur noch einmal: Wie nennen Engländer das Telefon?
   - ✓ Es täuscht ein bisschen: Englisch aussehen heißt nicht, dass Engländer das Wort so benutzen. – Das Wort sieht englisch aus, wurde aber in Deutschland so verwendet.
-  - ✗ Es ist egal: „Handy“ ist ein Erbwort. – Ein Erbwort stammt von den Vorfahren des Deutschen. „Handy“ ist erst wenige Jahrzehnte alt.
-  - ✗ Es ist falsch: „Handy“ sieht ganz deutsch aus. – Sprich es: Man sagt „Händi“, das „a“ klingt englisch.
+  - ✗ Es spielt keine Rolle, weil „Handy“ längst ein altes Erbwort ist. – „Handy“ ist erst wenige Jahrzehnte alt.
+  - ✗ Es stimmt nicht, weil „Handy“ genau wie ein deutsches Wort aussieht. – Man sagt „Händi“, das klingt englisch.
 - Lösung: Es täuscht ein bisschen: Englisch aussehen heißt nicht, dass Engländer das Wort so benutzen.
 - Erklärung: Die Spur entscheidet mit.
 - Link: [../?via=tutor#handy-spur](../?via=tutor#handy-spur)
@@ -141,20 +162,21 @@ Es gibt auch den anderen Fall: „buchstabieren“ hat eine fremde Endung an ein
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Start – Man spricht es wie „Sch-tart“, ganz deutsch.
   - ✓ Training – Man spricht „Träning“, die Schreibung mit „ai“ passt nicht dazu.
-  - ✗ Film – Auch aus dem Englischen, aber heute deutsch geschrieben und gesprochen.
+  - ✗ Film – Heute deutsch geschrieben und gesprochen.
   - ✓ Party – Das „y“ und die englische Aussprache sind geblieben.
 - Lösung: Training; Party
 - Erklärung: Ein Anglizismus kann Lehnwort oder Fremdwort sein. Es kommt darauf an, ob er angepasst ist.
 - Link: [../?via=tutor#anglizismen-satz](../?via=tutor#anglizismen-satz)
 
-### Aufgabe anglizismen-finden
+### Aufgabe plakat-tom
 
-- Aufgabe: Such zwei Wörter aus dem Englischen, die du selbst benutzt. Schreib zu jedem: Ist es ein Lehnwort oder ein Fremdwort, und an welcher Stelle merkst du das? Schreib dann, ob du es in einem Brief an die Schulleitung durch ein deutsches Wort ersetzen würdest und warum.
+- Aufgabe: Für das Schulfest hängt dieses Plakat (ausgedacht) am Eingang: „Im Zelt an der **Küche** gibt es **Kekse**. Unser **Team** zeigt Bilder am **Computer**. Die Kuchen werden **halbiert**.“ Tom sagt: „Küche, Keks, Team, Computer, halbiert: alles Wörter von anderswo, also alles Fremdwörter. Streich sie!“ Aus dem Wörterbuch (DWDS): „Küche“ kommt aus spätlateinisch „coquina“, „Keks“ aus englisch „cakes“, „Team“ und „Computer“ aus dem Englischen. „halbieren“ ist aus „halb“ und „-ieren“ gebildet. Antworte Tom in vier bis fünf Sätzen: Welche Wörter sind Lehnwörter, welche Fremdwörter, und gehört „halbiert“ dazu?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Zu jedem Wort steht „Lehnwort“ oder „Fremdwort“. Quelle: [/herkunft/fremdwoerter-erkennen/#regel](../../../herkunft/fremdwoerter-erkennen/#regel)
-  - P2 (Inhalt) Zu jedem Wort steht ein Merkmal (Endung, Schreibung, Aussprache oder Betonung). Quelle: [/herkunft/fremdwoerter-erkennen/#regel](../../../herkunft/fremdwoerter-erkennen/#regel)
-  - P3 (Form) Du begründest mit „weil“, wann du das Wort ersetzt und wann nicht.
-- Musterantwort: Beispiel: „Chat“ ist ein Fremdwort, weil „ch“ wie „tsch“ klingt. „Film“ ist heute ein Lehnwort, weil Aussprache, Schreibung und Mehrzahl („die Filme“) deutsch sind. In einem Brief an die Schulleitung würde ich statt „Chat“ „Gespräch im Netz“ schreiben, weil der Brief förmlich sein soll. „Film“ behalte ich, weil es kein passenderes Wort gibt.
+  - P1 (Inhalt) „Küche“ und „Keks“ sind Lehnwörter: geholt und längst angepasst. Quelle: [/herkunft/erbwort-lehnwort-fremdwort/#regel](../../../herkunft/erbwort-lehnwort-fremdwort/#regel)
+  - P2 (Inhalt) „Team“ und „Computer“ sind Fremdwörter: Man spricht sie noch englisch („Tiem“, „Kompjuter“). Quelle: [/herkunft/fremdwoerter-erkennen/#regel](../../../herkunft/fremdwoerter-erkennen/#regel)
+  - P3 (Inhalt) „halbiert“ gehört in keine der beiden Gruppen: Es wurde nicht geholt, sondern bei uns gebildet. Nur die Endung „-ieren“ ist fremd. Quelle: [/herkunft/fremdwoerter-erkennen/#regel](../../../herkunft/fremdwoerter-erkennen/#regel)
+  - P4 (Inhalt) Ich habe Tom widersprochen: Dass ein Wort von anderswo kam, macht es noch nicht zum Fremdwort. Quelle: [/herkunft/erbwort-lehnwort-fremdwort/#regel](../../../herkunft/erbwort-lehnwort-fremdwort/#regel)
+- Musterantwort: „Tom, ‚Küche‘ und ‚Keks‘ sind Lehnwörter: Sie klingen längst deutsch. ‚Team‘ und ‚Computer‘ sind Fremdwörter, man spricht sie noch englisch. ‚halbiert‘ hat die Endung ‚-ieren‘, aber der Stamm ‚halb‘ ist deutsch: Es wurde nicht geholt, sondern bei uns gebildet, ist also weder Lehn- noch Fremdwort. Also: Von anderswo geholt heißt noch lange nicht Fremdwort, und streichen müssen wir nichts, was alle verstehen.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#anglizismen-finden](../?via=tutor#anglizismen-finden)
+- Link: [../?via=tutor#plakat-tom](../?via=tutor#plakat-tom)

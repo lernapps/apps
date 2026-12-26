@@ -47,30 +47,50 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Erweiterung, Verengung, Verbesserung, Verschlechterung, Übertragung.
 
-### Besser oder schlechter?
+Du weißt: Ein Wort kann seinen Sinn ändern. Aber „er ist anders geworden“ erklärt wenig. Wenn du jemandem sagen
+willst, warum ein alter Text komisch klingt, brauchst du genauere Fragen.
 
-Vergleichst du früher und heute, siehst du, was sich geändert hat. Dafür gibt es fünf Arten. Rate zuerst:
+### Vier Wörter, früher und heute
 
-- Aufgabe `minister-raten` (unten)
+**Beispiel: Vier Wörter**
 
-### Fünf Arten
+- **Knecht:** früher ein junger Krieger, heute jemand, der anderen dienen muss.
+- **Minister:** früher Diener, heute jemand in der Regierung.
+- **Hochzeit:** früher jedes große Fest, heute die Heirat.
+- **Maus:** ein kleines Tier, heute auch das Gerät am Computer.
 
-- **Erweiterung**: Das Wort meint heute mehr als früher. „fertig“: früher „bereit zur Fahrt“, heute bei allem, was bereit oder zu Ende ist.
+- Aufgabe `wertung-fund` (unten)
 
-- **Verengung**: Das Wort meint heute weniger als früher. „Mut“: früher jede Stimmung, heute nur Tapferkeit.
+### Drei Fragen
+
+Die vier Wörter haben sich verschieden verändert. Drei Fragen machen das sichtbar. **Erstens: Meint das Wort heute
+mehr oder weniger Dinge?** „Hochzeit“ meint weniger:
+
+- **Verengung**: Das Wort meint heute weniger als früher, wie „Hochzeit“.
+
+- **Erweiterung**: Das Wort meint heute mehr als früher, wie „fertig“: früher „bereit zur Fahrt“, heute alles, was bereit oder zu Ende ist.
 
 - Aufgabe `welche-frage` (unten)
 
-- **Verbesserung**: Das Wort klingt heute angesehener. „Minister“: früher Diener, heute Regierungsmitglied.
+**Zweitens: Klingt das Wort heute angesehener oder geringer?**
 
-- **Verschlechterung**: Das Wort klingt heute geringer. „Knecht“: früher ein junger Krieger, heute jemand, der anderen dienen muss.
+- **Verbesserung**: Das Wort klingt heute angesehener, wie „Minister“.
 
-- **Übertragung**: Wegen einer Ähnlichkeit bekommt ein Wort etwas Neues zu meinen. „Kopf“: früher „Becher“, heute das Haupt, wegen der Form.
+- **Verschlechterung**: Das Wort klingt heute geringer, wie „Knecht“.
 
-**Merke: Merke: Ein Bild geht vor**
+- Aufgabe `gemein-frage` (unten)
 
-Steckt eine Ähnlichkeit dahinter (Form, Aussehen), ist es eine Übertragung, auch wenn das Wort jetzt mehr
-Dinge meint.
+**Drittens: Steckt ein Bild dahinter?** Manchmal bekommt ein Wort einen neuen Sinn, weil etwas ähnlich aussieht:
+„Kopf“ hieß zuerst „Becher“, und der Schädel sieht ihm ähnlich.
+
+- **Übertragung**: Wegen einer Ähnlichkeit meint ein Wort etwas Neues.
+
+Die Fragen schließen sich nicht aus. „Maus“ meint heute auch ein zweites Ding, also mehr. Trotzdem nennt man es
+Übertragung, weil das Gerät wegen seiner Form an das Tier erinnert.
+
+Auch Umfang und Ansehen können zusammenkommen: Ändert sich das Ansehen, nennt man den Wandel meist danach.
+
+**Merke: Steckt ein Bild dahinter, ist es eine Übertragung, auch wenn das Wort jetzt mehr meint.**
 
 ### Übung
 
@@ -78,39 +98,52 @@ Dinge meint.
 
 - Aufgabe `steckbrief-wandel` (unten)
 
-### Dein Wandel
+### Aylins Wandposter
 
-- Aufgabe `eigener-wandel` (unten)
+- Aufgabe `poster-pruefen` (unten)
 
-### Aufgabe minister-raten
+### Aufgabe wertung-fund
 
-- Aufgabe: „Minister“ hieß früher „Diener“, heute ist es jemand in der Regierung. Wie klingt das Wort heute?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Bei welchen zwei Wörtern hat sich geändert, ob das Wort gut oder gering klingt?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ genauso wie früher – Ein Mitglied der Regierung hat ein hohes Amt, ein Diener nicht.
-  - ✓ angesehener als früher – Aus dem Diener wurde jemand mit hohem Amt.
-  - ✗ schlechter als früher – Ein hohes Amt gilt als etwas Gutes.
-  - ✗ Man kann es nicht vergleichen. – Doch: Frag, ob heute mehr oder weniger Achtung mitschwingt.
-- Lösung: angesehener als früher
-- Erklärung: Wenn ein Wort angesehener klingt als früher, nennt man das Verbesserung.
-- Link: [../?via=tutor#minister-raten](../?via=tutor#minister-raten)
+  - ✓ Knecht – Ein Krieger war angesehen, wer dienen muss, weniger.
+  - ✓ Minister – Aus dem Diener wurde jemand mit hohem Amt.
+  - ✗ Hochzeit – Feste bleiben Feste. Hier sind es nur weniger Arten von Festen.
+  - ✗ Maus – Das Tier und das Gerät klingen weder besser noch schlechter.
+- Lösung: Knecht; Minister
+- Erklärung: Nicht jeder Wandel ist gleich: Bei zwei Wörtern ändert sich die Achtung, bei den anderen etwas anderes.
+- Link: [../?via=tutor#wertung-fund](../?via=tutor#wertung-fund)
 
 ### Aufgabe welche-frage
 
-- Aufgabe: „Hochzeit“ meinte früher jedes große Fest, heute nur noch die Heirat. Welche Frage führt dich zur Art?
+- Aufgabe: „fahren“ hieß früher jedes Fortbewegen, auch zu Fuß. Heute braucht man dafür ein Fahrzeug. Welche Frage führt dich zur Art?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Meint das Wort heute mehr oder weniger Dinge als früher? – Weniger: Das ist eine Verengung.
-  - ✗ Klingt das Wort heute höflicher oder gröber als früher? – Am Ansehen hat sich hier wenig geändert.
-  - ✗ Sieht das neue Ding dem alten in der Form ähnlich? – Eine Heirat ist ein Fest, kein Bild für ein Fest.
-  - ✗ Stammt das Wort aus einer anderen Sprache? – Das fragt nach der Herkunft, nicht nach dem Wandel.
+  - ✓ Meint das Wort heute mehr oder weniger Dinge als früher? – Weniger: Zu Fuß gehört nicht mehr dazu. Das ist eine Verengung.
+  - ✗ Klingt das Wort heute angesehener oder geringer als früher? – Am Ansehen hat sich hier wenig geändert.
+  - ✗ Sieht das neue Ding dem alten in der Form ähnlich? – Ein Fahrzeug ist kein Bild für das Gehen.
+  - ✗ Stammt das Wort aus einer anderen Sprache als früher? – Das fragt nach der Herkunft, nicht nach dem Wandel.
 - Lösung: Meint das Wort heute mehr oder weniger Dinge als früher?
-- Erklärung: Verengung: heute weniger Dinge als früher.
+- Erklärung: Verengung: heute weniger Fälle als früher.
 - Link: [../?via=tutor#welche-frage](../?via=tutor#welche-frage)
+
+### Aufgabe gemein-frage
+
+- Aufgabe: „gemein“ hieß früher „allen gemeinsam“. Heute heißt es „niederträchtig“. Welche Art ist das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Erweiterung: Heute meint es mehr als früher. – Ob es mehr oder weniger Dinge sind, ist hier nicht die Hauptsache.
+  - ✗ Verengung: Heute meint es weniger als früher. – Es geht nicht um die Zahl der Dinge, sondern um das Ansehen.
+  - ✓ Verschlechterung: Das Wort klingt heute geringer. – Aus „allen gemeinsam“ wurde ein Vorwurf.
+  - ✗ Verbesserung: Das Wort klingt heute angesehener. – Heute ist es ein Vorwurf.
+- Lösung: Verschlechterung: Das Wort klingt heute geringer.
+- Erklärung: Die zweite Frage, nach dem Ansehen, führt zur Art.
+- Link: [../?via=tutor#gemein-frage](../?via=tutor#gemein-frage)
 
 ### Aufgabe art-zuordnen
 
-- Aufgabe: Welche Art des Wandels ist es?
+- Aufgabe: Welche Art des Wandels ist es? Frag jeweils zuerst, ob ein Bild dahintersteckt.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: „Schlange“: erst nur das Tier, heute auch Menschen hintereinander – Übertragung; „Sache“: erst ein Streit vor Gericht, heute jedes Ding – Erweiterung; „List“: erst Wissen, heute ein Trick zum Täuschen – Verschlechterung; „Ritter“: erst ein Reiter, später ein angesehener Mann von Adel – Verbesserung; „Leiche“: erst jeder Körper, heute nur ein toter – Verengung
 - Erklärung: Die Fragen sind: mehr oder weniger, besser oder schlechter, oder ein Bild?
@@ -194,14 +227,14 @@ Dinge meint.
   - Nr. 66: Fülle die Zeitleiste für „gemein“ aus. Das Wort „Gemeinde“ gehört dazu. heute: niederträchtig Frühere Bedeutung: von vornehmem Stand, allen gemeinsam, nur einem gehörend. Art des Wandels: Erweiterung, Verengung, Verbesserung, Verschlechterung, Übertragung. → Lösung: Frühere Bedeutung: allen gemeinsam; Art des Wandels: Verschlechterung
   - Nr. 67: Fülle die Zeitleiste für „Gefährte“ aus. Im Wort steckt „Fahrt“. heute: Begleiter und Freund Frühere Bedeutung: jemand, der auf einer Reise mitfährt, ein Wagen für die Reise, ein Gegner auf dem Weg. Art des Wandels: Erweiterung, Verengung, Verbesserung, Verschlechterung, Übertragung. → Lösung: Frühere Bedeutung: jemand, der auf einer Reise mitfährt; Art des Wandels: Erweiterung
 
-### Aufgabe eigener-wandel
+### Aufgabe poster-pruefen
 
-- Aufgabe: Die Wörter „teilen“ und „folgen“ benutzt du heute auch im Netz. Wähle eins. Schreib, was es früher und was es heute meint und welche Art des Wandels es ist. Begründe mit „weil“.
+- Aufgabe: Deine Mitschülerin Aylin macht ein Wandposter über Bedeutungswandel (ausgedacht). Darauf steht: 1. „‚Hochzeit‘ ist eine Verschlechterung: Früher hieß es jedes große Fest, heute nur noch die Heirat.“ 2. „Wer im Netz jemandem ‚folgt‘, benutzt das Wort falsch, weil man nicht hinterhergeht.“ 3. „Die ‚Maus‘ am Computer ist nur eine Erweiterung: Jetzt meint das Wort zwei Dinge.“ Schreib Aylin zu jedem Satz in ein bis zwei Sätzen, was nicht stimmt und warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du nennst, was das Wort früher meinte, und was es heute im Netz meint. Quelle: [/wandel/frueher-und-heute/#regel](../../../wandel/frueher-und-heute/#regel)
-  - P2 (Inhalt) Du nennst eine Art des Wandels aus den fünf. Quelle: [/wandel/art-des-wandels/#regel](../../../wandel/art-des-wandels/#regel)
-  - P3 (Form) Du begründest mit „weil“, woran du die Art erkennst.
-- Musterantwort: Beispiel: „folgen“ hieß zuerst, hinter jemandem herzugehen. Heute kannst du im Netz jemandem „folgen“, also seine Beiträge sehen, ohne zu gehen. Das ist eine Übertragung, weil das Bild vom Hinterhergehen auf das Netz passt. Wichtig ist, dass deine Begründung zur Art passt.
+  - P1 (Inhalt) „Hochzeit“: Es ist eine Verengung (weniger Feste als früher), das Wort klingt nicht geringer. Quelle: [/wandel/art-des-wandels/#regel](../../../wandel/art-des-wandels/#regel)
+  - P2 (Inhalt) „folgen“: Das ist nicht falsch. Es ist eine Übertragung, das Bild vom Hinterhergehen passt auf das Netz. Quelle: [/wandel/art-des-wandels/#regel](../../../wandel/art-des-wandels/#regel)
+  - P3 (Inhalt) „Maus“: Es ist eine Übertragung, weil die Form an das Tier erinnert. Das Bild geht vor. Quelle: [/wandel/art-des-wandels/#regel](../../../wandel/art-des-wandels/#regel)
+- Musterantwort: „Aylin, bei ‚Hochzeit‘ klingt nichts schlechter, es sind nur weniger Feste gemeint: eine Verengung. ‚folgen‘ ist nicht falsch, das Wort hat das Bild vom Hinterhergehen auf das Netz übertragen. Und die ‚Maus‘ ist zwar ein zweites Ding, aber sie heißt wegen ihrer Form so, also ist es eine Übertragung.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigener-wandel](../?via=tutor#eigener-wandel)
+- Link: [../?via=tutor#poster-pruefen](../?via=tutor#poster-pruefen)

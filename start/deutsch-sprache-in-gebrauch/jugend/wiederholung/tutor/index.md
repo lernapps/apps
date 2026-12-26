@@ -48,11 +48,11 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 Standardsprache und Bildungssprache.
 
 **Standardsprache und Bildungssprache:** Ich kann Standardsprache und Bildungssprache unterscheiden und die
-passende wählen. Standardsprache verstehen alle: „Es regnet.“ Bildungssprache ist genauer: „Es fallen
+passende wählen. Standardsprache verstehen alle: „Es regnet.“ Bildungssprache ist förmlicher und oft fachlicher: „Es fallen
 Niederschläge.“
 
-Kurztest: Welcher Satz ist in Standardsprache?
-- „Ich habe die Hausaufgabe nicht verstanden.“ ✓: Klare Wörter, die alle verstehen.
-- „Ich check die HA null.“: Das ist eine lockere Gruppensprache.
-- „Die Aufgabenstellung entzog sich meinem Verständnis.“: Das ist sehr förmliche Bildungssprache.
-- „Niederschlag ist zu verzeichnen.“: Das ist sehr förmliche Bildungssprache.
+Kurztest: Ein Kind, das noch Deutsch lernt, fragt, warum die Pflanze am Fenster steht. Welche Antwort passt und ist vollständig?
+- „Die Pflanze steht da halt wegen dem Licht und so.“: „halt“ und „und so“ lassen offen, was gemeint ist.
+- „Zur Photosynthese benötigt die Pflanze viel Licht.“: Das ist Bildungssprache: Das Kind kennt „Photosynthese“ noch nicht.
+- „Die Pflanze steht am Fenster, weil sie Licht braucht.“ ✓: Alle verstehen die Wörter, und der Grund steht da.
+- „Die Pflanze steht am Fenster, so wie viele Pflanzen.“: Verständlich, aber der Grund fehlt.

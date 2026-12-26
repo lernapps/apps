@@ -47,7 +47,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Komma bei Einschüben“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du hier: Attribute“
 - „Ein Einschub zwischen zwei Kommas“
 - „Nämlich, vor allem, zum Beispiel“
 - „Titel, Namen und Text prüfen“
@@ -55,7 +55,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Komma bei Infinitiv- und Partizipgruppen“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du hier: Gruppen erkennen“
 - „Wann das Komma Pflicht ist“
 - „Komma frei oder gar keines“
 - „Komma bei Partizipgruppen“
@@ -64,19 +64,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Großschreibung von Nominalisierungen“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du hier: Artikelprobe“
 - „Signalwörter vor dem Wort“
 - „Wo du klein bleibst“
-- „Einen Text prüfen“
+- „Groß oder klein im ganzen Text“
 
 ### Kapitel „Getrennt oder zusammen“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du hier: Zusammensetzungen“
 - „Verb und Verb, Verbzusatz und Verb“
 - „Nomen und Verb“
 - „Adjektiv und Verb“
-- „Einen Text prüfen“
+- „Getrennt oder zusammen im ganzen Text“
 
 ### Kapitel „Fremdwörter schreiben“
 
@@ -84,12 +84,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier: nachschlagen“
 - „Das brauchst du hier: Fremdwörter erkennen“
 - „Fremde Bausteine“ · Aufgaben A1, A2
-- „Varianten und Nachschlagen“ · Aufgaben A3, A4
-- „Einen Text prüfen“ · nicht abgefragt
+- „Varianten und Nachschlagen“ · nicht abgefragt
+- „Fremdwörter im ganzen Text“ · nicht abgefragt
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe bausteine-wahl der Seite „Fremde Bausteine“
 - A2: Aufgabe bausteine-wahl der Seite „Fremde Bausteine“
-- A3: Aufgabe varianten-wahl der Seite „Varianten und Nachschlagen“
-- A4: Aufgabe varianten-wahl der Seite „Varianten und Nachschlagen“
