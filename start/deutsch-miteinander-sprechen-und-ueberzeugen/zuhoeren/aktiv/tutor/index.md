@@ -41,36 +41,42 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Aktiv zuhören“
 
-Nachfragen und das Gehörte in eigenen Worten wiedergeben.
+An zwei Antworten merken, was richtiges Zuhören ausmacht, und Gehörtes wiedergeben und nachfragen.
 
-### Wer hört zu?
+Selbst wenn alle sich melden und keiner dazwischenruft, kann ein Gespräch schiefgehen: Du erzählst, dass du heute
+nicht zum Fußball kommst, und morgen heißt es, du hättest keine Lust. Wer richtig zuhört, merkt so einen Irrtum
+sofort.
 
-- Aufgabe `az-szene` (unten)
+### Zwei Antworten
 
-### So hörst du zu
-
-Wer zuhört, baut den Baustein des anderen in eigenen Worten nach. Dann merkt man, ob alles richtig angekommen ist.
-
-Zeichen des aktiven Zuhörens:
-- Du tust | Es zeigt
-- Ansehen und nicken | Ich bin bei dir.
-- Ausreden lassen | Dein Gedanke ist mir wichtig.
-- Gezielt nachfragen | Ich will es genau wissen.
-- In eigenen Worten wiedergeben | Prüf, ob ich dich richtig verstanden habe.
-
-- **Wiedergabe**: Das Gehörte in eigenen Worten sagen, zum Beispiel „Du meinst also, dass …“, ohne etwas wegzulassen oder dazuzuerfinden.
-
-**Beispiel: Gut und nicht gut**
+**Beispiel: Ida sagt ab (ausgedacht)**
 
 Ida: „Ich komme nicht zum Fußball, weil ich meine Schuhe vergessen habe.“
 
-**Gut:** „Du spielst also nicht mit, weil dir die Schuhe fehlen?“
+Tim: „Schade, dass du keine Lust hast.“
 
-**Nicht gut:** „Du hast also keine Lust.“ Das hat Ida nie gesagt.
+Ben: „Du spielst nicht mit, weil dir die Schuhe fehlen? Ich habe ein zweites Paar dabei.“
 
-**Gute Nachfrage:** „Welche Schuhe brauchst du denn?“ **Keine:** „Warum bist du immer so vergesslich?“
+- Aufgabe `az-fund` (unten)
 
-### Übungen
+### Wiedergeben und nachfragen
+
+Ben tut, was man **aktives Zuhören** nennt. Er gibt wieder, was er gehört hat, und zwar so, dass Ida „Ja,
+genau“ oder „Nein, so war das nicht“ sagen kann. Tim erfindet etwas dazu. Auch Weglassen ist ein Fehler:
+Sagt jemand „Ich komme nur, wenn ich vorher mit den Hausaufgaben fertig bin“, gehört das „nur wenn“ unbedingt
+in die Wiedergabe.
+
+Ist etwas offen, hilft eine **Nachfrage**, die an das Gesagte anschließt, etwa „Welche Schuhe brauchst du?“.
+„Warum bist du immer so vergesslich?“ ist keine, sie greift an. Zuhören sieht man auch: Du schaust die Person
+an, nickst und lässt sie ausreden. Ein „Mhm“ ohne Inhalt beweist noch nichts.
+
+**Merke: Sag in eigenen Worten, was du gehört hast, und frag nach, was noch fehlt.**
+
+- **Wiedergabe**: Das Gehörte in eigenen Worten sagen, ohne etwas Wichtiges wegzulassen oder dazuzuerfinden.
+
+### Zuhören erkennen und anwenden
+
+- Aufgabe `az-szene` (unten)
 
 - Aufgabe `az-wiedergabe` (unten)
 
@@ -78,9 +84,21 @@ Ida: „Ich komme nicht zum Fußball, weil ich meine Schuhe vergessen habe.“
 
 - Aufgabe `az-zeichen` (unten)
 
-- Aufgabe `az-eigene` (unten)
+### Aylins Nachricht
 
-Als Nächstes hältst du das Gehörte schriftlich fest.
+- Aufgabe `az-aylin` (unten)
+
+### Aufgabe az-fund
+
+- Aufgabe: Ben konnte Ida helfen, Tim nicht. Woran liegt das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ben hat zuerst mit eigenen Worten wiederholt, was Ida gesagt hat. – So hat er den echten Grund, die Schuhe, behalten, und Ida hätte ihn verbessern können.
+  - ✗ Ben hat freundlicher und mit weniger Vorwurf gesprochen. – Freundlich war Tim auch. Er hat aber etwas ganz anderes verstanden.
+  - ✗ Ben kennt Ida länger und weiß mehr über ihre Sachen. – Davon steht nirgends etwas. Ben nutzt nur, was Ida gerade gesagt hat.
+- Lösung: Ben hat zuerst mit eigenen Worten wiederholt, was Ida gesagt hat.
+- Erklärung: Wer das Gehörte wiedergibt, zeigt, was er verstanden hat, und kann Fehler sofort entdecken.
+- Link: [../?via=tutor#az-fund](../?via=tutor#az-fund)
 
 ### Aufgabe az-szene
 
@@ -134,14 +152,15 @@ Als Nächstes hältst du das Gehörte schriftlich fest.
 - Erklärung: Zuhören heißt, beim Gesagten zu bleiben.
 - Link: [../?via=tutor#az-zeichen](../?via=tutor#az-zeichen)
 
-### Aufgabe az-eigene
+### Aufgabe az-aylin
 
-- Aufgabe: Jon sagt: „Ich will nicht, dass wir immer dasselbe spielen. Ich kenne das Spiel schon, und beim letzten Mal hat keiner auf meine Idee gehört.“ Gib Jon in eigenen Worten wieder und frage einmal nach. Sag es laut oder schreib es auf.
+- Aufgabe: Du machst mit Aylin ein Plakat. Sie schreibt dir (ausgedacht): „Ich weiß nicht, ob ich das mit dem Plakat noch schaffe. Am Mittwoch muss ich auf meinen Bruder aufpassen, und beim letzten Treffen haben wir nur über die Überschrift geredet. Wenn wir uns am Dienstag treffen, mache ich die Bilder.“ Dein Freund Jon liest mit und rät: „Antworte: Also bist du raus.“ Schreib deine Antwort an Aylin: eine Wiedergabe und eine Nachfrage. Erklär Jon dann in einem Satz, was an seinem Vorschlag falsch ist.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Meine Wiedergabe nennt beide Gründe, ohne etwas dazuzuerfinden. Quelle: [/zuhoeren/aktiv/#regel](../../../zuhoeren/aktiv/#regel)
-  - P2 (Inhalt) Meine Nachfrage bezieht sich auf etwas, das Jon gesagt hat. Quelle: [/zuhoeren/aktiv/#regel](../../../zuhoeren/aktiv/#regel)
-  - P3 (Form) Ich habe eigene Worte benutzt und in ganzen Sätzen gesprochen oder geschrieben.
-- Musterantwort: „Du hast keine Lust mehr auf dasselbe Spiel, und du hast das Gefühl, dass deine Idee beim letzten Mal untergegangen ist. Was für ein Spiel hattest du vorgeschlagen?“
+  - P1 (Inhalt) Meine Wiedergabe nennt beide Sorgen: am Mittwoch der Bruder, beim letzten Mal nur die Überschrift. Quelle: [/zuhoeren/aktiv/#regel](../../../zuhoeren/aktiv/#regel)
+  - P2 (Inhalt) Sie enthält die Bedingung mit Angebot: Treffen wir uns am Dienstag, macht Aylin die Bilder. Quelle: [/zuhoeren/aktiv/#regel](../../../zuhoeren/aktiv/#regel)
+  - P3 (Inhalt) Meine Nachfrage will etwas wissen, was offen ist, etwa die Uhrzeit am Dienstag oder was noch fehlt. Quelle: [/zuhoeren/aktiv/#regel](../../../zuhoeren/aktiv/#regel)
+  - P4 (Inhalt) „Also bist du raus“ erfindet etwas: Aylin sagt nicht ab, sie macht ein Angebot. Quelle: [/zuhoeren/aktiv/#regel](../../../zuhoeren/aktiv/#regel)
+- Musterantwort: „Du weißt nicht, ob du es schaffst, weil du am Mittwoch auf deinen Bruder aufpasst und wir beim letzten Mal nur über die Überschrift geredet haben. Aber wenn wir uns am Dienstag treffen, machst du die Bilder, richtig? Wann am Dienstag hast du Zeit?“ „Jon, Aylin hat gar nicht abgesagt. Sie bietet an, die Bilder zu machen.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#az-eigene](../?via=tutor#az-eigene)
+- Link: [../?via=tutor#az-aylin](../?via=tutor#az-aylin)

@@ -41,61 +41,72 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Gesprächsregeln“
 
-Gesprächsregeln nennen, erklären, warum sie helfen, und Regelbrüche in Gesprächen finden.
+An einem Klassenrat ohne Ergebnis merken, was Gesprächsregeln retten, und Regelbrüche finden.
 
-### Was geht hier schief?
+Bald entscheidet deine Klasse wieder etwas: Wohin geht der Ausflug? Wer gießt die Pflanzen? Wenn du weißt, woran
+Gespräche scheitern, kannst du dafür sorgen, dass dein Vorschlag überhaupt gehört wird.
 
-- Aufgabe `gr-start` (unten)
+### Zehn Minuten, kein Ergebnis
 
-### Sechs Regeln
+**Beispiel: Klassenrat (ausgedacht)**
 
-Ein Gespräch ist wie ein gemeinsamer Bau. Jeder Beitrag kommt nacheinander dazu und soll zum vorigen passen. Dabei helfen Regeln.
+Frau Kern: „Wohin soll der Ausflug gehen?“
 
-Gesprächsregeln und was ohne sie passiert:
-- Regel | Ohne sie
-- Andere ausreden lassen | Ein Gedanke bleibt halb fertig.
-- Sich melden und warten | Nur die Lautesten kommen dran.
-- Beim Thema bleiben | Am Ende ist nichts entschieden.
-- An das Gesagte anknüpfen | Alle reden aneinander vorbei.
-- Niemanden auslachen | Keiner traut sich mehr.
-- Freundlich bleiben | Man streitet über den Ton statt über die Sache.
+Noor: „Zur Burg, weil man von oben weit sehen kann und –“
 
-**Beispiel: Anknüpfen**
+Jon: „Zoo!“
 
-Mats: „Ich bin für einen Kaktus, weil er wenig Wasser braucht.“
+Emil: „Burg ist doch Babykram.“
 
-**So knüpft Gesa an:** „Stimmt, das ist praktisch. Ein Farn sieht aber gemütlicher aus.“
+Mira: „Habt ihr gesehen? Ich habe neue Turnschuhe!“
 
-**So nicht:** „Farn!“ Hier geht Gesa gar nicht auf Mats ein.
+(Kurz ist es still. Noor holt gerade Luft.)
 
-**Merke: Leicht verwechselt**
+Jon: „Zoo!“
 
-„Ausreden lassen“ heißt: Ich unterbreche nicht, wenn jemand mitten im Satz ist. „Sich melden“ heißt: Ich
-warte, bis ich das Wort bekomme, auch wenn gerade niemand redet.
+- Aufgabe `gr-verloren` (unten)
 
-### Übungen
+### Jede Regel rettet etwas
+
+Sieh nach, wodurch etwas verloren ging. Jon redet mitten in Noors Satz: **Andere ausreden lassen** rettet den
+Gedanken dessen, der gerade spricht. **Sich melden und warten** schützt die anderen, die noch nicht dran waren:
+Wer einfach losruft, nimmt ihnen den Platz, auch wenn gerade niemand redet. Mira erzählt von Schuhen: **Beim
+Thema bleiben** sorgt dafür, dass am Ende etwas entschieden ist. Jon wiederholt nur „Zoo!“. **An das Gesagte
+anknüpfen** heißt, erst aufzugreifen, was jemand gesagt hat, und dann Eigenes dazuzutun, zum Beispiel: „Weit
+sehen ist toll, aber im Zoo sieht man Tiere aus der Nähe.“
+
+Emil nennt die Burg Babykram. Wer so abgestempelt wird, sagt beim nächsten Mal lieber nichts. Darum gilt
+**freundlich bleiben**, damit ihr über die Sache streitet und nicht über den Ton. Besonders gilt **niemanden
+auslachen**: Das ist die verletzendste Art, unfreundlich zu sein.
+
+Manchmal passen zwei Regeln zu einem Fehler. Dann zählt jede von beiden.
+
+**Merke: Frag bei jedem Fehler im Gespräch, was dabei verloren geht. Die passende Regel rettet genau das.**
+
+### Regeln anwenden
 
 - Aufgabe `gr-szene` (unten)
 
-- Aufgabe `gr-folgen` (unten)
+- Aufgabe `gr-warum` (unten)
 
 - Aufgabe `gr-anknuepfen` (unten)
 
-- Aufgabe `gr-umschreiben` (unten)
+### Ayla war krank
 
-Als Nächstes übst du, richtig zuzuhören.
+- Aufgabe `gr-brief` (unten)
 
-### Aufgabe gr-start
+### Aufgabe gr-verloren
 
-- Aufgabe: Im Klassenrat reden fünf Kinder gleichzeitig über den Ausflug. Nach zehn Minuten ist noch nichts entschieden. Was fehlt?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Am Ende steht nichts fest. Was ist unterwegs verloren gegangen?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eine Regel, wer wann spricht und dass alle zuhören. – Wenn nur einer spricht und die anderen zuhören, kann man aufeinander antworten.
-  - ✗ Alle sollten noch lauter reden, damit man sie hört. – Lauter werden hilft niemandem. Wenn alle laut sind, versteht man noch weniger.
-  - ✗ Ein Thema mit weniger Möglichkeiten zum Streiten. – Das Thema ist nicht das Problem. Auch ein einfaches Thema geht so unter.
-- Lösung: Eine Regel, wer wann spricht und dass alle zuhören.
-- Erklärung: Gesprächsregeln sorgen dafür, dass jeder Gedanke gehört wird.
-- Link: [../?via=tutor#gr-start](../?via=tutor#gr-start)
+  - ✓ Ein Teil von Noors Grund, warum es die Burg sein soll. – Jon ruft dazwischen, und Noors Satz bleibt mittendrin stehen.
+  - ✓ Eine Antwort auf Noors Gedanken, die weiterführt. – Jon ruft nur „Zoo!“, Emil macht die Burg schlecht, Mira redet von Schuhen.
+  - ✗ Jons Wunsch, dass es in den Zoo gehen soll. – Den hat die Klasse sogar zweimal gehört. Verloren ging er nicht.
+  - ✗ Die Frage, die Frau Kern am Anfang gestellt hat. – Noor und Jon antworten darauf, die Frage ist angekommen.
+- Lösung: Ein Teil von Noors Grund, warum es die Burg sein soll.; Eine Antwort auf Noors Gedanken, die weiterführt.
+- Erklärung: Nicht zu wenige Ideen waren das Problem. Sie sind nur nicht aufeinander getroffen.
+- Link: [../?via=tutor#gr-verloren](../?via=tutor#gr-verloren)
 
 ### Aufgabe gr-szene
 
@@ -107,20 +118,24 @@ Als Nächstes übst du, richtig zuzuhören.
   - F2: Die richtige Stelle gefunden, aber die Regel verwechselt, zum Beispiel „Melden“ statt „Ausreden lassen“.
 - Link zu Nummer n: `../?gr-szene=n&via=tutor#gr-szene`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Die Klasse wählt ein Lied: Wo wird eine Gesprächsregel verletzt? - Mats: „Ich bin für das Lied vom Meer, weil es leicht zu singen ist.“ - Gesa: „Ich will das Lied vom Zirkus.“ - Lehrerin Roth: „Was sagst du zu Mats' Grund?“ - Gesa: „Das Zirkuslied ist auch leicht, und es hat eine lustige Strophe.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Gesa: „Ich will das Lied vom Zirkus.“ (An das Gesagte anknüpfen)
+  - Nr. 1: Die Klasse wählt ein Lied: Wo wird eine Gesprächsregel verletzt? - Mats: „Ich bin für das Lied vom Meer, weil es leicht zu singen ist.“ - Gesa: „Ich will das Lied vom Zirkus.“ - Frau Roth: „Wer möchte noch etwas sagen?“ - Gesa: „Das Zirkuslied ist auch leicht, und es hat eine lustige Strophe.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Gesa: „Ich will das Lied vom Zirkus.“ (An das Gesagte anknüpfen)
   - Nr. 2: Die Klasse plant den Wandertag: Wo wird eine Gesprächsregel verletzt? - Jon: „Ich schlage vor, wir wandern zur Burg.“ - Lea: „Übrigens, hast du mein neues Fahrrad gesehen? Es ist grün.“ - Noor: „Zur Burg sind es sechs Kilometer. Schaffen wir das?“ - Jon: „Wenn wir um acht losgehen, sind wir mittags da.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Lea: „Übrigens, hast du mein neues Fahrrad gesehen? Es ist grün.“ (Beim Thema bleiben)
-  - Nr. 3: Gespräch über das Sportfest: Wo wird eine Gesprächsregel verletzt? - Lehrer Aziz: „Wer möchte beim Sackhüpfen mitmachen?“ - Tim: „Ich würde gern, aber ich hüpfe noch nicht so gut.“ - Aylin: „Wir können zusammen üben.“ - Paul: „Haha, Tim hüpft wie ein nasser Sack!“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Paul: „Haha, Tim hüpft wie ein nasser Sack!“ (Niemanden auslachen)
+  - Nr. 3: Gespräch über das Sportfest: Wo wird eine Gesprächsregel verletzt? - Herr Aziz: „Wer möchte beim Sackhüpfen mitmachen?“ - Tim: „Ich würde gern, aber ich hüpfe noch nicht so gut.“ - Aylin: „Wir können zusammen üben.“ - Paul: „Haha, Tim hüpft wie ein nasser Sack!“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Paul: „Haha, Tim hüpft wie ein nasser Sack!“ (Niemanden auslachen)
   - Nr. 4: Partnerarbeit: Wo wird eine Gesprächsregel verletzt? - Emil: „Das ist die dümmste Idee, die ich je gehört habe.“ - Sina: „Dann sag, wie du es machen würdest.“ - Emil: „Ich würde das Plakat zuerst gliedern.“ - Sina: „Gut, dann fangen wir damit an.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Emil: „Das ist die dümmste Idee, die ich je gehört habe.“ (Freundlich bleiben)
-  - Nr. 5: Klassengespräch: Wo wird eine Gesprächsregel verletzt? - Frau Kern: „Was wünscht ihr euch für den Pausenhof? Erst Ida.“ - Ida: „Ich wünsche mir eine Bank im Schatten.“ - Ben: „TORE! Wir brauchen Tore! Ich rufe das jetzt, sonst komme ich nie dran!“ - Frau Kern: „Ben, du kommst gleich dran.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Ben: „TORE! Wir brauchen Tore! Ich rufe das jetzt, sonst komme ich nie dran!“ (Sich melden und warten)
-  - Nr. 6: Klassenrat: Wo wird eine Gesprächsregel verletzt? - Ida: „Ich finde, ein Aquarium wäre toll, weil man dabei ruhig wird.“ - Ben: „Stimmt. Und wer füttert die Fische in den Ferien? Das sollten wir klären, weil –“ - Mira: „Ich finde, wir nehmen Guppys, die sind bunt!“ - Frau Kern: „Halt, Ben war noch nicht fertig.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Mira: „Ich finde, wir nehmen Guppys, die sind bunt!“ (Andere ausreden lassen)
+  - Nr. 5: Klassengespräch: Wo wird eine Gesprächsregel verletzt? - Frau Kern: „Was wünscht ihr euch für den Pausenhof? Erst Ida.“ - Ida: „Ich wünsche mir eine Bank im Schatten.“ - Ben: „Tore! Wir brauchen Tore!“ - Frau Kern: „Ida, wo soll die Bank stehen?“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Ben: „Tore! Wir brauchen Tore!“ (Sich melden und warten)
+  - Nr. 6: Klassenrat: Wo wird eine Gesprächsregel verletzt? - Ida: „Ich finde, ein Aquarium wäre toll, weil man dabei ruhig wird.“ - Ben: „Stimmt. Und wer füttert die Fische in den Ferien? Das sollten wir klären, weil –“ - Mira: „Ich finde, wir nehmen Guppys, die sind bunt!“ - Ida: „Meine Tante könnte die Fische in den Ferien füttern.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Mira: „Ich finde, wir nehmen Guppys, die sind bunt!“ (Andere ausreden lassen)
 
-### Aufgabe gr-folgen
+### Aufgabe gr-warum
 
-- Aufgabe: Was passiert, wenn jemand so handelt? Ordne die Folge zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Paul kichert, als Tim von seiner Angst beim Schwimmen erzählt. – Ein Kind erzählt beim nächsten Mal nichts mehr.; Lea erzählt beim Thema Wandertag von ihrem Fahrrad. – Die Klasse entscheidet in dieser Stunde nichts.; Jon ruft seine Idee dazwischen, obwohl er nicht dran ist. – Leisere kommen gar nicht zu Wort.; Mira fängt an zu reden, während Ben noch seinen Grund erklärt. – Ein Gedanke bleibt halb fertig.; Gesa sagt nur ihre eigene Idee und geht auf niemanden ein. – Alle reden aneinander vorbei.; Emil nennt Sinas Vorschlag dumm. – Man streitet über den Ton statt über die Sache.
-- Erklärung: Zu jeder Regel gehört eine Folge. Wer die Folge kennt, weiß auch, warum die Regel gut ist.
-- Link: [../?via=tutor#gr-folgen](../?via=tutor#gr-folgen)
+- Aufgabe: Lea meint: „Sich melden ist unnötig, wenn gerade niemand redet.“ Was spricht dagegen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Wer langsamer nachdenkt, kommt nie dran, weil andere sofort losreden. – Die Regel hält den Platz frei für die, die noch nicht so weit sind.
+  - ✗ Wer ohne Meldung redet, spricht fast immer über etwas anderes. – Man kann ohne Meldung genau beim Thema sein. Darum geht es bei dieser Regel nicht.
+  - ✗ Ohne Meldung versteht man die einzelnen Wörter nicht mehr. – Wenn nur einer spricht, versteht man ihn auch ohne Meldung.
+- Lösung: Wer langsamer nachdenkt, kommt nie dran, weil andere sofort losreden.
+- Erklärung: Sich melden regelt, wer als Nächstes darf, nicht nur, dass nacheinander geredet wird.
+- Link: [../?via=tutor#gr-warum](../?via=tutor#gr-warum)
 
 ### Aufgabe gr-anknuepfen
 
@@ -128,21 +143,21 @@ Als Nächstes übst du, richtig zuzuhören.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ich war gestern beim Zahnarzt, der hatte auch Comics. – Das greift ein Wort auf, führt aber vom Vorschlag weg.
-  - ✓ Neue Comics locken. Aber wann haben wir dafür Zeit? – Er nimmt Sinas Grund auf und bringt eine neue Frage zum Thema.
+  - ✓ Neue Comics locken. Aber wann haben wir dafür Zeit? – Die Antwort nimmt Sinas Grund auf und bringt eine neue Frage zum Thema.
   - ✗ Die Bücherei ist doch immer offen, ich finde das gut. – Der Satz lobt nur und antwortet nicht auf Sinas Grund.
 - Lösung: Neue Comics locken. Aber wann haben wir dafür Zeit?
 - Erklärung: Anknüpfen heißt, den Gedanken des anderen aufzunehmen und weiterzuführen.
 - Link: [../?via=tutor#gr-anknuepfen](../?via=tutor#gr-anknuepfen)
 
-### Aufgabe gr-umschreiben
+### Aufgabe gr-brief
 
-- Aufgabe: Schreib diese Szene so um, dass sie gelingt, oder sprich sie mit jemandem. Jon: „Wir spielen Völkerball.“ Aylin: „Immer bestimmst du alles!“ Jon: „Dann spiel halt allein.“
+- Aufgabe: Ayla war krank und fragt dich: „Warum steht für die Klassenparty wieder nichts fest?“ So lief das Gespräch (ausgedacht): Herr Aziz: „Was wünscht ihr euch für die Klassenparty?“ Sina: „Ich fände ein Quiz gut, weil da auch mitmachen kann, wer nicht tanzt. Man könnte –“ Ben: „MUSIK! Wir brauchen Musik!“ Mats: „Quiz ist was für Streber.“ Emil: „Moment. Sina, meinst du ein Quiz mit zwei Mannschaften?“ Gesa: „Übrigens, wer hat mein Mäppchen?“ Schreib Ayla in vier oder fünf Sätzen: drei Stellen, an denen etwas schiefging, und was dadurch jeweils verloren ging. Schreib dazu, was Ben hätte sagen können, um an Sina anzuknüpfen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Niemand beleidigt die Idee, sondern sagt, was daran nicht klappt. Quelle: [/gespraech/regeln/#regel](../../../gespraech/regeln/#regel)
-  - P2 (Inhalt) Jeder Satz greift etwas auf, was vorher gesagt wurde. Quelle: [/gespraech/regeln/#regel](../../../gespraech/regeln/#regel)
-  - P3 (Inhalt) Am Ende gibt es einen nächsten Schritt, dem beide zustimmen. Quelle: [/gespraech/regeln/#uebung](../../../gespraech/regeln/#uebung)
-  - P4 (Form) Meine Sätze sind vollständig und höflich.
-- Musterantwort: Jon: „Ich schlage Völkerball vor, weil viele mitspielen können.“ Aylin: „Dass viele mitspielen können, finde ich gut. Mir tun aber die harten Bälle weh. Geht auch ein weicher?“ Jon: „Gut, wir nehmen den weichen Ball. Spielst du mit?“ Aylin: „Ja, so machen wir es.“
+  - P1 (Inhalt) Ben ruft in Sinas Satz hinein: Was man beim Quiz machen könnte, bleibt ungesagt. Quelle: [/gespraech/regeln/#regel](../../../gespraech/regeln/#regel)
+  - P2 (Inhalt) Mats macht das Quiz mit „Streber“ schlecht: Sina traut sich vielleicht nicht mehr, etwas vorzuschlagen. Quelle: [/gespraech/regeln/#regel](../../../gespraech/regeln/#regel)
+  - P3 (Inhalt) Gesa fragt nach dem Mäppchen: Das gehört nicht zur Party, also kommt die Klasse der Entscheidung nicht näher. Quelle: [/gespraech/regeln/#regel](../../../gespraech/regeln/#regel)
+  - P4 (Inhalt) Was Ben sagen könnte, greift zuerst Sinas Vorschlag oder Grund auf und führt ihn dann weiter, etwa mit Musik oder einer Frage zum Quiz. Quelle: [/gespraech/regeln/#regel](../../../gespraech/regeln/#regel)
+- Musterantwort: „Liebe Ayla, Ben hat Sina unterbrochen, deshalb weiß keiner, wie ihr Quiz gehen sollte. Mats hat gesagt, Quiz sei was für Streber, und so etwas macht Mut kaputt. Dann hat Gesa nach ihrem Mäppchen gefragt, und wir waren weg von der Party. Ben hätte sagen können: ‚Dass beim Quiz auch Nichttänzer mitmachen, finde ich gut. Geht dazu noch Musik in den Pausen?‘“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#gr-umschreiben](../?via=tutor#gr-umschreiben)
+- Link: [../?via=tutor#gr-brief](../?via=tutor#gr-brief)

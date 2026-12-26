@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=sn-hoeflich`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=sn-pruefen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/stellungnahme/schreiben/?via=tutor#sn-hoeflich`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/stellungnahme/schreiben/?via=tutor#sn-pruefen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -41,17 +41,38 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Deine Stellungnahme“
 
-Eine eigene Stellungnahme schreiben und mit der Checkliste überarbeiten.
+Einen Brief prüfen, der nicht ankommt, und eine eigene Stellungnahme mit Gegengrund schreiben.
 
-### Schreiben und prüfen
+Du weißt, welche Teile eine Stellungnahme hat. Gut gebaut reicht aber noch nicht: Klingt der Text frech oder geht
+er an den Sorgen der Leser vorbei, nimmt man ihn nicht ernst. Wer ihn vorher prüft, kann das ändern.
+
+### Jons Brief
+
+Vor dem Abgeben prüfst du eine Stellungnahme mit fünf Fragen: Steht meine Meinung klar am Anfang? Hat jedes
+Argument eine Begründung und ein Beispiel? Verbinden Wörter die Teile? Fasst der Schluss zusammen oder nennt er
+einen Wunsch? Passt die Sprache zu dem, der den Text liest?
+
+**Beispiel: An die Schulleitung (ausgedacht)**
+
+„Ey, ich finde, wir brauchen neue Fahrradständer. Sonst liegen die Räder rum. Und so.“
+
+- Aufgabe `sn-pruefen` (unten)
+
+### Mit den Augen der Leserin
+
+Jons Meinung ist da, aber die Schulleiterin liest „Ey“ und „und so“ und merkt: Er hat es eilig. An eine
+Freundin schreibst du „Voll blöd!“, an die Schulleitung „Ich halte das für ein Problem.“ Frag dich: Würde ich
+das der Person so ins Gesicht sagen?
+
+Die Leserin hat auch eigene Gedanken. Vielleicht denkt sie: „Dafür ist kein Geld da.“ Ein guter Text greift
+diesen **Gegengrund** (auf der Waage: Contra) auf und antwortet: „Ich weiß, dass Ständer Geld kosten. Aber schon zwei Bügel würden
+reichen.“ So zeigt er, dass er nachgedacht hat.
+
+**Merke: Prüf deinen Text Frage für Frage mit den Augen dessen, der ihn liest.**
 
 Interaktiv: Checkliste: Steht meine Meinung klar am Anfang? Hat jedes Argument eine Begründung und ein Beispiel? Verbinden Wörter die Teile? Fasst der Schluss zusammen oder nennt er einen Wunsch? Passt die Sprache zu dem, der den Text liest?
 
-### Sprache für die Leser
-
-An eine Freundin schreibst du: „Voll blöd!“ An die Schulleitung: „Ich halte das für ein Problem.“ Frag dich: Würde ich das so zur Schulleiterin sagen?
-
-### Übungen
+### Prüfen und verbessern
 
 - Aufgabe `sn-hoeflich` (unten)
 
@@ -59,15 +80,29 @@ An eine Freundin schreibst du: „Voll blöd!“ An die Schulleitung: „Ich hal
 
 - Aufgabe `sn-schluss` (unten)
 
-Jon schreibt an die Schulleitung: „Ey, Fahrradständer sind voll wichtig. Weil sonst liegen die Räder rum. Und so.“
-
-- Aufgabe `sn-pruefen` (unten)
-
 Lea schreibt an ihren Klassenlehrer: „Sollen wir eine Pflanzecke bekommen? Pflanzen machen den Raum gemütlich. Als meine Tante welche aufstellte, saß ich gern bei ihr. Man lernt, sich zu kümmern. Ich bin dafür. Ich wünsche mir eine Ecke am Fenster.“
 
 - Aufgabe `sn-ganz` (unten)
 
+- Aufgabe `sn-gegen` (unten)
+
+### Die Lesezeit soll weg
+
 - Aufgabe `sn-text` (unten)
+
+### Aufgabe sn-pruefen
+
+- Aufgabe: Welche Fragen der Checkliste erfüllt Jons Text noch nicht?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Passt die Sprache zu dem, der den Text liest? – „Ey“, „Sonst liegen die Räder rum“ und „und so“ passen nicht zu einem Brief an die Schulleitung.
+  - ✓ Fasst der Schluss zusammen oder nennt er einen Wunsch? – „Und so“ sagt weder das eine noch das andere.
+  - ✗ Steht meine Meinung klar am Anfang? – Jon sagt im ersten Satz, was er will, nämlich neue Ständer.
+  - ✓ Hat jedes Argument eine Begründung und ein Beispiel? – Er nennt nur, was sonst passiert. Ein Beispiel fehlt.
+  - ✓ Verbinden Wörter die Teile? – Nach „Und so“ bricht der Text ab. Kein Wort wie „weil“ oder „deshalb“ zeigt, wie die Sätze zusammenhängen.
+- Lösung: Passt die Sprache zu dem, der den Text liest?; Fasst der Schluss zusammen oder nennt er einen Wunsch?; Hat jedes Argument eine Begründung und ein Beispiel?; Verbinden Wörter die Teile?
+- Erklärung: Prüf Frage für Frage. Eine Stellungnahme ist erst fertig, wenn jede erfüllt ist.
+- Link: [../?via=tutor#sn-pruefen](../?via=tutor#sn-pruefen)
 
 ### Aufgabe sn-hoeflich
 
@@ -82,8 +117,8 @@ Lea schreibt an ihren Klassenlehrer: „Sollen wir eine Pflanzecke bekommen? Pfl
 - Aufgabe: Mira schreibt: „Wir brauchen mehr Bänke, weil Bänke gut sind.“ Was rätst du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Den Satz länger machen und dreimal „wirklich“ einbauen. – Lauter oder länger ersetzt keine Begründung.
-  - ✗ Das Beispiel zuerst schreiben und die Meinung weglassen. – Ohne Meinung weiß niemand, was Mira will.
+  - ✗ Ein Beispiel anhängen: „Im Park gibt es auch Bänke.“ – Das zeigt nicht, wofür Bänke gut sind, und eine Begründung fehlt weiter.
+  - ✗ Das Wort „weil“ durch das Wort „denn“ ersetzen. – Ein anderes Verbindungswort ändert nichts daran, dass kein Grund dasteht.
   - ✓ Einen Grund nennen, der zeigt, wofür die Bänke nützen. – „Weil Bänke gut sind“ wiederholt nur die Meinung.
 - Lösung: Einen Grund nennen, der zeigt, wofür die Bänke nützen.
 - Erklärung: Die Begründung sagt, warum, und wiederholt nicht die Meinung.
@@ -101,19 +136,6 @@ Lea schreibt an ihren Klassenlehrer: „Sollen wir eine Pflanzecke bekommen? Pfl
 - Erklärung: Ein Schluss fasst zusammen oder nennt einen Wunsch.
 - Link: [../?via=tutor#sn-schluss](../?via=tutor#sn-schluss)
 
-### Aufgabe sn-pruefen
-
-- Aufgabe: Welche Fragen der Checkliste erfüllt Jons Text noch nicht?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Passt die Sprache zu dem, der den Text liest? – „Ey“, „weil sonst liegen“ und „und so“ passen nicht zu einem Brief an die Schulleitung.
-  - ✓ Fasst der Schluss zusammen oder nennt er einen Wunsch? – „Und so“ sagt weder das eine noch das andere.
-  - ✗ Steht meine Meinung klar am Anfang? – Jon sagt im ersten Satz, dass er Ständer wichtig findet.
-  - ✓ Hat jedes Argument ein Beispiel? – Er gibt nur eine Begründung. Ein Beispiel fehlt.
-- Lösung: Passt die Sprache zu dem, der den Text liest?; Fasst der Schluss zusammen oder nennt er einen Wunsch?; Hat jedes Argument ein Beispiel?
-- Erklärung: Prüf Frage für Frage. Eine Stellungnahme ist erst fertig, wenn jede erfüllt ist.
-- Link: [../?via=tutor#sn-pruefen](../?via=tutor#sn-pruefen)
-
 ### Aufgabe sn-ganz
 
 - Aufgabe: Was soll Lea verbessern?
@@ -128,16 +150,29 @@ Lea schreibt an ihren Klassenlehrer: „Sollen wir eine Pflanzecke bekommen? Pfl
 - Erklärung: Prüf den ganzen Text Frage für Frage.
 - Link: [../?via=tutor#sn-ganz](../?via=tutor#sn-ganz)
 
+### Aufgabe sn-gegen
+
+- Aufgabe: Du willst den Kletterbaum. Die Schulleiterin meint, er sei zu gefährlich. Welcher Satz antwortet darauf?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ein weicher Boden darunter fängt auf, wenn jemand abrutscht. – Der Satz nimmt die Sorge auf und zeigt, wie man ihr begegnen kann.
+  - ✗ Beim Klettern übt man Mut und Geschick, und das braucht man oft. – Das ist ein neuer Grund dafür. Auf die Gefahr antwortet er nicht.
+  - ✗ Wer das gefährlich findet, hat bestimmt noch nie richtig geklettert. – Das wertet die Leserin ab, statt auf ihre Sorge zu antworten.
+- Lösung: Ein weicher Boden darunter fängt auf, wenn jemand abrutscht.
+- Erklärung: Auf einen Gegengrund antwortet man zur Sache.
+- Link: [../?via=tutor#sn-gegen](../?via=tutor#sn-gegen)
+
 ### Aufgabe sn-text
 
-- Aufgabe: Schreib deine Stellungnahme an deine Klassenlehrerin oder deinen Klassenlehrer: Soll es eine Lesezeit am Morgen geben? Prüf sie dann mit der Checkliste und verbessere sie.
+- Aufgabe: Schreib Frau Lindner deine Stellungnahme mit zwei Argumenten, für die Lesezeit oder für die Übungsgruppen. Prüf sie dann mit der Checkliste und verbessere sie.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Meine Meinung steht klar am Anfang. Quelle: [/stellungnahme/aufbau/#regel](../../../stellungnahme/aufbau/#regel)
-  - P2 (Inhalt) Jedes Argument hat eine Begründung und ein Beispiel. Quelle: [/meinung/begruenden/#regel](../../../meinung/begruenden/#regel)
-  - P3 (Inhalt) Wörter wie „außerdem“ und „deshalb“ verbinden die Teile. Quelle: [/stellungnahme/aufbau/#regel](../../../stellungnahme/aufbau/#regel)
-  - P4 (Inhalt) Mein Schluss fasst zusammen oder nennt einen Wunsch. Quelle: [/stellungnahme/aufbau/#regel](../../../stellungnahme/aufbau/#regel)
-  - P5 (Form) Meine Sprache passt zu den Lesenden.
-- Musterantwort: Liebe Frau Weber, sollen wir morgens eine Lesezeit bekommen? Ich bin dafür. Ein Grund ist, dass man dann ruhig in den Unterricht startet. Letzten Montag haben wir zehn Minuten gelesen, danach war es in Mathe sofort still. Außerdem kommt man jeden Tag ein Stück weiter. Mira hat so in zwei Wochen ihren Krimi geschafft. Deshalb wünsche ich mir zehn Minuten Lesen am Morgen.
+  - P1 (Inhalt) Am Anfang steht klar, ob ich für die Lesezeit oder für die Übungsgruppen bin. Quelle: [/stellungnahme/aufbau/#regel](../../../stellungnahme/aufbau/#regel)
+  - P2 (Inhalt) Zwei Argumente haben Begründung und Beispiel und sind mit Wörtern wie „außerdem“ verbunden, etwa Ruhe (Mathe) und Weiterkommen (Miras Krimi), oder Hilfe und sich trauen (das Kind in eurer Klasse). Quelle: [/meinung/begruenden/#regel](../../../meinung/begruenden/#regel)
+  - P3 (Inhalt) Ich greife den Grund der anderen Seite auf und antworte darauf: bei „für die Lesezeit“ die Kinder, die nicht mitkommen, sonst den Verlust der Lesezeit. Quelle: [/stellungnahme/schreiben/#regel](../../../stellungnahme/schreiben/#regel)
+  - P4 (Inhalt) Mein Schluss nennt höflich einen Wunsch oder fasst zusammen, so wie man an eine Schulleiterin schreibt. Quelle: [/stellungnahme/aufbau/#regel](../../../stellungnahme/aufbau/#regel)
+- Musterantwort: „Liebe Frau Lindner, sollen wir die Lesezeit streichen? Ich bin dagegen. Ein Grund ist, dass wir dann ruhig in den Unterricht starten. Nach der Lesezeit ist es zum Beispiel in Mathe leise. Außerdem kommt man jeden Tag ein Stück weiter. Mira hat so in zwei Wochen ihren Krimi geschafft. Ich verstehe, dass manche Kinder Hilfe brauchen. Könnten sie deshalb während der Lesezeit in einer kleinen Gruppe mit jemandem lesen? Dann behalten alle die Zeit, und wer Hilfe braucht, bekommt sie.“ Für die Übungsgruppen ginge auch: „… Ich bin dafür, weil manche allein nicht weiterkommen. Emil hat zum Beispiel erst in einer Übungsgruppe das Bruchrechnen verstanden. Außerdem fragt man in einer kleinen Gruppe leichter nach. Bei uns sagt zum Beispiel ein Kind, dass es sich vor allen beim Lesen nicht zu fragen traut. Dass dann die Lesezeit wegfällt, ist schade. Darum wünsche ich mir, dass wir freitags eine Lesestunde behalten.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sn-text](../?via=tutor#sn-text)

@@ -6,7 +6,7 @@ Eine Ich-Botschaft sagt, was bei mir los ist und warum, zum Beispiel „Ich ärg
 Du-Botschaft wirft dem anderen etwas vor, auch in der Form „Ich finde, du bist …“. Hinter einem Streit steht auf
 jeder Seite ein Anliegen, also das, was jemand braucht oder möchte. Schritte einer Klärung: zur Ruhe kommen, jeder
 schildert seine Sicht, Anliegen nennen, Lösungen sammeln, eine wählen, die beide annehmen. Gesucht ist keine
-Siegerin, sondern eine Lösung, die beide tragen. Dabei helfen die Gesprächsregeln.
+Siegerin, sondern eine Lösung, die beiden gibt, was sie brauchen. Dabei helfen die Gesprächsregeln.
 
 ## Gehört nicht dazu
 

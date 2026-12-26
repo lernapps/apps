@@ -1,8 +1,9 @@
 # Aktiv zuhören
 
 Aktiv zuhören heißt: ansehen, nicken, ausreden lassen, gezielt nachfragen und das Gehörte in eigenen Worten
-wiedergeben. Eine gute Wiedergabe lässt nichts Wichtiges weg und erfindet nichts dazu, zum Beispiel „Du meinst also,
-dass …“. Eine gute Nachfrage bezieht sich auf das Gesagte und will mehr wissen.
+wiedergeben. Eine gute Wiedergabe lässt nichts Wichtiges weg, auch keine Bedingung, und erfindet nichts dazu, zum
+Beispiel „Du meinst also, dass …“. Eine gute Nachfrage bezieht sich auf das Gesagte und will etwas wissen, was noch
+offen ist. Ein „Mhm“ allein zeigt nicht, dass etwas angekommen ist.
 
 ## Gehört nicht dazu
 
