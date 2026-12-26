@@ -1,6 +1,6 @@
 # Akkusativobjekt und Dativobjekt
 
-Die Seite lehrt Akkusativobjekt und Dativobjekt: Viele Verben brauchen außer dem Subjekt noch eine Karte, ein Objekt, das das Verb verlangt und das nach seinem Fall heißt. Du fragst mit Prädikat und Subjekt: „Wen oder was?“ findet das Akkusativobjekt, „Wem?“ das Dativobjekt. Beispiel: „Der Lehrer gibt den Kindern ein Fahrrad.“ – „Wem gibt der Lehrer ein Fahrrad?“ – „den Kindern“ (Dativobjekt); „Wen oder was gibt er?“ – „ein Fahrrad“ (Akkusativobjekt). Typischer Fehler: „Wem?“ und „Wen?“ verwechseln, weil sie ähnlich klingen; ersetz die Karte durch ein Pronomen: „ihm“ steht für ein Dativobjekt, „ihn“ für ein Akkusativobjekt.
+Die Seite lehrt Akkusativobjekt und Dativobjekt: Viele Verben verlangen außer dem Subjekt noch eine oder zwei Karten, Objekte, die nach ihrem Fall heißen. „Wen oder was?“ findet das Akkusativobjekt, „Wem?“ das Dativobjekt, jeweils mit Prädikat und Subjekt. Beispiel: „Der Lehrer stellt der neuen Schülerin den Direktor vor.“ – „den Direktor“ (Akkusativobjekt), „der neuen Schülerin“ (Dativobjekt). Typischer Fehler: „Wem?“ und „Wen?“ verwechseln; die Pronomenprobe hilft: „ihm“, „ihr“ für den Dativ, „ihn“ für den Akkusativ.
 
 ## Gehört nicht dazu
 

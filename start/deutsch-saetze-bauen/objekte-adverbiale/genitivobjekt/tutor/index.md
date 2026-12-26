@@ -51,39 +51,47 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit „Wessen?“ das seltene Genitivobjekt finden.
 
-### Ein seltenes Objekt
+Du findest Akkusativ- und Dativobjekt. In Reden und alten Geschichten begegnen dir Sätze, in denen keine der beiden Fragen passt. Damit du sie nicht falsch liest, gibt es eine dritte.
 
-Es gibt noch ein drittes Objekt. Es kommt selten vor, nur bei wenigen Verben. Probier: Welche Rolle hat jede
-Karte? Achte auf „des“.
+### Zwei Sätze, fast gleich
 
-- Aufgabe `rolle-genitiv` (unten)
+**Beispiel: Zwei Sätze (ausgedacht)**
+
+**1:** „Die Pflanze braucht das Licht.“
+
+**2:** „Die Pflanze bedarf des Lichts.“
+
+- Aufgabe `fund-licht` (unten)
 
 ### Die Frage „Wessen?“
 
-Manche Verben verlangen ein Objekt im Genitiv, ein **Genitivobjekt**. Dazu gehören „bedürfen“ (brauchen) und
-„gedenken“ (an etwas denken). Du findest es mit „Wessen?“: „Wessen bedarf die Pflanze?“ – „des Lichts“.
+„bedürfen“ (brauchen) verlangt ein Objekt im Genitiv, ein **Genitivobjekt**. Du findest es mit „Wessen?“: „Wessen bedarf die Pflanze?“ – „des Lichts“. Nur wenige Verben tun das, zum Beispiel auch „gedenken“ (an etwas denken): „Die Oma gedenkt des Sommers.“
 
-**Beispiel: Zwei Verben mit Genitivobjekt**
+Viel häufiger steht „des …“ hinter einem Nomen. In „Ich sehe das Haus des Opas.“ gehört „des Opas“ zu „das Haus“ und wandert mit ihm.
 
-Das Genitivobjekt ist fett.:
-- Satz | Frage
-- Die Pflanze bedarf **des Lichts**. | Wessen bedarf die Pflanze?
-- Die Oma gedenkt **des Sommers**. | Wessen gedenkt die Oma?
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Nicht jedes „des“ gehört zu einem Genitivobjekt. In „Ich sehe das Haus des Opas.“ gehört „des Opas“ zu
-„das Haus“ und wandert mit ihm. Ein Genitivobjekt ist eine eigene Karte, die das Verb verlangt.
+**Merke: Ein Genitivobjekt ist eine eigene Karte, die das Verb verlangt.**
 
 ### Übung
+
+- Aufgabe `rolle-genitiv` (unten)
 
 - Aufgabe `frage-genitiv` (unten)
 
 - Aufgabe `genitiv-oder-nicht` (unten)
 
 - Aufgabe `genitiv-haeufig` (unten)
+
+### Aufgabe fund-licht
+
+- Aufgabe: Beide Sätze sagen fast dasselbe. Was ist bei Satz 2 anders?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „des Lichts“ gehört zu „die Pflanze“. – Du kannst „des Lichts“ allein nach vorn holen: „Des Lichts bedarf die Pflanze.“
+  - ✗ Nichts, „bedarf“ ist nur ein seltenes Wort. – Schau auf die Karte dahinter: „das Licht“ und „des Lichts“.
+  - ✓ Die Karte hat eine andere Form: „des Lichts“ statt „das Licht“. – Das Verb „bedarf“ verlangt einen anderen Fall als „braucht“.
+- Lösung: Die Karte hat eine andere Form: „des Lichts“ statt „das Licht“.
+- Erklärung: Welchen Fall eine Karte hat, bestimmt das Verb.
+- Link: [../?via=tutor#fund-licht](../?via=tutor#fund-licht)
 
 ### Aufgabe rolle-genitiv
 
@@ -202,15 +210,15 @@ Nr. | Karten | Lösung | F8
 Nr. | Satz | Karte | Lösung | F4
 1 | Die Oma kauft den Freunden einen Schuh. | den Freunden | Wem kauft die Oma einen Schuh? | Wen kauft die Oma einen Schuh?
 2 | Der Pinguin bedarf des Wassers. | des Wassers | Wessen bedarf der Pinguin? | Wem bedarf der Pinguin?
-3 | Tanten geben den Kindern den Kuchen. | den Kindern | Wem geben Tanten den Kuchen? | Wen geben Tanten den Kuchen?
+3 | Tanten geben den Kindern den Apfel. | den Kindern | Wem geben Tanten den Apfel? | Wen geben Tanten den Apfel?
 4 | Ein Baby leiht den Schwestern den Brief. | den Brief | Was leiht ein Baby den Schwestern? | Wem leiht ein Baby den Schwestern?
 5 | Bald gedenkt das Baby des Abends. | des Abends | Wessen gedenkt bald das Baby? | Wem gedenkt bald das Baby?
 6 | Die Kühe helfen dem Hund. | die Kühe | Wer helfen dem Hund? | Wen helfen dem Hund?
 7 | Jetzt gedenkt die Schwester des Spieles. | des Spieles | Wessen gedenkt jetzt die Schwester? | Wem gedenkt jetzt die Schwester?
 8 | Die Kuh bedarf des Lichts. | des Lichts | Wessen bedarf die Kuh? | Wem bedarf die Kuh?
-9 | Eine Lehrerin schickt den Nachbarinnen den Hut. | den Nachbarinnen | Wem schickt eine Lehrerin den Hut? | Wen schickt eine Lehrerin den Hut?
+9 | Die Onkel geben den Tanten den Regenschirm. | den Tanten | Wem geben die Onkel den Regenschirm? | Wen geben die Onkel den Regenschirm?
 10 | Ein Affe bedarf des Lichts. | ein Affe | Wer bedarf des Lichts? | Wen bedarf des Lichts?
-11 | Manchmal bedarf die Katze des Schutzes. | die Katze | Wer bedarf manchmal des Schutzes? | Wen bedarf manchmal des Schutzes?
+11 | Eine Nachbarin bringt einem Nachbarn den Schuh. | eine Nachbarin | Wer bringt einem Nachbarn den Schuh? | Wen bringt einem Nachbarn den Schuh?
 12 | Ein Kind winkt den Babys. | den Babys | Wem winkt ein Kind? | Wen winkt ein Kind?
 13 | Eine Oma hilft den Hunden. | den Hunden | Wem hilft eine Oma? | Wen hilft eine Oma?
 14 | Manchmal gedenkt ein Baby des Konzertes. | des Konzertes | Wessen gedenkt manchmal ein Baby? | Wem gedenkt manchmal ein Baby?
@@ -219,13 +227,13 @@ Nr. | Satz | Karte | Lösung | F4
 17 | Der Bruder schenkt den Nachbarinnen die Blume. | die Blume | Was schenkt der Bruder den Nachbarinnen? | Wem schenkt der Bruder den Nachbarinnen?
 18 | Der Igel gefällt den Freundinnen. | den Freundinnen | Wem gefällt der Igel? | Wen gefällt der Igel?
 19 | Ein Bruder gedenkt des Spieles. | des Spieles | Wessen gedenkt ein Bruder? | Wem gedenkt ein Bruder?
-20 | Die Elefanten helfen den Lehrerinnen. | den Lehrerinnen | Wem helfen die Elefanten? | Wen helfen die Elefanten?
-21 | Der Opa wäscht einen Affen. | der Opa | Wer wäscht einen Affen? | Wen wäscht einen Affen?
-22 | Oft bedarf die Giraffe des Wassers. | des Wassers | Wessen bedarf oft die Giraffe? | Wem bedarf oft die Giraffe?
+20 | Ein Bruder trägt die Tomate. | die Tomate | Was trägt ein Bruder? | Wem trägt ein Bruder?
+21 | Der Opa wäscht eine Eule. | der Opa | Wer wäscht eine Eule? | Wen wäscht eine Eule?
+22 | Eine Lehrerin gibt dem Kaninchen den Ball. | dem Kaninchen | Wem gibt eine Lehrerin den Ball? | Wen gibt eine Lehrerin den Ball?
 23 | Ein Esel gehört einem Mädchen. | einem Mädchen | Wem gehört ein Esel? | Wen gehört ein Esel?
 24 | Die Nachbarin gedenkt des Winters. | des Winters | Wessen gedenkt die Nachbarin? | Wem gedenkt die Nachbarin?
 25 | Oft bedarf eine Kuh des Lichts. | des Lichts | Wessen bedarf oft eine Kuh? | Wem bedarf oft eine Kuh?
-26 | Der Brief gibt einem Hund Kissen. | Kissen | Was gibt der Brief einem Hund? | Wem gibt der Brief einem Hund?
+26 | Der Brief gibt einem Hund Hüte. | Hüte | Was gibt der Brief einem Hund? | Wem gibt der Brief einem Hund?
 27 | Die Eule bedarf des Lichts. | des Lichts | Wessen bedarf die Eule? | Wem bedarf die Eule?
 28 | Jetzt gedenkt ein Mädchen des Sommers. | des Sommers | Wessen gedenkt jetzt ein Mädchen? | Wem gedenkt jetzt ein Mädchen?
 29 | Der Löwe bedarf des Wassers. | des Wassers | Wessen bedarf der Löwe? | Wem bedarf der Löwe?
@@ -233,7 +241,7 @@ Nr. | Satz | Karte | Lösung | F4
 31 | Jetzt bedarf der Löwe des Lichts. | des Lichts | Wessen bedarf jetzt der Löwe? | Wem bedarf jetzt der Löwe?
 32 | Die Freundinnen winken einem Löwen. | die Freundinnen | Wer winken einem Löwen? | Wen winken einem Löwen?
 33 | Ein Freund baut ein Sofa. | ein Sofa | Was baut ein Freund? | Wem baut ein Freund?
-34 | Ein Löwe trinkt Suppen. | Suppen | Was trinkt ein Löwe? | Wem trinkt ein Löwe?
+34 | Eine Schwester trinkt den Kakao. | den Kakao | Was trinkt eine Schwester? | Wem trinkt eine Schwester?
 35 | Der Freund gibt dem Opa ein Bild. | der Freund | Wer gibt dem Opa ein Bild? | Wen gibt dem Opa ein Bild?
 36 | Bald gedenkt eine Oma des Frühstücks. | des Frühstücks | Wessen gedenkt bald eine Oma? | Wem gedenkt bald eine Oma?
 37 | Oft bedarf der Elefant des Wassers. | des Wassers | Wessen bedarf oft der Elefant? | Wem bedarf oft der Elefant?
@@ -244,7 +252,7 @@ Nr. | Satz | Karte | Lösung | F4
 42 | Die Kinder bauen den Tisch. | den Tisch | Was bauen die Kinder? | Wem bauen die Kinder?
 43 | Der Nachbar gedenkt des Winters. | des Winters | Wessen gedenkt der Nachbar? | Wem gedenkt der Nachbar?
 44 | Ein Affe bedarf des Schutzes. | des Schutzes | Wessen bedarf ein Affe? | Wem bedarf ein Affe?
-45 | Der Lehrer wirft eine Kiste. | eine Kiste | Was wirft der Lehrer? | Wem wirft der Lehrer?
+45 | Der Lehrer wirft einen Schuh. | einen Schuh | Was wirft der Lehrer? | Wem wirft der Lehrer?
 46 | Die Tante gedenkt des Konzertes. | des Konzertes | Wessen gedenkt die Tante? | Wem gedenkt die Tante?
 47 | Ein Baum bedarf des Lichts. | des Lichts | Wessen bedarf ein Baum? | Wem bedarf ein Baum?
 48 | Der Elefant bedarf des Schutzes. | des Schutzes | Wessen bedarf der Elefant? | Wem bedarf der Elefant?
@@ -253,18 +261,18 @@ Nr. | Satz | Karte | Lösung | F4
 51 | Das Krokodil bedarf des Wassers. | das Krokodil | Wer bedarf des Wassers? | Wen bedarf des Wassers?
 52 | Hunde gehören den Lehrern. | den Lehrern | Wem gehören Hunde? | Wen gehören Hunde?
 53 | Der Löwe bedarf des Lichts. | des Lichts | Wessen bedarf der Löwe? | Wem bedarf der Löwe?
-54 | Die Lehrerin gedenkt des Winters. | des Winters | Wessen gedenkt die Lehrerin? | Wem gedenkt die Lehrerin?
-55 | Der Igel bedarf des Wassers. | des Wassers | Wessen bedarf der Igel? | Wem bedarf der Igel?
-56 | Eine Nachbarin schenkt dem Kind den Kuchen. | dem Kind | Wem schenkt eine Nachbarin den Kuchen? | Wen schenkt eine Nachbarin den Kuchen?
+54 | Ein Bruder holt die Tomaten. | die Tomaten | Was holt ein Bruder? | Wem holt ein Bruder?
+55 | Eine Schwester schickt dem Opa einen Toaster. | dem Opa | Wem schickt eine Schwester einen Toaster? | Wen schickt eine Schwester einen Toaster?
+56 | Eine Nachbarin schenkt dem Kind den Apfel. | dem Kind | Wem schenkt eine Nachbarin den Apfel? | Wen schenkt eine Nachbarin den Apfel?
 57 | Manchmal bedarf eine Katze des Wassers. | des Wassers | Wessen bedarf manchmal eine Katze? | Wem bedarf manchmal eine Katze?
 58 | Heute bedarf ein Kaktus des Lichts. | des Lichts | Wessen bedarf heute ein Kaktus? | Wem bedarf heute ein Kaktus?
-59 | Onkel bringen den Kindern den Apfel. | Onkel | Wer bringen den Kindern den Apfel? | Wen bringen den Kindern den Apfel?
+59 | Lehrerinnen bringen den Kindern den Apfel. | Lehrerinnen | Wer bringen den Kindern den Apfel? | Wen bringen den Kindern den Apfel?
 60 | Eine Oma dankt den Nachbarinnen. | eine Oma | Wer dankt den Nachbarinnen? | Wen dankt den Nachbarinnen?
 61 | Bald bedarf ein Löwe des Schutzes. | ein Löwe | Wer bedarf bald des Schutzes? | Wen bedarf bald des Schutzes?
 62 | Manchmal bedarf eine Giraffe des Lichts. | des Lichts | Wessen bedarf manchmal eine Giraffe? | Wem bedarf manchmal eine Giraffe?
 63 | Ein Nachbar zeigt einem Bruder das lange Klavier. | einem Bruder | Wem zeigt ein Nachbar das lange Klavier? | Wen zeigt ein Nachbar das lange Klavier?
 64 | Die Giraffen gehören einem Lehrer. | einem Lehrer | Wem gehören die Giraffen? | Wen gehören die Giraffen?
-65 | Der Apfel kauft einem Mädchen heiße Bananen. | einem Mädchen | Wem kauft der Apfel heiße Bananen? | Wen kauft der Apfel heiße Bananen?
+65 | Eine Rose gefällt dem Onkel. | dem Onkel | Wem gefällt eine Rose? | Wen gefällt eine Rose?
 66 | Ein Frosch bedarf des Lichts. | ein Frosch | Wer bedarf des Lichts? | Wen bedarf des Lichts?
 67 | Morgen gedenkt eine Schwester des Winters. | des Winters | Wessen gedenkt morgen eine Schwester? | Wem gedenkt morgen eine Schwester?
 ```

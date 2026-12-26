@@ -1,6 +1,6 @@
 # Die Ersatzprobe
 
-Die Seite lehrt die Ersatzprobe: Du ersetzt ein Satzglied durch ein Pronomen wie „er“, „ihn“ oder „ihm“ oder fragst mit einem Fragewort nach ihm, das dann vorn steht; der Satz muss richtig bleiben, und so zeigt sich, dass die ganze Gruppe ein Satzglied ist. Das Pronomen steht im selben Fall wie die Karte. Beispiel: In „Der Pinguin schenkt dem Kaktus einen Wollschal.“ wird „der Pinguin“ zu „er“ (wer?), „dem Kaktus“ zu „ihm“ (wem?), „einen Wollschal“ zu „ihn“ (wen oder was?). Typischer Fehler: „ihm“ und „ihn“ verwechseln („Der Igel sucht ihm.“ statt „ihn“); außerdem fragt „wer“ nach Menschen und Tieren, „was“ nach Sachen.
+Die Seite lehrt die Ersatzprobe: Du ersetzt ein Satzglied durch ein Pronomen wie „er“, „ihn“ oder „ihm“ oder fragst mit einem Fragewort nach ihm, das dann vorn steht; der Satz muss richtig bleiben, und so zeigt sich, dass die ganze Gruppe ein Satzglied ist. Das Pronomen steht im selben Fall wie die Karte. Beispiel: „Der neue Trainer“ wird zu „er“ (wer?), „den neuen Trainer“ zu „ihn“ (wen?), „dem neuen Trainer“ zu „ihm“ (wem?). Typischer Fehler: „ihm“ und „ihn“ verwechseln; „wer“ fragt nach Menschen und Tieren, „was“ nach Sachen.
 
 ## Gehört nicht dazu
 

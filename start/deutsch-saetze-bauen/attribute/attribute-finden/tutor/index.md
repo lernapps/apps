@@ -51,42 +51,53 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Adjektiv-, Genitiv- und Präpositionalattribut als Unterkarten einer Karte erkennen.
 
-### Was wandert mit dem Nomen?
+Satzglieder und Teilsätze kennst du. Jetzt schaust du in die Karten hinein. „Nimm die Jacke!“ reicht nämlich nicht, wenn drei Jacken am Haken hängen.
 
-Manche Karten sind lang, weil ein Nomen genauer beschrieben wird. Probier: Hol das Nomen vor den Pfosten.
-Welche Wörter müssen mit?
+### Die richtige Jacke
 
-- Aufgabe `umstellen-attribut` (unten)
+**Beispiel: Ein Satz (ausgedacht)**
+
+„Die rote Jacke mit der Kapuze hängt im Flur.“
+
+- Aufgabe `fund-jacke` (unten)
 
 ### Unterkarten
 
-Ein **Attribut** beschreibt ein Nomen genauer. Es ist kein eigenes Satzglied, sondern ein Teil davon: eine
-**Unterkarte** in der Karte. Darum wandert es immer mit seinem Nomen.
+„rote“ und „mit der Kapuze“ sind kein eigenes Satzglied, sondern ein Teil davon: eine **Unterkarte**. Ein Teil, der ein Nomen genauer beschreibt, heißt **Attribut**. Seinen Namen bekommt er von seiner Form:
 
-Drei Arten von Attributen. Das Attribut ist fett.:
-- Art | Beispiel
-- Adjektivattribut | der **grüne** Hut
-- Genitivattribut | der Hut **des Igels**
-- Präpositionalattribut | der Hut **mit der Feder**
+- **Adjektivattribut:** „die **rote** Jacke“
+- **Genitivattribut:** „die Jacke **des Onkels**“
+- **Präpositionalattribut:** „die Jacke **mit der Kapuze**“
+
+Vorsicht: Eine Gruppe mit Präposition kann auch ein eigenes Satzglied sein. In „Die Katze spielt mit der Feder.“ wandert „mit der Feder“ allein: „Mit der Feder spielt die Katze.“
+
+**Merke: Die Umstellprobe entscheidet: Was mit dem Nomen wandern muss, ist ein Attribut.**
 
 - **Attribut**: Ein Attribut beschreibt ein Nomen genauer. Es ist ein Teil eines Satzglieds und wandert beim Umstellen mit seinem Nomen.
 
-### Worauf du achten musst
-
-**Merke: Merke**
-
-„mit der Feder“ kann ein Attribut oder ein eigenes Satzglied sein. Die Umstellprobe entscheidet: In „Der
-Hut mit der Feder liegt dort.“ steht es mit „der Hut“ vor dem Pfosten. Es wandert mit: ein Attribut. In
-„Die Katze spielt mit der Feder.“ wandert es allein: „Mit der Feder spielt die Katze.“ Hier ist es ein
-eigenes Satzglied.
-
 ### Übung
+
+Hol das Nomen vor den Pfosten. Welche Wörter müssen mit?
+
+- Aufgabe `umstellen-attribut` (unten)
 
 - Aufgabe `attribut-markieren` (unten)
 
 - Aufgabe `attribut-art` (unten)
 
 - Aufgabe `attribut-umstellen` (unten)
+
+### Aufgabe fund-jacke
+
+- Aufgabe: Du holst „im Flur“ nach vorn. Was passiert mit „rote“ und „mit der Kapuze“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Sie rücken mit „im Flur“ nach vorn. – „Im Flur rote hängt …“ ist kein richtiger Satz.
+  - ✓ Sie bleiben bei „Jacke“: Sie gehören zur selben Karte. – „Im Flur hängt die rote Jacke mit der Kapuze.“
+  - ✗ „mit der Kapuze“ bleibt allein am Satzende stehen. – „Im Flur hängt die rote Jacke mit der Kapuze.“ Es bleibt direkt hinter „Jacke“.
+- Lösung: Sie bleiben bei „Jacke“: Sie gehören zur selben Karte.
+- Erklärung: Manche Wörter gehören fest zu einem Nomen.
+- Link: [../?via=tutor#fund-jacke](../?via=tutor#fund-jacke)
 
 ### Aufgabe umstellen-attribut
 
@@ -111,73 +122,73 @@ eigenes Satzglied.
 
 ```
 Nr. | Satz | Ziel | Pfosten | Lösung | F1 | F2
-1 | Der Nachbar fängt weiche Bilder. | Bilder | fängt | Weiche Bilder fängt der Nachbar. | Bilder fängt der Nachbar weiche. | Weiche Bilder der Nachbar fängt.
-2 | Ein Pinguin isst einen Kuchen des Frosches. | Kuchen | isst | Einen Kuchen des Frosches isst ein Pinguin. | Kuchen isst ein Pinguin einen des Frosches. | Einen Kuchen des Frosches ein Pinguin isst.
-3 | Der starke Löwe isst eine grüne Nudel des Kindes. | Nudel | isst | Eine grüne Nudel des Kindes isst der starke Löwe. | Nudel isst der starke Löwe eine grüne des Kindes. | Eine grüne Nudel des Kindes der starke Löwe isst.
-4 | Der Nachbar des Krokodils liest eine Zeitung. | Zeitung | liest | Eine Zeitung liest der Nachbar des Krokodils. | Zeitung liest der Nachbar des Krokodils eine. | Eine Zeitung der Nachbar des Krokodils liest.
+1 | Der Nachbar fängt weiche Kissen. | Kissen | fängt | Weiche Kissen fängt der Nachbar. | Kissen fängt der Nachbar weiche. | Weiche Kissen der Nachbar fängt.
+2 | Eine Schwester backt den Kuchen. | Kuchen | backt | Den Kuchen backt eine Schwester. | Kuchen backt eine Schwester den. | Den Kuchen eine Schwester backt.
+3 | Der Frosch trägt die Suppen. | Suppen | trägt | Die Suppen trägt der Frosch. | Suppen trägt der Frosch die. | Die Suppen der Frosch trägt.
+4 | Der Nachbar des Lehrers liest eine Zeitung. | Zeitung | liest | Eine Zeitung liest der Nachbar des Lehrers. | Zeitung liest der Nachbar des Lehrers eine. | Eine Zeitung der Nachbar des Lehrers liest.
 5 | Eine müde Tante gießt den Kaktus. | Kaktus | gießt | Den Kaktus gießt eine müde Tante. | Kaktus gießt eine müde Tante den. | Den Kaktus eine müde Tante gießt.
-6 | Die Lehrerin backt einen guten Apfel des Lehrers. | Apfel | backt | Einen guten Apfel des Lehrers backt die Lehrerin. | Apfel backt die Lehrerin einen guten des Lehrers. | Einen guten Apfel des Lehrers die Lehrerin backt.
-7 | Ein Lehrer sucht ein gelbes Ei. | Ei | sucht | Ein gelbes Ei sucht ein Lehrer. | Ei sucht ein Lehrer ein gelbes. | Ein gelbes Ei ein Lehrer sucht.
-8 | Die Lehrerin gießt einen Kaktus des Nachbarn. | Kaktus | gießt | Einen Kaktus des Nachbarn gießt die Lehrerin. | Kaktus gießt die Lehrerin einen des Nachbarn. | Einen Kaktus des Nachbarn die Lehrerin gießt.
-9 | Der Bruder des Löwen findet große Pinguine. | Pinguine | findet | Große Pinguine findet der Bruder des Löwen. | Pinguine findet der Bruder des Löwen große. | Große Pinguine der Bruder des Löwen findet.
+6 | Die Lehrerin backt einen guten Kuchen des Mädchens. | Kuchen | backt | Einen guten Kuchen des Mädchens backt die Lehrerin. | Kuchen backt die Lehrerin einen guten des Mädchens. | Einen guten Kuchen des Mädchens die Lehrerin backt.
+7 | Ein Lehrer sucht eine gelbe Nudel. | Nudel | sucht | Eine gelbe Nudel sucht ein Lehrer. | Nudel sucht ein Lehrer eine gelbe. | Eine gelbe Nudel ein Lehrer sucht.
+8 | Die Lehrerin gießt einen Kaktus des Mädchens. | Kaktus | gießt | Einen Kaktus des Mädchens gießt die Lehrerin. | Kaktus gießt die Lehrerin einen des Mädchens. | Einen Kaktus des Mädchens die Lehrerin gießt.
+9 | Der Bruder des Nachbarn findet große Pinguine. | Pinguine | findet | Große Pinguine findet der Bruder des Nachbarn. | Pinguine findet der Bruder des Nachbarn große. | Große Pinguine der Bruder des Nachbarn findet.
 10 | Ein frecher Bruder streichelt die Eulen. | Eulen | streichelt | Die Eulen streichelt ein frecher Bruder. | Eulen streichelt ein frecher Bruder die. | Die Eulen ein frecher Bruder streichelt.
 11 | Der laute Onkel sieht die große Schnecke. | Schnecke | sieht | Die große Schnecke sieht der laute Onkel. | Schnecke sieht der laute Onkel die große. | Die große Schnecke der laute Onkel sieht.
-12 | Ein Hund trinkt eine Möhre des Krokodils. | Möhre | trinkt | Eine Möhre des Krokodils trinkt ein Hund. | Möhre trinkt ein Hund eine des Krokodils. | Eine Möhre des Krokodils ein Hund trinkt.
-13 | Die laute Freundin des Opas kocht den Kakao. | Kakao | kocht | Den Kakao kocht die laute Freundin des Opas. | Kakao kocht die laute Freundin des Opas den. | Den Kakao die laute Freundin des Opas kocht.
-14 | Der Esel des Hundes ruft den Onkel. | Onkel | ruft | Den Onkel ruft der Esel des Hundes. | Onkel ruft der Esel des Hundes den. | Den Onkel der Esel des Hundes ruft.
-15 | Der Onkel des Nachbarn wäscht eine Gitarre des Löwen. | Gitarre | wäscht | Eine Gitarre des Löwen wäscht der Onkel des Nachbarn. | Gitarre wäscht der Onkel des Nachbarn eine des Löwen. | Eine Gitarre des Löwen der Onkel des Nachbarn wäscht.
-16 | Ein langsamer Hund des Kindes isst die warme Tomate. | Tomate | isst | Die warme Tomate isst ein langsamer Hund des Kindes. | Tomate isst ein langsamer Hund des Kindes die warme. | Die warme Tomate ein langsamer Hund des Kindes isst.
-17 | Der Opa des Babys backt die gelben Eier. | Eier | backt | Die gelben Eier backt der Opa des Babys. | Eier backt der Opa des Babys die gelben. | Die gelben Eier der Opa des Babys backt.
-18 | Ein Opa baut den Tisch des Frosches. | Tisch | baut | Den Tisch des Frosches baut ein Opa. | Tisch baut ein Opa den des Frosches. | Den Tisch des Frosches ein Opa baut.
-19 | Der müde Freund des Onkels backt eine grüne Tomate. | Tomate | backt | Eine grüne Tomate backt der müde Freund des Onkels. | Tomate backt der müde Freund des Onkels eine grüne. | Eine grüne Tomate der müde Freund des Onkels backt.
-20 | Der langsame Lehrer des Opas sieht einen schönen Rucksack. | Rucksack | sieht | Einen schönen Rucksack sieht der langsame Lehrer des Opas. | Rucksack sieht der langsame Lehrer des Opas einen schönen. | Einen schönen Rucksack der langsame Lehrer des Opas sieht.
-21 | Der laute Lehrer des Frosches ruft eine Tante des Hundes. | Tante | ruft | Eine Tante des Hundes ruft der laute Lehrer des Frosches. | Tante ruft der laute Lehrer des Frosches eine des Hundes. | Eine Tante des Hundes der laute Lehrer des Frosches ruft.
-22 | Der Hamster des Nachbarn sucht den heißen Apfel des Frosches. | Apfel | sucht | Den heißen Apfel des Frosches sucht der Hamster des Nachbarn. | Apfel sucht der Hamster des Nachbarn den heißen des Frosches. | Den heißen Apfel des Frosches der Hamster des Nachbarn sucht.
+12 | Eine große Tante backt den guten Kuchen. | Kuchen | backt | Den guten Kuchen backt eine große Tante. | Kuchen backt eine große Tante den guten. | Den guten Kuchen eine große Tante backt.
+13 | Die laute Freundin des Kindes kocht den Kakao. | Kakao | kocht | Den Kakao kocht die laute Freundin des Kindes. | Kakao kocht die laute Freundin des Kindes den. | Den Kakao die laute Freundin des Kindes kocht.
+14 | Der Esel des Opas ruft die Tante. | Tante | ruft | Die Tante ruft der Esel des Opas. | Tante ruft der Esel des Opas die. | Die Tante der Esel des Opas ruft.
+15 | Der Onkel des Mädchens wäscht eine Tasse des Nachbarn. | Tasse | wäscht | Eine Tasse des Nachbarn wäscht der Onkel des Mädchens. | Tasse wäscht der Onkel des Mädchens eine des Nachbarn. | Eine Tasse des Nachbarn der Onkel des Mädchens wäscht.
+16 | Ein langsamer Hund des Freundes isst die warme Tomate. | Tomate | isst | Die warme Tomate isst ein langsamer Hund des Freundes. | Tomate isst ein langsamer Hund des Freundes die warme. | Die warme Tomate ein langsamer Hund des Freundes isst.
+17 | Der Opa des Babys backt die gelben Brote. | Brote | backt | Die gelben Brote backt der Opa des Babys. | Brote backt der Opa des Babys die gelben. | Die gelben Brote der Opa des Babys backt.
+18 | Ein Opa baut den Tisch des Lehrers. | Tisch | baut | Den Tisch des Lehrers baut ein Opa. | Tisch baut ein Opa den des Lehrers. | Den Tisch des Lehrers ein Opa baut.
+19 | Die Nachbarin wirft einen gelben Hut. | Hut | wirft | Einen gelben Hut wirft die Nachbarin. | Hut wirft die Nachbarin einen gelben. | Einen gelben Hut die Nachbarin wirft.
+20 | Der langsame Lehrer des Mädchens sieht einen schönen Rucksack. | Rucksack | sieht | Einen schönen Rucksack sieht der langsame Lehrer des Mädchens. | Rucksack sieht der langsame Lehrer des Mädchens einen schönen. | Einen schönen Rucksack der langsame Lehrer des Mädchens sieht.
+21 | Der laute Lehrer des Nachbarn ruft ein Kaninchen des Onkels. | Kaninchen | ruft | Ein Kaninchen des Onkels ruft der laute Lehrer des Nachbarn. | Kaninchen ruft der laute Lehrer des Nachbarn ein des Onkels. | Ein Kaninchen des Onkels der laute Lehrer des Nachbarn ruft.
+22 | Der Hamster des Mädchens sucht die heiße Banane des Nachbarn. | Banane | sucht | Die heiße Banane des Nachbarn sucht der Hamster des Mädchens. | Banane sucht der Hamster des Mädchens die heiße des Nachbarn. | Die heiße Banane des Nachbarn der Hamster des Mädchens sucht.
 23 | Ein müder Opa sieht einen Pinguin. | Pinguin | sieht | Einen Pinguin sieht ein müder Opa. | Pinguin sieht ein müder Opa einen. | Einen Pinguin ein müder Opa sieht.
-24 | Der leise Freund schreibt den langen Brief des Hundes. | Brief | schreibt | Den langen Brief des Hundes schreibt der leise Freund. | Brief schreibt der leise Freund den langen des Hundes. | Den langen Brief des Hundes der leise Freund schreibt.
-25 | Der laute Nachbar des Freundes kocht warme Bananen. | Bananen | kocht | Warme Bananen kocht der laute Nachbar des Freundes. | Bananen kocht der laute Nachbar des Freundes warme. | Warme Bananen der laute Nachbar des Freundes kocht.
-26 | Eine starke Lehrerin des Igels kauft den Kakao. | Kakao | kauft | Den Kakao kauft eine starke Lehrerin des Igels. | Kakao kauft eine starke Lehrerin des Igels den. | Den Kakao eine starke Lehrerin des Igels kauft.
-27 | Ein Lehrer des Hamsters schreibt die kurzen Bücher. | Bücher | schreibt | Die kurzen Bücher schreibt ein Lehrer des Hamsters. | Bücher schreibt ein Lehrer des Hamsters die kurzen. | Die kurzen Bücher ein Lehrer des Hamsters schreibt.
-28 | Ein kluger Bruder wäscht eine warme Kiste. | Kiste | wäscht | Eine warme Kiste wäscht ein kluger Bruder. | Kiste wäscht ein kluger Bruder eine warme. | Eine warme Kiste ein kluger Bruder wäscht.
+24 | Der leise Freund schreibt den langen Brief des Opas. | Brief | schreibt | Den langen Brief des Opas schreibt der leise Freund. | Brief schreibt der leise Freund den langen des Opas. | Den langen Brief des Opas der leise Freund schreibt.
+25 | Der laute Nachbar des Babys kocht warme Äpfel. | Äpfel | kocht | Warme Äpfel kocht der laute Nachbar des Babys. | Äpfel kocht der laute Nachbar des Babys warme. | Warme Äpfel der laute Nachbar des Babys kocht.
+26 | Eine starke Lehrerin des Onkels kauft den Kakao. | Kakao | kauft | Den Kakao kauft eine starke Lehrerin des Onkels. | Kakao kauft eine starke Lehrerin des Onkels den. | Den Kakao eine starke Lehrerin des Onkels kauft.
+27 | Ein Lehrer des Nachbarn schreibt die kurzen Bücher. | Bücher | schreibt | Die kurzen Bücher schreibt ein Lehrer des Nachbarn. | Bücher schreibt ein Lehrer des Nachbarn die kurzen. | Die kurzen Bücher ein Lehrer des Nachbarn schreibt.
+28 | Ein kluger Bruder wäscht ein warmes Fahrrad. | Fahrrad | wäscht | Ein warmes Fahrrad wäscht ein kluger Bruder. | Fahrrad wäscht ein kluger Bruder ein warmes. | Ein warmes Fahrrad ein kluger Bruder wäscht.
 29 | Eine müde Lehrerin des Babys schreibt einen blauen Brief. | Brief | schreibt | Einen blauen Brief schreibt eine müde Lehrerin des Babys. | Brief schreibt eine müde Lehrerin des Babys einen blauen. | Einen blauen Brief eine müde Lehrerin des Babys schreibt.
-30 | Eine schnelle Schnecke trinkt einen grünen Apfel des Bruders. | Apfel | trinkt | Einen grünen Apfel des Bruders trinkt eine schnelle Schnecke. | Apfel trinkt eine schnelle Schnecke einen grünen des Bruders. | Einen grünen Apfel des Bruders eine schnelle Schnecke trinkt.
-31 | Der Opa sucht eine Tomate. | Tomate | sucht | Eine Tomate sucht der Opa. | Tomate sucht der Opa eine. | Eine Tomate der Opa sucht.
-32 | Der Lehrer sucht die Kisten. | Kisten | sucht | Die Kisten sucht der Lehrer. | Kisten sucht der Lehrer die. | Die Kisten der Lehrer sucht.
+30 | Ein schneller Bruder trinkt den warmen Kakao des Mädchens. | Kakao | trinkt | Den warmen Kakao des Mädchens trinkt ein schneller Bruder. | Kakao trinkt ein schneller Bruder den warmen des Mädchens. | Den warmen Kakao des Mädchens ein schneller Bruder trinkt.
+31 | Der Opa sucht ein Brot. | Brot | sucht | Ein Brot sucht der Opa. | Brot sucht der Opa ein. | Ein Brot der Opa sucht.
+32 | Der Lehrer sucht die Lampen. | Lampen | sucht | Die Lampen sucht der Lehrer. | Lampen sucht der Lehrer die. | Die Lampen der Lehrer sucht.
 33 | Ein Hund fängt ein Kissen. | Kissen | fängt | Ein Kissen fängt ein Hund. | Kissen fängt ein Hund ein. | Ein Kissen ein Hund fängt.
-34 | Ein Nachbar des Babys putzt einen Tisch. | Tisch | putzt | Einen Tisch putzt ein Nachbar des Babys. | Tisch putzt ein Nachbar des Babys einen. | Einen Tisch ein Nachbar des Babys putzt.
-35 | Die gute Schwester des Löwen baut einen Schrank. | Schrank | baut | Einen Schrank baut die gute Schwester des Löwen. | Schrank baut die gute Schwester des Löwen einen. | Einen Schrank die gute Schwester des Löwen baut.
-36 | Die Freundin des Pinguins liest einen blauen Brief des Opas. | Brief | liest | Einen blauen Brief des Opas liest die Freundin des Pinguins. | Brief liest die Freundin des Pinguins einen blauen des Opas. | Einen blauen Brief des Opas die Freundin des Pinguins liest.
-37 | Ein großer Onkel repariert ein kleines Bett des Krokodils. | Bett | repariert | Ein kleines Bett des Krokodils repariert ein großer Onkel. | Bett repariert ein großer Onkel ein kleines des Krokodils. | Ein kleines Bett des Krokodils ein großer Onkel repariert.
-38 | Ein Opa putzt einen Schrank. | Schrank | putzt | Einen Schrank putzt ein Opa. | Schrank putzt ein Opa einen. | Einen Schrank ein Opa putzt.
-39 | Ein freches Krokodil fängt den teuren Regenschirm des Kindes. | Regenschirm | fängt | Den teuren Regenschirm des Kindes fängt ein freches Krokodil. | Regenschirm fängt ein freches Krokodil den teuren des Kindes. | Den teuren Regenschirm des Kindes ein freches Krokodil fängt.
-40 | Eine Schwester des Esels schreibt einen bunten Brief des Hamsters. | Brief | schreibt | Einen bunten Brief des Hamsters schreibt eine Schwester des Esels. | Brief schreibt eine Schwester des Esels einen bunten des Hamsters. | Einen bunten Brief des Hamsters eine Schwester des Esels schreibt.
+34 | Ein Mädchen des Babys putzt einen Tisch. | Tisch | putzt | Einen Tisch putzt ein Mädchen des Babys. | Tisch putzt ein Mädchen des Babys einen. | Einen Tisch ein Mädchen des Babys putzt.
+35 | Der Lehrer des Freundes sieht den Bruder. | Bruder | sieht | Den Bruder sieht der Lehrer des Freundes. | Bruder sieht der Lehrer des Freundes den. | Den Bruder der Lehrer des Freundes sieht.
+36 | Die Freundin des Onkels liest einen blauen Brief des Mädchens. | Brief | liest | Einen blauen Brief des Mädchens liest die Freundin des Onkels. | Brief liest die Freundin des Onkels einen blauen des Mädchens. | Einen blauen Brief des Mädchens die Freundin des Onkels liest.
+37 | Ein großer Onkel repariert ein kleines Bett des Nachbarn. | Bett | repariert | Ein kleines Bett des Nachbarn repariert ein großer Onkel. | Bett repariert ein großer Onkel ein kleines des Nachbarn. | Ein kleines Bett des Nachbarn ein großer Onkel repariert.
+38 | Ein Kind putzt einen Schrank. | Schrank | putzt | Einen Schrank putzt ein Kind. | Schrank putzt ein Kind einen. | Einen Schrank ein Kind putzt.
+39 | Ein Bruder des Onkels putzt das blaue Sofa. | Sofa | putzt | Das blaue Sofa putzt ein Bruder des Onkels. | Sofa putzt ein Bruder des Onkels das blaue. | Das blaue Sofa ein Bruder des Onkels putzt.
+40 | Eine Schwester des Bruders schreibt einen bunten Brief des Nachbarn. | Brief | schreibt | Einen bunten Brief des Nachbarn schreibt eine Schwester des Bruders. | Brief schreibt eine Schwester des Bruders einen bunten des Nachbarn. | Einen bunten Brief des Nachbarn eine Schwester des Bruders schreibt.
 41 | Ein gelber Stuhl sucht die schönen Kissen. | Kissen | sucht | Die schönen Kissen sucht ein gelber Stuhl. | Kissen sucht ein gelber Stuhl die schönen. | Die schönen Kissen ein gelber Stuhl sucht.
-42 | Ein Hut baut ein Bett. | Bett | baut | Ein Bett baut ein Hut. | Bett baut ein Hut ein. | Ein Bett ein Hut baut.
-43 | Die Freundin backt den harten Kakao des Pferdes. | Kakao | backt | Den harten Kakao des Pferdes backt die Freundin. | Kakao backt die Freundin den harten des Pferdes. | Den harten Kakao des Pferdes die Freundin backt.
-44 | Der leise Opa trinkt die Tomate des Frosches. | Tomate | trinkt | Die Tomate des Frosches trinkt der leise Opa. | Tomate trinkt der leise Opa die des Frosches. | Die Tomate des Frosches der leise Opa trinkt.
-45 | Die kluge Tante gießt einen bunten Kaktus. | Kaktus | gießt | Einen bunten Kaktus gießt die kluge Tante. | Kaktus gießt die kluge Tante einen bunten. | Einen bunten Kaktus die kluge Tante gießt.
+42 | Die laute Oma fängt den schönen Ball des Mädchens. | Ball | fängt | Den schönen Ball des Mädchens fängt die laute Oma. | Ball fängt die laute Oma den schönen des Mädchens. | Den schönen Ball des Mädchens die laute Oma fängt.
+43 | Ein Opa wirft einen alten Ball. | Ball | wirft | Einen alten Ball wirft ein Opa. | Ball wirft ein Opa einen alten. | Einen alten Ball ein Opa wirft.
+44 | Das leise Kind trinkt den Kakao des Nachbarn. | Kakao | trinkt | Den Kakao des Nachbarn trinkt das leise Kind. | Kakao trinkt das leise Kind den des Nachbarn. | Den Kakao des Nachbarn das leise Kind trinkt.
+45 | Eine Katze des Mädchens sieht einen Lehrer des Bruders. | Lehrer | sieht | Einen Lehrer des Bruders sieht eine Katze des Mädchens. | Lehrer sieht eine Katze des Mädchens einen des Bruders. | Einen Lehrer des Bruders eine Katze des Mädchens sieht.
 46 | Das junge Mädchen wäscht den Schuh. | Schuh | wäscht | Den Schuh wäscht das junge Mädchen. | Schuh wäscht das junge Mädchen den. | Den Schuh das junge Mädchen wäscht.
 47 | Ein Hund fängt die Hüte. | Hüte | fängt | Die Hüte fängt ein Hund. | Hüte fängt ein Hund die. | Die Hüte ein Hund fängt.
-48 | Der Nachbar des Opas sieht die Gitarre des Mädchens. | Gitarre | sieht | Die Gitarre des Mädchens sieht der Nachbar des Opas. | Gitarre sieht der Nachbar des Opas die des Mädchens. | Die Gitarre des Mädchens der Nachbar des Opas sieht.
+48 | Der Nachbar des Mädchens sieht die Gitarre des Babys. | Gitarre | sieht | Die Gitarre des Babys sieht der Nachbar des Mädchens. | Gitarre sieht der Nachbar des Mädchens die des Babys. | Die Gitarre des Babys der Nachbar des Mädchens sieht.
 49 | Eine Nachbarin gießt den hohen Baum. | Baum | gießt | Den hohen Baum gießt eine Nachbarin. | Baum gießt eine Nachbarin den hohen. | Den hohen Baum eine Nachbarin gießt.
-50 | Ein Kind malt den bunten Schrank des Hamsters. | Schrank | malt | Den bunten Schrank des Hamsters malt ein Kind. | Schrank malt ein Kind den bunten des Hamsters. | Den bunten Schrank des Hamsters ein Kind malt.
+50 | Ein Kind malt den bunten Schrank des Nachbarn. | Schrank | malt | Den bunten Schrank des Nachbarn malt ein Kind. | Schrank malt ein Kind den bunten des Nachbarn. | Den bunten Schrank des Nachbarn ein Kind malt.
 51 | Der große Freund liest das Buch. | Buch | liest | Das Buch liest der große Freund. | Buch liest der große Freund das. | Das Buch der große Freund liest.
-52 | Der Elefant des Krokodils sieht die kluge Nachbarin des Babys. | Nachbarin | sieht | Die kluge Nachbarin des Babys sieht der Elefant des Krokodils. | Nachbarin sieht der Elefant des Krokodils die kluge des Babys. | Die kluge Nachbarin des Babys der Elefant des Krokodils sieht.
-53 | Die Lehrerin gießt einen kleinen Kaktus des Kaninchens. | Kaktus | gießt | Einen kleinen Kaktus des Kaninchens gießt die Lehrerin. | Kaktus gießt die Lehrerin einen kleinen des Kaninchens. | Einen kleinen Kaktus des Kaninchens die Lehrerin gießt.
-54 | Ein Bruder trinkt ein Ei. | Ei | trinkt | Ein Ei trinkt ein Bruder. | Ei trinkt ein Bruder ein. | Ein Ei ein Bruder trinkt.
-55 | Eine kluge Nachbarin streichelt einen Pinguin. | Pinguin | streichelt | Einen Pinguin streichelt eine kluge Nachbarin. | Pinguin streichelt eine kluge Nachbarin einen. | Einen Pinguin eine kluge Nachbarin streichelt.
+52 | Der Elefant des Nachbarn sieht den klugen Bruder des Babys. | Bruder | sieht | Den klugen Bruder des Babys sieht der Elefant des Nachbarn. | Bruder sieht der Elefant des Nachbarn den klugen des Babys. | Den klugen Bruder des Babys der Elefant des Nachbarn sieht.
+53 | Die Lehrerin gießt einen kleinen Kaktus des Lehrers. | Kaktus | gießt | Einen kleinen Kaktus des Lehrers gießt die Lehrerin. | Kaktus gießt die Lehrerin einen kleinen des Lehrers. | Einen kleinen Kaktus des Lehrers die Lehrerin gießt.
+54 | Ein Kind trinkt den Kakao. | Kakao | trinkt | Den Kakao trinkt ein Kind. | Kakao trinkt ein Kind den. | Den Kakao ein Kind trinkt.
+55 | Eine Katze fängt einen langen Hut des Kindes. | Hut | fängt | Einen langen Hut des Kindes fängt eine Katze. | Hut fängt eine Katze einen langen des Kindes. | Einen langen Hut des Kindes eine Katze fängt.
 56 | Ein leiser Onkel füttert ein kleines Krokodil. | Krokodil | füttert | Ein kleines Krokodil füttert ein leiser Onkel. | Krokodil füttert ein leiser Onkel ein kleines. | Ein kleines Krokodil ein leiser Onkel füttert.
 57 | Der leise Nachbar repariert ein Regal. | Regal | repariert | Ein Regal repariert der leise Nachbar. | Regal repariert der leise Nachbar ein. | Ein Regal der leise Nachbar repariert.
-58 | Der Opa des Lehrers schreibt die schöne Zeitung des Esels. | Zeitung | schreibt | Die schöne Zeitung des Esels schreibt der Opa des Lehrers. | Zeitung schreibt der Opa des Lehrers die schöne des Esels. | Die schöne Zeitung des Esels der Opa des Lehrers schreibt.
-59 | Das Baby des Krokodils streichelt einen Elefanten. | Elefanten | streichelt | Einen Elefanten streichelt das Baby des Krokodils. | Elefanten streichelt das Baby des Krokodils einen. | Einen Elefanten das Baby des Krokodils streichelt.
+58 | Der Opa des Freundes schreibt die schöne Zeitung des Bruders. | Zeitung | schreibt | Die schöne Zeitung des Bruders schreibt der Opa des Freundes. | Zeitung schreibt der Opa des Freundes die schöne des Bruders. | Die schöne Zeitung des Bruders der Opa des Freundes schreibt.
+59 | Das Baby des Bruders streichelt einen Löwen. | Löwen | streichelt | Einen Löwen streichelt das Baby des Bruders. | Löwen streichelt das Baby des Bruders einen. | Einen Löwen das Baby des Bruders streichelt.
 60 | Der Nachbar füttert die kleinen Krokodile. | Krokodile | füttert | Die kleinen Krokodile füttert der Nachbar. | Krokodile füttert der Nachbar die kleinen. | Die kleinen Krokodile der Nachbar füttert.
-61 | Ein langsamer Nachbar fängt gelbe Gitarren. | Gitarren | fängt | Gelbe Gitarren fängt ein langsamer Nachbar. | Gitarren fängt ein langsamer Nachbar gelbe. | Gelbe Gitarren ein langsamer Nachbar fängt.
-62 | Ein lustiges Krokodil sieht den Affen des Pinguins. | Affen | sieht | Den Affen des Pinguins sieht ein lustiges Krokodil. | Affen sieht ein lustiges Krokodil den des Pinguins. | Den Affen des Pinguins ein lustiges Krokodil sieht.
-63 | Der Freund des Frosches repariert den Hut. | Hut | repariert | Den Hut repariert der Freund des Frosches. | Hut repariert der Freund des Frosches den. | Den Hut der Freund des Frosches repariert.
-64 | Der Kühlschrank des Krokodils findet einen Rucksack. | Rucksack | findet | Einen Rucksack findet der Kühlschrank des Krokodils. | Rucksack findet der Kühlschrank des Krokodils einen. | Einen Rucksack der Kühlschrank des Krokodils findet.
-65 | Der süße Affe isst heiße Suppen. | Suppen | isst | Heiße Suppen isst der süße Affe. | Suppen isst der süße Affe heiße. | Heiße Suppen der süße Affe isst.
-66 | Die lange Schnecke des Pinguins isst den süßen Apfel. | Apfel | isst | Den süßen Apfel isst die lange Schnecke des Pinguins. | Apfel isst die lange Schnecke des Pinguins den süßen. | Den süßen Apfel die lange Schnecke des Pinguins isst.
-67 | Der alte Hamster trinkt das harte Ei des Onkels. | Ei | trinkt | Das harte Ei des Onkels trinkt der alte Hamster. | Ei trinkt der alte Hamster das harte des Onkels. | Das harte Ei des Onkels der alte Hamster trinkt.
+61 | Die starke Nachbarin wäscht einen Hamster. | Hamster | wäscht | Einen Hamster wäscht die starke Nachbarin. | Hamster wäscht die starke Nachbarin einen. | Einen Hamster die starke Nachbarin wäscht.
+62 | Der lustige Lehrer holt ein Fahrrad. | Fahrrad | holt | Ein Fahrrad holt der lustige Lehrer. | Fahrrad holt der lustige Lehrer ein. | Ein Fahrrad der lustige Lehrer holt.
+63 | Der Freund des Nachbarn repariert den Hut. | Hut | repariert | Den Hut repariert der Freund des Nachbarn. | Hut repariert der Freund des Nachbarn den. | Den Hut der Freund des Nachbarn repariert.
+64 | Ein Onkel des Kindes gießt einen Baum. | Baum | gießt | Einen Baum gießt ein Onkel des Kindes. | Baum gießt ein Onkel des Kindes einen. | Einen Baum ein Onkel des Kindes gießt.
+65 | Der süße Affe isst heiße Kuchen. | Kuchen | isst | Heiße Kuchen isst der süße Affe. | Kuchen isst der süße Affe heiße. | Heiße Kuchen der süße Affe isst.
+66 | Ein Opa trägt einen Toaster. | Toaster | trägt | Einen Toaster trägt ein Opa. | Toaster trägt ein Opa einen. | Einen Toaster ein Opa trägt.
+67 | Eine laute Lehrerin des Onkels trinkt den Kakao des Lehrers. | Kakao | trinkt | Den Kakao des Lehrers trinkt eine laute Lehrerin des Onkels. | Kakao trinkt eine laute Lehrerin des Onkels den des Lehrers. | Den Kakao des Lehrers eine laute Lehrerin des Onkels trinkt.
 ```
 
 ### Aufgabe attribut-markieren
@@ -203,73 +214,73 @@ Nr. | Satz | Ziel | Pfosten | Lösung | F1 | F2
 
 ```
 Nr. | Satz | Auftrag | Lösung | F11
-1 | Das Mädchen mit der Kiste trinkt einen kalten Apfel. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit der Kiste kalten | Markiert: mit der Kiste
+1 | Der Freund mit der Kiste trinkt den guten Kakao. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit der Kiste guten | Markiert: mit der Kiste
 2 | Der Eiswürfel mit dem Kissen schmilzt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Kissen | Markiert: mit dem
-3 | Der teure Toaster des Bruders platzt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: teure des Bruders | Markiert: teure des
+3 | Der teure Toaster des Mädchens platzt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: teure des Mädchens | Markiert: teure des
 4 | Die schöne Blume mit dem Bild verwelkt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: schöne mit dem Bild | Markiert: schöne mit dem
-5 | Der gute Nachbar trägt eine harte Tasse. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: gute harte | Markiert: gute
-6 | Eine große Tasse mit der Kiste rollt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: große mit der Kiste | Markiert: große mit der
-7 | Ein Onkel des Opas gießt kleine Blumen. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Opas kleine | Markiert: des Opas
-8 | Ein Nachbar mit der Gitarre wäscht müde Pferde. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit der Gitarre müde | Markiert: mit der Gitarre
-9 | Der kluge Onkel des Krokodils isst den Kuchen des Babys. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: kluge des Krokodils des Babys | Markiert: kluge des Krokodils des
+5 | Der Bruder des Nachbarn wandert. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Nachbarn | Markiert: des
+6 | Eine große Kiste mit der Tasse rollt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: große mit der Tasse | Markiert: große mit der
+7 | Ein Onkel des Mädchens gießt kleine Blumen. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Mädchens kleine | Markiert: des Mädchens
+8 | Ein Nachbar mit der Gitarre wäscht müde Hunde. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit der Gitarre müde | Markiert: mit der Gitarre
+9 | Der kluge Onkel des Nachbarn isst den Kuchen des Babys. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: kluge des Nachbarn des Babys | Markiert: kluge des Nachbarn des
 10 | Die große Nachbarin lacht. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: große | Markiert: die
-11 | Der Elefant mit dem Rucksack fängt ein Bild. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Rucksack | Markiert: mit dem
-12 | Der Lehrer streichelt eine Schnecke des Löwen. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Löwen | Markiert: des
-13 | Die alte Freundin sucht einen bunten Schuh des Esels. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: alte bunten des Esels | Markiert: alte bunten des
-14 | Der schnelle Freund des Krokodils liest das Buch. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: schnelle des Krokodils | Markiert: schnelle des
-15 | Ein Löwe mit der Tasse holt ein teures Fahrrad des Elefanten. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit der Tasse teures des Elefanten | Markiert: mit der Tasse teures des
-16 | Der Onkel repariert den Rucksack des Kindes. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Kindes | Markiert: des
-17 | Das Baby mit dem Ball streichelt einen Frosch des Opas. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Ball des Opas | Markiert: mit dem Ball des
+11 | Der Elefant mit dem Bild fängt ein Kissen. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Bild | Markiert: mit dem
+12 | Der Lehrer streichelt eine Schnecke des Bruders. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Bruders | Markiert: des
+13 | Eine lange Katze des Mädchens läuft. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: lange des Mädchens | Markiert: lange des
+14 | Der schnelle Freund des Nachbarn liest das Buch. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: schnelle des Nachbarn | Markiert: schnelle des
+15 | Ein Lehrer mit der Tasse liest den Brief. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit der Tasse | Markiert: mit der
+16 | Der Onkel repariert den Rucksack des Freundes. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Freundes | Markiert: des
+17 | Der Freund mit dem Ball holt eine gute Suppe. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Ball gute | Markiert: mit dem Ball
 18 | Ein Baum mit dem Regenschirm wächst. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Regenschirm | Markiert: mit dem
-19 | Eine Katze des Freundes bleibt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Freundes | Markiert: des
-20 | Ein Pinguin mit dem Bild findet den Igel des Nachbarn. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Bild des Nachbarn | Markiert: mit dem Bild des
+19 | Eine Katze des Babys bleibt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Babys | Markiert: des
+20 | Ein Pinguin mit dem Bild findet den Igel des Mädchens. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Bild des Mädchens | Markiert: mit dem Bild des
 21 | Eine lustige Freundin lächelt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: lustige | Markiert: eine
-22 | Der Kühlschrank mit dem Kissen erwacht. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Kissen | Markiert: mit dem
-23 | Eine gute Nachbarin mit der Mütze ruft den lustigen Affen des Hamsters. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: gute mit der Mütze lustigen des Hamsters | Markiert: gute mit der Mütze lustigen des
-24 | Der Hamster fängt ein kurzes Bild. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: kurzes | Markiert: der
-25 | Der alte Opa des Babys putzt Sofas. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: alte des Babys | Markiert: alte des
-26 | Die laute Tante des Kindes schläft. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: laute des Kindes | Markiert: laute des
+22 | Das Regal mit dem Kissen erwacht. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Kissen | Markiert: mit dem
+23 | Eine gute Nachbarin mit der Mütze ruft den lustigen Affen des Nachbarn. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: gute mit der Mütze lustigen des Nachbarn | Markiert: gute mit der Mütze lustigen des
+24 | Ein Onkel des Mädchens trinkt den Kakao. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Mädchens | Markiert: des
+25 | Der alte Lehrer des Babys putzt Sofas. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: alte des Babys | Markiert: alte des
+26 | Die laute Tante des Freundes schläft. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: laute des Freundes | Markiert: laute des
 27 | Der gelbe Kaktus mit der Tasse verwelkt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: gelbe mit der Tasse | Markiert: gelbe mit der
-28 | Das kleine Mädchen des Onkels bleibt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: kleine des Onkels | Markiert: kleine des
+28 | Das kleine Mädchen des Lehrers bleibt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: kleine des Lehrers | Markiert: kleine des
 29 | Das junge Baby ruft den Onkel. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: junge | Markiert: das
-30 | Der Freund mit der Mütze backt den weichen Kakao des Babys. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit der Mütze weichen des Babys | Markiert: mit der Mütze weichen des
-31 | Ein großes Mädchen mit dem Klavier wirft einen gelben Schuh. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: großes mit dem Klavier gelben | Markiert: großes mit dem Klavier
-32 | Der junge Lehrer des Pferdes streichelt die süßen Schnecken. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: junge des Pferdes süßen | Markiert: junge des Pferdes
-33 | Ein lauter Affe des Esels springt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: lauter des Esels | Markiert: lauter des
-34 | Der Tisch mit der Lampe kocht den gelben Apfel. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit der Lampe gelben | Markiert: mit der Lampe
+30 | Der Freund mit der Mütze backt die weichen Brote. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit der Mütze weichen | Markiert: mit der Mütze
+31 | Ein großes Mädchen mit dem Klavier wirft einen gelben Hut. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: großes mit dem Klavier gelben | Markiert: großes mit dem Klavier
+32 | Der junge Lehrer des Opas streichelt die süßen Krokodile. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: junge des Opas süßen | Markiert: junge des Opas
+33 | Ein Mädchen wirft den gelben Ball des Opas. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: gelben des Opas | Markiert: gelben des
+34 | Eine alte Schnecke mit der Lampe fängt den kurzen Schuh des Onkels. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: alte mit der Lampe kurzen des Onkels | Markiert: alte mit der Lampe kurzen des
 35 | Der große Baum erblüht. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: große | Markiert: der
 36 | Der Bruder mit dem Regenschirm sucht eine langsame Nachbarin. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Regenschirm langsame | Markiert: mit dem Regenschirm
-37 | Der Nachbar des Pinguins repariert die Sofas. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Pinguins | Markiert: des
-38 | Ein Opa mit der Lampe malt schöne Mützen. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit der Lampe schöne | Markiert: mit der Lampe
-39 | Der müde Freund des Kindes ruft den Opa. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: müde des Kindes | Markiert: müde des
-40 | Ein Hund mit dem Ball isst die Nudel des Lehrers. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Ball des Lehrers | Markiert: mit dem Ball des
-41 | Der Opa isst ein hartes Brot. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: hartes | Markiert: der
-42 | Der Nachbar des Lehrers wartet. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Lehrers | Markiert: des
-43 | Eine Oma des Esels holt einen alten Schuh. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Esels alten | Markiert: des Esels
-44 | Der Baum des Lehrers wäscht den Hund. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Lehrers | Markiert: des
+37 | Der Nachbar des Onkels repariert die Sofas. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Onkels | Markiert: des
+38 | Ein frecher Freund mit dem Fahrrad trägt süße Kuchen. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: frecher mit dem Fahrrad süße | Markiert: frecher mit dem Fahrrad
+39 | Der müde Freund des Mädchens ruft den Opa. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: müde des Mädchens | Markiert: müde des
+40 | Der langsame Freund mit dem Ball trinkt den Kakao. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: langsame mit dem Ball | Markiert: langsame mit dem
+41 | Eine Ziege backt den Kuchen des Bruders. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Bruders | Markiert: des
+42 | Der Nachbar des Freundes wartet. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Freundes | Markiert: des
+43 | Ein Lehrer des Opas holt eine alte Gitarre. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Opas alte | Markiert: des Opas
+44 | Ein schneller Freund des Lehrers trägt die alten Bücher. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: schneller des Lehrers alten | Markiert: schneller des Lehrers
 45 | Ein langsames Baby mit der Tasse lacht. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: langsames mit der Tasse | Markiert: langsames mit der
-46 | Ein Hut mit dem Regenschirm wirft die Toaster. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Regenschirm | Markiert: mit dem
-47 | Ein kleines Kaninchen mit dem Klavier schreibt den Brief des Nachbarn. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: kleines mit dem Klavier des Nachbarn | Markiert: kleines mit dem Klavier des
+46 | Der Bruder des Lehrers trinkt den warmen Kakao. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Lehrers warmen | Markiert: des Lehrers
+47 | Eine kleine Ziege mit dem Klavier schreibt den Brief des Mädchens. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: kleine mit dem Klavier des Mädchens | Markiert: kleine mit dem Klavier des
 48 | Ein starkes Mädchen singt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: starkes | Markiert: ein
 49 | Ein Elefant mit dem Klavier isst eine Suppe. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Klavier | Markiert: mit dem
-50 | Der Hamster des Pinguins trinkt gelbe Möhren. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Pinguins gelbe | Markiert: des Pinguins
-51 | Ein kluger Esel mit dem Klavier sucht das saubere Bild des Hamsters. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: kluger mit dem Klavier saubere des Hamsters | Markiert: kluger mit dem Klavier saubere des
-52 | Eine Freundin mit dem Toaster wirft einen harten Schuh. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Toaster harten | Markiert: mit dem Toaster
-53 | Ein Freund des Opas putzt die Lampe. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Opas | Markiert: des
-54 | Die alte Tante des Pferdes springt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: alte des Pferdes | Markiert: alte des
-55 | Der Bruder trägt das Fahrrad des Igels. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Igels | Markiert: des
-56 | Ein lauter Lehrer streichelt einen frechen Esel des Pinguins. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: lauter frechen des Pinguins | Markiert: lauter frechen des
+50 | Die Nachbarin des Onkels trinkt den warmen Kakao. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Onkels warmen | Markiert: des Onkels
+51 | Ein kluger Esel mit dem Klavier sucht den sauberen Rucksack des Nachbarn. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: kluger mit dem Klavier sauberen des Nachbarn | Markiert: kluger mit dem Klavier sauberen des
+52 | Ein Freund mit dem Toaster trägt die gelben Nudeln. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Toaster gelben | Markiert: mit dem Toaster
+53 | Die kluge Tante liest den guten Brief. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: kluge guten | Markiert: kluge
+54 | Eine laute Lehrerin des Opas trinkt den heißen Kakao des Kindes. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: laute des Opas heißen des Kindes | Markiert: laute des Opas heißen des
+55 | Der müde Freund des Opas baut ein Regal. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: müde des Opas | Markiert: müde des
+56 | Ein lauter Lehrer streichelt einen frechen Esel des Onkels. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: lauter frechen des Onkels | Markiert: lauter frechen des
 57 | Die Giraffe sieht den harten Regenschirm. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: harten | Markiert: die
-58 | Ein Opa des Kaninchens backt den süßen Kakao. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Kaninchens süßen | Markiert: des Kaninchens
-59 | Eine müde Nachbarin mit dem Klavier holt einen Toaster. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: müde mit dem Klavier | Markiert: müde mit dem
+58 | Ein Opa des Kindes backt süße Brote. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Kindes süße | Markiert: des Kindes
+59 | Eine Kuh mit dem Klavier findet den jungen Onkel. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Klavier jungen | Markiert: mit dem Klavier
 60 | Der langsame Nachbar des Babys fliegt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: langsame des Babys | Markiert: langsame des
 61 | Eine leise Ziege verschwindet. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: leise | Markiert: eine
 62 | Eine gute Lehrerin lacht. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: gute | Markiert: eine
-63 | Der schnelle Bruder des Opas bleibt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: schnelle des Opas | Markiert: schnelle des
-64 | Die Banane mit dem Toaster verschwindet. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Toaster | Markiert: mit dem
-65 | Der freche Nachbar mit der Mütze gießt eine Rose des Affen. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: freche mit der Mütze des Affen | Markiert: freche mit der Mütze des
+63 | Der schnelle Bruder des Mädchens bleibt. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: schnelle des Mädchens | Markiert: schnelle des
+64 | Das Bild mit dem Toaster verschwindet. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Toaster | Markiert: mit dem
+65 | Der freche Nachbar mit der Mütze gießt eine Rose des Kindes. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: freche mit der Mütze des Kindes | Markiert: freche mit der Mütze des
 66 | Ein Freund mit dem Toaster füttert müde Frösche. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: mit dem Toaster müde | Markiert: mit dem Toaster
-67 | Das laute Kind des Affen gießt einen Baum. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: laute des Affen | Markiert: laute des
+67 | Ein Bruder des Opas trägt das kurze Buch. | Tipp die Wörter an, die ein Attribut sind. Ein Attribut beschreibt ein Nomen genauer und wandert mit ihm. | Markiert: des Opas kurze | Markiert: des Opas
 ```
 
 ### Aufgabe attribut-art
@@ -282,12 +293,12 @@ Nr. | Satz | Auftrag | Lösung | F11
 
 ### Aufgabe attribut-umstellen
 
-- Aufgabe: Satz: „Der Hund des Nachbarn bellt laut.“ Welche Umstellung zeigt, dass „des Nachbarn“ ein Attribut ist?
+- Aufgabe: Satz: „Der Hund des Nachbarn bellt laut.“ Du probierst Umstellungen aus. Welche ist ein richtiger Satz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Laut bellt der Hund des Nachbarn. – „des Nachbarn“ bleibt bei „der Hund“. Es wandert mit.
   - ✗ Des Nachbarn bellt der Hund laut. – Allein vor dem Pfosten klingt „des Nachbarn“ falsch. Es kann nicht allein wandern.
   - ✗ Der Hund bellt laut des Nachbarn. – Hier ist „des Nachbarn“ vom Nomen getrennt. Der Satz klingt falsch.
 - Lösung: Laut bellt der Hund des Nachbarn.
-- Erklärung: Ein Attribut wandert immer mit seinem Nomen.
+- Erklärung: Allein kann „des Nachbarn“ nicht nach vorn, nur zusammen mit „der Hund“. Also ist es ein Attribut.
 - Link: [../?via=tutor#attribut-umstellen](../?via=tutor#attribut-umstellen)

@@ -1,6 +1,6 @@
 # Das Genitivobjekt
 
-Die Seite lehrt das seltene Genitivobjekt: Nur wenige Verben verlangen ein Objekt im Genitiv, zum Beispiel „bedürfen“ (brauchen) und „gedenken“ (an etwas denken); du findest es mit „Wessen?“. Beispiel: „Die Pflanze bedarf des Lichts.“ – „Wessen bedarf die Pflanze?“ – „des Lichts“; ebenso „Die Oma gedenkt des Sommers.“ Typischer Fehler: jedes „des“ für ein Genitivobjekt halten; in „Ich sehe das Haus des Opas.“ gehört „des Opas“ zu „das Haus“ und wandert mit ihm, ein Genitivobjekt ist dagegen eine eigene Karte, die das Verb verlangt.
+Die Seite lehrt das seltene Genitivobjekt: Nur wenige Verben verlangen ein Objekt im Genitiv, zum Beispiel „bedürfen“ (brauchen) und „gedenken“ (an etwas denken); du findest es mit „Wessen?“. Beispiel: „Die Pflanze bedarf des Lichts.“ – „Wessen bedarf die Pflanze?“ Typischer Fehler: jedes „des“ für ein Genitivobjekt halten; in „Ich sehe das Haus des Opas.“ gehört „des Opas“ zu „das Haus“ und wandert mit ihm.
 
 ## Gehört nicht dazu
 

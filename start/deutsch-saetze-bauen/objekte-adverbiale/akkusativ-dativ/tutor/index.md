@@ -51,37 +51,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit „Wen oder was?“ und „Wem?“ die Objekte bestimmen.
 
-### Die Karten hinter dem Pfosten
+Du kennst Subjekt und Prädikat. Viele der übrigen Karten sagen, wen oder was etwas trifft. Liest du sie falsch, gibst du eine Nachricht verdreht weiter: Wer lernt wen kennen?
 
-Subjekt und Prädikat kennst du. Jetzt bekommen weitere Karten Namen. Probier: Welche Rolle hat jede Karte?
-Frag mit dem Prädikat.
+### Ein Satz aus dem Klassenbuch
 
-- Aufgabe `rolle-objekte` (unten)
+**Beispiel: Ein Satz (ausgedacht)**
+
+„Der Lehrer stellt der neuen Schülerin den Direktor vor.“
+
+- Aufgabe `fund-vorstellen` (unten)
 
 ### Jedes Objekt hat seine Frage
 
-Viele Verben brauchen außer dem Subjekt noch eine Karte, ein **Objekt**. Es heißt nach seinem Fall. Frag mit
-Prädikat und Subjekt: „Wen oder was gibt der Lehrer?“ – „ein Fahrrad“: **Akkusativobjekt**. „Wem gibt der
-Lehrer ein Fahrrad?“ – „den Kindern“: **Dativobjekt**.
+Jemand stellt **jemandem** **jemanden** vor. Außer dem Subjekt verlangt „vorstellen“ also zwei Karten. Solche Karten heißen **Objekte**, und ihr Name kommt vom Fall.
+
+„Wen oder was stellt der Lehrer vor?“ – „den Direktor“: **Akkusativobjekt**. „Wem stellt der Lehrer ihn vor?“ – „der neuen Schülerin“: **Dativobjekt**. Bist du unsicher, ersetz die Karte durch ein Pronomen: „ihm“ oder „ihr“ steht für ein Dativobjekt, „ihn“ für ein Akkusativobjekt.
+
+**Merke: Frag mit dem Prädikat. Die Frage, nicht die Stelle, sagt dir das Objekt.**
 
 - **Objekt**: Ein Objekt ist ein Satzglied, das das Verb verlangt. Es heißt nach seinem Fall: Akkusativobjekt (Wen oder was?), Dativobjekt (Wem?), Genitivobjekt (Wessen?).
 
-**Beispiel: Fragen an den Satz „Der Lehrer gibt den Kindern ein Fahrrad.“**
-
-Jede Frage findet eine Karte.:
-- Frage | Karte | Rolle
-- Wer oder was gibt? | der Lehrer | Subjekt
-- Wem gibt er etwas? | den Kindern | Dativobjekt
-- Wen oder was gibt er? | ein Fahrrad | Akkusativobjekt
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-„Wem?“ und „Wen?“ klingen ähnlich. Ersetz die Karte durch ein Pronomen: „ihm“ steht für ein Dativobjekt,
-„ihn“ für ein Akkusativobjekt. So hörst du den Unterschied.
-
 ### Übung
+
+- Aufgabe `rolle-objekte` (unten)
 
 Ersetz die markierte Karte durch ein Pronomen. Der Fall hilft dir.
 
@@ -90,6 +82,18 @@ Ersetz die markierte Karte durch ein Pronomen. Der Fall hilft dir.
 - Aufgabe `wem-oder-wen` (unten)
 
 - Aufgabe `frage-objekt` (unten)
+
+### Aufgabe fund-vorstellen
+
+- Aufgabe: Wer wird hier wem vorgestellt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die neue Schülerin wird dem Direktor vorgestellt. – Dann hieße es „die neue Schülerin“ und „dem Direktor“.
+  - ✓ Der Direktor wird der neuen Schülerin vorgestellt. – „den Direktor“ ist der, den man vorstellt; „der neuen Schülerin“ bekommt ihn vorgestellt.
+  - ✗ Der Lehrer wird dem Direktor vorgestellt. – Der Lehrer stellt selbst vor.
+- Lösung: Der Direktor wird der neuen Schülerin vorgestellt.
+- Erklärung: Zwei Karten hinter dem Pfosten, und ihre Form sagt, wer welche Rolle hat.
+- Link: [../?via=tutor#fund-vorstellen](../?via=tutor#fund-vorstellen)
 
 ### Aufgabe rolle-objekte
 
@@ -116,26 +120,26 @@ Ersetz die markierte Karte durch ein Pronomen. Der Fall hilft dir.
 Nr. | Karten | Lösung | F8
 1 | Einem Elefanten / gibt / der Bruder / die Mütze. | Einem Elefanten = Dativobjekt; gibt = Prädikat; der Bruder = Subjekt; die Mütze = Akkusativobjekt | Einem Elefanten = Subjekt; gibt = Prädikat; der Bruder = Dativobjekt; die Mütze = Akkusativobjekt
 2 | Der Lehrer / schenkt / den Mädchen / das Fahrrad. | Der Lehrer = Subjekt; schenkt = Prädikat; den Mädchen = Dativobjekt; das Fahrrad = Akkusativobjekt | –
-3 | Ein Klavier / fängt / der Nachbar. | Ein Klavier = Akkusativobjekt; fängt = Prädikat; der Nachbar = Subjekt | Ein Klavier = Subjekt; fängt = Prädikat; der Nachbar = Akkusativobjekt
-4 | Den Kakao / schenken / Nachbarn / den Mädchen. | Den Kakao = Akkusativobjekt; schenken = Prädikat; Nachbarn = Subjekt; den Mädchen = Dativobjekt | Den Kakao = Subjekt; schenken = Prädikat; Nachbarn = Akkusativobjekt; den Mädchen = Dativobjekt
-5 | Eine kluge Lehrerin / trägt / den gelben Kakao. | Eine kluge Lehrerin = Subjekt; trägt = Prädikat; den gelben Kakao = Akkusativobjekt | –
+3 | Die Nachbarin / schickt / den Lehrern / den Brief. | Die Nachbarin = Subjekt; schickt = Prädikat; den Lehrern = Dativobjekt; den Brief = Akkusativobjekt | –
+4 | Den Nachbarinnen / gehört / eine Tasse. | Den Nachbarinnen = Dativobjekt; gehört = Prädikat; eine Tasse = Subjekt | Den Nachbarinnen = Subjekt; gehört = Prädikat; eine Tasse = Dativobjekt
+5 | Die Pferde / helfen / den Pinguinen. | Die Pferde = Subjekt; helfen = Prädikat; den Pinguinen = Dativobjekt | –
 6 | Den Brief / schreibt / die Schwester / dem Bruder. | Den Brief = Akkusativobjekt; schreibt = Prädikat; die Schwester = Subjekt; dem Bruder = Dativobjekt | Den Brief = Subjekt; schreibt = Prädikat; die Schwester = Akkusativobjekt; dem Bruder = Dativobjekt
 7 | Die Nachbarinnen / malen / einen schönen Toaster. | Die Nachbarinnen = Subjekt; malen = Prädikat; einen schönen Toaster = Akkusativobjekt | –
 8 | Ein Kind / repariert / den Rucksack. | Ein Kind = Subjekt; repariert = Prädikat; den Rucksack = Akkusativobjekt | –
 9 | Die Kinder / helfen / den Babys. | Die Kinder = Subjekt; helfen = Prädikat; den Babys = Dativobjekt | –
-10 | Einen Toaster / trägt / ein Pinguin. | Einen Toaster = Akkusativobjekt; trägt = Prädikat; ein Pinguin = Subjekt | Einen Toaster = Subjekt; trägt = Prädikat; ein Pinguin = Akkusativobjekt
+10 | Einen Regenschirm / trägt / eine Tante. | Einen Regenschirm = Akkusativobjekt; trägt = Prädikat; eine Tante = Subjekt | Einen Regenschirm = Subjekt; trägt = Prädikat; eine Tante = Akkusativobjekt
 11 | Eine Nachbarin / dankt / den Kindern. | Eine Nachbarin = Subjekt; dankt = Prädikat; den Kindern = Dativobjekt | –
 12 | Der Opa / zeigt / den Omas / eine Rose. | Der Opa = Subjekt; zeigt = Prädikat; den Omas = Dativobjekt; eine Rose = Akkusativobjekt | –
 13 | Ein Onkel / gibt / den Giraffen / die Lampen. | Ein Onkel = Subjekt; gibt = Prädikat; den Giraffen = Dativobjekt; die Lampen = Akkusativobjekt | –
 14 | Einem Lehrer / helfen / die Mädchen. | Einem Lehrer = Dativobjekt; helfen = Prädikat; die Mädchen = Subjekt | Einem Lehrer = Subjekt; helfen = Prädikat; die Mädchen = Dativobjekt
 15 | Die Badewanne / gefällt / den Onkeln. | Die Badewanne = Subjekt; gefällt = Prädikat; den Onkeln = Dativobjekt | –
 16 | Kinder / zeigen / den Lehrern / einen Hut. | Kinder = Subjekt; zeigen = Prädikat; den Lehrern = Dativobjekt; einen Hut = Akkusativobjekt | –
-17 | Einen Affen / waschen / Fahrräder. | Einen Affen = Akkusativobjekt; waschen = Prädikat; Fahrräder = Subjekt | Einen Affen = Subjekt; waschen = Prädikat; Fahrräder = Akkusativobjekt
+17 | Einen Hamster / waschen / Fahrräder. | Einen Hamster = Akkusativobjekt; waschen = Prädikat; Fahrräder = Subjekt | Einen Hamster = Subjekt; waschen = Prädikat; Fahrräder = Akkusativobjekt
 18 | Onkel / helfen / einem Kind. | Onkel = Subjekt; helfen = Prädikat; einem Kind = Dativobjekt | –
 19 | Einen Regenschirm / zeigt / das Baby / einem Kind. | Einen Regenschirm = Akkusativobjekt; zeigt = Prädikat; das Baby = Subjekt; einem Kind = Dativobjekt | Einen Regenschirm = Subjekt; zeigt = Prädikat; das Baby = Akkusativobjekt; einem Kind = Dativobjekt
 20 | Den Nachbarinnen / schreibt / der Onkel / Briefe. | Den Nachbarinnen = Dativobjekt; schreibt = Prädikat; der Onkel = Subjekt; Briefe = Akkusativobjekt | Den Nachbarinnen = Subjekt; schreibt = Prädikat; der Onkel = Dativobjekt; Briefe = Akkusativobjekt
 21 | Den Esel / zeigt / der Bruder / einem Kind. | Den Esel = Akkusativobjekt; zeigt = Prädikat; der Bruder = Subjekt; einem Kind = Dativobjekt | Den Esel = Subjekt; zeigt = Prädikat; der Bruder = Akkusativobjekt; einem Kind = Dativobjekt
-22 | Die Opas / schicken / einem Onkel / einen Schuh. | Die Opas = Subjekt; schicken = Prädikat; einem Onkel = Dativobjekt; einen Schuh = Akkusativobjekt | –
+22 | Die Opas / schicken / einem Onkel / einen Hut. | Die Opas = Subjekt; schicken = Prädikat; einem Onkel = Dativobjekt; einen Hut = Akkusativobjekt | –
 23 | Ein Bruder / gibt / den Fröschen / die Zeitung. | Ein Bruder = Subjekt; gibt = Prädikat; den Fröschen = Dativobjekt; die Zeitung = Akkusativobjekt | –
 24 | Einen Bruder / sieht / ein Onkel. | Einen Bruder = Akkusativobjekt; sieht = Prädikat; ein Onkel = Subjekt | Einen Bruder = Subjekt; sieht = Prädikat; ein Onkel = Akkusativobjekt
 25 | Den Baum / gießt / das Mädchen. | Den Baum = Akkusativobjekt; gießt = Prädikat; das Mädchen = Subjekt | Den Baum = Subjekt; gießt = Prädikat; das Mädchen = Akkusativobjekt
@@ -151,14 +155,14 @@ Nr. | Karten | Lösung | F8
 35 | Eine Schwester / schreibt / den Mädchen / einen Brief. | Eine Schwester = Subjekt; schreibt = Prädikat; den Mädchen = Dativobjekt; einen Brief = Akkusativobjekt | –
 36 | Einem Mädchen / dankt / ein Igel. | Einem Mädchen = Dativobjekt; dankt = Prädikat; ein Igel = Subjekt | Einem Mädchen = Subjekt; dankt = Prädikat; ein Igel = Dativobjekt
 37 | Gute Lehrerinnen / geben / den Onkeln / einen Ball. | Gute Lehrerinnen = Subjekt; geben = Prädikat; den Onkeln = Dativobjekt; einen Ball = Akkusativobjekt | –
-38 | Den Hut / geben / die Nachbarn / den Kindern. | Den Hut = Akkusativobjekt; geben = Prädikat; die Nachbarn = Subjekt; den Kindern = Dativobjekt | Den Hut = Subjekt; geben = Prädikat; die Nachbarn = Akkusativobjekt; den Kindern = Dativobjekt
+38 | Den Schuh / geben / die Nachbarn / den Kindern. | Den Schuh = Akkusativobjekt; geben = Prädikat; die Nachbarn = Subjekt; den Kindern = Dativobjekt | Den Schuh = Subjekt; geben = Prädikat; die Nachbarn = Akkusativobjekt; den Kindern = Dativobjekt
 39 | Ein Mädchen / gibt / dem Esel / den Regenschirm. | Ein Mädchen = Subjekt; gibt = Prädikat; dem Esel = Dativobjekt; den Regenschirm = Akkusativobjekt | –
 40 | Die Babys / danken / dem Opa. | Die Babys = Subjekt; danken = Prädikat; dem Opa = Dativobjekt | –
 41 | Dem Hund / winken / Freunde. | Dem Hund = Dativobjekt; winken = Prädikat; Freunde = Subjekt | Dem Hund = Subjekt; winken = Prädikat; Freunde = Dativobjekt
 42 | Ein Krokodil / streichelt / ein Brief. | Ein Krokodil = Akkusativobjekt; streichelt = Prädikat; ein Brief = Subjekt | Ein Krokodil = Subjekt; streichelt = Prädikat; ein Brief = Akkusativobjekt
 43 | Das Kind / schickt / einem Freund / einen Hut. | Das Kind = Subjekt; schickt = Prädikat; einem Freund = Dativobjekt; einen Hut = Akkusativobjekt | –
-44 | Der kleine Hund / holt / die Schuhe. | Der kleine Hund = Subjekt; holt = Prädikat; die Schuhe = Akkusativobjekt | –
-45 | Den Ball / bringen / Opas / einem Kind. | Den Ball = Akkusativobjekt; bringen = Prädikat; Opas = Subjekt; einem Kind = Dativobjekt | Den Ball = Subjekt; bringen = Prädikat; Opas = Akkusativobjekt; einem Kind = Dativobjekt
+44 | Die Schwester / leiht / den Nachbarn / den Hut. | Die Schwester = Subjekt; leiht = Prädikat; den Nachbarn = Dativobjekt; den Hut = Akkusativobjekt | –
+45 | Den Ball / bringen / Kinder / einem Lehrer. | Den Ball = Akkusativobjekt; bringen = Prädikat; Kinder = Subjekt; einem Lehrer = Dativobjekt | Den Ball = Subjekt; bringen = Prädikat; Kinder = Akkusativobjekt; einem Lehrer = Dativobjekt
 46 | Ein Lehrer / dankt / dem Nachbarn. | Ein Lehrer = Subjekt; dankt = Prädikat; dem Nachbarn = Dativobjekt | –
 47 | Einem Opa / dankt / der Onkel. | Einem Opa = Dativobjekt; dankt = Prädikat; der Onkel = Subjekt | Einem Opa = Subjekt; dankt = Prädikat; der Onkel = Dativobjekt
 48 | Der Affe / hilft / dem Esel. | Der Affe = Subjekt; hilft = Prädikat; dem Esel = Dativobjekt | –
@@ -168,17 +172,17 @@ Nr. | Karten | Lösung | F8
 52 | Der Kühlschrank / schenkt / einem Kind / die Kakteen. | Der Kühlschrank = Subjekt; schenkt = Prädikat; einem Kind = Dativobjekt; die Kakteen = Akkusativobjekt | –
 53 | Dem Freund / leiht / der Nachbar / einen Brief. | Dem Freund = Dativobjekt; leiht = Prädikat; der Nachbar = Subjekt; einen Brief = Akkusativobjekt | Dem Freund = Subjekt; leiht = Prädikat; der Nachbar = Dativobjekt; einen Brief = Akkusativobjekt
 54 | Klaviere / gehören / den Freundinnen. | Klaviere = Subjekt; gehören = Prädikat; den Freundinnen = Dativobjekt | –
-55 | Nachbarinnen / geben / dem Igel / den Kakao. | Nachbarinnen = Subjekt; geben = Prädikat; dem Igel = Dativobjekt; den Kakao = Akkusativobjekt | –
+55 | Der Löwe / sucht / einen Freund. | Der Löwe = Subjekt; sucht = Prädikat; einen Freund = Akkusativobjekt | –
 56 | Die Opas / schicken / dem Kind / einen leisen Rucksack. | Die Opas = Subjekt; schicken = Prädikat; dem Kind = Dativobjekt; einen leisen Rucksack = Akkusativobjekt | –
-57 | Ein Onkel / zeigt / einem Mädchen / ein Kaninchen. | Ein Onkel = Subjekt; zeigt = Prädikat; einem Mädchen = Dativobjekt; ein Kaninchen = Akkusativobjekt | –
+57 | Lehrer / waschen / den Löwen. | Lehrer = Subjekt; waschen = Prädikat; den Löwen = Akkusativobjekt | –
 58 | Tanten / helfen / den Nachbarn. | Tanten = Subjekt; helfen = Prädikat; den Nachbarn = Dativobjekt | –
 59 | Einen Igel / streichelt / der Nachbar. | Einen Igel = Akkusativobjekt; streichelt = Prädikat; der Nachbar = Subjekt | Einen Igel = Subjekt; streichelt = Prädikat; der Nachbar = Akkusativobjekt
-60 | Den Brüdern / winkt / ein Baby. | Den Brüdern = Dativobjekt; winkt = Prädikat; ein Baby = Subjekt | Den Brüdern = Subjekt; winkt = Prädikat; ein Baby = Dativobjekt
+60 | Eine müde Nachbarin / wirft / den kurzen Hut. | Eine müde Nachbarin = Subjekt; wirft = Prädikat; den kurzen Hut = Akkusativobjekt | –
 61 | Ein Rucksack / gehört / den Schwestern. | Ein Rucksack = Subjekt; gehört = Prädikat; den Schwestern = Dativobjekt | –
-62 | Einen Apfel / bringt / eine Lehrerin / den Kindern. | Einen Apfel = Akkusativobjekt; bringt = Prädikat; eine Lehrerin = Subjekt; den Kindern = Dativobjekt | Einen Apfel = Subjekt; bringt = Prädikat; eine Lehrerin = Akkusativobjekt; den Kindern = Dativobjekt
+62 | Einen Apfel / bringt / eine Freundin / den Lehrern. | Einen Apfel = Akkusativobjekt; bringt = Prädikat; eine Freundin = Subjekt; den Lehrern = Dativobjekt | Einen Apfel = Subjekt; bringt = Prädikat; eine Freundin = Akkusativobjekt; den Lehrern = Dativobjekt
 63 | Den Hut / schenkt / die Schwester / den Brüdern. | Den Hut = Akkusativobjekt; schenkt = Prädikat; die Schwester = Subjekt; den Brüdern = Dativobjekt | Den Hut = Subjekt; schenkt = Prädikat; die Schwester = Akkusativobjekt; den Brüdern = Dativobjekt
 64 | Fahrräder / gehören / den Omas. | Fahrräder = Subjekt; gehören = Prädikat; den Omas = Dativobjekt | –
-65 | Einen Kühlschrank / bauen / die Nachbarn. | Einen Kühlschrank = Akkusativobjekt; bauen = Prädikat; die Nachbarn = Subjekt | Einen Kühlschrank = Subjekt; bauen = Prädikat; die Nachbarn = Akkusativobjekt
+65 | Einen Stuhl / bauen / die Nachbarn. | Einen Stuhl = Akkusativobjekt; bauen = Prädikat; die Nachbarn = Subjekt | Einen Stuhl = Subjekt; bauen = Prädikat; die Nachbarn = Akkusativobjekt
 66 | Der Onkel / schreibt / den Freundinnen / einen Brief. | Der Onkel = Subjekt; schreibt = Prädikat; den Freundinnen = Dativobjekt; einen Brief = Akkusativobjekt | –
 67 | Eine Blume / gefällt / dem Bruder. | Eine Blume = Subjekt; gefällt = Prädikat; dem Bruder = Dativobjekt | –
 ```
@@ -212,9 +216,9 @@ Nr. | Satz | Karte | Lösung | F4
 4 | Die Rosen gefallen dem Freund. | dem Freund | Die Rosen gefallen ihm. | Die Rosen gefallen ihn.
 5 | Die frechen Nachbarn leihen den Opas den Toaster. | den Toaster | Die frechen Nachbarn leihen ihn den Opas. | Die frechen Nachbarn leihen ihm den Opas.
 6 | Der Freund dankt den Babys. | den Babys | Der Freund dankt ihnen. | Der Freund dankt sie.
-7 | Die Nachbarinnen holen einen Apfel. | einen Apfel | Die Nachbarinnen holen ihn. | Die Nachbarinnen holen ihm.
+7 | Die Mädchen holen einen Apfel. | einen Apfel | Die Mädchen holen ihn. | Die Mädchen holen ihm.
 8 | Die Schränke gehören einem Baby. | einem Baby | Die Schränke gehören ihm. | Die Schränke gehören es.
-9 | Ein Hund trägt eine Mütze. | eine Mütze | Ein Hund trägt sie. | Ein Hund trägt ihr.
+9 | Ein Kuchen kocht eine Suppe. | eine Suppe | Ein Kuchen kocht sie. | Ein Kuchen kocht ihr.
 10 | Starke Babys finden den Löwen. | den Löwen | Starke Babys finden ihn. | Starke Babys finden ihm.
 11 | Die Bilder gehören den Brüdern. | den Brüdern | Die Bilder gehören ihnen. | Die Bilder gehören sie.
 12 | Die Lehrerin dankt den Brüdern. | den Brüdern | Die Lehrerin dankt ihnen. | Die Lehrerin dankt sie.
@@ -225,36 +229,36 @@ Nr. | Satz | Karte | Lösung | F4
 17 | Kaninchen helfen den Igeln. | den Igeln | Kaninchen helfen ihnen. | Kaninchen helfen sie.
 18 | Opas helfen den Nachbarinnen. | den Nachbarinnen | Opas helfen ihnen. | Opas helfen sie.
 19 | Die Lehrerin leiht den Omas den Regenschirm. | den Omas | Die Lehrerin leiht ihnen den Regenschirm. | Die Lehrerin leiht sie den Regenschirm.
-20 | Löwen gefallen den Kindern. | den Kindern | Löwen gefallen ihnen. | Löwen gefallen sie.
-21 | Brüder danken einem Opa. | Brüder | Sie danken einem Opa. | Er danken einem Opa.
+20 | Die Lehrer essen den Kuchen. | den Kuchen | Die Lehrer essen ihn. | Die Lehrer essen ihm.
+21 | Die Kinder geben einem Hund den Rucksack. | die Kinder | Sie geben einem Hund den Rucksack. | Er geben einem Hund den Rucksack.
 22 | Ein Regenschirm gefällt einem Onkel. | einem Onkel | Ein Regenschirm gefällt ihm. | Ein Regenschirm gefällt ihn.
-23 | Schnelle Nachbarn leihen dem Mädchen den Toaster. | den Toaster | Schnelle Nachbarn leihen ihn dem Mädchen. | Schnelle Nachbarn leihen ihm dem Mädchen.
+23 | Die Onkel trinken den Kakao. | den Kakao | Die Onkel trinken ihn. | Die Onkel trinken ihm.
 24 | Eine Nachbarin streichelt einen leisen Igel. | einen leisen Igel | Eine Nachbarin streichelt ihn. | Eine Nachbarin streichelt ihm.
 25 | Briefe gehören dem Baby. | dem Baby | Briefe gehören ihm. | Briefe gehören es.
-26 | Elefanten holen einen grünen Ball. | Elefanten | Sie holen einen grünen Ball. | Er holen einen grünen Ball.
-27 | Ein Lehrer zeigt einem Onkel die Kuh. | die Kuh | Ein Lehrer zeigt sie einem Onkel. | Ein Lehrer zeigt ihr einem Onkel.
-28 | Das Krokodil isst den Kakao. | den Kakao | Das Krokodil isst ihn. | Das Krokodil isst ihm.
+26 | Schwestern holen einen grünen Ball. | Schwestern | Sie holen einen grünen Ball. | Er holen einen grünen Ball.
+27 | Ein Freund trägt den bunten Toaster. | den bunten Toaster | Ein Freund trägt ihn. | Ein Freund trägt ihm.
+28 | Eine kleine Freundin bringt dem Nachbarn einen leckeren Apfel. | dem Nachbarn | Eine kleine Freundin bringt ihm einen leckeren Apfel. | Eine kleine Freundin bringt ihn einen leckeren Apfel.
 29 | Die Esel gefallen dem Nachbarn. | die Esel | Sie gefallen dem Nachbarn. | Er gefallen dem Nachbarn.
 30 | Eine Schnecke gehört dem Opa. | dem Opa | Eine Schnecke gehört ihm. | Eine Schnecke gehört ihn.
 31 | Junge Babys kaufen einem Kind einen schönen Brief. | einen schönen Brief | Junge Babys kaufen ihn einem Kind. | Junge Babys kaufen ihm einem Kind.
 32 | Freundinnen kaufen den Brief. | den Brief | Freundinnen kaufen ihn. | Freundinnen kaufen ihm.
-33 | Ein Frosch repariert den Toaster. | den Toaster | Ein Frosch repariert ihn. | Ein Frosch repariert ihm.
+33 | Ein Hamster repariert den Toaster. | den Toaster | Ein Hamster repariert ihn. | Ein Hamster repariert ihm.
 34 | Eine Kuh gehört den Onkeln. | den Onkeln | Eine Kuh gehört ihnen. | Eine Kuh gehört sie.
 35 | Der Bruder malt die Freundinnen. | der Bruder | Er malt die Freundinnen. | Ihn malt die Freundinnen.
-36 | Der Opa gibt dem Kind Bücher. | dem Kind | Der Opa gibt ihm Bücher. | Der Opa gibt es Bücher.
+36 | Der Opa gibt dem Kind Mützen. | dem Kind | Der Opa gibt ihm Mützen. | Der Opa gibt es Mützen.
 37 | Der Opa kauft den Nachbarinnen die Rose. | die Rose | Der Opa kauft sie den Nachbarinnen. | Der Opa kauft ihr den Nachbarinnen.
-38 | Löwen bringen einem Lehrer einen Ball. | einen Ball | Löwen bringen ihn einem Lehrer. | Löwen bringen ihm einem Lehrer.
+38 | Eine Nachbarin trinkt den Kakao. | den Kakao | Eine Nachbarin trinkt ihn. | Eine Nachbarin trinkt ihm.
 39 | Kakteen gehören den Lehrerinnen. | den Lehrerinnen | Kakteen gehören ihnen. | Kakteen gehören sie.
 40 | Freunde zeigen den Mädchen einen kurzen Ball. | einen kurzen Ball | Freunde zeigen ihn den Mädchen. | Freunde zeigen ihm den Mädchen.
-41 | Ein gelber Tisch isst Tomaten. | Tomaten | Ein gelber Tisch isst sie. | Ein gelber Tisch isst es.
+41 | Ein Kaktus gefällt den Omas. | den Omas | Ein Kaktus gefällt ihnen. | Ein Kaktus gefällt sie.
 42 | Ein Schuh gefällt dem Bruder. | dem Bruder | Ein Schuh gefällt ihm. | Ein Schuh gefällt ihn.
 43 | Opas danken den Lehrerinnen. | den Lehrerinnen | Opas danken ihnen. | Opas danken sie.
-44 | Ein junges Krokodil bringt einem Lehrer den Apfel. | den Apfel | Ein junges Krokodil bringt ihn einem Lehrer. | Ein junges Krokodil bringt ihm einem Lehrer.
-45 | Die müden Kinder suchen einen starken Hamster. | einen starken Hamster | Die müden Kinder suchen ihn. | Die müden Kinder suchen ihm.
+44 | Eine junge Schwester bringt einem Lehrer den Apfel. | den Apfel | Eine junge Schwester bringt ihn einem Lehrer. | Eine junge Schwester bringt ihm einem Lehrer.
+45 | Blumen gefallen den Schwestern. | den Schwestern | Blumen gefallen ihnen. | Blumen gefallen sie.
 46 | Ein Bruder fängt den Hut. | den Hut | Ein Bruder fängt ihn. | Ein Bruder fängt ihm.
 47 | Der Nachbar leiht den Freunden einen Hut. | einen Hut | Der Nachbar leiht ihn den Freunden. | Der Nachbar leiht ihm den Freunden.
 48 | Ein Mädchen winkt einem Kaninchen. | einem Kaninchen | Ein Mädchen winkt ihm. | Ein Mädchen winkt es.
-49 | Die Pinguine tragen den Toaster. | den Toaster | Die Pinguine tragen ihn. | Die Pinguine tragen ihm.
+49 | Die Tanten tragen den Regenschirm. | den Regenschirm | Die Tanten tragen ihn. | Die Tanten tragen ihm.
 50 | Ein Opa gibt dem Elefanten die Fahrräder. | die Fahrräder | Ein Opa gibt sie dem Elefanten. | Ein Opa gibt es dem Elefanten.
 51 | Der Opa schickt einem Onkel einen Hut. | der Opa | Er schickt einem Onkel einen Hut. | Ihn schickt einem Onkel einen Hut.
 52 | Die Nachbarn schreiben den Nachbarinnen einen Brief. | den Nachbarinnen | Die Nachbarn schreiben ihnen einen Brief. | Die Nachbarn schreiben sie einen Brief.
@@ -267,9 +271,9 @@ Nr. | Satz | Karte | Lösung | F4
 59 | Opas danken dem Onkel. | dem Onkel | Opas danken ihm. | Opas danken ihn.
 60 | Lehrer danken einem Bruder. | einem Bruder | Lehrer danken ihm. | Lehrer danken ihn.
 61 | Die Tische gefallen den Babys. | den Babys | Die Tische gefallen ihnen. | Die Tische gefallen sie.
-62 | Ein Onkel bringt den Freunden die Möhren. | die Möhren | Ein Onkel bringt sie den Freunden. | Ein Onkel bringt es den Freunden.
-63 | Eine Oma trägt einen Brief. | einen Brief | Eine Oma trägt ihn. | Eine Oma trägt ihm.
-64 | Ein Nachbar kocht Brote. | Brote | Ein Nachbar kocht sie. | Ein Nachbar kocht es.
+62 | Ein Lehrer bringt den Freunden die Möhren. | die Möhren | Ein Lehrer bringt sie den Freunden. | Ein Lehrer bringt es den Freunden.
+63 | Ein Lehrer trägt eine Zeitung. | eine Zeitung | Ein Lehrer trägt sie. | Ein Lehrer trägt ihr.
+64 | Ein Nachbar kocht Möhren. | Möhren | Ein Nachbar kocht sie. | Ein Nachbar kocht es.
 65 | Krokodile gehören den Opas. | den Opas | Krokodile gehören ihnen. | Krokodile gehören sie.
 66 | Nachbarn leihen dem Mädchen den Rucksack. | Nachbarn | Sie leihen dem Mädchen den Rucksack. | Er leihen dem Mädchen den Rucksack.
 67 | Der Opa kauft den Lehrern eine Kiste. | den Lehrern | Der Opa kauft ihnen eine Kiste. | Der Opa kauft sie eine Kiste.
@@ -277,14 +281,14 @@ Nr. | Satz | Karte | Lösung | F4
 
 ### Aufgabe wem-oder-wen
 
-- Aufgabe: Satz: „Die Oma zeigt dem Kind einen Vogel.“ Welche Rolle hat „dem Kind“?
+- Aufgabe: „Die Oma zeigt dem Kind einen Vogel.“ Welche Rolle hat „dem Kind“, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dativobjekt – „Wem zeigt die Oma einen Vogel?“ – „dem Kind“. Das ist der Dativ.
-  - ✗ Akkusativobjekt – „Wen oder was zeigt die Oma?“ – „einen Vogel“. Das Akkusativobjekt ist eine andere Karte.
-  - ✗ Subjekt – „Wer oder was zeigt?“ – „die Oma“. Das Kind zeigt nichts.
-- Lösung: Dativobjekt
-- Erklärung: Die Frage „Wem?“ führt zum Dativobjekt.
+  - ✗ Akkusativobjekt, weil das Kind etwas anschaut. – „Wen oder was zeigt die Oma?“ – „einen Vogel“.
+  - ✗ Subjekt, weil das Kind eine Person ist. – „Wer oder was zeigt?“ – „die Oma“.
+  - ✓ Dativobjekt, weil es auf „Wem zeigt die Oma etwas?“ antwortet. – „Wem?“ fragt nach dem Dativ.
+- Lösung: Dativobjekt, weil es auf „Wem zeigt die Oma etwas?“ antwortet.
+- Erklärung: Die Frage entscheidet, nicht, ob eine Karte eine Person meint.
 - Link: [../?via=tutor#wem-oder-wen](../?via=tutor#wem-oder-wen)
 
 ### Aufgabe frage-objekt

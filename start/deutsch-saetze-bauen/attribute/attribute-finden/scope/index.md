@@ -1,6 +1,6 @@
 # Attribute finden
 
-Die Seite lehrt, Attribute zu erkennen: Ein Attribut beschreibt ein Nomen genauer, ist kein eigenes Satzglied, sondern eine Unterkarte in der Karte, und wandert darum beim Umstellen immer mit seinem Nomen. Drei Arten: Adjektivattribut („der grüne Hut“), Genitivattribut („der Hut des Igels“), Präpositionalattribut („der Hut mit der Feder“). Beispiel: „Laut bellt der Hund des Nachbarn.“ zeigt, dass „des Nachbarn“ mit „der Hund“ wandert. Typischer Fehler: eine Wortgruppe wie „mit der Feder“ ohne Probe einordnen; sie kann Attribut oder eigenes Satzglied sein, die Umstellprobe entscheidet: In „Der Hut mit der Feder liegt dort.“ steht sie mit „der Hut“ vor dem Pfosten, also ist sie ein Attribut.
+Die Seite lehrt, Attribute zu erkennen: Ein Attribut beschreibt ein Nomen genauer, ist kein eigenes Satzglied, sondern eine Unterkarte, und wandert beim Umstellen mit seinem Nomen. Drei Arten: Adjektivattribut („die rote Jacke“), Genitivattribut („die Jacke des Onkels“), Präpositionalattribut („die Jacke mit der Kapuze“). Typischer Fehler: eine Gruppe mit Präposition ohne Probe einordnen; in „Die Katze spielt mit der Feder.“ ist „mit der Feder“ ein eigenes Satzglied.
 
 ## Gehört nicht dazu
 

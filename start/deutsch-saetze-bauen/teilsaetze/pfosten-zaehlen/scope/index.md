@@ -1,6 +1,6 @@
 # Pfosten zählen
 
-Die Seite lehrt, Pfosten zu zählen und mit der Konjugationsprobe alle gebeugten Verben eines Satzes zu finden: Jeder Pfosten gehört zu einem eigenen Teilsatz, zwei Pfosten bedeuten zwei Teilsätze. Steht der Pfosten an zweiter Stelle (in Fragen und Aufforderungen vorn), ist der Teilsatz ein Hauptsatz und kann allein stehen; steht er am Ende, ist es ein Nebensatz, der meist mit einer Konjunktion wie „weil“ oder „wenn“ beginnt und nicht allein stehen kann. Beispiel: „Die Katze schläft, weil der Hund bellt.“ – „schläft“ an zweiter Stelle (Hauptsatz), „bellt“ am Ende (Nebensatz). Typischer Fehler: ein Komma für ein Zeichen des Nebensatzes halten; in „Die Kuh liest, denn das Sofa schnarcht.“ stehen beide Pfosten an zweiter Stelle, es sind zwei Hauptsätze.
+Die Seite lehrt, Pfosten zu zählen: Jeder Pfosten gehört zu einem eigenen Teilsatz. Steht er an zweiter Stelle (in Fragen und Aufforderungen vorn), ist der Teilsatz ein Hauptsatz und kann allein stehen; steht er am Ende, ist es ein Nebensatz, der meist mit einer Konjunktion wie „weil“ oder „wenn“ beginnt. Beispiel: „Die Katze versteckt sich, weil der Hund den Ball holt.“ gegen „…, denn der Hund holt den Ball.“ Typischer Fehler: ein Komma für ein Zeichen des Nebensatzes halten.
 
 ## Gehört nicht dazu
 

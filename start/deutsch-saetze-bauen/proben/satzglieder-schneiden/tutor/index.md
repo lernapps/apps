@@ -51,45 +51,49 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit der Umstellprobe die Grenzen zwischen den Satzgliedern finden.
 
-### Wo endet ein Satzglied?
+Mit der Umstellprobe hast du einzelne Satzglieder nach vorn geholt. Jetzt zerlegst du einen ganzen Satz. Das hilft bei langen Sätzen, die du zweimal lesen musst: Stück für Stück siehst du, wer was tut.
 
-Auf der letzten Seite hast du Satzglieder vor den Pfosten geholt. Jetzt schneidest du einen ganzen Satz in
-seine Satzglieder. Die Grenzen am Pfosten stehen schon. Setz die anderen: Tipp zwischen zwei Wörter.
+### Ali gegen Juna
 
-- Aufgabe `schneiden-einstieg` (unten)
+**Beispiel: Zwei Kinder schneiden denselben Satz (ausgedacht)**
+
+**Ali:** „Der Bote | bringt | dem Onkel ein Buch.“
+
+**Juna:** „Der Bote | bringt | dem Onkel | ein Buch.“
+
+- Aufgabe `fund-schnitt` (unten)
 
 ### Die Umstellprobe zeigt die Grenzen
 
-Bist du unsicher, ob zwischen zwei Wörtern eine Grenze liegt? Dann stell um. Wandern die beiden Wörter
-getrennt vor den Pfosten, liegt eine Grenze zwischen ihnen. Wandern sie nur zusammen, gehören sie zu einem
-Satzglied.
+„Dem Onkel bringt der Bote ein Buch.“ ist richtig: „dem Onkel“ wandert allein. Also liegt hinter „Onkel“ eine Grenze, und Juna hat recht.
 
-**Beispiel: Grenzen im Satz „Der Esel bringt dem Onkel ein Buch.“**
+So prüfst du jede Stelle: Kann die Gruppe links ohne die Wörter rechts vor den Pfosten, liegt dort eine Grenze. Geht das nicht, gehören die Wörter zusammen. Am Pfosten liegt immer eine Grenze. Ein Artikel bleibt bei seinem Nomen, und eine Genitivgruppe dahinter meist auch: „die Lampen des Lehrers“ wandert als Ganzes.
 
-Zwei Proben für die Stelle zwischen „Onkel“ und „ein“.:
-- Probe | Ergebnis
-- Dem Onkel bringt der Esel ein Buch. | „dem Onkel“ wandert allein: Grenze nach „Onkel“.
-- Ein Buch bringt der Esel dem Onkel. | „ein Buch“ wandert allein: Grenze vor „ein“.
-
-Der Satz hat also diese Satzglieder: Der Esel | bringt | dem Onkel | ein Buch.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Ein Artikel gehört immer zu seinem Nomen. Zwischen „der“ und „Esel“ liegt nie eine Grenze. Auch eine
-Wortgruppe wie „des Lehrers“ hinter einem Nomen gehört meist noch dazu: „die Lampen des Lehrers“ wandert
-als Ganzes.
+**Merke: Eine Grenze liegt dort, wo eine Gruppe ohne ihren Nachbarn wandern kann.**
 
 ### Übung
 
-Jetzt sind die Satzglieder länger. Prüf jede Stelle, bei der du unsicher bist, mit der Umstellprobe.
+Die Grenzen am Pfosten stehen schon. Tipp zwischen zwei Wörter, wo du eine weitere Grenze vermutest, und prüf sie mit der Umstellprobe.
+
+- Aufgabe `schneiden-einstieg` (unten)
 
 - Aufgabe `schneiden-lang` (unten)
 
 - Aufgabe `grenze-pruefen` (unten)
 
 - Aufgabe `grenze-oder-nicht` (unten)
+
+### Aufgabe fund-schnitt
+
+- Aufgabe: Wie kannst du prüfen, wer recht hat?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ich stelle „dem Onkel“ allein nach vorn und lese, ob der Satz noch stimmt. – Geht das, sind „dem Onkel“ und „ein Buch“ zwei Stücke.
+  - ✗ Ich schaue, welche Wörter nebeneinanderstehen. – Nebeneinander stehen die Wörter bei Ali und bei Juna.
+  - ✗ Ich zähle die Wörter in jedem Stück. – Ein Satzglied kann ein Wort lang sein oder viele.
+- Lösung: Ich stelle „dem Onkel“ allein nach vorn und lese, ob der Satz noch stimmt.
+- Erklärung: Umstellen zeigt, was wirklich zusammengehört.
+- Link: [../?via=tutor#fund-schnitt](../?via=tutor#fund-schnitt)
 
 ### Aufgabe schneiden-einstieg
 
@@ -114,72 +118,72 @@ Jetzt sind die Satzglieder länger. Prüf jede Stelle, bei der du unsicher bist,
 
 ```
 Nr. | Satz | Pfosten | Lösung | F3
-1 | Trotz des Lärms schenkt der starke Opa den Lehrern die Nudel des Löwen. | schenkt | Trotz des Lärms / schenkt / der starke Opa / den Lehrern / die Nudel des Löwen. | Trotz / des Lärms / schenkt / der starke Opa / den Lehrern / die Nudel des Löwen.
-2 | Dort trägt die müde Katze einen Ball. | trägt | Dort / trägt / die müde Katze / einen Ball. | Dort / trägt / die / müde Katze / einen Ball.
-3 | Während eines Winters leiht ein Lehrer dem Nachbarn eine Kiste. | leiht | Während eines Winters / leiht / ein Lehrer / dem Nachbarn / eine Kiste. | Während / eines Winters / leiht / ein Lehrer / dem Nachbarn / eine Kiste.
+1 | Trotz des Lärms schenkt der starke Opa den Lehrern die Möhre des Nachbarn. | schenkt | Trotz des Lärms / schenkt / der starke Opa / den Lehrern / die Möhre des Nachbarn. | Trotz / des Lärms / schenkt / der starke Opa / den Lehrern / die Möhre des Nachbarn.
+2 | Dort trägt der leise Onkel einen Ball. | trägt | Dort / trägt / der leise Onkel / einen Ball. | Dort / trägt / der / leise Onkel / einen Ball.
+3 | Während eines Konzertes leiht ein Lehrer dem Nachbarn eine Kiste. | leiht | Während eines Konzertes / leiht / ein Lehrer / dem Nachbarn / eine Kiste. | Während / eines Konzertes / leiht / ein Lehrer / dem Nachbarn / eine Kiste.
 4 | Manchmal zeigt ein schneller Opa den Onkeln eine laute Schnecke. | zeigt | Manchmal / zeigt / ein schneller Opa / den Onkeln / eine laute Schnecke. | Manchmal / zeigt / ein / schneller Opa / den Onkeln / eine laute Schnecke.
 5 | Morgen hilft ein starkes Kaninchen den Schwestern. | hilft | Morgen / hilft / ein starkes Kaninchen / den Schwestern. | Morgen / hilft / ein / starkes Kaninchen / den Schwestern.
-6 | Oben trinkt eine starke Schwester den Kakao. | trinkt | Oben / trinkt / eine starke Schwester / den Kakao. | Oben / trinkt / eine / starke Schwester / den Kakao.
-7 | Während eines Winters schreibt der alte Opa einem Baby einen lustigen Brief. | schreibt | Während eines Winters / schreibt / der alte Opa / einem Baby / einen lustigen Brief. | Während / eines Winters / schreibt / der alte Opa / einem Baby / einen lustigen Brief.
-8 | Hier baut eine Freundin einen kleinen Schrank des Affen. | baut | Hier / baut / eine Freundin / einen kleinen Schrank des Affen. | Hier / baut / eine / Freundin / einen kleinen Schrank des Affen.
+6 | Oben trinkt ein starkes Kind den Kakao. | trinkt | Oben / trinkt / ein starkes Kind / den Kakao. | Oben / trinkt / ein / starkes Kind / den Kakao.
+7 | Während eines Konzertes schreibt der alte Opa einem Baby einen lustigen Brief. | schreibt | Während eines Konzertes / schreibt / der alte Opa / einem Baby / einen lustigen Brief. | Während / eines Konzertes / schreibt / der alte Opa / einem Baby / einen lustigen Brief.
+8 | Trotz eines Windes streichelt der große Opa die alte Katze. | streichelt | Trotz eines Windes / streichelt / der große Opa / die alte Katze. | Trotz / eines Windes / streichelt / der große Opa / die alte Katze.
 9 | Unten gefällt der Löwe den Mädchen. | gefällt | Unten / gefällt / der Löwe / den Mädchen. | Unten / gefällt / der / Löwe / den Mädchen.
 10 | Ein Freund schenkt den Omas die dunklen Bälle. | schenkt | Ein Freund / schenkt / den Omas / die dunklen Bälle. | Ein / Freund / schenkt / den Omas / die dunklen Bälle.
 11 | Ein alter Bruder leiht einem Nachbarn die Zeitungen. | leiht | Ein alter Bruder / leiht / einem Nachbarn / die Zeitungen. | Ein / alter Bruder / leiht / einem Nachbarn / die Zeitungen.
-12 | Oben sieht eine Katze den Kaktus des Opas. | sieht | Oben / sieht / eine Katze / den Kaktus des Opas. | Oben / sieht / eine / Katze / den Kaktus des Opas.
-13 | Wegen einer Wolke gehört die Gitarre dem Mädchen. | gehört | Wegen einer Wolke / gehört / die Gitarre / dem Mädchen. | Wegen / einer Wolke / gehört / die Gitarre / dem Mädchen.
-14 | Das Pferd bringt den Omas einen Toaster des Affen. | bringt | Das Pferd / bringt / den Omas / einen Toaster des Affen. | Das / Pferd / bringt / den Omas / einen Toaster des Affen.
-15 | Morgen trinkt ein Löwe Eier. | trinkt | Morgen / trinkt / ein Löwe / Eier. | Morgen / trinkt / ein / Löwe / Eier.
+12 | Oben sieht eine Katze den Kaktus des Kindes. | sieht | Oben / sieht / eine Katze / den Kaktus des Kindes. | Oben / sieht / eine / Katze / den Kaktus des Kindes.
+13 | Wegen des Regens gehört die Gitarre dem Mädchen. | gehört | Wegen des Regens / gehört / die Gitarre / dem Mädchen. | Wegen / des Regens / gehört / die Gitarre / dem Mädchen.
+14 | Der Opa bringt den Omas einen Toaster des Lehrers. | bringt | Der Opa / bringt / den Omas / einen Toaster des Lehrers. | Der / Opa / bringt / den Omas / einen Toaster des Lehrers.
+15 | Morgen trinkt eine Schwester den Kakao. | trinkt | Morgen / trinkt / eine Schwester / den Kakao. | Morgen / trinkt / eine / Schwester / den Kakao.
 16 | Drinnen gehört ein altes Kissen den Freunden. | gehört | Drinnen / gehört / ein altes Kissen / den Freunden. | Drinnen / gehört / ein / altes Kissen / den Freunden.
 17 | Ein Opa leiht einem Kind die Lampe. | leiht | Ein Opa / leiht / einem Kind / die Lampe. | Ein / Opa / leiht / einem Kind / die Lampe.
-18 | Trotz des Lärms kauft der junge Elefant den Freundinnen das Klavier des Hundes. | kauft | Trotz des Lärms / kauft / der junge Elefant / den Freundinnen / das Klavier des Hundes. | Trotz / des Lärms / kauft / der junge Elefant / den Freundinnen / das Klavier des Hundes.
-19 | Wegen des Regens fängt ein Frosch ein langes Fahrrad des Lehrers. | fängt | Wegen des Regens / fängt / ein Frosch / ein langes Fahrrad des Lehrers. | Wegen / des Regens / fängt / ein Frosch / ein langes Fahrrad des Lehrers.
+18 | Der Onkel bringt den Freunden ein sauberes Bild. | bringt | Der Onkel / bringt / den Freunden / ein sauberes Bild. | Der / Onkel / bringt / den Freunden / ein sauberes Bild.
+19 | Wegen des Gewitters fängt ein Frosch einen langen Ball des Mädchens. | fängt | Wegen des Gewitters / fängt / ein Frosch / einen langen Ball des Mädchens. | Wegen / des Gewitters / fängt / ein Frosch / einen langen Ball des Mädchens.
 20 | Wegen des Lärms schreibt der Bruder den Babys lange Bücher. | schreibt | Wegen des Lärms / schreibt / der Bruder / den Babys / lange Bücher. | Wegen / des Lärms / schreibt / der Bruder / den Babys / lange Bücher.
-21 | Der kluge Opa schreibt den Mädchen ein blaues Buch des Bruders. | schreibt | Der kluge Opa / schreibt / den Mädchen / ein blaues Buch des Bruders. | Der / kluge Opa / schreibt / den Mädchen / ein blaues Buch des Bruders.
-22 | Morgen bringt der Affe den Tanten den gelben Kuchen. | bringt | Morgen / bringt / der Affe / den Tanten / den gelben Kuchen. | Morgen / bringt / der / Affe / den Tanten / den gelben Kuchen.
-23 | Während der Pause schickt ein Opa dem Onkel schöne Zeitungen. | schickt | Während der Pause / schickt / ein Opa / dem Onkel / schöne Zeitungen. | Während / der Pause / schickt / ein Opa / dem Onkel / schöne Zeitungen.
+21 | Der kluge Opa schreibt den Mädchen ein blaues Buch des Kindes. | schreibt | Der kluge Opa / schreibt / den Mädchen / ein blaues Buch des Kindes. | Der / kluge Opa / schreibt / den Mädchen / ein blaues Buch des Kindes.
+22 | Morgen bringt der Nachbar den Tanten den gelben Kuchen. | bringt | Morgen / bringt / der Nachbar / den Tanten / den gelben Kuchen. | Morgen / bringt / der / Nachbar / den Tanten / den gelben Kuchen.
+23 | Während der Pause schickt ein Opa dem Onkel schöne Bälle. | schickt | Während der Pause / schickt / ein Opa / dem Onkel / schöne Bälle. | Während / der Pause / schickt / ein Opa / dem Onkel / schöne Bälle.
 24 | Während einer Pause dankt eine alte Tante den Brüdern. | dankt | Während einer Pause / dankt / eine alte Tante / den Brüdern. | Während / einer Pause / dankt / eine alte Tante / den Brüdern.
 25 | Unten winkt ein freches Mädchen einem Igel. | winkt | Unten / winkt / ein freches Mädchen / einem Igel. | Unten / winkt / ein / freches Mädchen / einem Igel.
 26 | Trotz des Lärms schreibt der Nachbar Briefe. | schreibt | Trotz des Lärms / schreibt / der Nachbar / Briefe. | Trotz / des Lärms / schreibt / der Nachbar / Briefe.
-27 | Ein Bruder zeigt den Onkeln einen Elefanten des Opas. | zeigt | Ein Bruder / zeigt / den Onkeln / einen Elefanten des Opas. | Ein / Bruder / zeigt / den Onkeln / einen Elefanten des Opas.
+27 | Ein Bruder zeigt den Onkeln einen Elefanten des Mädchens. | zeigt | Ein Bruder / zeigt / den Onkeln / einen Elefanten des Mädchens. | Ein / Bruder / zeigt / den Onkeln / einen Elefanten des Mädchens.
 28 | Immer schickt die laute Lehrerin einem Opa den Brief. | schickt | Immer / schickt / die laute Lehrerin / einem Opa / den Brief. | Immer / schickt / die / laute Lehrerin / einem Opa / den Brief.
 29 | Während eines Frühstücks dankt ein Baby einem Lehrer. | dankt | Während eines Frühstücks / dankt / ein Baby / einem Lehrer. | Während / eines Frühstücks / dankt / ein Baby / einem Lehrer.
-30 | Während des Sommers gießt ein Nachbar die gelben Kakteen. | gießt | Während des Sommers / gießt / ein Nachbar / die gelben Kakteen. | Während / des Sommers / gießt / ein Nachbar / die gelben Kakteen.
-31 | Wegen der Wolke füttert der große Onkel den Hund. | füttert | Wegen der Wolke / füttert / der große Onkel / den Hund. | Wegen / der Wolke / füttert / der große Onkel / den Hund.
-32 | Trotz eines Gewitters schenkt der Lehrer den Omas die bunte Gitarre. | schenkt | Trotz eines Gewitters / schenkt / der Lehrer / den Omas / die bunte Gitarre. | Trotz / eines Gewitters / schenkt / der Lehrer / den Omas / die bunte Gitarre.
+30 | Während des Konzertes gießt ein Nachbar die gelben Kakteen. | gießt | Während des Konzertes / gießt / ein Nachbar / die gelben Kakteen. | Während / des Konzertes / gießt / ein Nachbar / die gelben Kakteen.
+31 | Wegen des Regens füttert der große Onkel den Hund. | füttert | Wegen des Regens / füttert / der große Onkel / den Hund. | Wegen / des Regens / füttert / der große Onkel / den Hund.
+32 | Trotz eines Gewitters schenkt der Lehrer den Omas die bunte Tasse. | schenkt | Trotz eines Gewitters / schenkt / der Lehrer / den Omas / die bunte Tasse. | Trotz / eines Gewitters / schenkt / der Lehrer / den Omas / die bunte Tasse.
 33 | Ein frecher Lehrer schickt den Nachbarinnen einen Rucksack. | schickt | Ein frecher Lehrer / schickt / den Nachbarinnen / einen Rucksack. | Ein / frecher Lehrer / schickt / den Nachbarinnen / einen Rucksack.
-34 | Oben putzt eine Maus einen teuren Hut des Kaninchens. | putzt | Oben / putzt / eine Maus / einen teuren Hut des Kaninchens. | Oben / putzt / eine / Maus / einen teuren Hut des Kaninchens.
+34 | Eine Schwester schickt den Nachbarinnen den Ball des Onkels. | schickt | Eine Schwester / schickt / den Nachbarinnen / den Ball des Onkels. | Eine / Schwester / schickt / den Nachbarinnen / den Ball des Onkels.
 35 | Trotz des Schnees füttert ein Lehrer das kluge Krokodil. | füttert | Trotz des Schnees / füttert / ein Lehrer / das kluge Krokodil. | Trotz / des Schnees / füttert / ein Lehrer / das kluge Krokodil.
-36 | Während einer Woche malt eine Lehrerin den Igel. | malt | Während einer Woche / malt / eine Lehrerin / den Igel. | Während / einer Woche / malt / eine Lehrerin / den Igel.
-37 | Während eines Sommers leiht eine langsame Nachbarin den Nachbarn den Brief. | leiht | Während eines Sommers / leiht / eine langsame Nachbarin / den Nachbarn / den Brief. | Während / eines Sommers / leiht / eine langsame Nachbarin / den Nachbarn / den Brief.
+36 | Hier bringt ein Freund den Lehrerinnen das kleine Fahrrad. | bringt | Hier / bringt / ein Freund / den Lehrerinnen / das kleine Fahrrad. | Hier / bringt / ein / Freund / den Lehrerinnen / das kleine Fahrrad.
+37 | Während eines Konzertes leiht eine langsame Nachbarin den Nachbarn den Brief. | leiht | Während eines Konzertes / leiht / eine langsame Nachbarin / den Nachbarn / den Brief. | Während / eines Konzertes / leiht / eine langsame Nachbarin / den Nachbarn / den Brief.
 38 | Die Nachbarin kauft dem Mädchen einen Schuh. | kauft | Die Nachbarin / kauft / dem Mädchen / einen Schuh. | Die / Nachbarin / kauft / dem Mädchen / einen Schuh.
-39 | Der Onkel schickt einem Bruder das Buch. | schickt | Der Onkel / schickt / einem Bruder / das Buch. | Der / Onkel / schickt / einem Bruder / das Buch.
+39 | Der Onkel schickt einem Bruder den Brief. | schickt | Der Onkel / schickt / einem Bruder / den Brief. | Der / Onkel / schickt / einem Bruder / den Brief.
 40 | Hier repariert ein Lehrer das Kissen. | repariert | Hier / repariert / ein Lehrer / das Kissen. | Hier / repariert / ein / Lehrer / das Kissen.
 41 | Draußen kauft der alte Bruder dem Mädchen den Kakao. | kauft | Draußen / kauft / der alte Bruder / dem Mädchen / den Kakao. | Draußen / kauft / der / alte Bruder / dem Mädchen / den Kakao.
 42 | Der schnelle Opa leiht einem Kind ein Bild. | leiht | Der schnelle Opa / leiht / einem Kind / ein Bild. | Der / schnelle Opa / leiht / einem Kind / ein Bild.
 43 | Manchmal schreibt der langsame Nachbar den Babys die Bücher. | schreibt | Manchmal / schreibt / der langsame Nachbar / den Babys / die Bücher. | Manchmal / schreibt / der / langsame Nachbar / den Babys / die Bücher.
-44 | Während einer Woche zeigt die Oma einem Baby einen leisen Pinguin. | zeigt | Während einer Woche / zeigt / die Oma / einem Baby / einen leisen Pinguin. | Während / einer Woche / zeigt / die Oma / einem Baby / einen leisen Pinguin.
+44 | Während eines Spieles zeigt die Oma einem Baby einen leisen Pinguin. | zeigt | Während eines Spieles / zeigt / die Oma / einem Baby / einen leisen Pinguin. | Während / eines Spieles / zeigt / die Oma / einem Baby / einen leisen Pinguin.
 45 | Jetzt schickt eine gute Oma den Nachbarn den Hut. | schickt | Jetzt / schickt / eine gute Oma / den Nachbarn / den Hut. | Jetzt / schickt / eine / gute Oma / den Nachbarn / den Hut.
 46 | Ein Bruder gibt dem Pinguin eine Mütze. | gibt | Ein Bruder / gibt / dem Pinguin / eine Mütze. | Ein / Bruder / gibt / dem Pinguin / eine Mütze.
-47 | Eine schnelle Ziege bringt den Nachbarn einen Rucksack. | bringt | Eine schnelle Ziege / bringt / den Nachbarn / einen Rucksack. | Eine / schnelle Ziege / bringt / den Nachbarn / einen Rucksack.
+47 | Ein guter Nachbar bringt den Lehrerinnen einen Rucksack. | bringt | Ein guter Nachbar / bringt / den Lehrerinnen / einen Rucksack. | Ein / guter Nachbar / bringt / den Lehrerinnen / einen Rucksack.
 48 | Drinnen zeigt das Baby dem Lehrer den Regenschirm. | zeigt | Drinnen / zeigt / das Baby / dem Lehrer / den Regenschirm. | Drinnen / zeigt / das / Baby / dem Lehrer / den Regenschirm.
-49 | Trotz des Lärms sieht der Opa einen Kaktus des Freundes. | sieht | Trotz des Lärms / sieht / der Opa / einen Kaktus des Freundes. | Trotz / des Lärms / sieht / der Opa / einen Kaktus des Freundes.
-50 | Oft trinkt ein müder Affe den Kuchen. | trinkt | Oft / trinkt / ein müder Affe / den Kuchen. | Oft / trinkt / ein / müder Affe / den Kuchen.
+49 | Trotz des Lärms sieht der Opa einen Kaktus des Babys. | sieht | Trotz des Lärms / sieht / der Opa / einen Kaktus des Babys. | Trotz / des Lärms / sieht / der Opa / einen Kaktus des Babys.
+50 | Oft trinkt ein leiser Nachbar den Kakao. | trinkt | Oft / trinkt / ein leiser Nachbar / den Kakao. | Oft / trinkt / ein / leiser Nachbar / den Kakao.
 51 | Hier streichelt ein Lehrer die Giraffe. | streichelt | Hier / streichelt / ein Lehrer / die Giraffe. | Hier / streichelt / ein / Lehrer / die Giraffe.
 52 | Jetzt gießt ein Lehrer eine Rose. | gießt | Jetzt / gießt / ein Lehrer / eine Rose. | Jetzt / gießt / ein / Lehrer / eine Rose.
-53 | Oft kocht ein Nachbar grüne Tomaten. | kocht | Oft / kocht / ein Nachbar / grüne Tomaten. | Oft / kocht / ein / Nachbar / grüne Tomaten.
+53 | Oft kocht ein Nachbar grüne Möhren. | kocht | Oft / kocht / ein Nachbar / grüne Möhren. | Oft / kocht / ein / Nachbar / grüne Möhren.
 54 | Jetzt gießt die kleine Freundin den Kaktus. | gießt | Jetzt / gießt / die kleine Freundin / den Kaktus. | Jetzt / gießt / die / kleine Freundin / den Kaktus.
-55 | Wegen des Gewitters gefällt die Lampe einem Kind. | gefällt | Wegen des Gewitters / gefällt / die Lampe / einem Kind. | Wegen / des Gewitters / gefällt / die Lampe / einem Kind.
-56 | Trotz des Regens baut der Bruder ein blaues Sofa. | baut | Trotz des Regens / baut / der Bruder / ein blaues Sofa. | Trotz / des Regens / baut / der Bruder / ein blaues Sofa.
-57 | Dort bringt der Elefant den Opas die Mütze. | bringt | Dort / bringt / der Elefant / den Opas / die Mütze. | Dort / bringt / der / Elefant / den Opas / die Mütze.
+55 | Wegen eines Windes bringt der Lehrer den Mädchen die gute Möhre. | bringt | Wegen eines Windes / bringt / der Lehrer / den Mädchen / die gute Möhre. | Wegen / eines Windes / bringt / der Lehrer / den Mädchen / die gute Möhre.
+56 | Trotz des Gewitters baut der Bruder einen blauen Tisch. | baut | Trotz des Gewitters / baut / der Bruder / einen blauen Tisch. | Trotz / des Gewitters / baut / der Bruder / einen blauen Tisch.
+57 | Oben gießt der Lehrer den gelben Baum. | gießt | Oben / gießt / der Lehrer / den gelben Baum. | Oben / gießt / der / Lehrer / den gelben Baum.
 58 | Manchmal kauft der müde Opa die Banane. | kauft | Manchmal / kauft / der müde Opa / die Banane. | Manchmal / kauft / der / müde Opa / die Banane.
-59 | Während eines Winters kauft ein Mädchen einem Onkel den Hut. | kauft | Während eines Winters / kauft / ein Mädchen / einem Onkel / den Hut. | Während / eines Winters / kauft / ein Mädchen / einem Onkel / den Hut.
-60 | Wegen des Windes gefällt ein Kühlschrank dem Bruder. | gefällt | Wegen des Windes / gefällt / ein Kühlschrank / dem Bruder. | Wegen / des Windes / gefällt / ein Kühlschrank / dem Bruder.
-61 | Der Tisch gibt dem Freund leise Gitarren. | gibt | Der Tisch / gibt / dem Freund / leise Gitarren. | Der / Tisch / gibt / dem Freund / leise Gitarren.
+59 | Während eines Konzertes kauft ein Mädchen einem Onkel den Hut. | kauft | Während eines Konzertes / kauft / ein Mädchen / einem Onkel / den Hut. | Während / eines Konzertes / kauft / ein Mädchen / einem Onkel / den Hut.
+60 | Wegen des Windes bringt der große Lehrer einem Mädchen die Kisten. | bringt | Wegen des Windes / bringt / der große Lehrer / einem Mädchen / die Kisten. | Wegen / des Windes / bringt / der große Lehrer / einem Mädchen / die Kisten.
+61 | Draußen hilft die Kuh dem Lehrer. | hilft | Draußen / hilft / die Kuh / dem Lehrer. | Draußen / hilft / die / Kuh / dem Lehrer.
 62 | Drinnen zeigt ein starker Bruder den Tanten Hüte. | zeigt | Drinnen / zeigt / ein starker Bruder / den Tanten / Hüte. | Drinnen / zeigt / ein / starker Bruder / den Tanten / Hüte.
 63 | Während der Pause füttert der freche Bruder einen kleinen Hund. | füttert | Während der Pause / füttert / der freche Bruder / einen kleinen Hund. | Während / der Pause / füttert / der freche Bruder / einen kleinen Hund.
-64 | Während eines Winters bringt eine müde Oma den Lehrern den Rucksack des Pinguins. | bringt | Während eines Winters / bringt / eine müde Oma / den Lehrern / den Rucksack des Pinguins. | Während / eines Winters / bringt / eine müde Oma / den Lehrern / den Rucksack des Pinguins.
-65 | Der Bruder schickt einem Opa die Tasse. | schickt | Der Bruder / schickt / einem Opa / die Tasse. | Der / Bruder / schickt / einem Opa / die Tasse.
-66 | Wegen des Schnees gibt das müde Kind einem Lehrer einen Schuh des Babys. | gibt | Wegen des Schnees / gibt / das müde Kind / einem Lehrer / einen Schuh des Babys. | Wegen / des Schnees / gibt / das müde Kind / einem Lehrer / einen Schuh des Babys.
+64 | Während eines Konzertes bringt ein müder Lehrer den Lehrerinnen den Rucksack des Onkels. | bringt | Während eines Konzertes / bringt / ein müder Lehrer / den Lehrerinnen / den Rucksack des Onkels. | Während / eines Konzertes / bringt / ein müder Lehrer / den Lehrerinnen / den Rucksack des Onkels.
+65 | Oft wirft eine junge Oma einen Schuh. | wirft | Oft / wirft / eine junge Oma / einen Schuh. | Oft / wirft / eine / junge Oma / einen Schuh.
+66 | Draußen kocht der Nachbar eine Möhre des Mädchens. | kocht | Draußen / kocht / der Nachbar / eine Möhre des Mädchens. | Draußen / kocht / der / Nachbar / eine Möhre des Mädchens.
 67 | Wegen des Schnees sucht der Lehrer Tassen. | sucht | Wegen des Schnees / sucht / der Lehrer / Tassen. | Wegen / des Schnees / sucht / der Lehrer / Tassen.
 ```
 
@@ -206,73 +210,73 @@ Nr. | Satz | Pfosten | Lösung | F3
 
 ```
 Nr. | Satz | Pfosten | Lösung | F3
-1 | Ein schneller Esel bringt dem großen Bruder die langen Zeitungen. | bringt | Ein schneller Esel / bringt / dem großen Bruder / die langen Zeitungen. | Ein / schneller Esel / bringt / dem großen Bruder / die langen Zeitungen.
+1 | Während des Spieles holt ein Freund des Onkels die grüne Möhre. | holt | Während des Spieles / holt / ein Freund des Onkels / die grüne Möhre. | Während / des Spieles / holt / ein Freund des Onkels / die grüne Möhre.
 2 | Der starke Lehrer zeigt einem Baby lustige Katzen. | zeigt | Der starke Lehrer / zeigt / einem Baby / lustige Katzen. | Der / starke Lehrer / zeigt / einem Baby / lustige Katzen.
-3 | Während des Spieles sucht ein junger Freund den Toaster des Hamsters. | sucht | Während des Spieles / sucht / ein junger Freund / den Toaster des Hamsters. | Während / des Spieles / sucht / ein junger Freund / den Toaster des Hamsters.
-4 | Trotz eines Gewitters baut ein gutes Mädchen den Kühlschrank des Kindes. | baut | Trotz eines Gewitters / baut / ein gutes Mädchen / den Kühlschrank des Kindes. | Trotz / eines Gewitters / baut / ein gutes Mädchen / den Kühlschrank des Kindes.
-5 | Während eines Abends sieht ein langer Affe einen Pinguin. | sieht | Während eines Abends / sieht / ein langer Affe / einen Pinguin. | Während / eines Abends / sieht / ein langer Affe / einen Pinguin.
+3 | Während der Pause sucht ein junger Freund den Toaster des Nachbarn. | sucht | Während der Pause / sucht / ein junger Freund / den Toaster des Nachbarn. | Während / der Pause / sucht / ein junger Freund / den Toaster des Nachbarn.
+4 | Trotz des Schnees baut ein gutes Mädchen den Stuhl des Babys. | baut | Trotz des Schnees / baut / ein gutes Mädchen / den Stuhl des Babys. | Trotz / des Schnees / baut / ein gutes Mädchen / den Stuhl des Babys.
+5 | Während eines Frühstücks sieht ein langer Affe einen Pinguin. | sieht | Während eines Frühstücks / sieht / ein langer Affe / einen Pinguin. | Während / eines Frühstücks / sieht / ein langer Affe / einen Pinguin.
 6 | Der Freund schreibt den Nachbarinnen den Brief. | schreibt | Der Freund / schreibt / den Nachbarinnen / den Brief. | Der / Freund / schreibt / den Nachbarinnen / den Brief.
-7 | Wegen des Regens bringt ein alter Opa des Mädchens einem guten Lehrer die Klaviere. | bringt | Wegen des Regens / bringt / ein alter Opa des Mädchens / einem guten Lehrer / die Klaviere. | Wegen / des Regens / bringt / ein alter Opa des Mädchens / einem guten Lehrer / die Klaviere.
-8 | Trotz des Regens baut ein leiser Hut des Affen das saubere Regal des Igels. | baut | Trotz des Regens / baut / ein leiser Hut des Affen / das saubere Regal des Igels. | Trotz / des Regens / baut / ein leiser Hut des Affen / das saubere Regal des Igels.
+7 | Während eines Konzertes sucht der Bruder laute Tassen. | sucht | Während eines Konzertes / sucht / der Bruder / laute Tassen. | Während / eines Konzertes / sucht / der Bruder / laute Tassen.
+8 | Trotz eines Gewitters baut ein leiser Schuh des Lehrers den sauberen Stuhl des Onkels. | baut | Trotz eines Gewitters / baut / ein leiser Schuh des Lehrers / den sauberen Stuhl des Onkels. | Trotz / eines Gewitters / baut / ein leiser Schuh des Lehrers / den sauberen Stuhl des Onkels.
 9 | Während der Pause malt eine lustige Schwester einen jungen Esel. | malt | Während der Pause / malt / eine lustige Schwester / einen jungen Esel. | Während / der Pause / malt / eine lustige Schwester / einen jungen Esel.
-10 | Eine starke Freundin gibt den frechen Lehrerinnen einen gelben Rucksack. | gibt | Eine starke Freundin / gibt / den frechen Lehrerinnen / einen gelben Rucksack. | Eine / starke Freundin / gibt / den frechen Lehrerinnen / einen gelben Rucksack.
-11 | Wegen eines Gewitters schickt ein guter Bruder dem großen Mädchen einen lustigen Brief. | schickt | Wegen eines Gewitters / schickt / ein guter Bruder / dem großen Mädchen / einen lustigen Brief. | Wegen / eines Gewitters / schickt / ein guter Bruder / dem großen Mädchen / einen lustigen Brief.
-12 | Eine müde Oma des Esels kauft den Schwestern den langen Rucksack des Kaninchens. | kauft | Eine müde Oma des Esels / kauft / den Schwestern / den langen Rucksack des Kaninchens. | Eine / müde Oma des Esels / kauft / den Schwestern / den langen Rucksack des Kaninchens.
-13 | Während der Pause kauft der kleine Opa den Brüdern einen Kaktus des Pferdes. | kauft | Während der Pause / kauft / der kleine Opa / den Brüdern / einen Kaktus des Pferdes. | Während / der Pause / kauft / der kleine Opa / den Brüdern / einen Kaktus des Pferdes.
-14 | Trotz des Regens holt der kluge Esel die kurzen Zeitungen. | holt | Trotz des Regens / holt / der kluge Esel / die kurzen Zeitungen. | Trotz / des Regens / holt / der kluge Esel / die kurzen Zeitungen.
-15 | Während eines Abends schickt ein Lehrer des Esels den Brüdern das grüne Klavier des Pinguins. | schickt | Während eines Abends / schickt / ein Lehrer des Esels / den Brüdern / das grüne Klavier des Pinguins. | Während / eines Abends / schickt / ein Lehrer des Esels / den Brüdern / das grüne Klavier des Pinguins.
-16 | Wegen des Lärms streichelt ein Onkel des Kaninchens die kleinen Frösche. | streichelt | Wegen des Lärms / streichelt / ein Onkel des Kaninchens / die kleinen Frösche. | Wegen / des Lärms / streichelt / ein Onkel des Kaninchens / die kleinen Frösche.
-17 | Wegen des Schnees isst der Nachbar Suppen. | isst | Wegen des Schnees / isst / der Nachbar / Suppen. | Wegen / des Schnees / isst / der Nachbar / Suppen.
-18 | Wegen des Lärms gießt eine Freundin des Igels einen alten Kaktus des Freundes. | gießt | Wegen des Lärms / gießt / eine Freundin des Igels / einen alten Kaktus des Freundes. | Wegen / des Lärms / gießt / eine Freundin des Igels / einen alten Kaktus des Freundes.
-19 | Während eines Abends holt ein kluger Freund Regenschirme. | holt | Während eines Abends / holt / ein kluger Freund / Regenschirme. | Während / eines Abends / holt / ein kluger Freund / Regenschirme.
+10 | Wegen des Schnees trinkt ein guter Onkel den warmen Kakao des Bruders. | trinkt | Wegen des Schnees / trinkt / ein guter Onkel / den warmen Kakao des Bruders. | Wegen / des Schnees / trinkt / ein guter Onkel / den warmen Kakao des Bruders.
+11 | Wegen des Schnees schickt ein guter Bruder dem großen Mädchen eine lustige Zeitung. | schickt | Wegen des Schnees / schickt / ein guter Bruder / dem großen Mädchen / eine lustige Zeitung. | Wegen / des Schnees / schickt / ein guter Bruder / dem großen Mädchen / eine lustige Zeitung.
+12 | Eine müde Oma des Opas kauft den Brüdern den langen Rucksack des Kindes. | kauft | Eine müde Oma des Opas / kauft / den Brüdern / den langen Rucksack des Kindes. | Eine / müde Oma des Opas / kauft / den Brüdern / den langen Rucksack des Kindes.
+13 | Während des Spieles findet das laute Pferd den Kuchen des Lehrers. | findet | Während des Spieles / findet / das laute Pferd / den Kuchen des Lehrers. | Während / des Spieles / findet / das laute Pferd / den Kuchen des Lehrers.
+14 | Trotz des Gewitters holt der kluge Opa die kurzen Briefe. | holt | Trotz des Gewitters / holt / der kluge Opa / die kurzen Briefe. | Trotz / des Gewitters / holt / der kluge Opa / die kurzen Briefe.
+15 | Während eines Frühstücks schickt ein Lehrer des Opas den Nachbarinnen den grünen Toaster des Onkels. | schickt | Während eines Frühstücks / schickt / ein Lehrer des Opas / den Nachbarinnen / den grünen Toaster des Onkels. | Während / eines Frühstücks / schickt / ein Lehrer des Opas / den Nachbarinnen / den grünen Toaster des Onkels.
+16 | Wegen des Lärms streichelt ein Onkel des Kindes die kleinen Affen. | streichelt | Wegen des Lärms / streichelt / ein Onkel des Kindes / die kleinen Affen. | Wegen / des Lärms / streichelt / ein Onkel des Kindes / die kleinen Affen.
+17 | Wegen des Schnees isst der Nachbar Kuchen. | isst | Wegen des Schnees / isst / der Nachbar / Kuchen. | Wegen / des Schnees / isst / der Nachbar / Kuchen.
+18 | Wegen des Lärms gießt eine Freundin des Onkels einen alten Kaktus des Babys. | gießt | Wegen des Lärms / gießt / eine Freundin des Onkels / einen alten Kaktus des Babys. | Wegen / des Lärms / gießt / eine Freundin des Onkels / einen alten Kaktus des Babys.
+19 | Während des Konzertes zeigt eine laute Lehrerin des Opas den Omas einen langen Regenschirm des Nachbarn. | zeigt | Während des Konzertes / zeigt / eine laute Lehrerin des Opas / den Omas / einen langen Regenschirm des Nachbarn. | Während / des Konzertes / zeigt / eine laute Lehrerin des Opas / den Omas / einen langen Regenschirm des Nachbarn.
 20 | Während eines Frühstücks fängt ein kluger Bruder warme Bälle. | fängt | Während eines Frühstücks / fängt / ein kluger Bruder / warme Bälle. | Während / eines Frühstücks / fängt / ein kluger Bruder / warme Bälle.
-21 | Trotz des Lärms trägt ein starker Pinguin den kurzen Regenschirm des Lehrers. | trägt | Trotz des Lärms / trägt / ein starker Pinguin / den kurzen Regenschirm des Lehrers. | Trotz / des Lärms / trägt / ein starker Pinguin / den kurzen Regenschirm des Lehrers.
-22 | Während des Sommers schickt ein Onkel des Krokodils den lustigen Nachbarn den alten Rucksack. | schickt | Während des Sommers / schickt / ein Onkel des Krokodils / den lustigen Nachbarn / den alten Rucksack. | Während / des Sommers / schickt / ein Onkel des Krokodils / den lustigen Nachbarn / den alten Rucksack.
-23 | Trotz der Wolke leiht ein starker Bruder den frechen Tanten die warmen Mützen. | leiht | Trotz der Wolke / leiht / ein starker Bruder / den frechen Tanten / die warmen Mützen. | Trotz / der Wolke / leiht / ein starker Bruder / den frechen Tanten / die warmen Mützen.
+21 | Ein Onkel zeigt den klugen Schwestern die hohe Rose des Mädchens. | zeigt | Ein Onkel / zeigt / den klugen Schwestern / die hohe Rose des Mädchens. | Ein / Onkel / zeigt / den klugen Schwestern / die hohe Rose des Mädchens.
+22 | Während des Konzertes schickt ein Onkel des Nachbarn den lustigen Lehrerinnen den alten Rucksack. | schickt | Während des Konzertes / schickt / ein Onkel des Nachbarn / den lustigen Lehrerinnen / den alten Rucksack. | Während / des Konzertes / schickt / ein Onkel des Nachbarn / den lustigen Lehrerinnen / den alten Rucksack.
+23 | Trotz des Regens leiht ein starker Bruder den frechen Tanten die warmen Mützen. | leiht | Trotz des Regens / leiht / ein starker Bruder / den frechen Tanten / die warmen Mützen. | Trotz / des Regens / leiht / ein starker Bruder / den frechen Tanten / die warmen Mützen.
 24 | Der freche Bruder leiht den Omas Hüte. | leiht | Der freche Bruder / leiht / den Omas / Hüte. | Der / freche Bruder / leiht / den Omas / Hüte.
-25 | Wegen einer Wolke schreibt ein langsamer Freund einen Brief des Hundes. | schreibt | Wegen einer Wolke / schreibt / ein langsamer Freund / einen Brief des Hundes. | Wegen / einer Wolke / schreibt / ein langsamer Freund / einen Brief des Hundes.
+25 | Wegen des Regens schreibt ein langsamer Freund einen Brief des Onkels. | schreibt | Wegen des Regens / schreibt / ein langsamer Freund / einen Brief des Onkels. | Wegen / des Regens / schreibt / ein langsamer Freund / einen Brief des Onkels.
 26 | Der Bruder schreibt dem Opa alte Briefe. | schreibt | Der Bruder / schreibt / dem Opa / alte Briefe. | Der / Bruder / schreibt / dem Opa / alte Briefe.
 27 | Wegen des Gewitters findet der Affe des Babys die Esel. | findet | Wegen des Gewitters / findet / der Affe des Babys / die Esel. | Wegen / des Gewitters / findet / der Affe des Babys / die Esel.
-28 | Trotz des Schnees wäscht der Lehrer des Pferdes den Toaster. | wäscht | Trotz des Schnees / wäscht / der Lehrer des Pferdes / den Toaster. | Trotz / des Schnees / wäscht / der Lehrer des Pferdes / den Toaster.
+28 | Trotz des Schnees wäscht der Lehrer des Opas die Ziege. | wäscht | Trotz des Schnees / wäscht / der Lehrer des Opas / die Ziege. | Trotz / des Schnees / wäscht / der Lehrer des Opas / die Ziege.
 29 | Der freche Bruder schickt den leisen Freunden die Zeitung. | schickt | Der freche Bruder / schickt / den leisen Freunden / die Zeitung. | Der / freche Bruder / schickt / den leisen Freunden / die Zeitung.
-30 | Wegen des Lärms schenkt der laute Freund den klugen Babys die kleinen Bananen. | schenkt | Wegen des Lärms / schenkt / der laute Freund / den klugen Babys / die kleinen Bananen. | Wegen / des Lärms / schenkt / der laute Freund / den klugen Babys / die kleinen Bananen.
-31 | Wegen des Schnees trägt ein alter Opa das bunte Buch des Löwen. | trägt | Wegen des Schnees / trägt / ein alter Opa / das bunte Buch des Löwen. | Wegen / des Schnees / trägt / ein alter Opa / das bunte Buch des Löwen.
-32 | Trotz eines Windes bringt der müde Elefant des Pinguins den Tanten die Toaster. | bringt | Trotz eines Windes / bringt / der müde Elefant des Pinguins / den Tanten / die Toaster. | Trotz / eines Windes / bringt / der müde Elefant des Pinguins / den Tanten / die Toaster.
+30 | Wegen des Lärms schenkt der laute Freund den klugen Babys die kleinen Bilder. | schenkt | Wegen des Lärms / schenkt / der laute Freund / den klugen Babys / die kleinen Bilder. | Wegen / des Lärms / schenkt / der laute Freund / den klugen Babys / die kleinen Bilder.
+31 | Wegen des Windes trägt ein alter Lehrer das bunte Buch des Bruders. | trägt | Wegen des Windes / trägt / ein alter Lehrer / das bunte Buch des Bruders. | Wegen / des Windes / trägt / ein alter Lehrer / das bunte Buch des Bruders.
+32 | Trotz des Schnees repariert der alte Bruder die teuren Regenschirme. | repariert | Trotz des Schnees / repariert / der alte Bruder / die teuren Regenschirme. | Trotz / des Schnees / repariert / der alte Bruder / die teuren Regenschirme.
 33 | Trotz des Lärms schreibt ein Bruder die blauen Briefe. | schreibt | Trotz des Lärms / schreibt / ein Bruder / die blauen Briefe. | Trotz / des Lärms / schreibt / ein Bruder / die blauen Briefe.
-34 | Trotz eines Gewitters ruft der Igel das Krokodil des Freundes. | ruft | Trotz eines Gewitters / ruft / der Igel / das Krokodil des Freundes. | Trotz / eines Gewitters / ruft / der Igel / das Krokodil des Freundes.
-35 | Trotz des Lärms kocht der lustige Freund eine kleine Möhre des Kaninchens. | kocht | Trotz des Lärms / kocht / der lustige Freund / eine kleine Möhre des Kaninchens. | Trotz / des Lärms / kocht / der lustige Freund / eine kleine Möhre des Kaninchens.
-36 | Trotz der Wolke findet der Opa das Bild. | findet | Trotz der Wolke / findet / der Opa / das Bild. | Trotz / der Wolke / findet / der Opa / das Bild.
-37 | Während eines Konzertes liest der kluge Onkel einen Brief des Affen. | liest | Während eines Konzertes / liest / der kluge Onkel / einen Brief des Affen. | Während / eines Konzertes / liest / der kluge Onkel / einen Brief des Affen.
-38 | Die große Schwester des Krokodils schickt dem Bruder den blauen Ball des Freundes. | schickt | Die große Schwester des Krokodils / schickt / dem Bruder / den blauen Ball des Freundes. | Die / große Schwester des Krokodils / schickt / dem Bruder / den blauen Ball des Freundes.
-39 | Die Freundin des Lehrers gibt einem langsamen Pferd den langen Ball des Hamsters. | gibt | Die Freundin des Lehrers / gibt / einem langsamen Pferd / den langen Ball des Hamsters. | Die / Freundin des Lehrers / gibt / einem langsamen Pferd / den langen Ball des Hamsters.
-40 | Trotz des Lärms fängt der langsame Hamster die Tasse. | fängt | Trotz des Lärms / fängt / der langsame Hamster / die Tasse. | Trotz / des Lärms / fängt / der langsame Hamster / die Tasse.
+34 | Trotz des Schnees ruft der Igel das Krokodil des Babys. | ruft | Trotz des Schnees / ruft / der Igel / das Krokodil des Babys. | Trotz / des Schnees / ruft / der Igel / das Krokodil des Babys.
+35 | Trotz des Lärms kocht der lustige Freund eine kleine Nudel des Lehrers. | kocht | Trotz des Lärms / kocht / der lustige Freund / eine kleine Nudel des Lehrers. | Trotz / des Lärms / kocht / der lustige Freund / eine kleine Nudel des Lehrers.
+36 | Trotz des Regens findet der Opa den Rucksack. | findet | Trotz des Regens / findet / der Opa / den Rucksack. | Trotz / des Regens / findet / der Opa / den Rucksack.
+37 | Wegen des Lärms fängt eine Freundin einen harten Ball. | fängt | Wegen des Lärms / fängt / eine Freundin / einen harten Ball. | Wegen / des Lärms / fängt / eine Freundin / einen harten Ball.
+38 | Der alte Nachbar gibt den jungen Hamstern teure Eier. | gibt | Der alte Nachbar / gibt / den jungen Hamstern / teure Eier. | Der / alte Nachbar / gibt / den jungen Hamstern / teure Eier.
+39 | Die Freundin des Mädchens gibt einem langsamen Pferd den langen Ball des Bruders. | gibt | Die Freundin des Mädchens / gibt / einem langsamen Pferd / den langen Ball des Bruders. | Die / Freundin des Mädchens / gibt / einem langsamen Pferd / den langen Ball des Bruders.
+40 | Während eines Frühstücks sucht das kluge Pferd einen Rucksack. | sucht | Während eines Frühstücks / sucht / das kluge Pferd / einen Rucksack. | Während / eines Frühstücks / sucht / das kluge Pferd / einen Rucksack.
 41 | Trotz des Schnees gibt ein leiser Lehrer dem Pferd weiche Rucksäcke. | gibt | Trotz des Schnees / gibt / ein leiser Lehrer / dem Pferd / weiche Rucksäcke. | Trotz / des Schnees / gibt / ein leiser Lehrer / dem Pferd / weiche Rucksäcke.
-42 | Wegen eines Gewitters liest ein müder Hamster den Brief. | liest | Wegen eines Gewitters / liest / ein müder Hamster / den Brief. | Wegen / eines Gewitters / liest / ein müder Hamster / den Brief.
-43 | Trotz eines Gewitters malt der laute Opa den leisen Lehrer des Hundes. | malt | Trotz eines Gewitters / malt / der laute Opa / den leisen Lehrer des Hundes. | Trotz / eines Gewitters / malt / der laute Opa / den leisen Lehrer des Hundes.
-44 | Wegen des Regens gießt die kluge Oma den alten Kaktus. | gießt | Wegen des Regens / gießt / die kluge Oma / den alten Kaktus. | Wegen / des Regens / gießt / die kluge Oma / den alten Kaktus.
+42 | Wegen eines Gewitters liest eine müde Eule den Brief. | liest | Wegen eines Gewitters / liest / eine müde Eule / den Brief. | Wegen / eines Gewitters / liest / eine müde Eule / den Brief.
+43 | Trotz des Schnees malt der laute Opa den leisen Lehrer des Bruders. | malt | Trotz des Schnees / malt / der laute Opa / den leisen Lehrer des Bruders. | Trotz / des Schnees / malt / der laute Opa / den leisen Lehrer des Bruders.
+44 | Wegen des Gewitters gießt die kluge Oma den alten Kaktus. | gießt | Wegen des Gewitters / gießt / die kluge Oma / den alten Kaktus. | Wegen / des Gewitters / gießt / die kluge Oma / den alten Kaktus.
 45 | Wegen des Schnees füttert der laute Opa die starken Löwen. | füttert | Wegen des Schnees / füttert / der laute Opa / die starken Löwen. | Wegen / des Schnees / füttert / der laute Opa / die starken Löwen.
-46 | Trotz des Schnees gibt der Igel dem Opa eine Banane des Hundes. | gibt | Trotz des Schnees / gibt / der Igel / dem Opa / eine Banane des Hundes. | Trotz / des Schnees / gibt / der Igel / dem Opa / eine Banane des Hundes.
-47 | Während des Sommers kocht ein Bruder die leckeren Nudeln. | kocht | Während des Sommers / kocht / ein Bruder / die leckeren Nudeln. | Während / des Sommers / kocht / ein Bruder / die leckeren Nudeln.
-48 | Die schnelle Oma schenkt den Tanten den weichen Apfel des Löwen. | schenkt | Die schnelle Oma / schenkt / den Tanten / den weichen Apfel des Löwen. | Die / schnelle Oma / schenkt / den Tanten / den weichen Apfel des Löwen.
-49 | Trotz einer Wolke streichelt ein lauter Opa eine Katze des Affen. | streichelt | Trotz einer Wolke / streichelt / ein lauter Opa / eine Katze des Affen. | Trotz / einer Wolke / streichelt / ein lauter Opa / eine Katze des Affen.
-50 | Trotz des Windes gibt der Nachbar den Krokodilen einen Ball des Onkels. | gibt | Trotz des Windes / gibt / der Nachbar / den Krokodilen / einen Ball des Onkels. | Trotz / des Windes / gibt / der Nachbar / den Krokodilen / einen Ball des Onkels.
-51 | Trotz des Gewitters schickt ein kleiner Nachbar des Frosches den Opas einen alten Brief. | schickt | Trotz des Gewitters / schickt / ein kleiner Nachbar des Frosches / den Opas / einen alten Brief. | Trotz / des Gewitters / schickt / ein kleiner Nachbar des Frosches / den Opas / einen alten Brief.
-52 | Wegen des Schnees trinkt der Freund des Igels das Ei des Frosches. | trinkt | Wegen des Schnees / trinkt / der Freund des Igels / das Ei des Frosches. | Wegen / des Schnees / trinkt / der Freund des Igels / das Ei des Frosches.
-53 | Trotz eines Windes kauft ein großer Bruder den Freundinnen das harte Brot des Frosches. | kauft | Trotz eines Windes / kauft / ein großer Bruder / den Freundinnen / das harte Brot des Frosches. | Trotz / eines Windes / kauft / ein großer Bruder / den Freundinnen / das harte Brot des Frosches.
-54 | Trotz der Wolke sucht der Opa des Nachbarn den lauten Elefanten. | sucht | Trotz der Wolke / sucht / der Opa des Nachbarn / den lauten Elefanten. | Trotz / der Wolke / sucht / der Opa des Nachbarn / den lauten Elefanten.
-55 | Die kleine Oma des Pferdes kauft den Mädchen einen dunklen Rucksack des Hamsters. | kauft | Die kleine Oma des Pferdes / kauft / den Mädchen / einen dunklen Rucksack des Hamsters. | Die / kleine Oma des Pferdes / kauft / den Mädchen / einen dunklen Rucksack des Hamsters.
-56 | Während eines Winters füttert ein Mädchen den Frosch des Igels. | füttert | Während eines Winters / füttert / ein Mädchen / den Frosch des Igels. | Während / eines Winters / füttert / ein Mädchen / den Frosch des Igels.
-57 | Der alte Affe des Lehrers bringt einem lustigen Freund gelbe Suppen. | bringt | Der alte Affe des Lehrers / bringt / einem lustigen Freund / gelbe Suppen. | Der / alte Affe des Lehrers / bringt / einem lustigen Freund / gelbe Suppen.
-58 | Trotz des Gewitters zeigt ein alter Lehrer des Freundes dem Opa einen schnellen Affen des Pinguins. | zeigt | Trotz des Gewitters / zeigt / ein alter Lehrer des Freundes / dem Opa / einen schnellen Affen des Pinguins. | Trotz / des Gewitters / zeigt / ein alter Lehrer des Freundes / dem Opa / einen schnellen Affen des Pinguins.
-59 | Während der Pause holt ein kleiner Hamster warme Bälle. | holt | Während der Pause / holt / ein kleiner Hamster / warme Bälle. | Während / der Pause / holt / ein kleiner Hamster / warme Bälle.
+46 | Trotz des Schnees gibt der Igel dem Opa eine Banane des Onkels. | gibt | Trotz des Schnees / gibt / der Igel / dem Opa / eine Banane des Onkels. | Trotz / des Schnees / gibt / der Igel / dem Opa / eine Banane des Onkels.
+47 | Während des Konzertes kocht ein Bruder die leckeren Eier. | kocht | Während des Konzertes / kocht / ein Bruder / die leckeren Eier. | Während / des Konzertes / kocht / ein Bruder / die leckeren Eier.
+48 | Wegen des Lärms bringt ein alter Pinguin des Bruders den kleinen Tanten einen langen Ball des Nachbarn. | bringt | Wegen des Lärms / bringt / ein alter Pinguin des Bruders / den kleinen Tanten / einen langen Ball des Nachbarn. | Wegen / des Lärms / bringt / ein alter Pinguin des Bruders / den kleinen Tanten / einen langen Ball des Nachbarn.
+49 | Trotz des Regens streichelt ein lauter Opa eine Katze des Kindes. | streichelt | Trotz des Regens / streichelt / ein lauter Opa / eine Katze des Kindes. | Trotz / des Regens / streichelt / ein lauter Opa / eine Katze des Kindes.
+50 | Trotz des Windes gibt der Nachbar den Krokodilen einen Ball des Kindes. | gibt | Trotz des Windes / gibt / der Nachbar / den Krokodilen / einen Ball des Kindes. | Trotz / des Windes / gibt / der Nachbar / den Krokodilen / einen Ball des Kindes.
+51 | Trotz des Gewitters schickt ein kleiner Nachbar des Lehrers den Opas einen alten Brief. | schickt | Trotz des Gewitters / schickt / ein kleiner Nachbar des Lehrers / den Opas / einen alten Brief. | Trotz / des Gewitters / schickt / ein kleiner Nachbar des Lehrers / den Opas / einen alten Brief.
+52 | Wegen des Windes trinkt das Baby des Onkels den Kakao des Lehrers. | trinkt | Wegen des Windes / trinkt / das Baby des Onkels / den Kakao des Lehrers. | Wegen / des Windes / trinkt / das Baby des Onkels / den Kakao des Lehrers.
+53 | Trotz eines Windes kauft ein großer Bruder den Freundinnen das harte Brot des Lehrers. | kauft | Trotz eines Windes / kauft / ein großer Bruder / den Freundinnen / das harte Brot des Lehrers. | Trotz / eines Windes / kauft / ein großer Bruder / den Freundinnen / das harte Brot des Lehrers.
+54 | Wegen des Lärms baut die Schwester des Freundes einen Tisch. | baut | Wegen des Lärms / baut / die Schwester des Freundes / einen Tisch. | Wegen / des Lärms / baut / die Schwester des Freundes / einen Tisch.
+55 | Die kleine Oma des Opas kauft den Mädchen einen dunklen Rucksack des Nachbarn. | kauft | Die kleine Oma des Opas / kauft / den Mädchen / einen dunklen Rucksack des Nachbarn. | Die / kleine Oma des Opas / kauft / den Mädchen / einen dunklen Rucksack des Nachbarn.
+56 | Während eines Konzertes füttert ein Mädchen den Frosch des Onkels. | füttert | Während eines Konzertes / füttert / ein Mädchen / den Frosch des Onkels. | Während / eines Konzertes / füttert / ein Mädchen / den Frosch des Onkels.
+57 | Der kleine Freund gibt den Nachbarinnen bunte Bücher. | gibt | Der kleine Freund / gibt / den Nachbarinnen / bunte Bücher. | Der / kleine Freund / gibt / den Nachbarinnen / bunte Bücher.
+58 | Trotz des Schnees zeigt ein alter Lehrer des Babys dem Opa einen schnellen Affen des Onkels. | zeigt | Trotz des Schnees / zeigt / ein alter Lehrer des Babys / dem Opa / einen schnellen Affen des Onkels. | Trotz / des Schnees / zeigt / ein alter Lehrer des Babys / dem Opa / einen schnellen Affen des Onkels.
+59 | Ein altes Kind des Opas leiht den Freundinnen einen Rucksack. | leiht | Ein altes Kind des Opas / leiht / den Freundinnen / einen Rucksack. | Ein / altes Kind des Opas / leiht / den Freundinnen / einen Rucksack.
 60 | Wegen des Lärms leiht ein kleiner Nachbar den Babys Zeitungen. | leiht | Wegen des Lärms / leiht / ein kleiner Nachbar / den Babys / Zeitungen. | Wegen / des Lärms / leiht / ein kleiner Nachbar / den Babys / Zeitungen.
-61 | Wegen der Wolke kocht ein Bruder die kleine Möhre. | kocht | Wegen der Wolke / kocht / ein Bruder / die kleine Möhre. | Wegen / der Wolke / kocht / ein Bruder / die kleine Möhre.
+61 | Wegen des Regens kocht ein Bruder die kleine Nudel. | kocht | Wegen des Regens / kocht / ein Bruder / die kleine Nudel. | Wegen / des Regens / kocht / ein Bruder / die kleine Nudel.
 62 | Wegen des Schnees füttert ein Bruder die müden Affen. | füttert | Wegen des Schnees / füttert / ein Bruder / die müden Affen. | Wegen / des Schnees / füttert / ein Bruder / die müden Affen.
-63 | Ein Bruder schickt den Tanten Hüte. | schickt | Ein Bruder / schickt / den Tanten / Hüte. | Ein / Bruder / schickt / den Tanten / Hüte.
-64 | Trotz der Wolke bringt der Opa den Freundinnen Zeitungen. | bringt | Trotz der Wolke / bringt / der Opa / den Freundinnen / Zeitungen. | Trotz / der Wolke / bringt / der Opa / den Freundinnen / Zeitungen.
-65 | Eine Schwester schickt einem müden Nachbarn den kleinen Hut des Freundes. | schickt | Eine Schwester / schickt / einem müden Nachbarn / den kleinen Hut des Freundes. | Eine / Schwester / schickt / einem müden Nachbarn / den kleinen Hut des Freundes.
-66 | Trotz des Regens schreibt ein lustiger Opa einem Onkel einen kurzen Brief. | schreibt | Trotz des Regens / schreibt / ein lustiger Opa / einem Onkel / einen kurzen Brief. | Trotz / des Regens / schreibt / ein lustiger Opa / einem Onkel / einen kurzen Brief.
-67 | Während eines Abends schenkt der Kakao dem Baby die Blumen. | schenkt | Während eines Abends / schenkt / der Kakao / dem Baby / die Blumen. | Während / eines Abends / schenkt / der Kakao / dem Baby / die Blumen.
+63 | Während des Frühstücks bringt der kleine Lehrer einem Nachbarn die harten Eier. | bringt | Während des Frühstücks / bringt / der kleine Lehrer / einem Nachbarn / die harten Eier. | Während / des Frühstücks / bringt / der kleine Lehrer / einem Nachbarn / die harten Eier.
+64 | Trotz des Regens bringt der Lehrer den Freundinnen Zeitungen. | bringt | Trotz des Regens / bringt / der Lehrer / den Freundinnen / Zeitungen. | Trotz / des Regens / bringt / der Lehrer / den Freundinnen / Zeitungen.
+65 | Eine Schwester schickt einem müden Nachbarn den kleinen Hut des Babys. | schickt | Eine Schwester / schickt / einem müden Nachbarn / den kleinen Hut des Babys. | Eine / Schwester / schickt / einem müden Nachbarn / den kleinen Hut des Babys.
+66 | Wegen des Windes findet eine alte Ziege des Freundes einen großen Lehrer des Onkels. | findet | Wegen des Windes / findet / eine alte Ziege des Freundes / einen großen Lehrer des Onkels. | Wegen / des Windes / findet / eine alte Ziege des Freundes / einen großen Lehrer des Onkels.
+67 | Die kluge Nachbarin schenkt den Babys den süßen Kuchen des Bruders. | schenkt | Die kluge Nachbarin / schenkt / den Babys / den süßen Kuchen des Bruders. | Die / kluge Nachbarin / schenkt / den Babys / den süßen Kuchen des Bruders.
 ```
 
 ### Aufgabe grenze-pruefen
@@ -289,8 +293,13 @@ Nr. | Satz | Pfosten | Lösung | F3
 
 ### Aufgabe grenze-oder-nicht
 
-- Aufgabe: Satz: „Die kleine Maus zeigt dem Hund einen Käse.“ Ordne jeder Stelle zu: Grenze oder keine Grenze?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: zwischen „kleine“ und „Maus“ – keine Grenze; zwischen „Hund“ und „einen“ – Grenze; zwischen „Maus“ und „zeigt“ – Grenze am Pfosten
-- Erklärung: Die kleine Maus | zeigt | dem Hund | einen Käse. „kleine Maus“ wandert nur mit „die“.
+- Aufgabe: Satz: „Die kleine Maus zeigt dem Hund einen Käse.“ An welchen Stellen liegt eine Grenze?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ zwischen „kleine“ und „Maus“ – „Die kleine“ kann nicht ohne „Maus“ wandern.
+  - ✓ zwischen „Maus“ und „zeigt“ – „zeigt“ ist der Pfosten.
+  - ✗ zwischen „dem“ und „Hund“ – Der Artikel bleibt bei seinem Nomen.
+  - ✓ zwischen „Hund“ und „einen“ – „Dem Hund zeigt die kleine Maus einen Käse.“
+- Lösung: zwischen „Maus“ und „zeigt“; zwischen „Hund“ und „einen“
+- Erklärung: Die kleine Maus | zeigt | dem Hund | einen Käse.
 - Link: [../?via=tutor#grenze-oder-nicht](../?via=tutor#grenze-oder-nicht)

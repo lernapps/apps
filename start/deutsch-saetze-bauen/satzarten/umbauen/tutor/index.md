@@ -51,35 +51,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Einen Aussagesatz in eine Frage oder eine Aufforderung umbauen, indem du den Pfosten versetzt.
 
-### Aus einer Aussage wird eine Frage
+Du erkennst jetzt vier Satzarten. Nun baust du sie selbst um. Das brauchst du, wenn du um etwas bittest: Der andere soll sofort merken, ob du fragst oder etwas behauptest.
 
-Du kannst einen Satz in eine andere Satzart umbauen. Dafür versetzt du vor allem den Pfosten. Probier: Welche
-Fassung ist richtig gebaut?
+### Tom ist verwundert
 
-- Aufgabe `umbauen-einstieg` (unten)
+**Beispiel: Zwei Nachrichten (ausgedacht)**
+
+**Mia:** „Du leihst mir dein Rad?“
+
+**Tom:** „Leihe ich dir mein Rad? Davon weiß ich noch gar nichts.“
+
+- Aufgabe `fund-rad` (unten)
 
 ### Den Pfosten versetzen
 
-Für eine Entscheidungsfrage holst du den Pfosten nach vorn. Für eine Ergänzungsfrage ersetzt du eine Karte
-durch ein Fragewort und stellst es vor den Pfosten. Für eine Aufforderung setzt du den Pfosten in die
-Befehlsform, stellst ihn nach vorn und lässt „du“ weg. Ein anderes Satzzeichen allein reicht nie.
+Mias Satz hat den Bau einer Aussage. Mit Fragezeichen fragt man so nach, wenn man etwas kaum glaubt oder schon erwartet. Willst du einfach fragen, baust du um. Du versetzt dafür vor allem den Pfosten:
 
-**Beispiel: Ein Satz, vier Satzarten**
+- **Entscheidungsfrage:** Pfosten nach vorn: „Leihst du mir dein Rad?“
+- **Ergänzungsfrage:** Was du wissen willst, ersetzt du durch ein Fragewort. Es kommt nach vorn, gleich dahinter der Pfosten: „Wem leihst du dein Rad?“ („mir“ wird zu „Wem“)
+- **Aufforderung:** Pfosten in die Befehlsform, nach vorn, „du“ weg: „Leih mir dein Rad!“
 
-Ausgangssatz „Die Katze fängt eine Maus.“:
-- Satzart | Satz
-- Entscheidungsfrage | **Fängt** die Katze eine Maus?
-- Ergänzungsfrage | Was **fängt** die Katze?
-- Aufforderung | **Fang** eine Maus!
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-„Kannst du das Fenster schließen?“ ist eine Bitte. Gebaut ist der Satz aber als Frage: Der Pfosten
-„kannst“ steht vorn, und „du“ steht im Satz. Für die Satzart zählt der Bau, nicht die Absicht.
+**Merke: Für die Satzart zählt der Bau, nicht die Absicht.** „Kannst du das Fenster schließen?“ ist eine Bitte, gebaut ist der Satz aber als Frage.
 
 ### Übung
+
+- Aufgabe `umbauen-einstieg` (unten)
 
 - Aufgabe `umbauen-fragen` (unten)
 
@@ -87,13 +83,25 @@ Ausgangssatz „Die Katze fängt eine Maus.“:
 
 - Aufgabe `nur-zeichen` (unten)
 
-- Aufgabe `eigener-satz-umbauen` (unten)
+### Jonas schreibt an Oma
+
+- Aufgabe `jonas-an-oma` (unten)
 
 ### Rückblick
 
-Du kennst jetzt den Pfosten und weißt: Wo er steht, zeigt die Satzart. An zweiter Stelle steht er im
-Aussagesatz und in der Ergänzungsfrage, vorn in der Entscheidungsfrage und in der Aufforderung. Im nächsten
-Kapitel lernst du, wie du die anderen Karten eines Satzes findest.
+Wo der Pfosten steht, zeigt die Satzart: an zweiter Stelle im Aussagesatz und in der Ergänzungsfrage, vorn in der Entscheidungsfrage und in der Aufforderung. Bisher lagen die Karten fertig vor dir. Im nächsten Kapitel findest du sie selbst.
+
+### Aufgabe fund-rad
+
+- Aufgabe: Mia wollte nur fragen. Warum klingt ihr Satz für Tom, als wäre schon alles abgemacht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Weil „dein Rad“ ganz am Ende steht. – In „Leihst du mir dein Rad?“ steht es auch am Ende.
+  - ✗ Weil jede Frage ein Fragewort braucht. – „Kommst du?“ ist eine Frage ohne Fragewort.
+  - ✓ Weil „leihst“ an zweiter Stelle steht: Gebaut ist der Satz als Aussage. – Nur das Fragezeichen sagt „Frage“, der Bau sagt „so ist es“.
+- Lösung: Weil „leihst“ an zweiter Stelle steht: Gebaut ist der Satz als Aussage.
+- Erklärung: Das Satzzeichen ändert den Bau eines Satzes nicht.
+- Link: [../?via=tutor#fund-rad](../?via=tutor#fund-rad)
 
 ### Aufgabe umbauen-einstieg
 
@@ -121,26 +129,26 @@ Nr. | Satz | Auftrag | Lösung | F7
 1 | Der Opa streichelt den Hamster. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Streichle den Hamster! | Streichelst den Hamster!
 2 | Der Lehrer streichelt einen Pinguin. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Streichelt der Lehrer einen Pinguin? | Der Lehrer streichelt einen Pinguin?
 3 | Jetzt gießt ein Nachbar einen Kaktus. | Bau den Satz in eine Ergänzungsfrage um, die nach „ein Nachbar“ fragt. Welche Fassung ist richtig gebaut? | Wer gießt jetzt einen Kaktus? | Wer jetzt einen Kaktus gießt?
-4 | Wegen eines Windes lacht ein Mädchen. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Lacht ein Mädchen wegen eines Windes? | Wegen eines Windes lacht ein Mädchen?
+4 | Wegen des Lärms lacht ein Mädchen. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Lacht ein Mädchen wegen des Lärms? | Wegen des Lärms lacht ein Mädchen?
 5 | Eine Lehrerin kauft den Freunden den Rucksack. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Kauft eine Lehrerin den Freunden den Rucksack? | Eine Lehrerin kauft den Freunden den Rucksack?
-6 | Wegen der Wolke fängt ein Apfel eine Gitarre. | Bau den Satz in eine Ergänzungsfrage um, die nach „eine Gitarre“ fragt. Welche Fassung ist richtig gebaut? | Was fängt ein Apfel wegen der Wolke? | Wegen der Wolke fängt ein Apfel eine Gitarre?
-7 | Das Krokodil trägt einen Hut. | Bau den Satz in eine Ergänzungsfrage um, die nach „das Krokodil“ fragt. Welche Fassung ist richtig gebaut? | Wer trägt einen Hut? | Das Krokodil trägt einen Hut?
-8 | Während einer Woche streichelt ein Lehrer die Giraffen. | Bau den Satz in eine Ergänzungsfrage um, die nach „die Giraffen“ fragt. Welche Fassung ist richtig gebaut? | Wen streichelt ein Lehrer während einer Woche? | Während einer Woche streichelt ein Lehrer die Giraffen?
-9 | Trotz des Schnees wäscht der Bruder einen Igel. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Wäscht der Bruder trotz des Schnees einen Igel? | Der Bruder trotz des Schnees einen Igel wäscht?
+6 | Wegen des Regens fängt eine Banane einen Hut. | Bau den Satz in eine Ergänzungsfrage um, die nach „einen Hut“ fragt. Welche Fassung ist richtig gebaut? | Was fängt eine Banane wegen des Regens? | Wegen des Regens fängt eine Banane einen Hut?
+7 | Der Bruder trägt einen Hut. | Bau den Satz in eine Ergänzungsfrage um, die nach „der Bruder“ fragt. Welche Fassung ist richtig gebaut? | Wer trägt einen Hut? | Der Bruder trägt einen Hut?
+8 | Während eines Spieles streichelt ein Lehrer die Giraffen. | Bau den Satz in eine Ergänzungsfrage um, die nach „die Giraffen“ fragt. Welche Fassung ist richtig gebaut? | Wen streichelt ein Lehrer während eines Spieles? | Während eines Spieles streichelt ein Lehrer die Giraffen?
+9 | Trotz eines Windes wäscht der Bruder eine Kuh. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Wäscht der Bruder trotz eines Windes eine Kuh? | Der Bruder trotz eines Windes eine Kuh wäscht?
 10 | Immer tanzt die Oma. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Tanzt die Oma immer? | Die Oma immer tanzt?
-11 | Während eines Spieles putzt der junge Opa die Regenschirme. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Putzt der junge Opa während eines Spieles die Regenschirme? | Der junge Opa während eines Spieles die Regenschirme putzt?
+11 | Während einer Pause putzt der junge Lehrer die Regenschirme. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Putzt der junge Lehrer während einer Pause die Regenschirme? | Der junge Lehrer während einer Pause die Regenschirme putzt?
 12 | Wegen des Schnees tanzt das kluge Kind. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Tanz wegen des Schnees! | Wegen des Schnees tanzt das kluge Kind!
 13 | Eine Schwester malt den Frosch. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Malt eine Schwester den Frosch? | Eine Schwester den Frosch malt?
 14 | Der starke Opa leiht den Lehrerinnen eine Kiste. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Leiht der starke Opa den Lehrerinnen eine Kiste? | Der starke Opa den Lehrerinnen eine Kiste leiht?
-15 | Während eines Sommers tanzt eine Schwester. | Bau den Satz in eine Ergänzungsfrage um, die nach „während eines Sommers“ fragt. Welche Fassung ist richtig gebaut? | Wann tanzt eine Schwester? | Wann eine Schwester tanzt?
-16 | Der Freund schenkt den Onkeln den Ball. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Schenk den Onkeln den Ball! | Der Freund schenkt den Onkeln den Ball!
+15 | Während eines Konzertes tanzt eine Schwester. | Bau den Satz in eine Ergänzungsfrage um, die nach „während eines Konzertes“ fragt. Welche Fassung ist richtig gebaut? | Wann tanzt eine Schwester? | Wann eine Schwester tanzt?
+16 | Der Freund schenkt den Onkeln die Zeitung. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Schenk den Onkeln die Zeitung! | Der Freund schenkt den Onkeln die Zeitung!
 17 | Immer gibt ein Nachbar dem Baby einen Brief. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Gibt ein Nachbar immer dem Baby einen Brief? | Ein Nachbar immer dem Baby einen Brief gibt?
-18 | Heute isst ein Hamster die Kuchen. | Bau den Satz in eine Ergänzungsfrage um, die nach „die Kuchen“ fragt. Welche Fassung ist richtig gebaut? | Was isst ein Hamster heute? | Was ein Hamster heute isst?
+18 | Heute isst ein Hamster die Äpfel. | Bau den Satz in eine Ergänzungsfrage um, die nach „die Äpfel“ fragt. Welche Fassung ist richtig gebaut? | Was isst ein Hamster heute? | Was ein Hamster heute isst?
 19 | Morgen füttert die Nachbarin einen Hamster. | Bau den Satz in eine Ergänzungsfrage um, die nach „die Nachbarin“ fragt. Welche Fassung ist richtig gebaut? | Wer füttert morgen einen Hamster? | Morgen füttert die Nachbarin einen Hamster?
 20 | Ein Onkel schenkt den Nachbarinnen den Schuh. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Schenkt ein Onkel den Nachbarinnen den Schuh? | Ein Onkel schenkt den Nachbarinnen den Schuh?
-21 | Ein Freund schenkt einem Kind die Nudel. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Schenk einem Kind die Nudel! | Ein Freund schenkt einem Kind die Nudel!
-22 | Die kleine Oma wäscht den Rucksack. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Wasch den Rucksack! | Wäschst den Rucksack!
-23 | Die freche Freundin kocht einen Kuchen. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Koch einen Kuchen! | Die freche Freundin kocht einen Kuchen!
+21 | Ein Freund schenkt einem Kind die Möhre. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Schenk einem Kind die Möhre! | Ein Freund schenkt einem Kind die Möhre!
+22 | Die Nachbarin streichelt einen Affen. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Streichle einen Affen! | Streichelst einen Affen!
+23 | Der Pinguin hilft den Affen. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Hilf den Affen! | Der Pinguin hilft den Affen!
 24 | Oft hilft ein Pinguin den Freunden. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Hilf oft den Freunden! | Oft hilft ein Pinguin den Freunden!
 25 | Manchmal baut ein Bruder das Sofa. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Baut ein Bruder manchmal das Sofa? | Ein Bruder manchmal das Sofa baut?
 26 | Das Baby kauft einen Hut. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Kauf einen Hut! | Kaufst einen Hut!
@@ -148,43 +156,43 @@ Nr. | Satz | Auftrag | Lösung | F7
 28 | Morgen tanzt eine Schwester. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Tanz morgen! | Tanzt morgen!
 29 | Während der Pause hilft eine Schnecke den Eseln. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Hilft eine Schnecke während der Pause den Eseln? | Eine Schnecke während der Pause den Eseln hilft?
 30 | Der große Bruder kauft einem Lehrer Lampen. | Bau den Satz in eine Ergänzungsfrage um, die nach „der große Bruder“ fragt. Welche Fassung ist richtig gebaut? | Wer kauft einem Lehrer Lampen? | Wer einem Lehrer Lampen kauft?
-31 | Der Nachbar holt eine Banane. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Hol eine Banane! | Der Nachbar holt eine Banane!
-32 | Der Schuh kauft den Babys Klaviere. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Kauft der Schuh den Babys Klaviere? | Der Schuh kauft den Babys Klaviere?
+31 | Eine Lehrerin repariert einen Stuhl. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Repariere einen Stuhl! | Eine Lehrerin repariert einen Stuhl!
+32 | Immer gibt der Bruder dem Mädchen den Regenschirm. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Gibt der Bruder immer dem Mädchen den Regenschirm? | Immer gibt der Bruder dem Mädchen den Regenschirm?
 33 | Das Mädchen leiht dem Lehrer den Rucksack. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Leih dem Lehrer den Rucksack! | Das Mädchen leiht dem Lehrer den Rucksack!
-34 | Trotz des Lärms trägt die gute Nachbarin den Ball. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Trägt die gute Nachbarin trotz des Lärms den Ball? | Trotz des Lärms trägt die gute Nachbarin den Ball?
+34 | Während des Konzertes wirft ein Freund den Ball. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Wirft ein Freund während des Konzertes den Ball? | Während des Konzertes wirft ein Freund den Ball?
 35 | Immer schwimmt die große Maus. | Bau den Satz in eine Ergänzungsfrage um, die nach „die große Maus“ fragt. Welche Fassung ist richtig gebaut? | Wer schwimmt immer? | Immer schwimmt die große Maus?
-36 | Trotz des Regens malt der Nachbar ein Sofa. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Malt der Nachbar trotz des Regens ein Sofa? | Trotz des Regens malt der Nachbar ein Sofa?
+36 | Trotz des Gewitters malt der Nachbar ein Sofa. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Malt der Nachbar trotz des Gewitters ein Sofa? | Trotz des Gewitters malt der Nachbar ein Sofa?
 37 | Ein Onkel findet die Nachbarin. | Bau den Satz in eine Ergänzungsfrage um, die nach „ein Onkel“ fragt. Welche Fassung ist richtig gebaut? | Wer findet die Nachbarin? | Ein Onkel findet die Nachbarin?
 38 | Der Lehrer sucht eine Maus. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Sucht der Lehrer eine Maus? | Der Lehrer sucht eine Maus?
-39 | Ein Baum wirft Klaviere. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Wirf Klaviere! | Ein Baum wirft Klaviere!
-40 | Immer kauft eine gute Schwester einen Apfel. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Kauft eine gute Schwester immer einen Apfel? | Immer kauft eine gute Schwester einen Apfel?
+39 | Ein Baum wirft Regenschirme. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Wirf Regenschirme! | Ein Baum wirft Regenschirme!
+40 | Trotz des Regens wirft die Lehrerin den Rucksack. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Wirft die Lehrerin trotz des Regens den Rucksack? | Trotz des Regens wirft die Lehrerin den Rucksack?
 41 | Oft zeigt der Opa einem Kind die Schnecke. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Zeig oft einem Kind die Schnecke! | Zeigst oft einem Kind die Schnecke!
 42 | Oft wartet ein kluger Elefant. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Wartet ein kluger Elefant oft? | Ein kluger Elefant oft wartet?
-43 | Ein Esel findet Tanten. | Bau den Satz in eine Ergänzungsfrage um, die nach „Tanten“ fragt. Welche Fassung ist richtig gebaut? | Wen findet ein Esel? | Wen ein Esel findet?
-44 | Ein Hund bringt den Mädchen Hüte. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Bring den Mädchen Hüte! | Ein Hund bringt den Mädchen Hüte!
+43 | Manchmal trägt der Freund Kissen. | Bau den Satz in eine Ergänzungsfrage um, die nach „Kissen“ fragt. Welche Fassung ist richtig gebaut? | Was trägt der Freund manchmal? | Was der Freund manchmal trägt?
+44 | Die Nachbarin wäscht einen Frosch. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Wasch einen Frosch! | Die Nachbarin wäscht einen Frosch!
 45 | Morgen singt die Lehrerin. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Singt die Lehrerin morgen? | Morgen singt die Lehrerin?
 46 | Trotz des Gewitters füttert der Opa einen Esel. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Füttere trotz des Gewitters einen Esel! | Fütterst trotz des Gewitters einen Esel!
 47 | Ein Freund liest Briefe. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Liest ein Freund Briefe? | Ein Freund Briefe liest?
 48 | Trotz eines Windes gibt der große Opa den Eseln den Ball. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Gib trotz eines Windes den Eseln den Ball! | Trotz eines Windes gibt der große Opa den Eseln den Ball!
-49 | Bald gießt die Badewanne den Kaktus. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Gießt die Badewanne bald den Kaktus? | Bald gießt die Badewanne den Kaktus?
+49 | Ein Bruder holt den Rucksack. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Holt ein Bruder den Rucksack? | Ein Bruder holt den Rucksack?
 50 | Oft zeigt das alte Baby den Brüdern einen Elefanten. | Bau den Satz in eine Ergänzungsfrage um, die nach „oft“ fragt. Welche Fassung ist richtig gebaut? | Wann zeigt das alte Baby den Brüdern einen Elefanten? | Oft zeigt das alte Baby den Brüdern einen Elefanten?
 51 | Immer leiht der Opa dem Nachbarn die Lampen. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Leiht der Opa immer dem Nachbarn die Lampen? | Immer leiht der Opa dem Nachbarn die Lampen?
-52 | Ein Bruder schickt dem Freund die Bälle. | Bau den Satz in eine Ergänzungsfrage um, die nach „ein Bruder“ fragt. Welche Fassung ist richtig gebaut? | Wer schickt dem Freund die Bälle? | Ein Bruder schickt dem Freund die Bälle?
-53 | Während eines Abends schickt ein Nachbar den Onkeln eine Tasse. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Schick während eines Abends den Onkeln eine Tasse! | Schickst während eines Abends den Onkeln eine Tasse!
-54 | Trotz eines Gewitters schenkt ein Bruder dem Mädchen die Tasse. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Schenk trotz eines Gewitters dem Mädchen die Tasse! | Schenkst trotz eines Gewitters dem Mädchen die Tasse!
-55 | Wegen eines Gewitters schwimmt eine Badewanne. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Schwimm wegen eines Gewitters! | Wegen eines Gewitters schwimmt eine Badewanne!
+52 | Ein Bruder schickt dem Freund die Fahrräder. | Bau den Satz in eine Ergänzungsfrage um, die nach „ein Bruder“ fragt. Welche Fassung ist richtig gebaut? | Wer schickt dem Freund die Fahrräder? | Ein Bruder schickt dem Freund die Fahrräder?
+53 | Während eines Frühstücks schickt ein Nachbar den Onkeln eine Tasse. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Schick während eines Frühstücks den Onkeln eine Tasse! | Schickst während eines Frühstücks den Onkeln eine Tasse!
+54 | Trotz des Schnees schenkt ein Bruder dem Mädchen die Kiste. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Schenk trotz des Schnees dem Mädchen die Kiste! | Schenkst trotz des Schnees dem Mädchen die Kiste!
+55 | Wegen eines Gewitters schwimmt ein Kühlschrank. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Schwimm wegen eines Gewitters! | Wegen eines Gewitters schwimmt ein Kühlschrank!
 56 | Bald streichelt der Opa die Eulen. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Streichelt der Opa bald die Eulen? | Der Opa bald die Eulen streichelt?
-57 | Immer putzt ein Pinguin einen Tisch. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Putz immer einen Tisch! | Putzt immer einen Tisch!
-58 | Während eines Konzertes kauft eine langsame Freundin einen Brief. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Kauft eine langsame Freundin während eines Konzertes einen Brief? | Eine langsame Freundin während eines Konzertes einen Brief kauft?
-59 | Morgen liest ein Freund Briefe. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Lies morgen Briefe! | Morgen liest ein Freund Briefe!
+57 | Immer putzt eine Tante einen Tisch. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Putz immer einen Tisch! | Putzt immer einen Tisch!
+58 | Während eines Spieles kauft eine langsame Freundin einen Brief. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Kauft eine langsame Freundin während eines Spieles einen Brief? | Eine langsame Freundin während eines Spieles einen Brief kauft?
+59 | Immer putzt ein Onkel eine Gitarre. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Putz immer eine Gitarre! | Immer putzt ein Onkel eine Gitarre!
 60 | Trotz des Schnees leiht ein Bruder einem Lehrer die Fahrräder. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Leih trotz des Schnees einem Lehrer die Fahrräder! | Trotz des Schnees leiht ein Bruder einem Lehrer die Fahrräder!
-61 | Eine Oma baut einen Kühlschrank. | Bau den Satz in eine Ergänzungsfrage um, die nach „einen Kühlschrank“ fragt. Welche Fassung ist richtig gebaut? | Was baut eine Oma? | Was eine Oma baut?
+61 | Eine Lehrerin wäscht den Affen. | Bau den Satz in eine Ergänzungsfrage um, die nach „den Affen“ fragt. Welche Fassung ist richtig gebaut? | Wen wäscht eine Lehrerin? | Wen eine Lehrerin wäscht?
 62 | Manchmal schenkt ein Lehrer den Freunden Rucksäcke. | Bau den Satz in eine Ergänzungsfrage um, die nach „Rucksäcke“ fragt. Welche Fassung ist richtig gebaut? | Was schenkt ein Lehrer manchmal den Freunden? | Manchmal schenkt ein Lehrer den Freunden Rucksäcke?
-63 | Bald bringt der Pinguin dem Kind Eier. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Bring bald dem Kind Eier! | Bald bringt der Pinguin dem Kind Eier!
+63 | Während einer Pause wirft die Schwester den Schuh. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Wirf während einer Pause den Schuh! | Während einer Pause wirft die Schwester den Schuh!
 64 | Ein Nachbar kauft einem Opa die Tomate. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Kauf einem Opa die Tomate! | Kaufst einem Opa die Tomate!
 65 | Ein Bruder streichelt die Mäuse. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Streichelt ein Bruder die Mäuse? | Ein Bruder streichelt die Mäuse?
-66 | Ein langer Hund malt einen Tisch. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Mal einen Tisch! | Ein langer Hund malt einen Tisch!
-67 | Trotz des Regens kauft der Bruder eine Tomate. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Kauft der Bruder trotz des Regens eine Tomate? | Trotz des Regens kauft der Bruder eine Tomate?
+66 | Ein Nachbar holt Bücher. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Hol Bücher! | Ein Nachbar holt Bücher!
+67 | Trotz des Gewitters kauft der Bruder eine Tomate. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Kauft der Bruder trotz des Gewitters eine Tomate? | Trotz des Gewitters kauft der Bruder eine Tomate?
 ```
 
 ### Aufgabe umbauen-fragen
@@ -210,73 +218,73 @@ Nr. | Satz | Auftrag | Lösung | F7
 
 ```
 Nr. | Satz | Auftrag | Lösung | F7
-1 | Der Bruder gibt dem Opa einen Apfel. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Gib dem Opa einen Apfel! | Der Bruder gibt dem Opa einen Apfel!
-2 | Manchmal sucht der große Freund einen Bruder. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Such manchmal einen Bruder! | Manchmal sucht der große Freund einen Bruder!
+1 | Der Bruder gibt dem Opa eine Banane. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Gib dem Opa eine Banane! | Der Bruder gibt dem Opa eine Banane!
+2 | Trotz des Regens gibt eine Nachbarin den Krokodilen einen Rucksack. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Gib trotz des Regens den Krokodilen einen Rucksack! | Trotz des Regens gibt eine Nachbarin den Krokodilen einen Rucksack!
 3 | Der Onkel schickt den Mädchen einen Schuh. | Bau den Satz in eine Ergänzungsfrage um, die nach „den Mädchen“ fragt. Welche Fassung ist richtig gebaut? | Wem schickt der Onkel einen Schuh? | Wem der Onkel einen Schuh schickt?
 4 | Die große Nachbarin schickt den Onkeln den Ball. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Schick den Onkeln den Ball! | Die große Nachbarin schickt den Onkeln den Ball!
-5 | Der blaue Brief sucht Suppen. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Such Suppen! | Der blaue Brief sucht Suppen!
-6 | Während des Abends findet der Freund einen Hut. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Finde während des Abends einen Hut! | Findest während des Abends einen Hut!
-7 | Wegen einer Wolke zeigt ein Opa einem Baby den Baum. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Zeig wegen einer Wolke einem Baby den Baum! | Zeigst wegen einer Wolke einem Baby den Baum!
+5 | Der blaue Brief sucht Kuchen. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Such Kuchen! | Der blaue Brief sucht Kuchen!
+6 | Während des Frühstücks findet der Freund einen Schuh. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Finde während des Frühstücks einen Schuh! | Findest während des Frühstücks einen Schuh!
+7 | Trotz eines Gewitters wäscht eine Schwester einen Regenschirm. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Wasch trotz eines Gewitters einen Regenschirm! | Wäschst trotz eines Gewitters einen Regenschirm!
 8 | Manchmal gießt der Bruder einen Baum. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Gieß manchmal einen Baum! | Manchmal gießt der Bruder einen Baum!
-9 | Manchmal sucht ein Hamster den Onkel. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Such manchmal den Onkel! | Suchst manchmal den Onkel!
-10 | Immer fängt ein Hamster das Klavier. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Fang immer das Klavier! | Immer fängt ein Hamster das Klavier!
-11 | Der Bruder leiht den Schwestern die Schuhe. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Leih den Schwestern die Schuhe! | Der Bruder leiht den Schwestern die Schuhe!
+9 | Manchmal sucht ein Hamster die Tante. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Such manchmal die Tante! | Suchst manchmal die Tante!
+10 | Immer fängt ein Hamster die Mütze. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Fang immer die Mütze! | Immer fängt ein Hamster die Mütze!
+11 | Immer bringt ein Nachbar dem Bruder ein Ei. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Bring immer dem Bruder ein Ei! | Immer bringt ein Nachbar dem Bruder ein Ei!
 12 | Eine Oma gießt einen Kaktus. | Bau den Satz in eine Ergänzungsfrage um, die nach „einen Kaktus“ fragt. Welche Fassung ist richtig gebaut? | Was gießt eine Oma? | Was eine Oma gießt?
 13 | Wegen des Lärms schenkt die Lehrerin dem Onkel einen Toaster. | Bau den Satz in eine Ergänzungsfrage um, die nach „einen Toaster“ fragt. Welche Fassung ist richtig gebaut? | Was schenkt die Lehrerin wegen des Lärms dem Onkel? | Wegen des Lärms schenkt die Lehrerin dem Onkel einen Toaster?
-14 | Manchmal tanzt das Kissen. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Tanz manchmal! | Manchmal tanzt das Kissen!
+14 | Manchmal tanzt der Hut. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Tanz manchmal! | Manchmal tanzt der Hut!
 15 | Ein Opa leiht dem Mädchen die Mützen. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Leih dem Mädchen die Mützen! | Ein Opa leiht dem Mädchen die Mützen!
-16 | Trotz einer Wolke kocht das Mädchen einen Kuchen. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Koch trotz einer Wolke einen Kuchen! | Kochst trotz einer Wolke einen Kuchen!
+16 | Eine schnelle Oma gibt einem Igel den Kuchen. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Gib einem Igel den Kuchen! | Gibst einem Igel den Kuchen!
 17 | Trotz des Windes winkt die Tante einem Opa. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Winkt die Tante trotz des Windes einem Opa? | Die Tante trotz des Windes einem Opa winkt?
-18 | Während eines Spieles füttert der Elefant Kaninchen. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Füttere während eines Spieles Kaninchen! | Während eines Spieles füttert der Elefant Kaninchen!
-19 | Ein Onkel gibt einem Frosch die Suppe. | Bau den Satz in eine Ergänzungsfrage um, die nach „die Suppe“ fragt. Welche Fassung ist richtig gebaut? | Was gibt ein Onkel einem Frosch? | Ein Onkel gibt einem Frosch die Suppe?
+18 | Jetzt hilft die schnelle Schnecke dem Hamster. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Hilf jetzt dem Hamster! | Jetzt hilft die schnelle Schnecke dem Hamster!
+19 | Ein Onkel gibt einem Frosch den Kuchen. | Bau den Satz in eine Ergänzungsfrage um, die nach „den Kuchen“ fragt. Welche Fassung ist richtig gebaut? | Was gibt ein Onkel einem Frosch? | Ein Onkel gibt einem Frosch den Kuchen?
 20 | Eine Freundin kauft den Kindern einen Kaktus. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Kauf den Kindern einen Kaktus! | Kaufst den Kindern einen Kaktus!
 21 | Eine Schwester hilft den Schnecken. | Bau den Satz in eine Ergänzungsfrage um, die nach „den Schnecken“ fragt. Welche Fassung ist richtig gebaut? | Wem hilft eine Schwester? | Eine Schwester hilft den Schnecken?
 22 | Eine alte Lehrerin hilft den Elefanten. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Hilft eine alte Lehrerin den Elefanten? | Eine alte Lehrerin hilft den Elefanten?
-23 | Immer fängt der Bruder eine Mütze. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Fängt der Bruder immer eine Mütze? | Der Bruder immer eine Mütze fängt?
-24 | Wegen des Regens kocht der Onkel eine Tomate. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Kocht der Onkel wegen des Regens eine Tomate? | Der Onkel wegen des Regens eine Tomate kocht?
+23 | Immer fängt der Bruder einen Ball. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Fängt der Bruder immer einen Ball? | Der Bruder immer einen Ball fängt?
+24 | Wegen eines Gewitters kocht der Onkel eine Möhre. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Kocht der Onkel wegen eines Gewitters eine Möhre? | Der Onkel wegen eines Gewitters eine Möhre kocht?
 25 | Ein Baby winkt den Nachbarn. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Wink den Nachbarn! | Ein Baby winkt den Nachbarn!
 26 | Oft streichelt der Lehrer einen Löwen. | Bau den Satz in eine Ergänzungsfrage um, die nach „einen Löwen“ fragt. Welche Fassung ist richtig gebaut? | Wen streichelt der Lehrer oft? | Wen der Lehrer oft streichelt?
-27 | Während eines Konzertes singt die Eule. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Singt die Eule während eines Konzertes? | Während eines Konzertes singt die Eule?
+27 | Während eines Spieles singt die Eule. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Singt die Eule während eines Spieles? | Während eines Spieles singt die Eule?
 28 | Der Esel sucht einen Frosch. | Bau den Satz in eine Ergänzungsfrage um, die nach „der Esel“ fragt. Welche Fassung ist richtig gebaut? | Wer sucht einen Frosch? | Wer einen Frosch sucht?
-29 | Eine Freundin putzt den Stuhl. | Bau den Satz in eine Ergänzungsfrage um, die nach „eine Freundin“ fragt. Welche Fassung ist richtig gebaut? | Wer putzt den Stuhl? | Wer den Stuhl putzt?
-30 | Ein Hamster fängt die Kisten. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Fang die Kisten! | Fängst die Kisten!
-31 | Während eines Spieles wirft ein Onkel eine Mütze. | Bau den Satz in eine Ergänzungsfrage um, die nach „ein Onkel“ fragt. Welche Fassung ist richtig gebaut? | Wer wirft während eines Spieles eine Mütze? | Wer während eines Spieles eine Mütze wirft?
-32 | Ein Opa schickt dem Lehrer Bälle. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Schickt ein Opa dem Lehrer Bälle? | Ein Opa dem Lehrer Bälle schickt?
-33 | Wegen des Schnees trägt ein Pinguin Bananen. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Trägt ein Pinguin wegen des Schnees Bananen? | Wegen des Schnees trägt ein Pinguin Bananen?
+29 | Ein Freund putzt den Stuhl. | Bau den Satz in eine Ergänzungsfrage um, die nach „ein Freund“ fragt. Welche Fassung ist richtig gebaut? | Wer putzt den Stuhl? | Wer den Stuhl putzt?
+30 | Ein Hamster fängt die Schuhe. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Fang die Schuhe! | Fängst die Schuhe!
+31 | Während einer Pause wirft ein Onkel eine Mütze. | Bau den Satz in eine Ergänzungsfrage um, die nach „ein Onkel“ fragt. Welche Fassung ist richtig gebaut? | Wer wirft während einer Pause eine Mütze? | Wer während einer Pause eine Mütze wirft?
+32 | Ein Opa schickt dem Lehrer Fahrräder. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Schickt ein Opa dem Lehrer Fahrräder? | Ein Opa dem Lehrer Fahrräder schickt?
+33 | Trotz des Gewitters bringt der Bruder einem Freund den Kakao. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Bringt der Bruder trotz des Gewitters einem Freund den Kakao? | Trotz des Gewitters bringt der Bruder einem Freund den Kakao?
 34 | Während der Pause liest der Opa das Buch. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Liest der Opa während der Pause das Buch? | Während der Pause liest der Opa das Buch?
-35 | Die Katze hilft den Elefanten. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Hilf den Elefanten! | Hilfst den Elefanten!
-36 | Ein Onkel schenkt dem Bruder den Hut. | Bau den Satz in eine Ergänzungsfrage um, die nach „ein Onkel“ fragt. Welche Fassung ist richtig gebaut? | Wer schenkt dem Bruder den Hut? | Wer dem Bruder den Hut schenkt?
-37 | Während eines Sommers hilft der langsame Frosch einem Kaninchen. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Hilft der langsame Frosch während eines Sommers einem Kaninchen? | Während eines Sommers hilft der langsame Frosch einem Kaninchen?
+35 | Morgen fängt eine kluge Nachbarin den Schuh. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Fang morgen den Schuh! | Fängst morgen den Schuh!
+36 | Ein Onkel schenkt dem Bruder den Schuh. | Bau den Satz in eine Ergänzungsfrage um, die nach „ein Onkel“ fragt. Welche Fassung ist richtig gebaut? | Wer schenkt dem Bruder den Schuh? | Wer dem Bruder den Schuh schenkt?
+37 | Während eines Konzertes hilft der langsame Frosch einem Kaninchen. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Hilft der langsame Frosch während eines Konzertes einem Kaninchen? | Während eines Konzertes hilft der langsame Frosch einem Kaninchen?
 38 | Das Mädchen winkt dem Krokodil. | Bau den Satz in eine Ergänzungsfrage um, die nach „dem Krokodil“ fragt. Welche Fassung ist richtig gebaut? | Wem winkt das Mädchen? | Das Mädchen winkt dem Krokodil?
 39 | Der Opa zeigt dem Onkel ein Pferd. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Zeig dem Onkel ein Pferd! | Zeigst dem Onkel ein Pferd!
 40 | Morgen hilft die Tante einem Onkel. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Hilf morgen einem Onkel! | Hilfst morgen einem Onkel!
 41 | Der Onkel wirft Rucksäcke. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Wirft der Onkel Rucksäcke? | Der Onkel Rucksäcke wirft?
 42 | Morgen lacht das Mädchen. | Bau den Satz in eine Ergänzungsfrage um, die nach „morgen“ fragt. Welche Fassung ist richtig gebaut? | Wann lacht das Mädchen? | Wann das Mädchen lacht?
-43 | Bald trägt der Onkel die Tasse. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Trag bald die Tasse! | Trägst bald die Tasse!
-44 | Ein leises Mädchen bringt dem Nachbarn einen Kuchen. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Bring dem Nachbarn einen Kuchen! | Bringst dem Nachbarn einen Kuchen!
+43 | Bald trägt der Lehrer die Tasse. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Trag bald die Tasse! | Trägst bald die Tasse!
+44 | Ein leiser Freund bringt dem Nachbarn einen Kuchen. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Bring dem Nachbarn einen Kuchen! | Bringst dem Nachbarn einen Kuchen!
 45 | Trotz des Lärms leiht ein müder Onkel den Freundinnen das Fahrrad. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Leiht ein müder Onkel trotz des Lärms den Freundinnen das Fahrrad? | Ein müder Onkel trotz des Lärms den Freundinnen das Fahrrad leiht?
-46 | Während des Konzertes spielt eine Giraffe. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Spiel während des Konzertes! | Spielst während des Konzertes!
+46 | Während des Spieles spielt eine Giraffe. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Spiel während des Spieles! | Spielst während des Spieles!
 47 | Während einer Pause gießt ein Lehrer die Rose. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Gießt ein Lehrer während einer Pause die Rose? | Ein Lehrer während einer Pause die Rose gießt?
 48 | Immer schickt der Onkel dem Mädchen das Kissen. | Bau den Satz in eine Ergänzungsfrage um, die nach „das Kissen“ fragt. Welche Fassung ist richtig gebaut? | Was schickt der Onkel immer dem Mädchen? | Was der Onkel immer dem Mädchen schickt?
 49 | Immer leiht die kluge Freundin den Nachbarinnen einen Schuh. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Leiht die kluge Freundin immer den Nachbarinnen einen Schuh? | Die kluge Freundin immer den Nachbarinnen einen Schuh leiht?
-50 | Ein Onkel trägt den Kakao. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Trag den Kakao! | Trägst den Kakao!
-51 | Der alte Hund fängt einen Rucksack. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Fang einen Rucksack! | Fängst einen Rucksack!
+50 | Ein Hamster findet die Tasse. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Finde die Tasse! | Findest die Tasse!
+51 | Der alte Hund fängt ein Kissen. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Fang ein Kissen! | Fängst ein Kissen!
 52 | Bald malt der Freund die Hamster. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Mal bald die Hamster! | Malst bald die Hamster!
 53 | Bald baut die laute Nachbarin den Tisch. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Baut die laute Nachbarin bald den Tisch? | Die laute Nachbarin bald den Tisch baut?
 54 | Bald liest ein Onkel einen Brief. | Bau den Satz in eine Ergänzungsfrage um, die nach „ein Onkel“ fragt. Welche Fassung ist richtig gebaut? | Wer liest bald einen Brief? | Bald liest ein Onkel einen Brief?
-55 | Ein Affe fängt die Bälle. | Bau den Satz in eine Ergänzungsfrage um, die nach „die Bälle“ fragt. Welche Fassung ist richtig gebaut? | Was fängt ein Affe? | Ein Affe fängt die Bälle?
-56 | Eine Tante bringt den Nachbarinnen den Rucksack. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Bring den Nachbarinnen den Rucksack! | Bringst den Nachbarinnen den Rucksack!
+55 | Oft holt ein Freund die Rucksäcke. | Bau den Satz in eine Ergänzungsfrage um, die nach „ein Freund“ fragt. Welche Fassung ist richtig gebaut? | Wer holt oft die Rucksäcke? | Oft holt ein Freund die Rucksäcke?
+56 | Eine Lehrerin bringt den Brüdern den Rucksack. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Bring den Brüdern den Rucksack! | Bringst den Brüdern den Rucksack!
 57 | Das Baby kauft den Lehrern einen Regenschirm. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Kauft das Baby den Lehrern einen Regenschirm? | Das Baby kauft den Lehrern einen Regenschirm?
 58 | Die Lehrerin repariert den Toaster. | Bau den Satz in eine Ergänzungsfrage um, die nach „den Toaster“ fragt. Welche Fassung ist richtig gebaut? | Was repariert die Lehrerin? | Was die Lehrerin repariert?
-59 | Wegen des Regens wirft der Opa die Lampen. | Bau den Satz in eine Ergänzungsfrage um, die nach „der Opa“ fragt. Welche Fassung ist richtig gebaut? | Wer wirft wegen des Regens die Lampen? | Wer wegen des Regens die Lampen wirft?
-60 | Heute gießt der leise Opa die Blume. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Gieß heute die Blume! | Heute gießt der leise Opa die Blume!
+59 | Wegen des Gewitters wirft der Opa die Schuhe. | Bau den Satz in eine Ergänzungsfrage um, die nach „der Opa“ fragt. Welche Fassung ist richtig gebaut? | Wer wirft wegen des Gewitters die Schuhe? | Wer wegen des Gewitters die Schuhe wirft?
+60 | Die starke Katze findet den Hut. | Bau den Satz in eine Aufforderung an „du“ um. Welche Fassung ist richtig gebaut? | Finde den Hut! | Die starke Katze findet den Hut!
 61 | Morgen zeigt eine Tante dem Onkel einen Hut. | Bau den Satz in eine Ergänzungsfrage um, die nach „dem Onkel“ fragt. Welche Fassung ist richtig gebaut? | Wem zeigt eine Tante morgen einen Hut? | Morgen zeigt eine Tante dem Onkel einen Hut?
-62 | Ein Onkel liest eine Zeitung. | Bau den Satz in eine Ergänzungsfrage um, die nach „ein Onkel“ fragt. Welche Fassung ist richtig gebaut? | Wer liest eine Zeitung? | Ein Onkel liest eine Zeitung?
+62 | Während einer Pause gibt die Freundin den Kaninchen einen Rucksack. | Bau den Satz in eine Ergänzungsfrage um, die nach „während einer Pause“ fragt. Welche Fassung ist richtig gebaut? | Wann gibt die Freundin den Kaninchen einen Rucksack? | Während einer Pause gibt die Freundin den Kaninchen einen Rucksack?
 63 | Der schnelle Freund kauft den Nachbarinnen Lampen. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Kauft der schnelle Freund den Nachbarinnen Lampen? | Der schnelle Freund kauft den Nachbarinnen Lampen?
 64 | Immer kauft ein Onkel einem Bruder den Kaktus. | Bau den Satz in eine Ergänzungsfrage um, die nach „immer“ fragt. Welche Fassung ist richtig gebaut? | Wann kauft ein Onkel einem Bruder den Kaktus? | Wann ein Onkel einem Bruder den Kaktus kauft?
 65 | Eine Lehrerin füttert einen Hamster. | Bau den Satz in eine Ergänzungsfrage um, die nach „eine Lehrerin“ fragt. Welche Fassung ist richtig gebaut? | Wer füttert einen Hamster? | Eine Lehrerin füttert einen Hamster?
 66 | Morgen füttert der leise Lehrer die Ziege. | Bau den Satz in eine Ergänzungsfrage um, die nach „morgen“ fragt. Welche Fassung ist richtig gebaut? | Wann füttert der leise Lehrer die Ziege? | Wann der leise Lehrer die Ziege füttert?
-67 | Immer trägt der müde Frosch Bücher. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Trägt der müde Frosch immer Bücher? | Der müde Frosch immer Bücher trägt?
+67 | Oft malt der Lehrer einen Nachbarn. | Bau den Satz in eine Entscheidungsfrage um. Welche Fassung ist richtig gebaut? | Malt der Lehrer oft einen Nachbarn? | Der Lehrer oft einen Nachbarn malt?
 ```
 
 ### Aufgabe bitte-als-frage
@@ -299,15 +307,17 @@ Nr. | Satz | Auftrag | Lösung | F7
 - Erklärung: Satzarten baut man mit dem Pfosten. Das Satzzeichen kommt dazu.
 - Link: [../?via=tutor#nur-zeichen](../?via=tutor#nur-zeichen)
 
-### Aufgabe eigener-satz-umbauen
+### Aufgabe jonas-an-oma
 
-- Aufgabe: Schreib einen eigenen Aussagesatz mit mindestens drei Karten. Bau ihn dann dreimal um: in eine Entscheidungsfrage, in eine Ergänzungsfrage und in eine Aufforderung an „du“. Schreib alle vier Sätze auf.
+- Aufgabe: Jonas zeigt dir seine Nachricht an Oma, bevor er sie abschickt. Hilf ihm in drei bis fünf Sätzen: Was stimmt bei Satz (1) und (2) nicht, und wie heißen sie als Fragen? Was will Jonas mit Satz (3) wirklich? Schreib ihn als freundliche Aufforderung.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Im Aussagesatz und in der Ergänzungsfrage steht der Pfosten an zweiter Stelle. Quelle: [/satzarten/fragen-und-aufforderungen/#erklaerung](../../../satzarten/fragen-und-aufforderungen/#erklaerung)
-  - P2 (Inhalt) In der Entscheidungsfrage und in der Aufforderung steht der Pfosten vorn. Quelle: [/satzarten/umbauen/#erklaerung](../../../satzarten/umbauen/#erklaerung)
-  - P3 (Inhalt) Die Aufforderung hat die Befehlsform, und „du“ steht nicht im Satz. Quelle: [/satzarten/fragen-und-aufforderungen/#erklaerung](../../../satzarten/fragen-und-aufforderungen/#erklaerung)
-  - P4 (Form) Jeder Satz hat das passende Zeichen am Ende: Punkt, Fragezeichen oder Ausrufezeichen.
-- Musterantwort: Zum Beispiel: „Der Hund holt am Morgen die Zeitung.“ – „Holt der Hund am Morgen die Zeitung?“ – „Was holt der Hund am Morgen?“ – „Hol am Morgen die Zeitung!“
+  - P1 (Inhalt) Satz (1): „hilfst“ steht an zweiter Stelle, gebaut ist eine Aussage. Als Frage: „Hilfst du mir am Samstag beim Backen?“ Quelle: [/satzarten/umbauen/#erklaerung](../../../satzarten/umbauen/#erklaerung)
+  - P2 (Inhalt) Satz (2): Nach „Wann“ muss gleich der Pfosten kommen: „Wann hast du Zeit?“ Quelle: [/satzarten/fragen-und-aufforderungen/#erklaerung](../../../satzarten/fragen-und-aufforderungen/#erklaerung)
+  - P3 (Inhalt) Satz (3) ist als Frage gebaut, Jonas will damit aber um die Form bitten. Quelle: [/satzarten/umbauen/#erklaerung](../../../satzarten/umbauen/#erklaerung)
+  - P4 (Inhalt) Die Aufforderung beginnt mit „Leih“, ohne „du“: „Leih mir bitte deine Kuchenform!“ Quelle: [/satzarten/fragen-und-aufforderungen/#erklaerung](../../../satzarten/fragen-und-aufforderungen/#erklaerung)
+- Musterantwort: „Dein Satz (1) ist wie eine Aussage gebaut, als hätte Oma schon zugesagt; frag lieber: ‚Hilfst du mir am Samstag beim Backen?‘ Bei (2) gehört der Pfosten gleich hinter das Fragewort: ‚Wann hast du Zeit?‘ Satz (3) ist als Frage gebaut, du bittest damit aber um die Form. Höflich ist er schon; als Aufforderung hieße er: ‚Leih mir bitte deine Kuchenform!‘“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigener-satz-umbauen](../?via=tutor#eigener-satz-umbauen)
+- Link: [../?via=tutor#jonas-an-oma](../?via=tutor#jonas-an-oma)

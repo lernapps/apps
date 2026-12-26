@@ -51,40 +51,51 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus Karten selbst eine Satzreihe und ein Satzgefüge bauen.
 
-### Baumeister für Sätze
+Du erkennst Satzreihe und Satzgefüge. Jetzt baust du sie selbst. So wird aus zwei kurzen Sätzen einer, der auch sagt, wie beides zusammenhängt.
 
-Jetzt baust du selbst. Die Karten liegen gemischt. Leg sie in eine Reihe, sodass ein richtiger Satz entsteht.
+### Neles Schwimmtag
 
-- Aufgabe `bauen-reihe` (unten)
+**Beispiel: Aus Neles Tagebuch (ausgedacht)**
+
+**Vorher:** „Ich bin geschwommen. Es hat geregnet.“
+
+**A:** „Ich bin geschwommen, aber es hat geregnet.“
+
+**B:** „Ich bin geschwommen, obwohl es geregnet hat.“
+
+- Aufgabe `fund-schwimmen` (unten)
 
 ### Wo der Pfosten hinkommt
 
-In einer Satzreihe baust du zwei Hauptsätze: In jedem steht genau eine Karte vor dem Pfosten. Das
-Verbindungswort steht dazwischen und zählt nicht mit.
+Das Verbindungswort entscheidet den Bau. „und“, „oder“, „aber“, „denn“ verbinden zwei Hauptsätze: In jedem steht genau eine Karte vor dem Pfosten, das Verbindungswort zählt nicht mit. „weil“, „obwohl“, „wenn“, „dass“ leiten einen Nebensatz ein: Die Konjunktion steht vorn, der Pfosten kommt ans Ende.
 
-In einem Satzgefüge beginnt der Nebensatz mit der Konjunktion, und sein Pfosten kommt ans Ende.
+Wähl das Wort nach dem Zusammenhang: „weil“ nennt einen Grund, „obwohl“ etwas, das dagegen spricht, „wenn“ eine Bedingung.
 
-**Beispiel: Zwei Sätze aus denselben Teilen**
-
-Die Pfosten sind fett.:
-- gebaut mit | Satz
-- aber | Die Kuh **liest**, aber das Sofa **schnarcht**.
-- obwohl | Die Kuh **liest**, obwohl das Sofa **schnarcht**.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Das Komma setzt die App beim Bauen selbst. Es steht immer zwischen Hauptsatz und Nebensatz und vor „aber“
-und „denn“.
+**Merke: Erst wählst du das Wort, dann bestimmt es die Stelle des Pfostens.** Beim Bauen setzt die App das Komma für dich. Schreibst du selbst, steht es zwischen Haupt- und Nebensatz und vor „aber“ und „denn“.
 
 ### Übung
+
+Die Karten liegen gemischt. Leg sie so, dass ein richtiger Satz entsteht.
+
+- Aufgabe `bauen-reihe` (unten)
 
 - Aufgabe `bauen-gefuege` (unten)
 
 - Aufgabe `nebensatz-fehler` (unten)
 
 - Aufgabe `nebensatz-ordnen` (unten)
+
+### Aufgabe fund-schwimmen
+
+- Aufgabe: Beide Sätze sagen, dass es trotz Regen ins Wasser ging. Was ist hinter „obwohl“ anders gebaut als hinter „aber“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ In beiden Sätzen ganz am Ende. – In A kommt nach „hat“ noch ein Wort.
+  - ✓ In A an zweiter Stelle hinter „es“, in B ganz am Ende. – Das Verbindungswort bestimmt die Stelle.
+  - ✗ In beiden Sätzen an zweiter Stelle. – In B steht „geregnet“ vor „hat“.
+- Lösung: In A an zweiter Stelle hinter „es“, in B ganz am Ende.
+- Erklärung: „aber“ und „obwohl“ bauen verschieden.
+- Link: [../?via=tutor#fund-schwimmen](../?via=tutor#fund-schwimmen)
 
 ### Aufgabe bauen-reihe
 
@@ -109,73 +120,73 @@ und „denn“.
 
 ```
 Nr. | Karten | Auftrag | Lösung | F10
-1 | der Eiswürfel · aber · den Kuchen · die Tante · kocht · schmilzt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Eiswürfel schmilzt, aber die Tante kocht den Kuchen. | Der Eiswürfel schmilzt, aber kocht die Tante den Kuchen.
-2 | denn · kauft · ein Baum · wächst · der Freund · Tomaten | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Baum wächst, denn der Freund kauft Tomaten. | Ein Baum wächst, denn kauft der Freund Tomaten.
-3 | oder · wächst · hüpft · ein Kaktus · ein Pferd | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Pferd hüpft oder ein Kaktus wächst. | Ein Pferd hüpft oder wächst ein Kaktus.
-4 | die Lehrerin · ein Hamster · denn · kommt · erwacht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Lehrerin kommt, denn ein Hamster erwacht. | Die Lehrerin kommt, denn erwacht ein Hamster.
-5 | eine Tante · einen Brief · träumt · ein Freund · aber · liest | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Freund träumt, aber eine Tante liest einen Brief. | Ein Freund träumt, aber liest eine Tante einen Brief.
-6 | ein Lehrer · holt · eine Lampe · malt · die Hamster · und · ein Affe | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Lehrer malt die Hamster und ein Affe holt eine Lampe. | Ein Lehrer malt die Hamster und holt ein Affe eine Lampe.
-7 | ein Kind · einen Rucksack · malt · fängt · die Eule · einen Ball · oder | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Kind malt einen Ball oder die Eule fängt einen Rucksack. | Ein Kind malt einen Ball oder fängt die Eule einen Rucksack.
-8 | der Lehrer · wäscht · die Kissen · und · platzt · ein Fahrrad | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Lehrer wäscht die Kissen und ein Fahrrad platzt. | Der Lehrer wäscht die Kissen und platzt ein Fahrrad.
-9 | der Onkel · springt · liest · ein Bruder · eine Zeitung · denn | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Onkel springt, denn ein Bruder liest eine Zeitung. | Der Onkel springt, denn liest ein Bruder eine Zeitung.
-10 | der Affe · läuft · ein Baby · wartet · aber | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Baby läuft, aber der Affe wartet. | Ein Baby läuft, aber wartet der Affe.
-11 | aber · ein Kind · ein Kaktus · fährt · verwelkt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Kind fährt, aber ein Kaktus verwelkt. | Ein Kind fährt, aber verwelkt ein Kaktus.
-12 | fliegt · eine Nachbarin · eine Tante · lächelt · und | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Tante lächelt und eine Nachbarin fliegt. | Eine Tante lächelt und fliegt eine Nachbarin.
-13 | lächelt · die Lampe · zerbricht · das Baby · und | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Das Baby lächelt und die Lampe zerbricht. | Das Baby lächelt und zerbricht die Lampe.
-14 | und · bleibt · ein Kind · tanzt · eine Kuh | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Kind tanzt und eine Kuh bleibt. | Ein Kind tanzt und bleibt eine Kuh.
-15 | die Kiste · zerbricht · eine Rose · und · erblüht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Rose erblüht und die Kiste zerbricht. | Eine Rose erblüht und zerbricht die Kiste.
-16 | denn · ein Opa · lacht · erwacht · ein Löwe | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Löwe erwacht, denn ein Opa lacht. | Ein Löwe erwacht, denn lacht ein Opa.
-17 | spielt · eine Schwester · der Bruder · findet · aber · einen Löwen | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Schwester spielt, aber der Bruder findet einen Löwen. | Eine Schwester spielt, aber findet der Bruder einen Löwen.
-18 | ein Pferd · ein Kind · kommt · und · bleibt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Pferd bleibt und ein Kind kommt. | Ein Pferd bleibt und kommt ein Kind.
-19 | aber · der Bruder · den Kaktus · hüpft · gießt · das Baby | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Bruder gießt den Kaktus, aber das Baby hüpft. | Der Bruder gießt den Kaktus, aber hüpft das Baby.
-20 | und · sucht · der Frosch · ein Schuh · platzt · ein Bild | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Schuh platzt und der Frosch sucht ein Bild. | Ein Schuh platzt und sucht der Frosch ein Bild.
-21 | der Opa · und · ein Bruder · findet · einen Onkel · die Kuchen · trinkt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Opa trinkt die Kuchen und ein Bruder findet einen Onkel. | Der Opa trinkt die Kuchen und findet ein Bruder einen Onkel.
-22 | schwimmt · die Tanten · ruft · ein Freund · oder · das Kaninchen | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Das Kaninchen schwimmt oder ein Freund ruft die Tanten. | Das Kaninchen schwimmt oder ruft ein Freund die Tanten.
-23 | malt · fährt · und · einen Hamster · ein Mädchen · ein Opa | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Mädchen malt einen Hamster und ein Opa fährt. | Ein Mädchen malt einen Hamster und fährt ein Opa.
-24 | ein Kaninchen · verwelkt · aber · ein Kaktus · hüpft | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Kaktus verwelkt, aber ein Kaninchen hüpft. | Ein Kaktus verwelkt, aber hüpft ein Kaninchen.
-25 | einen Baum · ein Kaninchen · springt · aber · der Opa · gießt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Kaninchen springt, aber der Opa gießt einen Baum. | Ein Kaninchen springt, aber gießt der Opa einen Baum.
-26 | ein Nachbar · lächelt · die Nachbarin · läuft · aber | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Nachbar läuft, aber die Nachbarin lächelt. | Ein Nachbar läuft, aber lächelt die Nachbarin.
-27 | wartet · und · die Möhren · kocht · der Hund · ein Opa | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Opa kocht die Möhren und der Hund wartet. | Ein Opa kocht die Möhren und wartet der Hund.
-28 | aber · sucht · ein Bett · sucht · ein Fahrrad · den Igel · der Opa | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Bett sucht den Igel, aber der Opa sucht ein Fahrrad. | Ein Bett sucht den Igel, aber sucht der Opa ein Fahrrad.
-29 | einen Apfel · die Oma · der Onkel · trinkt · aber · träumt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Oma trinkt einen Apfel, aber der Onkel träumt. | Die Oma trinkt einen Apfel, aber träumt der Onkel.
-30 | eine Zeitung · kocht · den Apfel · aber · eine Tante · hüpft | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Zeitung kocht den Apfel, aber eine Tante hüpft. | Eine Zeitung kocht den Apfel, aber hüpft eine Tante.
-31 | und · tanzt · die Banane · schreibt · ein Opa · den Brief | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Opa tanzt und die Banane schreibt den Brief. | Ein Opa tanzt und schreibt die Banane den Brief.
-32 | ein Regenschirm · ein Lehrer · schreibt · zerbricht · Briefe · denn | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Regenschirm zerbricht, denn ein Lehrer schreibt Briefe. | Ein Regenschirm zerbricht, denn schreibt ein Lehrer Briefe.
-33 | füttert · ein Elefant · kocht · einen Kuchen · und · einen Hamster · der Lehrer | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Lehrer kocht einen Kuchen und ein Elefant füttert einen Hamster. | Der Lehrer kocht einen Kuchen und füttert ein Elefant einen Hamster.
-34 | ein Kühlschrank · eine Tasse · liest · und · die Zeitung · zerbricht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Kühlschrank liest die Zeitung und eine Tasse zerbricht. | Ein Kühlschrank liest die Zeitung und zerbricht eine Tasse.
-35 | oder · das Kind · einen Freund · die Schränke · malt · malt · der Opa | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Das Kind malt einen Freund oder der Opa malt die Schränke. | Das Kind malt einen Freund oder malt der Opa die Schränke.
-36 | die Schuhe · aber · schläft · der Frosch · eine Oma · sucht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Frosch sucht die Schuhe, aber eine Oma schläft. | Der Frosch sucht die Schuhe, aber schläft eine Oma.
-37 | einen Ball · putzt · ein Bruder · und · der Nachbar · spielt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Nachbar putzt einen Ball und ein Bruder spielt. | Der Nachbar putzt einen Ball und spielt ein Bruder.
-38 | der Frosch · der Hamster · erwacht · verschwindet · und | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Frosch erwacht und der Hamster verschwindet. | Der Frosch erwacht und verschwindet der Hamster.
-39 | wirft · der Stuhl · Regenschirme · denn · eine Nachbarin · singt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Stuhl wirft Regenschirme, denn eine Nachbarin singt. | Der Stuhl wirft Regenschirme, denn singt eine Nachbarin.
-40 | einen Affen · der Lehrer · denn · wäscht · ein Baby · einen Hamster · füttert | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Lehrer füttert einen Affen, denn ein Baby wäscht einen Hamster. | Der Lehrer füttert einen Affen, denn wäscht ein Baby einen Hamster.
-41 | aber · einen Opa · rollt · ein Toaster · ein Stuhl · sieht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Toaster rollt, aber ein Stuhl sieht einen Opa. | Ein Toaster rollt, aber sieht ein Stuhl einen Opa.
-42 | liest · die Zeitung · aber · ein Opa · findet · eine Eule · ein Onkel | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Opa liest die Zeitung, aber ein Onkel findet eine Eule. | Ein Opa liest die Zeitung, aber findet ein Onkel eine Eule.
-43 | der Bruder · aber · der Kakao · die Blumen · kauft · träumt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Kakao kauft die Blumen, aber der Bruder träumt. | Der Kakao kauft die Blumen, aber träumt der Bruder.
-44 | der Onkel · die Nudeln · der Nachbar · denn · kocht · erschrickt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Onkel erschrickt, denn der Nachbar kocht die Nudeln. | Der Onkel erschrickt, denn kocht der Nachbar die Nudeln.
-45 | kommt · eine Blume · und · die Eule · ein Onkel · gießt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Eule kommt und ein Onkel gießt eine Blume. | Die Eule kommt und gießt ein Onkel eine Blume.
-46 | und · die Tante · verschwindet · die Möhre · tanzt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Tante tanzt und die Möhre verschwindet. | Die Tante tanzt und verschwindet die Möhre.
-47 | aber · spielt · den Brief · liest · das Kind · eine Schwester | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Das Kind spielt, aber eine Schwester liest den Brief. | Das Kind spielt, aber liest eine Schwester den Brief.
-48 | der Nachbar · und · isst · eine Nudel · eine Oma · träumt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Nachbar isst eine Nudel und eine Oma träumt. | Der Nachbar isst eine Nudel und träumt eine Oma.
-49 | eine Schwester · aber · das Kaninchen · spielt · den Apfel · trinkt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Das Kaninchen spielt, aber eine Schwester trinkt den Apfel. | Das Kaninchen spielt, aber trinkt eine Schwester den Apfel.
-50 | und · die Ziege · wäscht · springt · die Kisten · ein Freund | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Freund wäscht die Kisten und die Ziege springt. | Ein Freund wäscht die Kisten und springt die Ziege.
-51 | aber · trägt · singt · einen Ball · ein Kind · der Affe | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Kind singt, aber der Affe trägt einen Ball. | Ein Kind singt, aber trägt der Affe einen Ball.
-52 | das Krokodil · backt · aber · den Apfel · springt · ein Baby | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Baby backt den Apfel, aber das Krokodil springt. | Ein Baby backt den Apfel, aber springt das Krokodil.
-53 | eine Schnecke · eine Nachbarin · denn · rennt · erwacht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Nachbarin erwacht, denn eine Schnecke rennt. | Eine Nachbarin erwacht, denn rennt eine Schnecke.
-54 | aber · trinkt · schreibt · eine Freundin · den Brief · ein Bruder · den Kakao | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Freundin trinkt den Kakao, aber ein Bruder schreibt den Brief. | Eine Freundin trinkt den Kakao, aber schreibt ein Bruder den Brief.
-55 | fängt · denn · den Schuh · ein Baum · erblüht · die Lehrerin | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Baum erblüht, denn die Lehrerin fängt den Schuh. | Ein Baum erblüht, denn fängt die Lehrerin den Schuh.
-56 | spielt · aber · das Pferd · ein Buch · fällt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Buch fällt, aber das Pferd spielt. | Ein Buch fällt, aber spielt das Pferd.
-57 | die Nachbarin · ein Kind · singt · läuft · und | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Kind singt und die Nachbarin läuft. | Ein Kind singt und läuft die Nachbarin.
-58 | denn · fällt · verwelkt · ein Brief · ein Baum | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Baum verwelkt, denn ein Brief fällt. | Ein Baum verwelkt, denn fällt ein Brief.
-59 | denn · ein Bruder · die Nachbarin · einen Affen · spielt · sieht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Nachbarin sieht einen Affen, denn ein Bruder spielt. | Die Nachbarin sieht einen Affen, denn spielt ein Bruder.
-60 | ein Baum · erblüht · ein Toaster · zerbricht · denn | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Toaster zerbricht, denn ein Baum erblüht. | Ein Toaster zerbricht, denn erblüht ein Baum.
-61 | eine Banane · eine Nachbarin · der Opa · den Kakao · denn · backt · kocht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Opa kocht eine Banane, denn eine Nachbarin backt den Kakao. | Der Opa kocht eine Banane, denn backt eine Nachbarin den Kakao.
-62 | rollt · und · eine Ziege · das Fahrrad · spielt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Das Fahrrad rollt und eine Ziege spielt. | Das Fahrrad rollt und spielt eine Ziege.
-63 | ein Bild · schläft · der Igel · oder · trägt · ein Nachbar | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Nachbar trägt ein Bild oder der Igel schläft. | Ein Nachbar trägt ein Bild oder schläft der Igel.
-64 | Blumen · der Igel · Äpfel · denn · gießt · ein Opa · trinkt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Opa gießt Blumen, denn der Igel trinkt Äpfel. | Ein Opa gießt Blumen, denn trinkt der Igel Äpfel.
-65 | die Schwester · einen Brief · liest · denn · ein Hut · fällt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Schwester liest einen Brief, denn ein Hut fällt. | Die Schwester liest einen Brief, denn fällt ein Hut.
-66 | aber · baut · die Oma · die Stühle · der Onkel · erwacht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Oma erwacht, aber der Onkel baut die Stühle. | Die Oma erwacht, aber baut der Onkel die Stühle.
-67 | die Lehrerin · wandert · ein Bruder · schwimmt · und | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Lehrerin schwimmt und ein Bruder wandert. | Die Lehrerin schwimmt und wandert ein Bruder.
+1 | der Opa · aber · den Regenschirm · ein Kind · putzt · lacht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Opa lacht, aber ein Kind putzt den Regenschirm. | Der Opa lacht, aber putzt ein Kind den Regenschirm.
+2 | denn · putzt · eine Lehrerin · spielt · der Freund · Schränke | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Lehrerin spielt, denn der Freund putzt Schränke. | Eine Lehrerin spielt, denn putzt der Freund Schränke.
+3 | oder · spielt · tanzt · eine Tante · eine Oma | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Oma tanzt oder eine Tante spielt. | Eine Oma tanzt oder spielt eine Tante.
+4 | die Freundin · ein Bruder · denn · spielt · wartet | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Freundin spielt, denn ein Bruder wartet. | Die Freundin spielt, denn wartet ein Bruder.
+5 | ein Freund · den Brief · lacht · ein Opa · aber · liest | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Opa lacht, aber ein Freund liest den Brief. | Ein Opa lacht, aber liest ein Freund den Brief.
+6 | ein Lehrer · liest · einen Brief · putzt · die Fahrräder · und · eine Nachbarin | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Lehrer putzt die Fahrräder und eine Nachbarin liest einen Brief. | Ein Lehrer putzt die Fahrräder und liest eine Nachbarin einen Brief.
+7 | das Baby · die Tante · wartet · singt · und | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Das Baby singt und die Tante wartet. | Das Baby singt und wartet die Tante.
+8 | der Lehrer · putzt · die Kühlschränke · und · wartet · ein Bruder | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Lehrer putzt die Kühlschränke und ein Bruder wartet. | Der Lehrer putzt die Kühlschränke und wartet ein Bruder.
+9 | die Lehrerin · singt · malt · eine Schwester · einen Stuhl · denn | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Lehrerin singt, denn eine Schwester malt einen Stuhl. | Die Lehrerin singt, denn malt eine Schwester einen Stuhl.
+10 | die Nachbarin · tanzt · ein Baby · singt · aber | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Baby tanzt, aber die Nachbarin singt. | Ein Baby tanzt, aber singt die Nachbarin.
+11 | oder · ein Onkel · die Freundin · liest · backt · ein Buch · den Kuchen | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Onkel liest ein Buch oder die Freundin backt den Kuchen. | Ein Onkel liest ein Buch oder backt die Freundin den Kuchen.
+12 | tanzt · ein Mädchen · eine Tante · lacht · und | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Tante lacht und ein Mädchen tanzt. | Eine Tante lacht und tanzt ein Mädchen.
+13 | lacht · die Nachbarin · wartet · das Baby · und | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Das Baby lacht und die Nachbarin wartet. | Das Baby lacht und wartet die Nachbarin.
+14 | und · spielt · ein Kind · lacht · ein Onkel | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Kind lacht und ein Onkel spielt. | Ein Kind lacht und spielt ein Onkel.
+15 | der Nachbar · wartet · ein Mädchen · und · wartet | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Mädchen wartet und der Nachbar wartet. | Ein Mädchen wartet und wartet der Nachbar.
+16 | denn · ein Opa · lacht · wartet · eine Schwester | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Schwester wartet, denn ein Opa lacht. | Eine Schwester wartet, denn lacht ein Opa.
+17 | die Lehrerin · einen Ball · putzt · ein Freund · liest · denn · ein Buch | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Lehrerin putzt einen Ball, denn ein Freund liest ein Buch. | Die Lehrerin putzt einen Ball, denn liest ein Freund ein Buch.
+18 | eine Oma · ein Freund · spielt · und · spielt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Oma spielt und ein Freund spielt. | Eine Oma spielt und spielt ein Freund.
+19 | aber · der Bruder · den Kuchen · tanzt · backt · das Baby | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Bruder backt den Kuchen, aber das Baby tanzt. | Der Bruder backt den Kuchen, aber tanzt das Baby.
+20 | und · putzt · die Nachbarin · ein Kind · wartet · einen Schrank | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Kind wartet und die Nachbarin putzt einen Schrank. | Ein Kind wartet und putzt die Nachbarin einen Schrank.
+21 | der Lehrer · und · ein Kind · liest · einen Brief · die Kuchen · backt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Lehrer backt die Kuchen und ein Kind liest einen Brief. | Der Lehrer backt die Kuchen und liest ein Kind einen Brief.
+22 | einen Opa · malt · eine Zeitung · liest · der Bruder · denn · eine Lehrerin | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Lehrerin malt einen Opa, denn der Bruder liest eine Zeitung. | Eine Lehrerin malt einen Opa, denn liest der Bruder eine Zeitung.
+23 | wartet · einen Brief · die Schwester · aber · die Tante · liest | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Tante wartet, aber die Schwester liest einen Brief. | Die Tante wartet, aber liest die Schwester einen Brief.
+24 | backt · ein Brot · der Opa · ein Bruder · denn · backt · den Kuchen | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Opa backt ein Brot, denn ein Bruder backt den Kuchen. | Der Opa backt ein Brot, denn backt ein Bruder den Kuchen.
+25 | ein Brot · eine Lehrerin · singt · aber · der Opa · backt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Lehrerin singt, aber der Opa backt ein Brot. | Eine Lehrerin singt, aber backt der Opa ein Brot.
+26 | ein Mädchen · lacht · die Nachbarin · tanzt · aber | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Mädchen tanzt, aber die Nachbarin lacht. | Ein Mädchen tanzt, aber lacht die Nachbarin.
+27 | singt · und · die Mützen · malt · die Oma · ein Opa | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Opa malt die Mützen und die Oma singt. | Ein Opa malt die Mützen und singt die Oma.
+28 | aber · putzt · eine Lehrerin · putzt · einen Tisch · den Toaster · das Kind | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Lehrerin putzt den Toaster, aber das Kind putzt einen Tisch. | Eine Lehrerin putzt den Toaster, aber putzt das Kind einen Tisch.
+29 | einen Kuchen · der Lehrer · die Lehrerin · backt · aber · singt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Lehrer backt einen Kuchen, aber die Lehrerin singt. | Der Lehrer backt einen Kuchen, aber singt die Lehrerin.
+30 | ein Lehrer · malt · einen Pinguin · oder · eine Schwester · spielt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Lehrer malt einen Pinguin oder eine Schwester spielt. | Ein Lehrer malt einen Pinguin oder spielt eine Schwester.
+31 | und · lacht · die Freundin · backt · ein Opa · den Kuchen | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Opa lacht und die Freundin backt den Kuchen. | Ein Opa lacht und backt die Freundin den Kuchen.
+32 | eine Oma · ein Lehrer · backt · wartet · Brote · denn | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Oma wartet, denn ein Lehrer backt Brote. | Eine Oma wartet, denn backt ein Lehrer Brote.
+33 | backt · eine Lehrerin · malt · die Toaster · denn · den Kuchen · ein Bruder | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Bruder malt die Toaster, denn eine Lehrerin backt den Kuchen. | Ein Bruder malt die Toaster, denn backt eine Lehrerin den Kuchen.
+34 | ein Opa · die Nachbarin · malt · denn · Kühe · wartet | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Opa malt Kühe, denn die Nachbarin wartet. | Ein Opa malt Kühe, denn wartet die Nachbarin.
+35 | ein Nachbar · denn · den Kakao · singt · kocht · das Kind | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Nachbar singt, denn das Kind kocht den Kakao. | Ein Nachbar singt, denn kocht das Kind den Kakao.
+36 | die Hüte · und · lacht · der Opa · ein Bruder · putzt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Opa putzt die Hüte und ein Bruder lacht. | Der Opa putzt die Hüte und lacht ein Bruder.
+37 | einen Ball · putzt · ein Kind · und · das Mädchen · lacht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Das Mädchen putzt einen Ball und ein Kind lacht. | Das Mädchen putzt einen Ball und lacht ein Kind.
+38 | der Nachbar · einen Kuchen · backt · wartet · der Lehrer · aber | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Nachbar wartet, aber der Lehrer backt einen Kuchen. | Der Nachbar wartet, aber backt der Lehrer einen Kuchen.
+39 | kocht · die Freundin · den Kakao · und · die Tante · wartet | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Freundin kocht den Kakao und die Tante wartet. | Die Freundin kocht den Kakao und wartet die Tante.
+40 | die Frösche · der Bruder · denn · liest · die Oma · den Brief · malt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Bruder malt die Frösche, denn die Oma liest den Brief. | Der Bruder malt die Frösche, denn liest die Oma den Brief.
+41 | den Brief · denn · kocht · den Kakao · die Tante · der Bruder · liest | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Tante kocht den Kakao, denn der Bruder liest den Brief. | Die Tante kocht den Kakao, denn liest der Bruder den Brief.
+42 | malt · den Kühlschrank · aber · ein Opa · liest · ein Buch · ein Lehrer | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Opa malt den Kühlschrank, aber ein Lehrer liest ein Buch. | Ein Opa malt den Kühlschrank, aber liest ein Lehrer ein Buch.
+43 | lacht · der Bruder · oder · ein Lehrer · tanzt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Lehrer lacht oder der Bruder tanzt. | Ein Lehrer lacht oder tanzt der Bruder.
+44 | der Lehrer · tanzt · oder · einen Stuhl · eine Tante · putzt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Lehrer putzt einen Stuhl oder eine Tante tanzt. | Der Lehrer putzt einen Stuhl oder tanzt eine Tante.
+45 | backt · tanzt · einen Kuchen · ein Kind · oder · eine Tante | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Kind backt einen Kuchen oder eine Tante tanzt. | Ein Kind backt einen Kuchen oder tanzt eine Tante.
+46 | und · die Tante · spielt · das Baby · lacht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Tante lacht und das Baby spielt. | Die Tante lacht und spielt das Baby.
+47 | einen Opa · malt · lacht · ein Bruder · ein Freund · aber | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Freund malt einen Opa, aber ein Bruder lacht. | Ein Freund malt einen Opa, aber lacht ein Bruder.
+48 | das Mädchen · und · malt · einen Hut · ein Lehrer · singt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Das Mädchen malt einen Hut und ein Lehrer singt. | Das Mädchen malt einen Hut und singt ein Lehrer.
+49 | ein Kind · aber · die Lehrerin · lacht · den Kuchen · backt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Die Lehrerin lacht, aber ein Kind backt den Kuchen. | Die Lehrerin lacht, aber backt ein Kind den Kuchen.
+50 | und · der Nachbar · putzt · singt · die Betten · ein Freund | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Freund putzt die Betten und der Nachbar singt. | Ein Freund putzt die Betten und singt der Nachbar.
+51 | aber · putzt · wartet · einen Tisch · eine Schwester · das Mädchen | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Schwester wartet, aber das Mädchen putzt einen Tisch. | Eine Schwester wartet, aber putzt das Mädchen einen Tisch.
+52 | die Schwester · backt · aber · den Kuchen · singt · ein Baby | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Baby backt den Kuchen, aber die Schwester singt. | Ein Baby backt den Kuchen, aber singt die Schwester.
+53 | eine Nachbarin · die Rucksäcke · ein Freund · aber · singt · malt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Freund malt die Rucksäcke, aber eine Nachbarin singt. | Ein Freund malt die Rucksäcke, aber singt eine Nachbarin.
+54 | aber · der Freund · eine Lehrerin · Sofas · malt · spielt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Lehrerin spielt, aber der Freund malt Sofas. | Eine Lehrerin spielt, aber malt der Freund Sofas.
+55 | ein Kind · die Betten · wartet · der Bruder · putzt · und | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Bruder putzt die Betten und ein Kind wartet. | Der Bruder putzt die Betten und wartet ein Kind.
+56 | lacht · aber · der Opa · eine Oma · tanzt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Oma tanzt, aber der Opa lacht. | Eine Oma tanzt, aber lacht der Opa.
+57 | das Mädchen · ein Kind · lacht · tanzt · und | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Kind lacht und das Mädchen tanzt. | Ein Kind lacht und tanzt das Mädchen.
+58 | denn · tanzt · wartet · eine Oma · eine Lehrerin | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Lehrerin wartet, denn eine Oma tanzt. | Eine Lehrerin wartet, denn tanzt eine Oma.
+59 | die Oma · kocht · eine Schwester · aber · einen Apfel · lacht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Schwester lacht, aber die Oma kocht einen Apfel. | Eine Schwester lacht, aber kocht die Oma einen Apfel.
+60 | ein Kind · wartet · ein Onkel · wartet · denn | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Onkel wartet, denn ein Kind wartet. | Ein Onkel wartet, denn wartet ein Kind.
+61 | wartet · die Freundin · einen Kuchen · oder · backt · eine Oma | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Eine Oma wartet oder die Freundin backt einen Kuchen. | Eine Oma wartet oder backt die Freundin einen Kuchen.
+62 | tanzt · und · eine Lehrerin · der Opa · lacht | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Opa tanzt und eine Lehrerin lacht. | Der Opa tanzt und lacht eine Lehrerin.
+63 | einen Regenschirm · singt · der Onkel · oder · malt · ein Mädchen | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Mädchen malt einen Regenschirm oder der Onkel singt. | Ein Mädchen malt einen Regenschirm oder singt der Onkel.
+64 | Tomaten · der Onkel · Kuchen · denn · kocht · ein Opa · backt | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Ein Opa kocht Tomaten, denn der Onkel backt Kuchen. | Ein Opa kocht Tomaten, denn backt der Onkel Kuchen.
+65 | der Opa · oder · singt · das Mädchen · kocht · den Kakao | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Opa singt oder das Mädchen kocht den Kakao. | Der Opa singt oder kocht das Mädchen den Kakao.
+66 | aber · liest · der Lehrer · die Briefe · der Onkel · wartet | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Der Lehrer wartet, aber der Onkel liest die Briefe. | Der Lehrer wartet, aber liest der Onkel die Briefe.
+67 | das Mädchen · lacht · ein Bruder · singt · und | Bau aus den Karten eine Satzreihe aus zwei Hauptsätzen. | Das Mädchen singt und ein Bruder lacht. | Das Mädchen singt und lacht ein Bruder.
 ```
 
 ### Aufgabe bauen-gefuege
@@ -201,73 +212,73 @@ Nr. | Karten | Auftrag | Lösung | F10
 
 ```
 Nr. | Karten | Auftrag | Lösung | F10
-1 | der Bruder · der Hut · verschwindet · tanzt · bevor | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Hut verschwindet, bevor der Bruder tanzt. | Der Hut verschwindet, bevor tanzt der Bruder.
-2 | eine Freundin · wandert · wenn · einen Kuchen · trinkt · ein Bruder | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Bruder trinkt einen Kuchen, wenn eine Freundin wandert. | Ein Bruder trinkt einen Kuchen, wenn wandert eine Freundin.
-3 | rollt · das Bild · ein Affe · obwohl · holt · den Kakao | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Affe holt den Kakao, obwohl das Bild rollt. | Ein Affe holt den Kakao, obwohl rollt das Bild.
-4 | einen Stuhl · baut · eine Lehrerin · die Nudel · weil · spielt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Nudel spielt, weil eine Lehrerin einen Stuhl baut. | Die Nudel spielt, weil baut eine Lehrerin einen Stuhl.
-5 | ein Löwe · trägt · wandert · ein Baby · bevor · die Mütze | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Baby wandert, bevor ein Löwe die Mütze trägt. | Ein Baby wandert, bevor trägt ein Löwe die Mütze.
-6 | ein Lehrer · den Onkel · lacht · ein Baby · weil · sieht | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Lehrer lacht, weil ein Baby den Onkel sieht. | Ein Lehrer lacht, weil sieht ein Baby den Onkel.
-7 | ein Frosch · der Löwe · isst · das Sofa · putzt · ein Ei · bevor | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Löwe putzt das Sofa, bevor ein Frosch ein Ei isst. | Der Löwe putzt das Sofa, bevor isst ein Frosch ein Ei.
-8 | wenn · ein Lehrer · verwelkt · der Kaktus · backt · den Apfel | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Lehrer backt den Apfel, wenn der Kaktus verwelkt. | Ein Lehrer backt den Apfel, wenn verwelkt der Kaktus.
-9 | weil · der Igel · klettert · der Opa · spielt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Opa klettert, weil der Igel spielt. | Der Opa klettert, weil spielt der Igel.
-10 | ein Rucksack · rollt · obwohl · springt · die Eule | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Rucksack rollt, obwohl die Eule springt. | Ein Rucksack rollt, obwohl springt die Eule.
-11 | kocht · der Onkel · weil · einen Kuchen · springt · der Pinguin | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Onkel kocht einen Kuchen, weil der Pinguin springt. | Der Onkel kocht einen Kuchen, weil springt der Pinguin.
-12 | bevor · ruft · ein Hamster · die Tomate · wächst · eine Giraffe | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Tomate wächst, bevor ein Hamster eine Giraffe ruft. | Die Tomate wächst, bevor ruft ein Hamster eine Giraffe.
-13 | ein Esel · den Hund · ruft · weil · platzt · das Klavier | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Esel ruft den Hund, weil das Klavier platzt. | Ein Esel ruft den Hund, weil platzt das Klavier.
-14 | verwelkt · eine Mütze · Mädchen · ein Onkel · weil · sieht | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Onkel sieht Mädchen, weil eine Mütze verwelkt. | Ein Onkel sieht Mädchen, weil verwelkt eine Mütze.
-15 | baut · eine Badewanne · ein Bett · obwohl · ein Lehrer · baut · ein Opa | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Lehrer baut ein Bett, obwohl ein Opa eine Badewanne baut. | Ein Lehrer baut ein Bett, obwohl baut ein Opa eine Badewanne.
-16 | sieht · der Nachbar · bevor · die Katze · läuft · ein Krokodil | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Krokodil läuft, bevor der Nachbar die Katze sieht. | Ein Krokodil läuft, bevor sieht der Nachbar die Katze.
-17 | der Onkel · eine Kuh · wenn · tanzt · sucht · ein Hund | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Hund sucht eine Kuh, wenn der Onkel tanzt. | Ein Hund sucht eine Kuh, wenn tanzt der Onkel.
-18 | die Maus · schwimmt · hüpft · das Kind · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Das Kind schwimmt, wenn die Maus hüpft. | Das Kind schwimmt, wenn hüpft die Maus.
-19 | das Baby · lacht · obwohl · verwelkt · die Rose | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Rose verwelkt, obwohl das Baby lacht. | Die Rose verwelkt, obwohl lacht das Baby.
-20 | eine Ziege · bevor · schläft · der Igel · läuft | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Igel schläft, bevor eine Ziege läuft. | Der Igel schläft, bevor läuft eine Ziege.
-21 | ein Bruder · putzt · die Klaviere · ein Esel · weil · kocht · die Möhre | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Esel putzt die Klaviere, weil ein Bruder die Möhre kocht. | Ein Esel putzt die Klaviere, weil kocht ein Bruder die Möhre.
-22 | das Mädchen · tanzt · bevor · erwacht · die Giraffe | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Das Mädchen tanzt, bevor die Giraffe erwacht. | Das Mädchen tanzt, bevor erwacht die Giraffe.
-23 | eine Tante · singt · obwohl · die Kuh · springt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Kuh springt, obwohl eine Tante singt. | Die Kuh springt, obwohl singt eine Tante.
-24 | schmilzt · ein Mädchen · ein Eiswürfel · schläft · weil | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Eiswürfel schmilzt, weil ein Mädchen schläft. | Ein Eiswürfel schmilzt, weil schläft ein Mädchen.
-25 | einen Affen · weil · die Katze · findet · wartet · der Frosch | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Katze wartet, weil der Frosch einen Affen findet. | Die Katze wartet, weil findet der Frosch einen Affen.
-26 | backt · ein Opa · einen Apfel · ein Hund · Möhren · weil · backt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Hund backt Möhren, weil ein Opa einen Apfel backt. | Ein Hund backt Möhren, weil backt ein Opa einen Apfel.
-27 | der Pinguin · erwacht · läuft · eine Katze · weil | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Pinguin läuft, weil eine Katze erwacht. | Der Pinguin läuft, weil erwacht eine Katze.
-28 | kauft · eine Schwester · das Krokodil · ruft · weil · einen Hut · der Bruder | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Bruder ruft das Krokodil, weil eine Schwester einen Hut kauft. | Der Bruder ruft das Krokodil, weil kauft eine Schwester einen Hut.
-29 | erwacht · ein Schneemann · schmilzt · bevor · der Freund | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Freund erwacht, bevor ein Schneemann schmilzt. | Der Freund erwacht, bevor schmilzt ein Schneemann.
-30 | eine Tante · ein Kaninchen · putzt · trinkt · einen Apfel · den Rucksack · obwohl | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Kaninchen trinkt einen Apfel, obwohl eine Tante den Rucksack putzt. | Ein Kaninchen trinkt einen Apfel, obwohl putzt eine Tante den Rucksack.
-31 | weil · singt · der Onkel · ein Freund · ruft · einen Elefanten | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Onkel singt, weil ein Freund einen Elefanten ruft. | Der Onkel singt, weil ruft ein Freund einen Elefanten.
-32 | eine Nachbarin · eine Tante · wenn · rennt · schläft | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Eine Nachbarin rennt, wenn eine Tante schläft. | Eine Nachbarin rennt, wenn schläft eine Tante.
-33 | ein Eiswürfel · eine Maus · wartet · schmilzt · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Eiswürfel schmilzt, wenn eine Maus wartet. | Ein Eiswürfel schmilzt, wenn wartet eine Maus.
-34 | ein Onkel · die Kiste · fängt · singt · der Hamster · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Onkel singt, wenn der Hamster die Kiste fängt. | Ein Onkel singt, wenn fängt der Hamster die Kiste.
-35 | verwelkt · holt · bevor · ein Kaktus · eine Maus · einen Ball | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Eine Maus holt einen Ball, bevor ein Kaktus verwelkt. | Eine Maus holt einen Ball, bevor verwelkt ein Kaktus.
-36 | die Lehrerin · die Zeitungen · der Igel · ruft · findet · der Bruder · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Bruder ruft die Lehrerin, wenn der Igel die Zeitungen findet. | Der Bruder ruft die Lehrerin, wenn findet der Igel die Zeitungen.
-37 | die Eule · wenn · das Bild · zerbricht · träumt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Eule träumt, wenn das Bild zerbricht. | Die Eule träumt, wenn zerbricht das Bild.
-38 | obwohl · hüpft · Schuhe · fängt · der Esel · ein Nachbar | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Esel hüpft, obwohl ein Nachbar Schuhe fängt. | Der Esel hüpft, obwohl fängt ein Nachbar Schuhe.
-39 | weil · einen Bruder · sucht · zerbricht · ein Rucksack · die Nachbarin | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Rucksack zerbricht, weil die Nachbarin einen Bruder sucht. | Ein Rucksack zerbricht, weil sucht die Nachbarin einen Bruder.
-40 | putzt · das Baby · bleibt · ein Freund · bevor · die Kiste | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Freund putzt die Kiste, bevor das Baby bleibt. | Ein Freund putzt die Kiste, bevor bleibt das Baby.
-41 | das Baby · wenn · einen Freund · eine Lehrerin · sieht · kommt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Das Baby kommt, wenn eine Lehrerin einen Freund sieht. | Das Baby kommt, wenn sieht eine Lehrerin einen Freund.
-42 | putzt · ein Frosch · obwohl · eine Freundin · der Hamster · ein Bett · ruft | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Frosch putzt ein Bett, obwohl der Hamster eine Freundin ruft. | Ein Frosch putzt ein Bett, obwohl ruft der Hamster eine Freundin.
-43 | ein Kühlschrank · schläft · der Kaktus · tanzt · weil | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Kaktus tanzt, weil ein Kühlschrank schläft. | Der Kaktus tanzt, weil schläft ein Kühlschrank.
-44 | ein Bruder · die Möhre · kocht · weil · wandert · die Lehrerin | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Lehrerin wandert, weil ein Bruder die Möhre kocht. | Die Lehrerin wandert, weil kocht ein Bruder die Möhre.
-45 | ein Kind · einen Lehrer · streichelt · weil · einen Pinguin · findet · die Ziege | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Kind streichelt einen Pinguin, weil die Ziege einen Lehrer findet. | Ein Kind streichelt einen Pinguin, weil findet die Ziege einen Lehrer.
-46 | streichelt · einen Rucksack · bevor · eine Nachbarin · kauft · der Opa · den Frosch | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Opa streichelt den Frosch, bevor eine Nachbarin einen Rucksack kauft. | Der Opa streichelt den Frosch, bevor kauft eine Nachbarin einen Rucksack.
-47 | isst · ein Bruder · eine Kuh · ein Kaktus · eine Nudel · wenn · sieht | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Kaktus isst eine Nudel, wenn ein Bruder eine Kuh sieht. | Ein Kaktus isst eine Nudel, wenn sieht ein Bruder eine Kuh.
-48 | streichelt · tanzt · bevor · ein Baby · die Hunde · ein Bruder | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Baby tanzt, bevor ein Bruder die Hunde streichelt. | Ein Baby tanzt, bevor streichelt ein Bruder die Hunde.
-49 | ein Affe · eine Nachbarin · den Hund · malt · weil · schwimmt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Eine Nachbarin malt den Hund, weil ein Affe schwimmt. | Eine Nachbarin malt den Hund, weil schwimmt ein Affe.
-50 | hüpft · obwohl · sieht · den Hamster · eine Kuh · ein Elefant | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Elefant sieht den Hamster, obwohl eine Kuh hüpft. | Ein Elefant sieht den Hamster, obwohl hüpft eine Kuh.
-51 | einen Rucksack · wartet · das Pferd · ein Onkel · repariert · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Onkel repariert einen Rucksack, wenn das Pferd wartet. | Ein Onkel repariert einen Rucksack, wenn wartet das Pferd.
-52 | eine Tante · der Lehrer · einen Apfel · weil · sucht · die Freundin · backt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Eine Tante backt einen Apfel, weil der Lehrer die Freundin sucht. | Eine Tante backt einen Apfel, weil sucht der Lehrer die Freundin.
-53 | ein Mädchen · wächst · weil · lächelt · der Baum | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Mädchen lächelt, weil der Baum wächst. | Ein Mädchen lächelt, weil wächst der Baum.
-54 | ein Freund · weil · Bücher · liest · erschrickt · der Opa | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Opa erschrickt, weil ein Freund Bücher liest. | Der Opa erschrickt, weil liest ein Freund Bücher.
-55 | spielt · ein Igel · wenn · das Buch · trägt · ein Elefant | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Igel trägt das Buch, wenn ein Elefant spielt. | Ein Igel trägt das Buch, wenn spielt ein Elefant.
-56 | das Brot · kommt · ein Löwe · obwohl · trägt · die Ziege | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Löwe trägt das Brot, obwohl die Ziege kommt. | Ein Löwe trägt das Brot, obwohl kommt die Ziege.
-57 | wirft · obwohl · Fahrräder · eine Rose · ein Opa · wächst | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Opa wirft Fahrräder, obwohl eine Rose wächst. | Ein Opa wirft Fahrräder, obwohl wächst eine Rose.
-58 | schläft · holt · das Krokodil · eine Tante · einen Ball · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Eine Tante holt einen Ball, wenn das Krokodil schläft. | Eine Tante holt einen Ball, wenn schläft das Krokodil.
-59 | wandert · ein Kind · wenn · verschwindet · ein Klavier | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Kind wandert, wenn ein Klavier verschwindet. | Ein Kind wandert, wenn verschwindet ein Klavier.
-60 | Brote · backt · spielt · obwohl · der Nachbar · die Oma | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Nachbar backt Brote, obwohl die Oma spielt. | Der Nachbar backt Brote, obwohl spielt die Oma.
-61 | eine Freundin · die Ziege · einen Esel · weil · füttert · einen Pinguin · ruft | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Ziege ruft einen Esel, weil eine Freundin einen Pinguin füttert. | Die Ziege ruft einen Esel, weil füttert eine Freundin einen Pinguin.
-62 | eine Lehrerin · spielt · das Mädchen · weil · springt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Das Mädchen spielt, weil eine Lehrerin springt. | Das Mädchen spielt, weil springt eine Lehrerin.
-63 | die Möhre · backt · weil · erblüht · eine Rose · ein Lehrer | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Lehrer backt die Möhre, weil eine Rose erblüht. | Ein Lehrer backt die Möhre, weil erblüht eine Rose.
-64 | der Igel · platzt · isst · den Kuchen · weil · der Toaster | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Igel isst den Kuchen, weil der Toaster platzt. | Der Igel isst den Kuchen, weil platzt der Toaster.
-65 | eine Eule · weil · wartet · der Igel · schwimmt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Eine Eule wartet, weil der Igel schwimmt. | Eine Eule wartet, weil schwimmt der Igel.
-66 | backt · wenn · wandert · ein Freund · ein Bruder · Suppen | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Freund backt Suppen, wenn ein Bruder wandert. | Ein Freund backt Suppen, wenn wandert ein Bruder.
-67 | der Hund · schläft · ein Freund · hüpft · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Hund hüpft, wenn ein Freund schläft. | Der Hund hüpft, wenn schläft ein Freund.
+1 | ein kluger Onkel · das Kind · spielt · wartet · bevor | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Das Kind spielt, bevor ein kluger Onkel wartet. | Das Kind spielt, bevor wartet ein kluger Onkel.
+2 | eine Oma · lacht · wenn · einen Kuchen · backt · ein Kind | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Kind backt einen Kuchen, wenn eine Oma lacht. | Ein Kind backt einen Kuchen, wenn lacht eine Oma.
+3 | schläft · die Schwester · der Opa · obwohl · putzt · die Fahrräder | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Opa putzt die Fahrräder, obwohl die Schwester schläft. | Der Opa putzt die Fahrräder, obwohl schläft die Schwester.
+4 | die Tante · schläft · obwohl · ein Mädchen · den Kakao · kocht | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Mädchen kocht den Kakao, obwohl die Tante schläft. | Ein Mädchen kocht den Kakao, obwohl schläft die Tante.
+5 | wenn · schläft · malt · das Kind · einen Stuhl · ein langsames Mädchen | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Das Kind malt einen Stuhl, wenn ein langsames Mädchen schläft. | Das Kind malt einen Stuhl, wenn schläft ein langsames Mädchen.
+6 | ein Lehrer · lacht · eine Nachbarin · weil · lacht | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Lehrer lacht, weil eine Nachbarin lacht. | Ein Lehrer lacht, weil lacht eine Nachbarin.
+7 | der Bruder · weil · spielt · putzt · das Mädchen · den Tisch | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Bruder putzt den Tisch, weil das Mädchen spielt. | Der Bruder putzt den Tisch, weil spielt das Mädchen.
+8 | weil · ein lauter Bruder · der Nachbar · tanzt · singt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Nachbar singt, weil ein lauter Bruder tanzt. | Der Nachbar singt, weil tanzt ein lauter Bruder.
+9 | weil · die langsame Oma · singt · der Lehrer · wartet | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Lehrer singt, weil die langsame Oma wartet. | Der Lehrer singt, weil wartet die langsame Oma.
+10 | ein Nachbar · tanzt · obwohl · schläft · die alte Schwester | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Nachbar tanzt, obwohl die alte Schwester schläft. | Ein Nachbar tanzt, obwohl schläft die alte Schwester.
+11 | malt · der Onkel · weil · eine Eule · schläft · der starke Bruder | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Onkel malt eine Eule, weil der starke Bruder schläft. | Der Onkel malt eine Eule, weil schläft der starke Bruder.
+12 | singt · weil · eine Lehrerin · tanzt · der gute Bruder | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Eine Lehrerin tanzt, weil der gute Bruder singt. | Eine Lehrerin tanzt, weil singt der gute Bruder.
+13 | ein Opa · den Kuchen · backt · weil · schläft · ein langsames Mädchen | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Opa backt den Kuchen, weil ein langsames Mädchen schläft. | Ein Opa backt den Kuchen, weil schläft ein langsames Mädchen.
+14 | singt · das alte Mädchen · Lampen · ein Lehrer · wenn · putzt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Lehrer putzt Lampen, wenn das alte Mädchen singt. | Ein Lehrer putzt Lampen, wenn singt das alte Mädchen.
+15 | die Lehrerin · liest · ein Buch · ein Lehrer · singt · obwohl | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Lehrer liest ein Buch, obwohl die Lehrerin singt. | Ein Lehrer liest ein Buch, obwohl singt die Lehrerin.
+16 | schläft · bevor · ein Brot · eine Oma · backt · der Bruder | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Bruder backt ein Brot, bevor eine Oma schläft. | Der Bruder backt ein Brot, bevor schläft eine Oma.
+17 | ein Kind · obwohl · lacht · wartet · die Schwester | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Schwester wartet, obwohl ein Kind lacht. | Die Schwester wartet, obwohl lacht ein Kind.
+18 | ein schneller Nachbar · singt · wartet · die Freundin · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Freundin singt, wenn ein schneller Nachbar wartet. | Die Freundin singt, wenn wartet ein schneller Nachbar.
+19 | die langsame Tante · spielt · obwohl · wartet · der Freund | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Freund wartet, obwohl die langsame Tante spielt. | Der Freund wartet, obwohl spielt die langsame Tante.
+20 | das Baby · bevor · spielt · die Lehrerin · spielt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Lehrerin spielt, bevor das Baby spielt. | Die Lehrerin spielt, bevor spielt das Baby.
+21 | die Klaviere · putzt · ein Opa · weil · schläft · eine Nachbarin | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Opa putzt die Klaviere, weil eine Nachbarin schläft. | Ein Opa putzt die Klaviere, weil schläft eine Nachbarin.
+22 | das Mädchen · lacht · bevor · schläft · die gute Freundin | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Das Mädchen lacht, bevor die gute Freundin schläft. | Das Mädchen lacht, bevor schläft die gute Freundin.
+23 | das Mädchen · singt · weil · ein Nachbar · wartet | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Nachbar wartet, weil das Mädchen singt. | Ein Nachbar wartet, weil singt das Mädchen.
+24 | liest · eine leise Schwester · bevor · ein Freund · wartet · Bücher | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Freund liest Bücher, bevor eine leise Schwester wartet. | Ein Freund liest Bücher, bevor wartet eine leise Schwester.
+25 | ein guter Nachbar · der Onkel · singt · singt · weil | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Onkel singt, weil ein guter Nachbar singt. | Der Onkel singt, weil singt ein guter Nachbar.
+26 | backt · weil · ein Onkel · ein Baby · Brote · tanzt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Onkel backt Brote, weil ein Baby tanzt. | Ein Onkel backt Brote, weil tanzt ein Baby.
+27 | die Tante · spielt · tanzt · die Freundin · weil | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Tante tanzt, weil die Freundin spielt. | Die Tante tanzt, weil spielt die Freundin.
+28 | obwohl · kocht · tanzt · die Äpfel · ein Lehrer · ein Nachbar | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Nachbar kocht die Äpfel, obwohl ein Lehrer tanzt. | Ein Nachbar kocht die Äpfel, obwohl tanzt ein Lehrer.
+29 | wartet · ein Kind · wartet · bevor · das Baby | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Das Baby wartet, bevor ein Kind wartet. | Das Baby wartet, bevor wartet ein Kind.
+30 | die Tante · tanzt · bevor · backt · ein guter Bruder · den Kuchen | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Tante backt den Kuchen, bevor ein guter Bruder tanzt. | Die Tante backt den Kuchen, bevor tanzt ein guter Bruder.
+31 | lacht · der Onkel · weil · wartet · der Freund | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Onkel lacht, weil der Freund wartet. | Der Onkel lacht, weil wartet der Freund.
+32 | ein Mädchen · eine Schwester · wenn · tanzt · spielt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Mädchen tanzt, wenn eine Schwester spielt. | Ein Mädchen tanzt, wenn spielt eine Schwester.
+33 | ein Kind · eine Schwester · singt · spielt · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Kind spielt, wenn eine Schwester singt. | Ein Kind spielt, wenn singt eine Schwester.
+34 | lacht · lacht · ein Onkel · ein langsames Mädchen · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Onkel lacht, wenn ein langsames Mädchen lacht. | Ein Onkel lacht, wenn lacht ein langsames Mädchen.
+35 | tanzt · liest · bevor · ein Freund · ein Opa · ein Buch | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Opa liest ein Buch, bevor ein Freund tanzt. | Ein Opa liest ein Buch, bevor tanzt ein Freund.
+36 | tanzt · der Onkel · liest · eine Zeitung · ein Opa · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Opa liest eine Zeitung, wenn der Onkel tanzt. | Ein Opa liest eine Zeitung, wenn tanzt der Onkel.
+37 | die Nachbarin · wenn · ein lautes Baby · lacht · singt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Nachbarin singt, wenn ein lautes Baby lacht. | Die Nachbarin singt, wenn lacht ein lautes Baby.
+38 | spielt · lacht · obwohl · der Opa · der starke Freund | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Opa spielt, obwohl der starke Freund lacht. | Der Opa spielt, obwohl lacht der starke Freund.
+39 | einen Brief · eine junge Schwester · schläft · liest · der Freund · bevor | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Freund liest einen Brief, bevor eine junge Schwester schläft. | Der Freund liest einen Brief, bevor schläft eine junge Schwester.
+40 | kocht · ein Freund · lacht · die Schwester · bevor · den Kakao | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Schwester kocht den Kakao, bevor ein Freund lacht. | Die Schwester kocht den Kakao, bevor lacht ein Freund.
+41 | ein langsamer Lehrer · singt · obwohl · eine Oma · lacht | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Eine Oma lacht, obwohl ein langsamer Lehrer singt. | Eine Oma lacht, obwohl singt ein langsamer Lehrer.
+42 | ein Onkel · die Schwester · bevor · tanzt · wartet | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Onkel tanzt, bevor die Schwester wartet. | Ein Onkel tanzt, bevor wartet die Schwester.
+43 | spielt · der kluge Onkel · kocht · ein Lehrer · den Kakao · bevor | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Lehrer kocht den Kakao, bevor der kluge Onkel spielt. | Ein Lehrer kocht den Kakao, bevor spielt der kluge Onkel.
+44 | bevor · die müde Schwester · spielt · die Regale · putzt · ein Nachbar | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Nachbar putzt die Regale, bevor die müde Schwester spielt. | Ein Nachbar putzt die Regale, bevor spielt die müde Schwester.
+45 | eine Schwester · wartet · wartet · der kluge Nachbar · obwohl | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Eine Schwester wartet, obwohl der kluge Nachbar wartet. | Eine Schwester wartet, obwohl wartet der kluge Nachbar.
+46 | die Oma · tanzt · bevor · kocht · der Opa · das Ei | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Opa kocht das Ei, bevor die Oma tanzt. | Der Opa kocht das Ei, bevor tanzt die Oma.
+47 | der Freund · den Kuchen · der Nachbar · backt · bevor · spielt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Nachbar backt den Kuchen, bevor der Freund spielt. | Der Nachbar backt den Kuchen, bevor spielt der Freund.
+48 | weil · spielt · der Bruder · spielt · die Tante | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Bruder spielt, weil die Tante spielt. | Der Bruder spielt, weil spielt die Tante.
+49 | ein Bruder · die Freundin · einen Kuchen · backt · weil · lacht | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Freundin backt einen Kuchen, weil ein Bruder lacht. | Die Freundin backt einen Kuchen, weil lacht ein Bruder.
+50 | spielt · weil · malt · die Lampen · ein Lehrer · der Freund | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Freund malt die Lampen, weil ein Lehrer spielt. | Der Freund malt die Lampen, weil spielt ein Lehrer.
+51 | eine Nudel · singt · ein müder Bruder · ein Onkel · kocht · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Onkel kocht eine Nudel, wenn ein müder Bruder singt. | Ein Onkel kocht eine Nudel, wenn singt ein müder Bruder.
+52 | eine Tante · weil · einen Kuchen · wartet · die leise Oma · backt | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Eine Tante backt einen Kuchen, weil die leise Oma wartet. | Eine Tante backt einen Kuchen, weil wartet die leise Oma.
+53 | ein Mädchen · wartet · weil · lacht · ein lustiges Kind | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Mädchen lacht, weil ein lustiges Kind wartet. | Ein Mädchen lacht, weil wartet ein lustiges Kind.
+54 | der Opa · weil · tanzt · wartet · das Kind | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Das Kind wartet, weil der Opa tanzt. | Das Kind wartet, weil tanzt der Opa.
+55 | schläft · ein Onkel · wenn · den Elefanten · malt · ein Opa | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Onkel malt den Elefanten, wenn ein Opa schläft. | Ein Onkel malt den Elefanten, wenn schläft ein Opa.
+56 | den Rucksack · singt · eine Schwester · obwohl · malt · der starke Lehrer | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Eine Schwester malt den Rucksack, obwohl der starke Lehrer singt. | Eine Schwester malt den Rucksack, obwohl singt der starke Lehrer.
+57 | backt · bevor · den Kuchen · ein lautes Baby · die Freundin · wartet | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Freundin backt den Kuchen, bevor ein lautes Baby wartet. | Die Freundin backt den Kuchen, bevor wartet ein lautes Baby.
+58 | spielt · liest · der lustige Opa · ein Bruder · eine Zeitung · obwohl | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Bruder liest eine Zeitung, obwohl der lustige Opa spielt. | Ein Bruder liest eine Zeitung, obwohl spielt der lustige Opa.
+59 | liest · eine Zeitung · ein Nachbar · spielt · ein Bruder · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Nachbar liest eine Zeitung, wenn ein Bruder spielt. | Ein Nachbar liest eine Zeitung, wenn spielt ein Bruder.
+60 | den Brief · liest · spielt · obwohl · das Baby · ein müdes Kind | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Das Baby liest den Brief, obwohl ein müdes Kind spielt. | Das Baby liest den Brief, obwohl spielt ein müdes Kind.
+61 | weil · singt · Eier · der Freund · der alte Bruder · kocht | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Freund kocht Eier, weil der alte Bruder singt. | Der Freund kocht Eier, weil singt der alte Bruder.
+62 | eine Schwester · lacht · der Freund · weil · wartet | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Freund lacht, weil eine Schwester wartet. | Der Freund lacht, weil wartet eine Schwester.
+63 | das Brot · backt · weil · lacht · ein Baby · ein Lehrer | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Lehrer backt das Brot, weil ein Baby lacht. | Ein Lehrer backt das Brot, weil lacht ein Baby.
+64 | der Onkel · lacht · malt · den Affen · weil · der große Freund | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Der Onkel malt den Affen, weil der große Freund lacht. | Der Onkel malt den Affen, weil lacht der große Freund.
+65 | eine Nachbarin · weil · singt · ein alter Opa · lacht | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Eine Nachbarin singt, weil ein alter Opa lacht. | Eine Nachbarin singt, weil lacht ein alter Opa.
+66 | backt · wenn · spielt · ein Freund · der Onkel · Kuchen | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Ein Freund backt Kuchen, wenn der Onkel spielt. | Ein Freund backt Kuchen, wenn spielt der Onkel.
+67 | die Oma · spielt · die Schwester · tanzt · wenn | Bau aus den Karten ein Satzgefüge aus Hauptsatz und Nebensatz. | Die Oma tanzt, wenn die Schwester spielt. | Die Oma tanzt, wenn spielt die Schwester.
 ```
 
 ### Aufgabe nebensatz-fehler

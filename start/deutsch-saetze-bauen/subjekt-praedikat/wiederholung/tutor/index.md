@@ -53,6 +53,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Verben konjugieren, Grundform und Personalform.
 
+Du schneidest Sätze in Karten. Gleich bekommen die Karten Namen, zuerst das Prädikat. Um es zu finden, musst du sehen, wie ein Verb sich an die Person anpasst.
+
 In diesem Kapitel brauchst du etwas aus der Wortarten-Lehre: **Ich kann Verben konjugieren und Grundform
 (Infinitiv) und Personalform unterscheiden.**
 

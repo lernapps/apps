@@ -51,25 +51,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ergänzungsfrage, Entscheidungsfrage und Aufforderung an der Stellung des Pfostens erkennen.
 
-### Vier Satzarten
+Aussagesatz und Entscheidungsfrage erkennst du schon. Wenn du aber wissen willst, **wann** das Training beginnt, reicht „ja“ oder „nein“ nicht. Und wenn jemand den Ball mitnehmen soll, willst du gar nichts wissen. Dafür gibt es zwei weitere Satzarten.
 
-Du kennst jetzt den Aussagesatz und die Entscheidungsfrage. Es gibt noch zwei Satzarten. Probier, ob du sie
-schon erkennst: Welche Satzart ist es? Achte auf den Pfosten und auf das, was vor ihm steht.
+### Zwei Sätze von Lina
 
-- Aufgabe `satzart-alle` (unten)
+**Beispiel: Ein Chat (ausgedacht)**
+
+**Lina:** „Wann beginnt das Training?“
+
+**Ben:** „Um fünf.“
+
+**Lina:** „Bring mir bitte den Ball!“
+
+- Aufgabe `fund-chat` (unten)
 
 ### Fragewort vorn, Befehlsform vorn
 
-Eine **Ergänzungsfrage** beginnt mit einem Fragewort wie „wer“, „was“, „wann“ oder „wem“. Der Pfosten steht
-an zweiter Stelle, direkt hinter dem Fragewort. Die Antwort ist nicht „ja“ oder „nein“, sondern ergänzt
-etwas: „Wann kommt der Bus?“ – „Um acht.“
+„Wann“ ist ein **Fragewort**. Es steht für das, was Lina nicht weiß, und Ben füllt die Lücke: „um fünf“. Darum heißt so ein Satz **Ergänzungsfrage**. Der Pfosten bleibt an zweiter Stelle, direkt hinter dem Fragewort.
 
-Ein **Aufforderungssatz** fordert jemanden auf, etwas zu tun. Der Pfosten steht vorn, in der
-**Befehlsform**: „Gib mir den Ball!“ „du“ steht nicht im Satz, denn du wirst angesprochen.
+Mit „Bring“ will Lina nichts wissen. Ben soll etwas tun: ein **Aufforderungssatz**. Der Pfosten steht vorn in der **Befehlsform**, und „du“ fehlt, denn Ben ist ja angesprochen. Die Befehlsform hat kein „-st“. An mehrere heißt es „Bringt den Ball!“, höflich „Bringen Sie den Ball!“.
 
-**Beispiel: Vier Satzarten mit dem Pfosten**
+**Merke: Steht der Pfosten vorn, entscheidet seine Form: „Holst du …?“ fragt, „Hol …!“ fordert auf.**
 
-Der Pfosten ist fett.:
+Alle vier Satzarten mit denselben Wörtern. Der Pfosten ist fett.:
 - Satz | Satzart
 - Der Hund **holt** den Ball. | Aussagesatz
 - **Holt** der Hund den Ball? | Entscheidungsfrage
@@ -78,23 +82,29 @@ Der Pfosten ist fett.:
 
 - **Ergänzungsfrage**: Eine Frage mit einem Fragewort am Anfang. Der Pfosten steht an zweiter Stelle.
 
-- **Aufforderungssatz**: Ein Satz, der zu etwas auffordert. Der Pfosten steht vorn, in der Befehlsform. Am Ende steht oft ein Ausrufezeichen.
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Pfosten vorn heißt: Entscheidungsfrage oder Aufforderung. Den Unterschied zeigt die Form. „Holst du …?“
-fragt, „Hol …!“ fordert auf. Die Befehlsform hat kein „-st“ am Ende. An mehrere Personen heißt sie wie
-die ihr-Form: „Holt den Ball!“ Höflich steht „Sie“ hinter dem Pfosten: „Holen Sie den Ball!“
+- **Aufforderungssatz**: Ein Satz, der zu etwas auffordert. Der Pfosten steht vorn, in der Befehlsform. Am Ende steht oft ein Ausrufezeichen. Nur in der höflichen Form steht „Sie“ dabei.
 
 ### Übung
+
+- Aufgabe `satzart-alle` (unten)
 
 - Aufgabe `satzart-alle-ueben` (unten)
 
 - Aufgabe `satzart-zuordnen` (unten)
 
 - Aufgabe `befehlsform` (unten)
+
+### Aufgabe fund-chat
+
+- Aufgabe: Vergleiche, wie Linas zwei Sätze anfangen. Was ist verschieden?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der erste beginnt mit einem Wort, das nach etwas fragt, erst dann kommt der Pfosten. Der zweite beginnt mit dem Pfosten. – „Wann“ steht vor „beginnt“; „Bring“ steht ganz am Anfang.
+  - ✗ Nur die Satzzeichen. Gebaut sind beide Sätze gleich. – Lies die ersten Wörter: Vor „beginnt“ steht „Wann“, vor „Bring“ steht nichts.
+  - ✗ Beim zweiten steht „du“ vor dem Pfosten. – „du“ kommt in Linas Satz gar nicht vor.
+- Lösung: Der erste beginnt mit einem Wort, das nach etwas fragt, erst dann kommt der Pfosten. Der zweite beginnt mit dem Pfosten.
+- Erklärung: Schon die ersten Wörter zeigen, was Lina will.
+- Link: [../?via=tutor#fund-chat](../?via=tutor#fund-chat)
 
 ### Aufgabe satzart-alle
 
@@ -124,57 +134,57 @@ Nr. | Karten | Lösung | F7
 3 | Fang / einen Hut | Aufforderungssatz | Aussagesatz
 4 | Helft / den Pinguinen | Aufforderungssatz | Aussagesatz
 5 | Wem / hilft / ein Onkel | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
-6 | Was / schickt / der Freund / wegen eines Gewitters / dem Mädchen | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+6 | Was / schickt / der Freund / wegen des Schnees / dem Mädchen | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 7 | Wäscht / das Mädchen / morgen / den Pinguin | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-8 | Wem / hilft / die leise Nachbarin / während eines Sommers | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+8 | Was / bringt / ein Bruder / einem Onkel | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 9 | Wer / bringt / trotz des Schnees / dem Opa / den Schuh | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 10 | Wem / leiht / ein Baby / den Rucksack | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
-11 | Wann / findet / ein Igel / die Hüte | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+11 | Wann / findet / ein Igel / die Schuhe | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 12 | Wer / putzt / manchmal / die Tasse | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 13 | Wartet / die Freundin | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 14 | Spielt / ein lauter Onkel | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-15 | Malt / der Onkel / trotz der Wolke / ein Krokodil | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-16 | Die starke Freundin / sucht / einen Nachbarn | Aussagesatz | Fragesatz (Entscheidungsfrage)
+15 | Malt / der Onkel / trotz des Regens / ein Krokodil | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
+16 | Trotz eines Gewitters / wäscht / die Oma / einen Frosch | Aussagesatz | Fragesatz (Entscheidungsfrage)
 17 | Zeigt / ein Freund / oft / den Nachbarn / eine Gitarre | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-18 | Wirft / der Opa / eine Gitarre | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
+18 | Wirft / der Opa / einen Hut | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 19 | Lest / eine Zeitung | Aufforderungssatz | Aussagesatz
 20 | Tanzt / die Oma | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 21 | Ein Freund / lacht | Aussagesatz | Fragesatz (Entscheidungsfrage)
 22 | Was / tanzt | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
-23 | Wer / gießt / trotz einer Wolke / die Blume | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+23 | Wer / gießt / trotz des Regens / die Blume | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 24 | Was / liest / ein Freund | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 25 | Hilft / der lustige Löwe / den Kindern | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 26 | Kauft / der Nachbar / morgen / dem Mädchen / die Toaster | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 27 | Kauft / immer / den Mädchen / die Möhre | Aufforderungssatz | Aussagesatz
 28 | Gießt / der kleine Nachbar / oft / die Blume | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 29 | Repariert / oft / einen Stuhl | Aufforderungssatz | Aussagesatz
-30 | Findet / ein großer Hund / das Kissen | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
+30 | Findet / ein großer Hund / den Hut | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 31 | Tanzt / das kleine Kind / manchmal | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-32 | Bring / den Schwestern / die Brote | Aufforderungssatz | Aussagesatz
+32 | Bring / den Opas / die Brote | Aufforderungssatz | Aussagesatz
 33 | Der Nachbar / tanzt | Aussagesatz | Fragesatz (Entscheidungsfrage)
 34 | Liest / der Opa / die Zeitung | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-35 | Wäscht / ein Freund / einen Ball | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
+35 | Wäscht / ein Freund / einen Regenschirm | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 36 | Hilf / einem Kind | Aufforderungssatz | Aussagesatz
-37 | Bringt / eine Schnecke / jetzt / einem Kind / den Kakao | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
+37 | Bringt / ein Bruder / jetzt / einem Kind / den Kakao | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 38 | Singt / der Bruder | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-39 | Wer / findet / bald / den Kakao | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
-40 | Putz / ein Kissen | Aufforderungssatz | Aussagesatz
-41 | Gib / einem Baby / den Kuchen | Aufforderungssatz | Aussagesatz
+39 | Wer / findet / bald / ein Ei | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+40 | Finde / einen Brief | Aufforderungssatz | Aussagesatz
+41 | Wirf / einen Rucksack | Aufforderungssatz | Aussagesatz
 42 | Wann / kauft / der Lehrer / einem Onkel / eine Mütze | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 43 | Gibt / die Schwester / den Freundinnen / einen Kuchen | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-44 | Wer / findet / trotz des Schnees / den Apfel | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+44 | Wer / füttert / einen Affen | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 45 | Gießt / ein langsamer Freund / Rosen | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 46 | Repariere / bald / ein Kissen | Aufforderungssatz | Aussagesatz
-47 | Was / repariert / ein Toaster | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+47 | Was / repariert / ein Kaktus | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 48 | Hilft / ein Kaninchen / manchmal / den Hamstern | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-49 | Ein teurer Schuh / wäscht / einen Elefanten | Aussagesatz | Fragesatz (Entscheidungsfrage)
+49 | Der Freund / zeigt / den Opas / ein Kissen | Aussagesatz | Fragesatz (Entscheidungsfrage)
 50 | Leih / den Lehrern / einen Regenschirm | Aufforderungssatz | Aussagesatz
-51 | Wer / sucht / den Toaster | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
-52 | Trotz des Regens / lacht / eine Tante | Aussagesatz | Fragesatz (Entscheidungsfrage)
-53 | Ein Lehrer / winkt / den Tanten | Aussagesatz | Fragesatz (Entscheidungsfrage)
+51 | Wer / schickt / den Omas / einen Rucksack | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+52 | Trotz des Gewitters / lacht / eine Tante | Aussagesatz | Fragesatz (Entscheidungsfrage)
+53 | Während eines Spieles / bringt / der Lehrer / dem Bruder / Brote | Aussagesatz | Fragesatz (Entscheidungsfrage)
 54 | Sucht / den Frosch | Aufforderungssatz | Aussagesatz
 55 | Ein Freund / schenkt / den Nachbarinnen / einen Brief | Aussagesatz | Fragesatz (Entscheidungsfrage)
-56 | Gib / oft / den Kindern / den Kakao | Aufforderungssatz | Aussagesatz
+56 | Warte | Aufforderungssatz | Aussagesatz
 57 | Warum / füttert / ein Kind / einen Esel | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 58 | Sing | Aufforderungssatz | Aussagesatz
 59 | Schwimmt / der Onkel | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
@@ -182,10 +192,10 @@ Nr. | Karten | Lösung | F7
 61 | Wartet / ein Elefant / immer | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 62 | Wer / schwimmt | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 63 | Lacht / ein müdes Baby / immer | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-64 | Was / repariert / der Kaktus | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+64 | Was / isst / der Esel / immer | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 65 | Ein Freund / wirft / die Mützen | Aussagesatz | Fragesatz (Entscheidungsfrage)
-66 | Wer / singt | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
-67 | Füttere / einen Elefanten | Aufforderungssatz | Aussagesatz
+66 | Wer / fängt / trotz eines Gewitters / den Ball | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+67 | Hol / während des Konzertes / die Nudeln | Aufforderungssatz | Aussagesatz
 ```
 
 ### Aufgabe satzart-alle-ueben
@@ -212,44 +222,44 @@ Nr. | Karten | Lösung | F7
 ```
 Nr. | Karten | Lösung | F7
 1 | Gießt / das Baby / oft / den Baum | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-2 | Fang / oft / einen Ball | Aufforderungssatz | Aussagesatz
+2 | Bau / den Stuhl | Aufforderungssatz | Aussagesatz
 3 | Warte | Aufforderungssatz | Aussagesatz
-4 | Der Onkel / findet / die Möhren | Aussagesatz | Fragesatz (Entscheidungsfrage)
+4 | Der Onkel / findet / die Tomaten | Aussagesatz | Fragesatz (Entscheidungsfrage)
 5 | Singt / ein Onkel | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-6 | Immer / isst / der Bruder / die Suppen | Aussagesatz | Fragesatz (Entscheidungsfrage)
+6 | Immer / isst / der Bruder / die Kuchen | Aussagesatz | Fragesatz (Entscheidungsfrage)
 7 | Kauft / eine Tomate | Aufforderungssatz | Aussagesatz
 8 | Füttere / einen Affen | Aufforderungssatz | Aussagesatz
-9 | Wer / leiht / heute / den Brüdern / einen Hut | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+9 | Wer / wäscht / einen Elefanten | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 10 | Das Pferd / wartet | Aussagesatz | Fragesatz (Entscheidungsfrage)
-11 | Während des Konzertes / isst / ein Hund / das Brot | Aussagesatz | Fragesatz (Entscheidungsfrage)
+11 | Während des Spieles / isst / ein Hund / die Suppe | Aussagesatz | Fragesatz (Entscheidungsfrage)
 12 | Streichelt / ein Onkel / die Hamster | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-13 | Kocht / der Bruder / trotz des Schnees / eine Nudel | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
+13 | Kocht / der Bruder / trotz des Schnees / ein Ei | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 14 | Was / isst / der Hund | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 15 | Was / fängt / ein Onkel | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 16 | Spielt | Aufforderungssatz | Aussagesatz
-17 | Bringt / jetzt / einem Nachbarn / Bilder | Aufforderungssatz | Aussagesatz
+17 | Wartet | Aufforderungssatz | Aussagesatz
 18 | Findet / ein Esel / die Kuh | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 19 | Eine Nachbarin / schickt / einem Nachbarn / einen Hut | Aussagesatz | Fragesatz (Entscheidungsfrage)
 20 | Wer / wartet | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
-21 | Ein Hund / putzt / einen Regenschirm | Aussagesatz | Fragesatz (Entscheidungsfrage)
+21 | Eine Oma / putzt / einen Regenschirm | Aussagesatz | Fragesatz (Entscheidungsfrage)
 22 | Trotz eines Windes / streichelt / der Opa / die Schnecke | Aussagesatz | Fragesatz (Entscheidungsfrage)
-23 | Wer / holt / Möhren | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+23 | Wann / lacht / die Nachbarin | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 24 | Putz / während eines Frühstücks / einen Stuhl | Aufforderungssatz | Aussagesatz
 25 | Spiel | Aufforderungssatz | Aussagesatz
 26 | Wem / leiht / eine Freundin / einen Rucksack | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
-27 | Liest / ein Löwe / bald / Briefe | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
+27 | Fängt / eine starke Eule / während des Frühstücks / einen Ball | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 28 | Ein Freund / füttert / die Giraffen | Aussagesatz | Fragesatz (Entscheidungsfrage)
-29 | Schickt / den Opas / Bälle | Aufforderungssatz | Aussagesatz
-30 | Wer / repariert / trotz einer Wolke / den Schuh | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+29 | Schenkt / den Schwestern / den Kuchen | Aufforderungssatz | Aussagesatz
+30 | Wer / repariert / trotz des Regens / den Schuh | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 31 | Die Oma / leiht / den Nachbarn / einen Schuh | Aussagesatz | Fragesatz (Entscheidungsfrage)
-32 | Der Onkel / trägt / die Nudel | Aussagesatz | Fragesatz (Entscheidungsfrage)
-33 | Morgen / fängt / die Maus / den Schuh | Aussagesatz | Fragesatz (Entscheidungsfrage)
+32 | Heute / füttert / ein Nachbar / einen Pinguin | Aussagesatz | Fragesatz (Entscheidungsfrage)
+33 | Morgen / fängt / die Maus / den Hut | Aussagesatz | Fragesatz (Entscheidungsfrage)
 34 | Wink / einem Mädchen | Aufforderungssatz | Aussagesatz
-35 | Wer / wirft / während eines Abends / Regenschirme | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+35 | Wer / wirft / während eines Frühstücks / Mützen | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 36 | Morgen / gießt / der Nachbar / die Rose | Aussagesatz | Fragesatz (Entscheidungsfrage)
 37 | Isst / ein Baby / heute / den Apfel | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-38 | Gib / dem Nachbarn / das Brot | Aufforderungssatz | Aussagesatz
-39 | Schenkt / ein Kühlschrank / manchmal / den Freunden / Tomaten | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
+38 | Gib / dem Nachbarn / die Suppe | Aufforderungssatz | Aussagesatz
+39 | Holt / der Nachbar / bald / einen Hut | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 40 | Wann / wartet / das Kind | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 41 | Wem / kauft / ein Onkel / eine Kiste | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 42 | Tanzt / ein großer Freund | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
@@ -257,27 +267,27 @@ Nr. | Karten | Lösung | F7
 44 | Such / die Igel | Aufforderungssatz | Aussagesatz
 45 | Leiht / jetzt / den Freunden / einen Brief | Aufforderungssatz | Aussagesatz
 46 | Schwimmt / das Kind | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-47 | Schenkt / dem Bruder / die Gitarre | Aufforderungssatz | Aussagesatz
+47 | Schenkt / dem Bruder / die Tasse | Aufforderungssatz | Aussagesatz
 48 | Kauft / der Nachbar / die Banane | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-49 | Was / putzt / ein Igel | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+49 | Was / putzt / ein Onkel | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 50 | Winkt / eine gute Schwester / den Schnecken | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-51 | Wegen des Windes / fängt / die Schwester / einen Schuh | Aussagesatz | Fragesatz (Entscheidungsfrage)
+51 | Wegen des Windes / fängt / die Schwester / einen Hut | Aussagesatz | Fragesatz (Entscheidungsfrage)
 52 | Lacht / eine Nachbarin / heute | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 53 | Wann / malt / der Lehrer / ein Kissen | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
-54 | Eine Schwester / trägt / den Kakao | Aussagesatz | Fragesatz (Entscheidungsfrage)
+54 | Der alte Bruder / isst / Bananen | Aussagesatz | Fragesatz (Entscheidungsfrage)
 55 | Wartet / eine Oma | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 56 | Wer / schwimmt | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
-57 | Warte / wegen einer Wolke | Aufforderungssatz | Aussagesatz
+57 | Warte / wegen des Regens | Aufforderungssatz | Aussagesatz
 58 | Gebt / den Mädchen / einen Regenschirm | Aufforderungssatz | Aussagesatz
 59 | Baut / eine Oma / bald / einen Tisch | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
 60 | Was / schickt / ein Opa / einem Lehrer | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 61 | Schenk / wegen des Schnees / einem Kind / ein Buch | Aufforderungssatz | Aussagesatz
 62 | Füttert / ein Onkel / den Löwen | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-63 | Koch / das Brot | Aufforderungssatz | Aussagesatz
-64 | Was / putzt / der Esel / jetzt | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
+63 | Koch / die Tomate | Aufforderungssatz | Aussagesatz
+64 | Was / putzt / der Opa / jetzt | Fragesatz (Ergänzungsfrage) | Aufforderungssatz
 65 | Mal / manchmal / ein Mädchen | Aufforderungssatz | Aussagesatz
-66 | Trägt / der lustige Lehrer / Briefe | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
-67 | Ein Kind / wirft / den Hut | Aussagesatz | Fragesatz (Entscheidungsfrage)
+66 | Putzt / ein Onkel / wegen eines Gewitters / das Sofa | Fragesatz (Entscheidungsfrage) | Fragesatz (Ergänzungsfrage)
+67 | Wegen des Schnees / singt / der Lehrer | Aussagesatz | Fragesatz (Entscheidungsfrage)
 ```
 
 ### Aufgabe satzart-zuordnen

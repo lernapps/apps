@@ -6,11 +6,11 @@ Die Wiederholungsseite frischt aus der Wortarten-Lehre auf, dass man die vier F�
 
 ## Akkusativobjekt und Dativobjekt
 
-Die Seite lehrt Akkusativobjekt und Dativobjekt: Viele Verben brauchen außer dem Subjekt noch eine Karte, ein Objekt, das das Verb verlangt und das nach seinem Fall heißt. Du fragst mit Prädikat und Subjekt: „Wen oder was?“ findet das Akkusativobjekt, „Wem?“ das Dativobjekt. Beispiel: „Der Lehrer gibt den Kindern ein Fahrrad.“ – „Wem gibt der Lehrer ein Fahrrad?“ – „den Kindern“ (Dativobjekt); „Wen oder was gibt er?“ – „ein Fahrrad“ (Akkusativobjekt). Typischer Fehler: „Wem?“ und „Wen?“ verwechseln, weil sie ähnlich klingen; ersetz die Karte durch ein Pronomen: „ihm“ steht für ein Dativobjekt, „ihn“ für ein Akkusativobjekt.
+Die Seite lehrt Akkusativobjekt und Dativobjekt: Viele Verben verlangen außer dem Subjekt noch eine oder zwei Karten, Objekte, die nach ihrem Fall heißen. „Wen oder was?“ findet das Akkusativobjekt, „Wem?“ das Dativobjekt, jeweils mit Prädikat und Subjekt. Beispiel: „Der Lehrer stellt der neuen Schülerin den Direktor vor.“ – „den Direktor“ (Akkusativobjekt), „der neuen Schülerin“ (Dativobjekt). Typischer Fehler: „Wem?“ und „Wen?“ verwechseln; die Pronomenprobe hilft: „ihm“, „ihr“ für den Dativ, „ihn“ für den Akkusativ.
 
 ## Das Genitivobjekt
 
-Die Seite lehrt das seltene Genitivobjekt: Nur wenige Verben verlangen ein Objekt im Genitiv, zum Beispiel „bedürfen“ (brauchen) und „gedenken“ (an etwas denken); du findest es mit „Wessen?“. Beispiel: „Die Pflanze bedarf des Lichts.“ – „Wessen bedarf die Pflanze?“ – „des Lichts“; ebenso „Die Oma gedenkt des Sommers.“ Typischer Fehler: jedes „des“ für ein Genitivobjekt halten; in „Ich sehe das Haus des Opas.“ gehört „des Opas“ zu „das Haus“ und wandert mit ihm, ein Genitivobjekt ist dagegen eine eigene Karte, die das Verb verlangt.
+Die Seite lehrt das seltene Genitivobjekt: Nur wenige Verben verlangen ein Objekt im Genitiv, zum Beispiel „bedürfen“ (brauchen) und „gedenken“ (an etwas denken); du findest es mit „Wessen?“. Beispiel: „Die Pflanze bedarf des Lichts.“ – „Wessen bedarf die Pflanze?“ Typischer Fehler: jedes „des“ für ein Genitivobjekt halten; in „Ich sehe das Haus des Opas.“ gehört „des Opas“ zu „das Haus“ und wandert mit ihm.
 
 ## Adverbiale Bestimmungen
 
@@ -18,7 +18,7 @@ Die Seite lehrt adverbiale Bestimmungen, kurz Adverbiale: Karten, die sagen, wan
 
 ## Objekt oder Adverbiale?
 
-Die Seite zeigt, wie du Objekte und Adverbiale unterscheidest, die beide hinter dem Pfosten stehen: Objekte verlangt das Verb, ohne sie fehlt etwas („Der Onkel findet.“), Adverbiale kannst du meist weglassen. Aber nicht immer: In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben und ist trotzdem ein Adverbiale des Ortes, denn es antwortet auf „Wohin?“; die Weglassprobe zeigt, was der Satz braucht, die Frage zeigt die Rolle. Bist du unsicher, stell beide Fragen, etwa „Wen oder was?“ und „Wann?“. Typischer Fehler: nach dem Fall entscheiden; „jeden Abend“ in „Jeden Abend liest der Opa ein Buch.“ steht im Akkusativ, antwortet aber auf „Wann?“ und ist ein Adverbiale der Zeit, kein Akkusativobjekt.
+Die Seite zeigt, wie du Objekte und Adverbiale unterscheidest, die beide hinter dem Pfosten stehen: Objekte verlangt oft das Verb, ohne sie fehlt dann etwas („Der Onkel findet.“), Adverbiale kannst du meist weglassen. Aber nicht immer: In „Der Bruder legt die Bananen auf den Stuhl.“ muss „auf den Stuhl“ bleiben und ist trotzdem ein Adverbiale des Ortes, denn es antwortet auf „Wohin?“; die Weglassprobe zeigt, was der Satz braucht, die Frage zeigt die Rolle. Bist du unsicher, stell beide Fragen, etwa „Wen oder was?“ und „Wann?“. Typischer Fehler: nach dem Fall entscheiden; „jeden Abend“ in „Jeden Abend bürstet der Opa den Hund.“ steht im Akkusativ, antwortet aber auf „Wann?“ und ist ein Adverbiale der Zeit, kein Akkusativobjekt.
 
 ## Gehört nicht dazu
 

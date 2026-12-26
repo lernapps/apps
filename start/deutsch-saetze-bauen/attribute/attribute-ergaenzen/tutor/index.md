@@ -49,43 +49,53 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Nomen mit Attributen erweitern“
 
-Eine Nominalgruppe um ein Attribut erweitern und die richtige Stelle finden.
+Ein Nomen um ein Attribut erweitern und die richtige Stelle finden.
 
-### Eine Unterkarte dazulegen
+Du findest Attribute. Nun setzt du sie selbst ein. So beschreibst du genau, wenn du etwas suchst oder wenn in deinem Aufsatz nicht nur „der Hund“ stehen soll.
 
-Du kannst ein Nomen genauer beschreiben, indem du eine Unterkarte dazulegst. Probier: Wo hat die neue
-Unterkarte Platz?
+### Zwei Suchzettel
 
-- Aufgabe `ergaenzen-einstieg` (unten)
+**Beispiel: Am Schwarzen Brett (ausgedacht)**
+
+**Zettel 1:** „Wir suchen den Hund.“
+
+**Zettel 2:** „Wir suchen den kleinen Hund mit dem roten Halsband.“
+
+**Zettel 3:** „Wir suchen den Hund des Nachbarn.“
+
+- Aufgabe `fund-zettel-hund` (unten)
 
 ### Vor oder hinter dem Nomen
 
-Ein Adjektivattribut steht zwischen Begleiter (Artikel wie „der“ oder „ein“) und Nomen: „der **kleine** Onkel“. Ein Genitivattribut und ein
-Präpositionalattribut stehen hinter dem Nomen: „der Onkel **des Babys**“, „der Onkel **mit dem Hut**“. Die
-Karte wird länger, bleibt aber ein Satzglied.
+Das Adjektivattribut steht zwischen Begleiter (Artikel wie „der“ oder „ein“) und Nomen: „der **kleine** Hund“. Genitiv- und Präpositionalattribut stehen dahinter: „der Hund **des Nachbarn**“, „der Hund **mit dem roten Halsband**“.
 
-**Beispiel: Eine Karte wächst**
+Die Karte wird länger, bleibt aber eine Karte.
 
-Die Unterkarten sind fett.:
-- Schritt | Karte
-- ohne Attribut | der Onkel
-- mit Adjektiv | der **kleine** Onkel
-- mit Adjektiv und Genitiv | der **kleine** Onkel **des Babys**
-
-### Worauf du achten musst
-
-**Merke: Merke**
-
-Auch mit vielen Unterkarten bleibt vor dem Pfosten nur eine Karte: „Der kleine Onkel des Babys lacht.“
-Das sind zwei Satzglieder, nicht fünf.
+**Merke: Das Adjektiv steht vor dem Nomen, Genitiv und Gruppe mit Präposition dahinter, und alles bleibt eine Karte.**
 
 ### Übung
+
+Über dem Satz liegt eine neue Unterkarte. Leg sie an ihren Platz.
+
+- Aufgabe `ergaenzen-einstieg` (unten)
 
 - Aufgabe `ergaenzen-ueben` (unten)
 
 - Aufgabe `satzglieder-mit-attribut` (unten)
 
 - Aufgabe `attribut-satzglied` (unten)
+
+### Aufgabe fund-zettel-hund
+
+- Aufgabe: Wo stehen auf Zettel 2 und 3 die neuen Angaben zum Hund?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Alle vor „Hund“. – Lies, was nach „Hund“ kommt.
+  - ✗ Alle hinter „Hund“. – Lies, was zwischen „den“ und „Hund“ steht.
+  - ✓ „kleinen“ davor, „mit dem roten Halsband“ und „des Nachbarn“ dahinter. – Jede Art von Attribut hat ihren Platz.
+- Lösung: „kleinen“ davor, „mit dem roten Halsband“ und „des Nachbarn“ dahinter.
+- Erklärung: Die Form einer Angabe entscheidet, wo sie steht.
+- Link: [../?via=tutor#fund-zettel-hund](../?via=tutor#fund-zettel-hund)
 
 ### Aufgabe ergaenzen-einstieg
 
@@ -110,73 +120,73 @@ Das sind zwei Satzglieder, nicht fünf.
 
 ```
 Nr. | Satz | Auftrag | Lösung | F11
-1 | Ein Nachbar isst ein Brot. | Erweitere „ein Nachbar“ um die Unterkarte „des Babys“. Wo steht sie? | Ein Nachbar des Babys | Ein des Babys Nachbar
+1 | Der Freund trinkt den Kakao. | Erweitere „der Freund“ um die Unterkarte „des Babys“. Wo steht sie? | Der Freund des Babys | Der des Babys Freund
 2 | Der Bruder baut das Bett. | Erweitere „der Bruder“ um die Unterkarte „mit dem Hut“. Wo steht sie? | Der Bruder mit dem Hut | Der mit dem Hut Bruder
-3 | Ein Löwe findet die Äpfel. | Erweitere „ein Löwe“ um die Unterkarte „mit dem Hut“. Wo steht sie? | Ein Löwe mit dem Hut | Ein mit dem Hut Löwe
-4 | Ein Affe trägt ein Klavier. | Erweitere „ein Klavier“ um die Unterkarte „gelbes“. Wo steht sie? | Ein gelbes Klavier | Ein Klavier gelbes
-5 | Ein Onkel wäscht den Frosch. | Erweitere „den Frosch“ um die Unterkarte „kalten“. Wo steht sie? | Den kalten Frosch | Den Frosch kalten
-6 | Die Schwester wäscht den Ball. | Erweitere „die Schwester“ um die Unterkarte „mit der Mütze“. Wo steht sie? | Die Schwester mit der Mütze | Die mit der Mütze Schwester
-7 | Der Lehrer wirft Klaviere. | Erweitere „der Lehrer“ um die Unterkarte „laute“. Wo steht sie? | Der laute Lehrer | Der Lehrer laute
-8 | Ein Freund backt den Kakao. | Erweitere „den Kakao“ um die Unterkarte „des Mädchens“. Wo steht sie? | Den Kakao des Mädchens | Den des Mädchens Kakao
-9 | Eine Gitarre malt einen Bruder. | Erweitere „einen Bruder“ um die Unterkarte „kurzen“. Wo steht sie? | Einen kurzen Bruder | Einen Bruder kurzen
+3 | Ein Löwe findet die Bananen. | Erweitere „ein Löwe“ um die Unterkarte „mit dem Hut“. Wo steht sie? | Ein Löwe mit dem Hut | Ein mit dem Hut Löwe
+4 | Ein Baby backt den Kuchen. | Erweitere „den Kuchen“ um die Unterkarte „gelben“. Wo steht sie? | Den gelben Kuchen | Den Kuchen gelben
+5 | Ein Onkel wäscht die Schnecke. | Erweitere „die Schnecke“ um die Unterkarte „kalte“. Wo steht sie? | Die kalte Schnecke | Die Schnecke kalte
+6 | Die Schwester wäscht den Regenschirm. | Erweitere „die Schwester“ um die Unterkarte „mit dem Ball“. Wo steht sie? | Die Schwester mit dem Ball | Die mit dem Ball Schwester
+7 | Ein Bruder holt die Lampen. | Erweitere „ein Bruder“ um die Unterkarte „lauter“. Wo steht sie? | Ein lauter Bruder | Ein Bruder lauter
+8 | Ein Freund backt ein Brot. | Erweitere „ein Brot“ um die Unterkarte „des Mädchens“. Wo steht sie? | Ein Brot des Mädchens | Ein des Mädchens Brot
+9 | Eine Schnecke fängt den Schuh. | Erweitere „den Schuh“ um die Unterkarte „kurzen“. Wo steht sie? | Den kurzen Schuh | Den Schuh kurzen
 10 | Ein Bruder füttert einen Löwen. | Erweitere „einen Löwen“ um die Unterkarte „jungen“. Wo steht sie? | Einen jungen Löwen | Einen Löwen jungen
 11 | Eine Giraffe isst den Apfel. | Erweitere „den Apfel“ um die Unterkarte „mit dem Bild“. Wo steht sie? | Den Apfel mit dem Bild | Den mit dem Bild Apfel
 12 | Ein Bruder wirft die Regenschirme. | Erweitere „ein Bruder“ um die Unterkarte „weicher“. Wo steht sie? | Ein weicher Bruder | Ein Bruder weicher
 13 | Ein Nachbar malt die Hamster. | Erweitere „ein Nachbar“ um die Unterkarte „des Kindes“. Wo steht sie? | Ein Nachbar des Kindes | Ein des Kindes Nachbar
 14 | Ein Freund streichelt die Eule. | Erweitere „ein Freund“ um die Unterkarte „kleiner“. Wo steht sie? | Ein kleiner Freund | Ein Freund kleiner
-15 | Ein Opa baut eine Badewanne. | Erweitere „ein Opa“ um die Unterkarte „des Bruders“. Wo steht sie? | Ein Opa des Bruders | Ein des Bruders Opa
-16 | Ein Bruder findet eine Freundin. | Erweitere „eine Freundin“ um die Unterkarte „dunkle“. Wo steht sie? | Eine dunkle Freundin | Eine Freundin dunkle
+15 | Ein Opa baut ein Regal. | Erweitere „ein Opa“ um die Unterkarte „des Bruders“. Wo steht sie? | Ein Opa des Bruders | Ein des Bruders Opa
+16 | Ein Bruder findet ein Mädchen. | Erweitere „ein Mädchen“ um die Unterkarte „dunkles“. Wo steht sie? | Ein dunkles Mädchen | Ein Mädchen dunkles
 17 | Ein Nachbar füttert einen Hund. | Erweitere „ein Nachbar“ um die Unterkarte „kleiner“. Wo steht sie? | Ein kleiner Nachbar | Ein Nachbar kleiner
 18 | Die Nachbarin findet den Nachbarn. | Erweitere „den Nachbarn“ um die Unterkarte „mit dem Klavier“. Wo steht sie? | Den Nachbarn mit dem Klavier | Den mit dem Klavier Nachbarn
 19 | Ein Freund sucht das Kind. | Erweitere „ein Freund“ um die Unterkarte „mit dem Ball“. Wo steht sie? | Ein Freund mit dem Ball | Ein mit dem Ball Freund
-20 | Der Freund kocht ein Brot. | Erweitere „ein Brot“ um die Unterkarte „des Bruders“. Wo steht sie? | Ein Brot des Bruders | Ein des Bruders Brot
-21 | Eine Tante repariert einen Hut. | Erweitere „eine Tante“ um die Unterkarte „des Nachbarn“. Wo steht sie? | Eine Tante des Nachbarn | Eine des Nachbarn Tante
-22 | Der Igel sieht die Nachbarin. | Erweitere „die Nachbarin“ um die Unterkarte „des Kindes“. Wo steht sie? | Die Nachbarin des Kindes | Die des Kindes Nachbarin
+20 | Der Freund kocht eine Möhre. | Erweitere „eine Möhre“ um die Unterkarte „des Bruders“. Wo steht sie? | Eine Möhre des Bruders | Eine des Bruders Möhre
+21 | Eine Lehrerin fängt den Ball. | Erweitere „eine Lehrerin“ um die Unterkarte „des Nachbarn“. Wo steht sie? | Eine Lehrerin des Nachbarn | Eine des Nachbarn Lehrerin
+22 | Eine Schwester wirft den Rucksack. | Erweitere „den Rucksack“ um die Unterkarte „des Kindes“. Wo steht sie? | Den Rucksack des Kindes | Den des Kindes Rucksack
 23 | Der Nachbar malt die Schnecken. | Erweitere „der Nachbar“ um die Unterkarte „harte“. Wo steht sie? | Der harte Nachbar | Der Nachbar harte
-24 | Der Opa backt den Kakao. | Erweitere „der Opa“ um die Unterkarte „des Onkels“. Wo steht sie? | Der Opa des Onkels | Der des Onkels Opa
-25 | Ein Opa wirft Tassen. | Erweitere „ein Opa“ um die Unterkarte „des Freundes“. Wo steht sie? | Ein Opa des Freundes | Ein des Freundes Opa
+24 | Der Opa backt das Brot. | Erweitere „der Opa“ um die Unterkarte „des Onkels“. Wo steht sie? | Der Opa des Onkels | Der des Onkels Opa
+25 | Ein Opa wirft Schuhe. | Erweitere „ein Opa“ um die Unterkarte „des Freundes“. Wo steht sie? | Ein Opa des Freundes | Ein des Freundes Opa
 26 | Ein Freund baut das Sofa. | Erweitere „ein Freund“ um die Unterkarte „des Lehrers“. Wo steht sie? | Ein Freund des Lehrers | Ein des Lehrers Freund
 27 | Der Lehrer ruft Brüder. | Erweitere „der Lehrer“ um die Unterkarte „mit dem Regenschirm“. Wo steht sie? | Der Lehrer mit dem Regenschirm | Der mit dem Regenschirm Lehrer
-28 | Ein Bruder baut Schränke. | Erweitere „ein Bruder“ um die Unterkarte „des Onkels“. Wo steht sie? | Ein Bruder des Onkels | Ein des Onkels Bruder
-29 | Ein Freund wäscht die Katze. | Erweitere „die Katze“ um die Unterkarte „des Kindes“. Wo steht sie? | Die Katze des Kindes | Die des Kindes Katze
+28 | Ein Bruder baut Betten. | Erweitere „ein Bruder“ um die Unterkarte „des Onkels“. Wo steht sie? | Ein Bruder des Onkels | Ein des Onkels Bruder
+29 | Ein Freund wäscht den Igel. | Erweitere „den Igel“ um die Unterkarte „des Kindes“. Wo steht sie? | Den Igel des Kindes | Den des Kindes Igel
 30 | Der Freund wirft den Rucksack. | Erweitere „der Freund“ um die Unterkarte „harte“. Wo steht sie? | Der harte Freund | Der Freund harte
-31 | Der Bruder backt ein Ei. | Erweitere „ein Ei“ um die Unterkarte „junges“. Wo steht sie? | Ein junges Ei | Ein Ei junges
-32 | Ein Opa wirft eine Tasse. | Erweitere „eine Tasse“ um die Unterkarte „süße“. Wo steht sie? | Eine süße Tasse | Eine Tasse süße
+31 | Der Bruder backt ein Brot. | Erweitere „ein Brot“ um die Unterkarte „junges“. Wo steht sie? | Ein junges Brot | Ein Brot junges
+32 | Ein Opa wirft einen Schuh. | Erweitere „einen Schuh“ um die Unterkarte „süßen“. Wo steht sie? | Einen süßen Schuh | Einen Schuh süßen
 33 | Ein Freund malt den Schrank. | Erweitere „den Schrank“ um die Unterkarte „des Nachbarn“. Wo steht sie? | Den Schrank des Nachbarn | Den des Nachbarn Schrank
 34 | Der Elefant findet Affen. | Erweitere „der Elefant“ um die Unterkarte „hohe“. Wo steht sie? | Der hohe Elefant | Der Elefant hohe
-35 | Ein Baby baut den Kühlschrank. | Erweitere „ein Baby“ um die Unterkarte „des Onkels“. Wo steht sie? | Ein Baby des Onkels | Ein des Onkels Baby
+35 | Ein Baby baut den Stuhl. | Erweitere „ein Baby“ um die Unterkarte „des Onkels“. Wo steht sie? | Ein Baby des Onkels | Ein des Onkels Baby
 36 | Ein Lehrer isst die Äpfel. | Erweitere „ein Lehrer“ um die Unterkarte „lustiger“. Wo steht sie? | Ein lustiger Lehrer | Ein Lehrer lustiger
 37 | Ein Frosch ruft Krokodile. | Erweitere „ein Frosch“ um die Unterkarte „mit dem Toaster“. Wo steht sie? | Ein Frosch mit dem Toaster | Ein mit dem Toaster Frosch
-38 | Der Affe putzt ein Regal. | Erweitere „ein Regal“ um die Unterkarte „langsames“. Wo steht sie? | Ein langsames Regal | Ein Regal langsames
-39 | Ein Hund trägt die Fahrräder. | Erweitere „ein Hund“ um die Unterkarte „des Mädchens“. Wo steht sie? | Ein Hund des Mädchens | Ein des Mädchens Hund
+38 | Der Nachbar putzt ein Regal. | Erweitere „ein Regal“ um die Unterkarte „langsames“. Wo steht sie? | Ein langsames Regal | Ein Regal langsames
+39 | Der Freund schreibt den Brief. | Erweitere „den Brief“ um die Unterkarte „des Kindes“. Wo steht sie? | Den Brief des Kindes | Den des Kindes Brief
 40 | Eine Lehrerin malt einen Pinguin. | Erweitere „eine Lehrerin“ um die Unterkarte „mit dem Regenschirm“. Wo steht sie? | Eine Lehrerin mit dem Regenschirm | Eine mit dem Regenschirm Lehrerin
 41 | Ein Bruder füttert einen Esel. | Erweitere „einen Esel“ um die Unterkarte „großen“. Wo steht sie? | Einen großen Esel | Einen Esel großen
 42 | Ein Freund baut das Sofa. | Erweitere „das Sofa“ um die Unterkarte „große“. Wo steht sie? | Das große Sofa | Das Sofa große
-43 | Der Elefant sucht eine Gitarre. | Erweitere „eine Gitarre“ um die Unterkarte „mit der Mütze“. Wo steht sie? | Eine Gitarre mit der Mütze | Eine mit der Mütze Gitarre
-44 | Eine Nachbarin backt einen Apfel. | Erweitere „eine Nachbarin“ um die Unterkarte „mit dem Schuh“. Wo steht sie? | Eine Nachbarin mit dem Schuh | Eine mit dem Schuh Nachbarin
-45 | Die Oma backt den Kakao. | Erweitere „den Kakao“ um die Unterkarte „süßen“. Wo steht sie? | Den süßen Kakao | Den Kakao süßen
+43 | Der Elefant sucht eine Tasse. | Erweitere „eine Tasse“ um die Unterkarte „mit der Mütze“. Wo steht sie? | Eine Tasse mit der Mütze | Eine mit der Mütze Tasse
+44 | Eine Nachbarin backt einen Kuchen. | Erweitere „eine Nachbarin“ um die Unterkarte „mit dem Schuh“. Wo steht sie? | Eine Nachbarin mit dem Schuh | Eine mit dem Schuh Nachbarin
+45 | Die Lehrerin wirft einen Hut. | Erweitere „einen Hut“ um die Unterkarte „süßen“. Wo steht sie? | Einen süßen Hut | Einen Hut süßen
 46 | Ein Freund kauft einen Schuh. | Erweitere „einen Schuh“ um die Unterkarte „mit dem Klavier“. Wo steht sie? | Einen Schuh mit dem Klavier | Einen mit dem Klavier Schuh
 47 | Ein Elefant ruft eine Tante. | Erweitere „eine Tante“ um die Unterkarte „freche“. Wo steht sie? | Eine freche Tante | Eine Tante freche
 48 | Der Lehrer gießt die Blume. | Erweitere „der Lehrer“ um die Unterkarte „des Bruders“. Wo steht sie? | Der Lehrer des Bruders | Der des Bruders Lehrer
-49 | Der Opa wirft ein Bild. | Erweitere „der Opa“ um die Unterkarte „des Onkels“. Wo steht sie? | Der Opa des Onkels | Der des Onkels Opa
-50 | Die Kuh fängt einen Ball. | Erweitere „die Kuh“ um die Unterkarte „des Onkels“. Wo steht sie? | Die Kuh des Onkels | Die des Onkels Kuh
-51 | Ein Onkel kocht eine Banane. | Erweitere „eine Banane“ um die Unterkarte „harte“. Wo steht sie? | Eine harte Banane | Eine Banane harte
-52 | Ein Opa wäscht ein Klavier. | Erweitere „ein Klavier“ um die Unterkarte „mit dem Rucksack“. Wo steht sie? | Ein Klavier mit dem Rucksack | Ein mit dem Rucksack Klavier
+49 | Der Opa wirft einen Rucksack. | Erweitere „der Opa“ um die Unterkarte „des Onkels“. Wo steht sie? | Der Opa des Onkels | Der des Onkels Opa
+50 | Ein Brief baut den Stuhl. | Erweitere „ein Brief“ um die Unterkarte „des Onkels“. Wo steht sie? | Ein Brief des Onkels | Ein des Onkels Brief
+51 | Ein Onkel kocht einen Apfel. | Erweitere „einen Apfel“ um die Unterkarte „harten“. Wo steht sie? | Einen harten Apfel | Einen Apfel harten
+52 | Ein Opa wäscht einen Affen. | Erweitere „einen Affen“ um die Unterkarte „mit dem Rucksack“. Wo steht sie? | Einen Affen mit dem Rucksack | Einen mit dem Rucksack Affen
 53 | Eine Nachbarin ruft einen Freund. | Erweitere „einen Freund“ um die Unterkarte „mit dem Bild“. Wo steht sie? | Einen Freund mit dem Bild | Einen mit dem Bild Freund
-54 | Die Tomate wirft einen Hut. | Erweitere „die Tomate“ um die Unterkarte „des Mädchens“. Wo steht sie? | Die Tomate des Mädchens | Die des Mädchens Tomate
+54 | Eine Nachbarin sucht einen Frosch. | Erweitere „eine Nachbarin“ um die Unterkarte „des Mädchens“. Wo steht sie? | Eine Nachbarin des Mädchens | Eine des Mädchens Nachbarin
 55 | Eine Lehrerin sieht einen Opa. | Erweitere „eine Lehrerin“ um die Unterkarte „des Mädchens“. Wo steht sie? | Eine Lehrerin des Mädchens | Eine des Mädchens Lehrerin
-56 | Ein Pinguin sucht eine Lehrerin. | Erweitere „ein Pinguin“ um die Unterkarte „des Kindes“. Wo steht sie? | Ein Pinguin des Kindes | Ein des Kindes Pinguin
+56 | Ein Pinguin sucht einen Nachbarn. | Erweitere „ein Pinguin“ um die Unterkarte „des Kindes“. Wo steht sie? | Ein Pinguin des Kindes | Ein des Kindes Pinguin
 57 | Ein Brief gießt den Baum. | Erweitere „den Baum“ um die Unterkarte „frechen“. Wo steht sie? | Den frechen Baum | Den Baum frechen
 58 | Die Oma kauft einen Hut. | Erweitere „einen Hut“ um die Unterkarte „des Babys“. Wo steht sie? | Einen Hut des Babys | Einen des Babys Hut
-59 | Der Bruder fängt ein Bild. | Erweitere „ein Bild“ um die Unterkarte „mit der Lampe“. Wo steht sie? | Ein Bild mit der Lampe | Ein mit der Lampe Bild
+59 | Der Bruder fängt ein Kissen. | Erweitere „ein Kissen“ um die Unterkarte „mit der Lampe“. Wo steht sie? | Ein Kissen mit der Lampe | Ein mit der Lampe Kissen
 60 | Ein Bruder malt die Bäume. | Erweitere „ein Bruder“ um die Unterkarte „des Opas“. Wo steht sie? | Ein Bruder des Opas | Ein des Opas Bruder
 61 | Eine Blume kauft den Kakao. | Erweitere „den Kakao“ um die Unterkarte „mit der Gitarre“. Wo steht sie? | Den Kakao mit der Gitarre | Den mit der Gitarre Kakao
-62 | Das Mädchen isst den Kakao. | Erweitere „den Kakao“ um die Unterkarte „des Kindes“. Wo steht sie? | Den Kakao des Kindes | Den des Kindes Kakao
+62 | Eine Tante wäscht den Affen. | Erweitere „den Affen“ um die Unterkarte „des Mädchens“. Wo steht sie? | Den Affen des Mädchens | Den des Mädchens Affen
 63 | Ein Onkel malt einen Schuh. | Erweitere „ein Onkel“ um die Unterkarte „mit der Kiste“. Wo steht sie? | Ein Onkel mit der Kiste | Ein mit der Kiste Onkel
 64 | Ein Kaninchen streichelt den Hund. | Erweitere „den Hund“ um die Unterkarte „mit der Tasse“. Wo steht sie? | Den Hund mit der Tasse | Den mit der Tasse Hund
-65 | Das Pferd putzt den Rucksack. | Erweitere „das Pferd“ um die Unterkarte „mit dem Klavier“. Wo steht sie? | Das Pferd mit dem Klavier | Das mit dem Klavier Pferd
-66 | Eine Nachbarin baut einen Schrank. | Erweitere „eine Nachbarin“ um die Unterkarte „mit der Tasse“. Wo steht sie? | Eine Nachbarin mit der Tasse | Eine mit der Tasse Nachbarin
-67 | Die Lehrerin sieht den Igel. | Erweitere „den Igel“ um die Unterkarte „schnellen“. Wo steht sie? | Den schnellen Igel | Den Igel schnellen
+65 | Die Oma putzt den Rucksack. | Erweitere „die Oma“ um die Unterkarte „mit dem Klavier“. Wo steht sie? | Die Oma mit dem Klavier | Die mit dem Klavier Oma
+66 | Die Freundin baut einen Schrank. | Erweitere „die Freundin“ um die Unterkarte „mit der Tasse“. Wo steht sie? | Die Freundin mit der Tasse | Die mit der Tasse Freundin
+67 | Die Freundin backt den Kuchen. | Erweitere „den Kuchen“ um die Unterkarte „schnellen“. Wo steht sie? | Den schnellen Kuchen | Den Kuchen schnellen
 ```
 
 ### Aufgabe ergaenzen-ueben
@@ -203,71 +213,71 @@ Nr. | Satz | Auftrag | Lösung | F11
 ```
 Nr. | Satz | Auftrag | Lösung | F11
 1 | Die Tante kocht den Kakao. | Erweitere „die Tante“ um die Unterkarte „mit dem Ball“. Wo steht sie? | Die Tante mit dem Ball | Die mit dem Ball Tante
-2 | Das Baby wirft einen Regenschirm. | Erweitere „das Baby“ um die Unterkarte „mit dem Klavier“. Wo steht sie? | Das Baby mit dem Klavier | Das mit dem Klavier Baby
-3 | Ein Löwe holt die Suppe. | Erweitere „die Suppe“ um die Unterkarte „starke“. Wo steht sie? | Die starke Suppe | Die Suppe starke
+2 | Der Bruder ruft ein Krokodil. | Erweitere „der Bruder“ um die Unterkarte „mit dem Klavier“. Wo steht sie? | Der Bruder mit dem Klavier | Der mit dem Klavier Bruder
+3 | Eine Schwester holt den Kuchen. | Erweitere „den Kuchen“ um die Unterkarte „starken“. Wo steht sie? | Den starken Kuchen | Den Kuchen starken
 4 | Der Affe sucht Giraffen. | Erweitere „der Affe“ um die Unterkarte „mit der Mütze“. Wo steht sie? | Der Affe mit der Mütze | Der mit der Mütze Affe
-5 | Eine Schwester baut einen Kühlschrank. | Erweitere „einen Kühlschrank“ um die Unterkarte „leisen“. Wo steht sie? | Einen leisen Kühlschrank | Einen Kühlschrank leisen
-6 | Ein Nachbar putzt Tassen. | Erweitere „ein Nachbar“ um die Unterkarte „des Lehrers“. Wo steht sie? | Ein Nachbar des Lehrers | Ein des Lehrers Nachbar
-7 | Der Affe sucht die Tomate. | Erweitere „der Affe“ um die Unterkarte „mit dem Hut“. Wo steht sie? | Der Affe mit dem Hut | Der mit dem Hut Affe
+5 | Eine Schwester baut einen Stuhl. | Erweitere „einen Stuhl“ um die Unterkarte „leisen“. Wo steht sie? | Einen leisen Stuhl | Einen Stuhl leisen
+6 | Die Schwester repariert den Tisch. | Erweitere „den Tisch“ um die Unterkarte „des Nachbarn“. Wo steht sie? | Den Tisch des Nachbarn | Den des Nachbarn Tisch
+7 | Der Affe sucht das Brot. | Erweitere „der Affe“ um die Unterkarte „mit dem Hut“. Wo steht sie? | Der Affe mit dem Hut | Der mit dem Hut Affe
 8 | Die Freundin wirft einen Rucksack. | Erweitere „die Freundin“ um die Unterkarte „schnelle“. Wo steht sie? | Die schnelle Freundin | Die Freundin schnelle
-9 | Eine Eule isst den Kakao. | Erweitere „eine Eule“ um die Unterkarte „des Nachbarn“. Wo steht sie? | Eine Eule des Nachbarn | Eine des Nachbarn Eule
+9 | Der Freund baut den Tisch. | Erweitere „der Freund“ um die Unterkarte „des Nachbarn“. Wo steht sie? | Der Freund des Nachbarn | Der des Nachbarn Freund
 10 | Ein Onkel gießt eine Rose. | Erweitere „ein Onkel“ um die Unterkarte „des Babys“. Wo steht sie? | Ein Onkel des Babys | Ein des Babys Onkel
-11 | Die Maus sucht den Schuh. | Erweitere „den Schuh“ um die Unterkarte „mit der Tasse“. Wo steht sie? | Den Schuh mit der Tasse | Den mit der Tasse Schuh
-12 | Die Schwester backt einen Apfel. | Erweitere „die Schwester“ um die Unterkarte „mit dem Fahrrad“. Wo steht sie? | Die Schwester mit dem Fahrrad | Die mit dem Fahrrad Schwester
-13 | Ein Nachbar backt eine Möhre. | Erweitere „ein Nachbar“ um die Unterkarte „müder“. Wo steht sie? | Ein müder Nachbar | Ein Nachbar müder
+11 | Die Kuh ruft den Hund. | Erweitere „den Hund“ um die Unterkarte „mit der Tasse“. Wo steht sie? | Den Hund mit der Tasse | Den mit der Tasse Hund
+12 | Der Freund putzt die Badewanne. | Erweitere „der Freund“ um die Unterkarte „mit dem Fahrrad“. Wo steht sie? | Der Freund mit dem Fahrrad | Der mit dem Fahrrad Freund
+13 | Ein Nachbar backt ein Brot. | Erweitere „ein Nachbar“ um die Unterkarte „müder“. Wo steht sie? | Ein müder Nachbar | Ein Nachbar müder
 14 | Der Lehrer kauft den Schuh. | Erweitere „der Lehrer“ um die Unterkarte „mit dem Ball“. Wo steht sie? | Der Lehrer mit dem Ball | Der mit dem Ball Lehrer
 15 | Der Nachbar gießt eine Rose. | Erweitere „eine Rose“ um die Unterkarte „mit dem Kissen“. Wo steht sie? | Eine Rose mit dem Kissen | Eine mit dem Kissen Rose
 16 | Ein Elefant ruft die Schnecken. | Erweitere „ein Elefant“ um die Unterkarte „des Mädchens“. Wo steht sie? | Ein Elefant des Mädchens | Ein des Mädchens Elefant
 17 | Der Opa gießt eine Rose. | Erweitere „eine Rose“ um die Unterkarte „kluge“. Wo steht sie? | Eine kluge Rose | Eine Rose kluge
-18 | Ein Lehrer füttert Esel. | Erweitere „ein Lehrer“ um die Unterkarte „sauberer“. Wo steht sie? | Ein sauberer Lehrer | Ein Lehrer sauberer
+18 | Die Freundin wirft einen Regenschirm. | Erweitere „die Freundin“ um die Unterkarte „saubere“. Wo steht sie? | Die saubere Freundin | Die Freundin saubere
 19 | Ein Mädchen füttert den Igel. | Erweitere „den Igel“ um die Unterkarte „mit dem Toaster“. Wo steht sie? | Den Igel mit dem Toaster | Den mit dem Toaster Igel
-20 | Ein Hamster findet die Banane. | Erweitere „ein Hamster“ um die Unterkarte „mit dem Fahrrad“. Wo steht sie? | Ein Hamster mit dem Fahrrad | Ein mit dem Fahrrad Hamster
-21 | Der Nachbar trägt den Regenschirm. | Erweitere „der Nachbar“ um die Unterkarte „mit dem Schuh“. Wo steht sie? | Der Nachbar mit dem Schuh | Der mit dem Schuh Nachbar
+20 | Ein Hamster findet das Bild. | Erweitere „ein Hamster“ um die Unterkarte „mit dem Fahrrad“. Wo steht sie? | Ein Hamster mit dem Fahrrad | Ein mit dem Fahrrad Hamster
+21 | Die Freundin malt einen Frosch. | Erweitere „die Freundin“ um die Unterkarte „mit dem Schuh“. Wo steht sie? | Die Freundin mit dem Schuh | Die mit dem Schuh Freundin
 22 | Der Igel sucht eine Eule. | Erweitere „der Igel“ um die Unterkarte „mit dem Klavier“. Wo steht sie? | Der Igel mit dem Klavier | Der mit dem Klavier Igel
-23 | Das Brot malt einen Regenschirm. | Erweitere „einen Regenschirm“ um die Unterkarte „des Kindes“. Wo steht sie? | Einen Regenschirm des Kindes | Einen des Kindes Regenschirm
-24 | Der Hund putzt eine Mütze. | Erweitere „eine Mütze“ um die Unterkarte „mit dem Fahrrad“. Wo steht sie? | Eine Mütze mit dem Fahrrad | Eine mit dem Fahrrad Mütze
-25 | Der Nachbar backt die Brote. | Erweitere „der Nachbar“ um die Unterkarte „heiße“. Wo steht sie? | Der heiße Nachbar | Der Nachbar heiße
-26 | Der Freund baut die Badewanne. | Erweitere „die Badewanne“ um die Unterkarte „harte“. Wo steht sie? | Die harte Badewanne | Die Badewanne harte
-27 | Der Lehrer backt den Kakao. | Erweitere „der Lehrer“ um die Unterkarte „grüne“. Wo steht sie? | Der grüne Lehrer | Der Lehrer grüne
+23 | Das Mädchen fängt einen Ball. | Erweitere „einen Ball“ um die Unterkarte „des Kindes“. Wo steht sie? | Einen Ball des Kindes | Einen des Kindes Ball
+24 | Eine Tante malt einen Regenschirm. | Erweitere „einen Regenschirm“ um die Unterkarte „mit dem Fahrrad“. Wo steht sie? | Einen Regenschirm mit dem Fahrrad | Einen mit dem Fahrrad Regenschirm
+25 | Der Nachbar backt die Kuchen. | Erweitere „der Nachbar“ um die Unterkarte „heiße“. Wo steht sie? | Der heiße Nachbar | Der Nachbar heiße
+26 | Der Freund baut das Regal. | Erweitere „das Regal“ um die Unterkarte „harte“. Wo steht sie? | Das harte Regal | Das Regal harte
+27 | Der Lehrer backt ein Brot. | Erweitere „der Lehrer“ um die Unterkarte „grüne“. Wo steht sie? | Der grüne Lehrer | Der Lehrer grüne
 28 | Der Apfel schreibt den Brief. | Erweitere „den Brief“ um die Unterkarte „des Babys“. Wo steht sie? | Den Brief des Babys | Den des Babys Brief
-29 | Ein Onkel wirft ein Klavier. | Erweitere „ein Onkel“ um die Unterkarte „mit dem Toaster“. Wo steht sie? | Ein Onkel mit dem Toaster | Ein mit dem Toaster Onkel
-30 | Das Kind wäscht den Toaster. | Erweitere „das Kind“ um die Unterkarte „mit dem Rucksack“. Wo steht sie? | Das Kind mit dem Rucksack | Das mit dem Rucksack Kind
+29 | Ein Onkel wirft einen Regenschirm. | Erweitere „ein Onkel“ um die Unterkarte „mit dem Klavier“. Wo steht sie? | Ein Onkel mit dem Klavier | Ein mit dem Klavier Onkel
+30 | Eine Mütze trinkt den Kakao. | Erweitere „eine Mütze“ um die Unterkarte „mit dem Rucksack“. Wo steht sie? | Eine Mütze mit dem Rucksack | Eine mit dem Rucksack Mütze
 31 | Der Lehrer kauft die Kakteen. | Erweitere „der Lehrer“ um die Unterkarte „heiße“. Wo steht sie? | Der heiße Lehrer | Der Lehrer heiße
 32 | Das Kind malt einen Elefanten. | Erweitere „einen Elefanten“ um die Unterkarte „mit dem Rucksack“. Wo steht sie? | Einen Elefanten mit dem Rucksack | Einen mit dem Rucksack Elefanten
-33 | Das Kind putzt einen Kühlschrank. | Erweitere „einen Kühlschrank“ um die Unterkarte „mit dem Hut“. Wo steht sie? | Einen Kühlschrank mit dem Hut | Einen mit dem Hut Kühlschrank
-34 | Ein Apfel kocht eine Möhre. | Erweitere „ein Apfel“ um die Unterkarte „des Mädchens“. Wo steht sie? | Ein Apfel des Mädchens | Ein des Mädchens Apfel
-35 | Ein Opa holt die Tomate. | Erweitere „ein Opa“ um die Unterkarte „mit dem Hut“. Wo steht sie? | Ein Opa mit dem Hut | Ein mit dem Hut Opa
-36 | Die Tante backt den Apfel. | Erweitere „den Apfel“ um die Unterkarte „mit dem Bild“. Wo steht sie? | Den Apfel mit dem Bild | Den mit dem Bild Apfel
-37 | Ein Freund baut die Badewannen. | Erweitere „ein Freund“ um die Unterkarte „kluger“. Wo steht sie? | Ein kluger Freund | Ein Freund kluger
-38 | Ein Onkel findet einen Pinguin. | Erweitere „einen Pinguin“ um die Unterkarte „teuren“. Wo steht sie? | Einen teuren Pinguin | Einen Pinguin teuren
+33 | Der Freund putzt einen Kühlschrank. | Erweitere „einen Kühlschrank“ um die Unterkarte „mit dem Hut“. Wo steht sie? | Einen Kühlschrank mit dem Hut | Einen mit dem Hut Kühlschrank
+34 | Ein Baby backt einen Kuchen. | Erweitere „ein Baby“ um die Unterkarte „des Kindes“. Wo steht sie? | Ein Baby des Kindes | Ein des Kindes Baby
+35 | Ein Lehrer holt das Brot. | Erweitere „ein Lehrer“ um die Unterkarte „mit dem Hut“. Wo steht sie? | Ein Lehrer mit dem Hut | Ein mit dem Hut Lehrer
+36 | Die Tante backt den Kuchen. | Erweitere „den Kuchen“ um die Unterkarte „mit dem Bild“. Wo steht sie? | Den Kuchen mit dem Bild | Den mit dem Bild Kuchen
+37 | Ein Freund baut die Regale. | Erweitere „ein Freund“ um die Unterkarte „kluger“. Wo steht sie? | Ein kluger Freund | Ein Freund kluger
+38 | Der Freund putzt Kisten. | Erweitere „der Freund“ um die Unterkarte „teure“. Wo steht sie? | Der teure Freund | Der Freund teure
 39 | Eine Tante liest den Brief. | Erweitere „den Brief“ um die Unterkarte „bunten“. Wo steht sie? | Den bunten Brief | Den Brief bunten
 40 | Ein Pferd sieht den Esel. | Erweitere „ein Pferd“ um die Unterkarte „mit der Tasse“. Wo steht sie? | Ein Pferd mit der Tasse | Ein mit der Tasse Pferd
 41 | Die Lehrerin repariert einen Tisch. | Erweitere „einen Tisch“ um die Unterkarte „des Bruders“. Wo steht sie? | Einen Tisch des Bruders | Einen des Bruders Tisch
-42 | Ein Frosch putzt Badewannen. | Erweitere „ein Frosch“ um die Unterkarte „des Opas“. Wo steht sie? | Ein Frosch des Opas | Ein des Opas Frosch
-43 | Die Tante isst den Kuchen. | Erweitere „die Tante“ um die Unterkarte „des Opas“. Wo steht sie? | Die Tante des Opas | Die des Opas Tante
-44 | Ein Igel sieht einen Toaster. | Erweitere „ein Igel“ um die Unterkarte „süßer“. Wo steht sie? | Ein süßer Igel | Ein Igel süßer
-45 | Ein Kind trinkt den Kakao. | Erweitere „den Kakao“ um die Unterkarte „des Babys“. Wo steht sie? | Den Kakao des Babys | Den des Babys Kakao
-46 | Ein Frosch fängt einen Regenschirm. | Erweitere „ein Frosch“ um die Unterkarte „mit der Gitarre“. Wo steht sie? | Ein Frosch mit der Gitarre | Ein mit der Gitarre Frosch
-47 | Ein Kind wirft den Hut. | Erweitere „ein Kind“ um die Unterkarte „kaltes“. Wo steht sie? | Ein kaltes Kind | Ein Kind kaltes
-48 | Der Frosch fängt Fahrräder. | Erweitere „der Frosch“ um die Unterkarte „laute“. Wo steht sie? | Der laute Frosch | Der Frosch laute
-49 | Ein Esel trägt ein Ei. | Erweitere „ein Ei“ um die Unterkarte „des Kindes“. Wo steht sie? | Ein Ei des Kindes | Ein des Kindes Ei
+42 | Die Oma repariert einen Regenschirm. | Erweitere „einen Regenschirm“ um die Unterkarte „des Opas“. Wo steht sie? | Einen Regenschirm des Opas | Einen des Opas Regenschirm
+43 | Eine Rose fängt einen Schuh. | Erweitere „eine Rose“ um die Unterkarte „des Opas“. Wo steht sie? | Eine Rose des Opas | Eine des Opas Rose
+44 | Das Kaninchen fängt den Ball. | Erweitere „das Kaninchen“ um die Unterkarte „süße“. Wo steht sie? | Das süße Kaninchen | Das Kaninchen süße
+45 | Eine Nachbarin wäscht einen Ball. | Erweitere „einen Ball“ um die Unterkarte „des Babys“. Wo steht sie? | Einen Ball des Babys | Einen des Babys Ball
+46 | Ein Frosch fängt eine Mütze. | Erweitere „ein Frosch“ um die Unterkarte „mit der Gitarre“. Wo steht sie? | Ein Frosch mit der Gitarre | Ein mit der Gitarre Frosch
+47 | Ein Baby baut einen Tisch. | Erweitere „ein Baby“ um die Unterkarte „kaltes“. Wo steht sie? | Ein kaltes Baby | Ein Baby kaltes
+48 | Ein Freund trägt einen Ball. | Erweitere „ein Freund“ um die Unterkarte „lauter“. Wo steht sie? | Ein lauter Freund | Ein Freund lauter
+49 | Eine Lehrerin trägt den Kuchen. | Erweitere „den Kuchen“ um die Unterkarte „des Kindes“. Wo steht sie? | Den Kuchen des Kindes | Den des Kindes Kuchen
 50 | Der Brief malt eine Blume. | Erweitere „der Brief“ um die Unterkarte „mit dem Fahrrad“. Wo steht sie? | Der Brief mit dem Fahrrad | Der mit dem Fahrrad Brief
 51 | Ein Opa repariert ein Sofa. | Erweitere „ein Sofa“ um die Unterkarte „grünes“. Wo steht sie? | Ein grünes Sofa | Ein Sofa grünes
 52 | Der Elefant sucht den Opa. | Erweitere „der Elefant“ um die Unterkarte „mit dem Klavier“. Wo steht sie? | Der Elefant mit dem Klavier | Der mit dem Klavier Elefant
 53 | Der Bruder streichelt den Hund. | Erweitere „der Bruder“ um die Unterkarte „mit der Mütze“. Wo steht sie? | Der Bruder mit der Mütze | Der mit der Mütze Bruder
 54 | Das Mädchen findet einen Toaster. | Erweitere „einen Toaster“ um die Unterkarte „des Lehrers“. Wo steht sie? | Einen Toaster des Lehrers | Einen des Lehrers Toaster
-55 | Der Esel findet die Möhre. | Erweitere „die Möhre“ um die Unterkarte „mit der Tasse“. Wo steht sie? | Die Möhre mit der Tasse | Die mit der Tasse Möhre
+55 | Der Esel findet die Tomate. | Erweitere „die Tomate“ um die Unterkarte „mit der Tasse“. Wo steht sie? | Die Tomate mit der Tasse | Die mit der Tasse Tomate
 56 | Ein Freund repariert die Bälle. | Erweitere „ein Freund“ um die Unterkarte „mit dem Kissen“. Wo steht sie? | Ein Freund mit dem Kissen | Ein mit dem Kissen Freund
-57 | Der Bruder backt ein Ei. | Erweitere „ein Ei“ um die Unterkarte „schönes“. Wo steht sie? | Ein schönes Ei | Ein Ei schönes
-58 | Ein Onkel backt ein Brot. | Erweitere „ein Onkel“ um die Unterkarte „des Babys“. Wo steht sie? | Ein Onkel des Babys | Ein des Babys Onkel
+57 | Der Bruder backt ein Brot. | Erweitere „ein Brot“ um die Unterkarte „schönes“. Wo steht sie? | Ein schönes Brot | Ein Brot schönes
+58 | Ein Onkel backt einen Kuchen. | Erweitere „ein Onkel“ um die Unterkarte „des Babys“. Wo steht sie? | Ein Onkel des Babys | Ein des Babys Onkel
 59 | Der Onkel ruft das Kaninchen. | Erweitere „der Onkel“ um die Unterkarte „mit dem Rucksack“. Wo steht sie? | Der Onkel mit dem Rucksack | Der mit dem Rucksack Onkel
 60 | Der Lehrer liest ein Buch. | Erweitere „ein Buch“ um die Unterkarte „lautes“. Wo steht sie? | Ein lautes Buch | Ein Buch lautes
 61 | Eine Freundin kocht den Kakao. | Erweitere „eine Freundin“ um die Unterkarte „heiße“. Wo steht sie? | Eine heiße Freundin | Eine Freundin heiße
 62 | Ein Bruder schreibt die Briefe. | Erweitere „ein Bruder“ um die Unterkarte „mit dem Schuh“. Wo steht sie? | Ein Bruder mit dem Schuh | Ein mit dem Schuh Bruder
-63 | Ein Frosch fängt einen Toaster. | Erweitere „einen Toaster“ um die Unterkarte „mit dem Regenschirm“. Wo steht sie? | Einen Toaster mit dem Regenschirm | Einen mit dem Regenschirm Toaster
+63 | Ein Frosch fängt eine Mütze. | Erweitere „eine Mütze“ um die Unterkarte „mit dem Toaster“. Wo steht sie? | Eine Mütze mit dem Toaster | Eine mit dem Toaster Mütze
 64 | Die Schwester streichelt den Affen. | Erweitere „die Schwester“ um die Unterkarte „kurze“. Wo steht sie? | Die kurze Schwester | Die Schwester kurze
 65 | Ein Onkel streichelt den Affen. | Erweitere „ein Onkel“ um die Unterkarte „dunkler“. Wo steht sie? | Ein dunkler Onkel | Ein Onkel dunkler
-66 | Das Kaninchen holt einen Schuh. | Erweitere „einen Schuh“ um die Unterkarte „mit der Mütze“. Wo steht sie? | Einen Schuh mit der Mütze | Einen mit der Mütze Schuh
+66 | Ein Bruder malt Kühlschränke. | Erweitere „ein Bruder“ um die Unterkarte „mit dem Ball“. Wo steht sie? | Ein Bruder mit dem Ball | Ein mit dem Ball Bruder
 67 | Der Löwe ruft eine Katze. | Erweitere „eine Katze“ um die Unterkarte „kluge“. Wo steht sie? | Eine kluge Katze | Eine Katze kluge
 ```
 

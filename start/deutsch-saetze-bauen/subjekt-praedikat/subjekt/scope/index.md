@@ -1,6 +1,6 @@
 # Das Subjekt finden
 
-Die Seite lehrt, das Subjekt zu finden: Es antwortet auf die Frage „Wer oder was?“ mit dem Prädikat und steht im Nominativ, oft vorn, aber nicht immer. Beispiel: „Dort hilft der Toaster den Lehrerinnen.“ – „Wer oder was hilft?“ – „der Toaster“; ebenso kann es hinter dem Pfosten stehen („Heute holt der Hund den Ball.“). Alle anderen Karten heißen hier nur „anderes Satzglied“. Typischer Fehler: die erste Karte für das Subjekt halten; in „Den Ball holt der Hund.“ steht „den Ball“ vorn, aber „Wer oder was holt?“ ergibt „der Hund“.
+Die Seite lehrt, das Subjekt zu finden: Es antwortet auf die Frage „Wer oder was?“ mit dem Prädikat und steht im Nominativ, oft vorn, aber nicht immer. Beispiel: „Den Hund jagt die Katze.“ – „Wer oder was jagt?“ – „die Katze“. Alle anderen Karten heißen hier nur „anderes Satzglied“. Typischer Fehler: die erste Karte für das Subjekt halten.
 
 ## Gehört nicht dazu
 

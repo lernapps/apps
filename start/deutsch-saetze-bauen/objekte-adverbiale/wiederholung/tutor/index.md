@@ -53,6 +53,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: die vier Fälle und ihre Fragen.
 
+Subjekt und Prädikat kennst du. Viele der übrigen Karten sagen, wen oder was etwas trifft. Um sie zu benennen, brauchst du die vier Fälle und ihre Fragen.
+
 In diesem Kapitel heißen die Objekte nach ihrem Fall. Das brauchst du aus der Wortarten-Lehre: **Ich kann die
 vier Fälle mit der Frageprobe bestimmen und Nomen richtig deklinieren.**
 

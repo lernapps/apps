@@ -1,6 +1,6 @@
 # Sätze verbinden
 
-Auf dieser Seite baust du aus gemischten Karten selbst eine Satzreihe und ein Satzgefüge. In einer Satzreihe steht in jedem Hauptsatz genau eine Karte vor dem Pfosten, das Verbindungswort steht dazwischen und zählt nicht mit; im Satzgefüge beginnt der Nebensatz mit der Konjunktion, und sein Pfosten kommt ans Ende. Beispiel: „Die Kuh liest, aber das Sofa schnarcht.“ und „Die Kuh liest, obwohl das Sofa schnarcht.“ Typischer Fehler: den Pfosten nach „weil“ an zweiter Stelle lassen („weil tanzt der Igel“ statt „weil der Igel tanzt“). Das Komma setzt die App beim Bauen selbst: Es steht immer zwischen Hauptsatz und Nebensatz und vor „aber“ und „denn“.
+Auf dieser Seite baust du aus gemischten Karten selbst eine Satzreihe und ein Satzgefüge. In einer Satzreihe steht in jedem Hauptsatz genau eine Karte vor dem Pfosten, das Verbindungswort steht dazwischen und zählt nicht mit; im Satzgefüge beginnt der Nebensatz mit der Konjunktion, und sein Pfosten kommt ans Ende. Beispiel: „Ich bin geschwommen, aber es hat geregnet.“ und „Ich bin geschwommen, obwohl es geregnet hat.“ Typischer Fehler: den Pfosten nach „weil“ an zweiter Stelle lassen („weil tanzt der Igel“ statt „weil der Igel tanzt“). Das Komma setzt die App beim Bauen selbst: Es steht immer zwischen Hauptsatz und Nebensatz und vor „aber“ und „denn“.
 
 ## Gehört nicht dazu
 

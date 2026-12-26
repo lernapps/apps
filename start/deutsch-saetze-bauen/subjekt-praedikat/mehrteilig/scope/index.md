@@ -1,6 +1,6 @@
 # Prädikate aus zwei Teilen
 
-Die Seite zeigt Prädikate aus zwei Teilen: Beide Teile sind das Prädikat, der gebeugte Teil ist der Pfosten, der Rest steht am Satzende. Es gibt zwei Arten: Verben wie „abholen“ („Der Opa holt das Kind ab.“) und das Perfekt („Die Kinder haben Fußball gespielt.“). Beispiel: In „Heute räumt die Klasse das Zimmer auf.“ ist „räumt … auf“ das Prädikat. Typischer Fehler: denken, auch der Rest richte sich nach dem Subjekt; nur der Pfosten ändert sich („ich habe gespielt“, „wir haben gespielt“), „gespielt“ bleibt gleich. Im Rückblick: Das Prädikat ist der Pfosten, manchmal mit einem Rest am Satzende, das Subjekt antwortet auf „Wer oder was?“ und bestimmt die Form des Pfostens.
+Die Seite zeigt Prädikate aus zwei Teilen: Beide Teile sind das Prädikat, der gebeugte Teil ist der Pfosten, der Rest steht am Satzende. Es gibt Verben wie „einladen“ („Ich lade Tim ein.“) und das Perfekt („Die Kinder haben Fußball gespielt.“). Typischer Fehler: denken, auch der Rest richte sich nach dem Subjekt; nur der Pfosten ändert sich („ich habe gespielt“, „wir haben gespielt“). Im Rückblick: Das Subjekt antwortet auf „Wer oder was?“ und bestimmt die Form des Pfostens.
 
 ## Gehört nicht dazu
 

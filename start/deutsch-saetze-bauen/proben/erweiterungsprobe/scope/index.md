@@ -1,6 +1,6 @@
 # Die Erweiterungsprobe
 
-Die Seite lehrt die Erweiterungsprobe: Du fügst ein neues Satzglied in den Satz ein und siehst, wo der Satz wachsen kann. Vor dem Pfosten hat nur eine Karte Platz, und dort steht schon eine; hinter dem Pfosten passt eine Angabe wie „heute“ zwischen alle Karten und ans Ende. Beispiel: „Der Opa kauft heute dem Kind ein Eis.“ passt, „Heute der Opa kauft dem Kind ein Eis.“ nicht, weil zwei Karten vor dem Pfosten stehen. Typischer Fehler: die neue Karte einfach vorn dazulegen; soll sie nach vorn, muss die alte nach hinten („Heute kauft der Opa dem Kind ein Eis.“), das ist die Umstellprobe. Die Seite ordnet zum Schluss jeder der vier Proben ihre Frage zu.
+Die Seite lehrt die Erweiterungsprobe: Du fügst ein neues Satzglied in den Satz ein und siehst, wo der Satz wachsen kann. Vor dem Pfosten hat nur eine Karte Platz; hinter dem Pfosten passt eine Angabe wie „am Freitag“ zwischen die Karten und ans Ende. Beispiel: „Die Klasse spielt am Freitag ein Theaterstück.“ passt, „Am Freitag die Klasse spielt …“ nicht. Typischer Fehler: die neue Karte einfach vorn dazulegen; soll sie nach vorn, muss die alte nach hinten („Am Freitag spielt die Klasse …“). Die Seite ordnet zum Schluss jeder der vier Proben ihre Frage zu.
 
 ## Gehört nicht dazu
 

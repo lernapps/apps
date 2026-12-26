@@ -53,6 +53,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Adjektive und Pronomen, vor allem das Relativpronomen.
 
+Du baust Sätze aus zwei Teilsätzen. Zum Schluss beschreibst du einzelne Nomen genauer, damit andere wissen, wen oder was du meinst. Dafür brauchst du Adjektive und Pronomen.
+
 In diesem Kapitel brauchst du zwei Dinge aus der Wortarten-Lehre: **Ich kann Adjektive erkennen und mit Positiv,
 Komparativ und Superlativ steigern.** Und: **Ich kann Personal-, Possessiv-, Demonstrativ- und Relativpronomen
 unterscheiden.**

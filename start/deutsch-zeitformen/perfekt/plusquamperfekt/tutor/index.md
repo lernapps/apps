@@ -51,56 +51,64 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Das Plusquamperfekt liegt vor einem Zeitpunkt in der Vergangenheit: der zweite Pfeil „dann“ auf dem Strahl.
 
-### Was war noch früher?
+Bisher lag alles, was vorbei ist, an einem Platz. Wenn du erklärst, warum du zu spät warst, gibt es aber zwei
+Dinge in der Vergangenheit, und eines war zuerst. Wer das vertauscht, bekommt schnell die falsche Schuld.
 
-Lies zwei Sätze: „Die Tante kam nach Hause. Der Igel **hatte** vorher den Kuchen **gegessen**.“ Beide
-Geschehen sind vorbei. Aber eines war noch früher als das andere. Welches?
+### Zwei Entschuldigungen
+
+Zwei Kinder erzählen (ausgedacht). Ali: „Als ich zur Haltestelle kam, **fuhr** der Bus ab.“ Jule: „Als ich
+zur Haltestelle kam, **war** der Bus **abgefahren**.“
 
 - Aufgabe `frueher` (unten)
 
 ### Der Pfeil „dann“
 
-Der Zeitstrahl bekommt einen zweiten Pfeil: **dann**. Er zeigt auf ein Geschehen in der Vergangenheit, hier
-„Die Tante kam nach Hause“. Was **vor diesem Dann** geschah, liegt noch weiter links. Dafür gibt es das
-**Plusquamperfekt**.
+Um Jules Satz zu zeigen, braucht der Strahl einen zweiten Pfeil, **dann**. Er zeigt auf ein Geschehen in der
+Vergangenheit, hier auf „ich kam“. Was **vor diesem Dann** schon fertig war, liegt noch weiter links und
+steht im **Plusquamperfekt**. Du bildest es wie das Perfekt, nur steht das Hilfsverb im Präteritum: „hatte“
+oder „war“ und das Partizip II, also „ich hatte gegessen“, „der Bus war abgefahren“. Ob „haben“ oder
+„sein“, entscheidest du wie beim Perfekt.
 
-Du bildest es wie das Perfekt, nur steht das Hilfsverb im Präteritum: „hatte“ oder „war“ und das Partizip II.
-Der Igel hatte gegessen. Die Ente war geflogen.
+**Merke: Was vor dem „dann“ schon fertig war, steht im Plusquamperfekt.**
 
-Perfekt und Plusquamperfekt:
-- Zeitform | Hilfsverb | Beispiel
-- Perfekt | haben oder sein im Präsens | hat gegessen, ist geflogen
-- Plusquamperfekt | haben oder sein im Präteritum | hatte gegessen, war geflogen
+- **Plusquamperfekt**: Eine Zeitform für das, was vor einem anderen Geschehen in der Vergangenheit war: „hatte gegessen“, „war geflogen“.
 
-- **Plusquamperfekt**: Eine Zeitform für das, was vor einem anderen Geschehen in der Vergangenheit war: hatte gegessen, war geflogen.
-
-- **Pfeil „dann“**: Der zweite Pfeil auf dem Zeitstrahl. Er zeigt auf einen Zeitpunkt in der Vergangenheit oder Zukunft, auf den sich ein anderes Geschehen bezieht.
+- **Pfeil „dann“**: Der zweite Pfeil auf dem Zeitstrahl. Er zeigt auf einen Zeitpunkt, auf den sich ein anderes Geschehen bezieht.
 
 ### Übung
+
+- Aufgabe `formen-zuordnen` (unten)
 
 - Aufgabe `strahl-dann` (unten)
 
 - Aufgabe `plusquam-tippen` (unten)
 
-- Aufgabe `formen-zuordnen` (unten)
-
-- Aufgabe `plusquam-platz` (unten)
-
-Jetzt kennst du die Plätze links vom Jetzt: vor dem Jetzt (Präteritum und Perfekt) und noch weiter links,
-vor dem Dann (Plusquamperfekt). Auf der nächsten Seite klärst du, wann man das Perfekt und wann das
-Präteritum nimmt.
+Du kennst alle Plätze links vom Jetzt. Auf der nächsten Seite klärst du, wann du Perfekt und wann Präteritum nimmst.
 
 ### Aufgabe frueher
 
-- Aufgabe: Was geschah zuerst?
+- Aufgabe: Welches Kind hat den Bus noch gesehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Tante kam nach Hause. – „vorher“ sagt: Das Essen kam zuerst. „hatte gegessen“ zeigt dasselbe.
-  - ✗ Beides geschah zur selben Zeit. – „vorher“ zeigt eine Reihenfolge. Das Essen war vor dem Nachhausekommen.
-  - ✓ Der Igel aß den Kuchen. – Richtig. „hatte gegessen“ und „vorher“ zeigen: Das war vor dem Nachhausekommen der Tante.
-- Lösung: Der Igel aß den Kuchen.
-- Erklärung: Der Kuchen war schon gegessen, als die Tante kam.
+  - ✓ Ali: Er kommt an, während der Bus gerade abfährt. – „fuhr ab“ geschieht zur selben Zeit wie „kam“.
+  - ✗ Beide gleich, denn beide Sätze sind vorbei. – Vorbei sind beide, aber die Reihenfolge ist verschieden.
+  - ✗ Jule: Bei ihr fährt der Bus erst nach ihrer Ankunft. – „war abgefahren“ heißt: Als sie kam, war er schon weg.
+- Lösung: Ali: Er kommt an, während der Bus gerade abfährt.
+- Erklärung: Jule erzählt etwas, das vor ihrer Ankunft schon fertig war.
 - Link: [../?via=tutor#frueher](../?via=tutor#frueher)
+
+### Aufgabe formen-zuordnen
+
+- Aufgabe: Um sechs klingelte es. Welche Sätze erzählen, was beim Klingeln schon fertig war?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ich hatte den Tisch gedeckt. – „hatte gedeckt“: Vor dem Klingeln war der Tisch fertig.
+  - ✗ Ich deckte gerade den Tisch. – Das Präteritum mit „gerade“ läuft zur selben Zeit wie das Klingeln.
+  - ✓ Papa war schon gegangen. – „war gegangen“: Er war vor dem Klingeln weg.
+  - ✗ Mia ging in diesem Moment. – „in diesem Moment“: zur selben Zeit, nicht vorher.
+- Lösung: Ich hatte den Tisch gedeckt.; Papa war schon gegangen.
+- Erklärung: Was beim Klingeln schon fertig war, steht im Plusquamperfekt.
+- Link: [../?via=tutor#formen-zuordnen](../?via=tutor#formen-zuordnen)
 
 ### Aufgabe strahl-dann
 
@@ -116,69 +124,69 @@ Präteritum nimmt.
   - Nr. 1: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Die schnelle Tante hatte gelacht. Der Pfeil „dann“ zeigt auf diesen Satz: Die Tante lief auf das Sofa. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 2: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Vorher hatte der Elefant eine Schnecke gerufen. Der Pfeil „dann“ zeigt auf diesen Satz: Ein Elefant träumte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 3: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Du warst in den Keller gerannt. Der Pfeil „dann“ zeigt auf diesen Satz: Du tanztest. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
-  - Nr. 4: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Letzten Sommer erblühten die Bäume. Der Pfeil „dann“ zeigt auf diesen Satz: Die Rosen wuchsen. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 5: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Letzten Sommer rief eine Schwester ein junges Krokodil. Der Pfeil „dann“ zeigt auf diesen Satz: Die Schwester reparierte einen sauberen Stuhl. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 4: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da erblühten die Bäume. Der Pfeil „dann“ zeigt auf diesen Satz: Die Rosen wuchsen. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 5: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Gerade ruft eine Schwester ein junges Krokodil. Der Pfeil „dann“ zeigt auf diesen Satz: Die Schwester reparierte einen sauberen Stuhl. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 6: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Ihr wart in die Küche gelaufen. Der Pfeil „dann“ zeigt auf diesen Satz: Ihr streicheltet eine Giraffe. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 7: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Schon vorher waren wir in den Keller geflogen. Der Pfeil „dann“ zeigt auf diesen Satz: Wir hüpften auf den Stuhl. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
-  - Nr. 8: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Letzte Woche ist ein Opa in den Garten gekommen. Der Pfeil „dann“ zeigt auf diesen Satz: Ein Opa flog auf ein Sofa. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 8: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da kam ein Opa in den Garten. Der Pfeil „dann“ zeigt auf diesen Satz: Ein Opa flog auf ein Sofa. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 9: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Das Baby hatte eine Badewanne gebaut. Der Pfeil „dann“ zeigt auf diesen Satz: Ein Baby fing das Bild. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
-  - Nr. 10: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Ich holte die Tasse. Der Pfeil „dann“ zeigt auf diesen Satz: Ich schlief. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 11: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Letzte Woche sind die Affen in den Wald gesprungen. Der Pfeil „dann“ zeigt auf diesen Satz: Die Affen spielten. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 12: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Die Lehrerin ist auf einen Schrank gehüpft. Der Pfeil „dann“ zeigt auf diesen Satz: Die müde Lehrerin tanzte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 10: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da holte ich die Tasse. Der Pfeil „dann“ zeigt auf diesen Satz: Ich schlief. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 11: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da sprangen die Affen in den Wald. Der Pfeil „dann“ zeigt auf diesen Satz: Die Affen spielten. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 12: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da hüpfte die Lehrerin auf einen Schrank. Der Pfeil „dann“ zeigt auf diesen Satz: Die müde Lehrerin tanzte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 13: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Ein alter Baum war erblüht. Der Pfeil „dann“ zeigt auf diesen Satz: Der Baum fütterte den Hund. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
-  - Nr. 14: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Du kamst in den Zoo. Der Pfeil „dann“ zeigt auf diesen Satz: Du träumtest. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 14: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da kamst du in den Zoo. Der Pfeil „dann“ zeigt auf diesen Satz: Du träumtest. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 15: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Die Katze wartet. Der Pfeil „dann“ zeigt auf diesen Satz: Eine Rose erblühte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 16: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Vorher hattet ihr das Kissen gefangen. Der Pfeil „dann“ zeigt auf diesen Satz: Ihr lächeltet. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
-  - Nr. 17: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Die Lehrerinnen haben ein Pferd gesucht. Der Pfeil „dann“ zeigt auf diesen Satz: Die müden Lehrerinnen kauften einen Toaster. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 17: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da suchten die Lehrerinnen ein Pferd. Der Pfeil „dann“ zeigt auf diesen Satz: Die müden Lehrerinnen kauften einen Toaster. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 18: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Eine Lehrerin hatte gesungen. Der Pfeil „dann“ zeigt auf diesen Satz: Die Hunde verschwanden. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 19: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Eine Maus hatte ein Bett geputzt. Der Pfeil „dann“ zeigt auf diesen Satz: Die Maus flog auf die Badewanne. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 20: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Ihr wart auf das Regal gekommen. Der Pfeil „dann“ zeigt auf diesen Satz: Ihr fandet die Kuh. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
-  - Nr. 21: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Gestern ist der Kaktus gewachsen. Der Pfeil „dann“ zeigt auf diesen Satz: Ein Kaktus erblühte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 22: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Die Schuhe kauften die Banane. Der Pfeil „dann“ zeigt auf diesen Satz: Die Schwester fand eine Tasse. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 21: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da wuchs der Kaktus. Der Pfeil „dann“ zeigt auf diesen Satz: Ein Kaktus erblühte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 22: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da kauften die Schuhe die Banane. Der Pfeil „dann“ zeigt auf diesen Satz: Die Schwester fand eine Tasse. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 23: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Ein Kaktus war gewachsen. Der Pfeil „dann“ zeigt auf diesen Satz: Ein gelber Kaktus verwelkte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
-  - Nr. 24: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Letzte Woche schliefen die Omas. Der Pfeil „dann“ zeigt auf diesen Satz: Omas flogen in den Zoo. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 25: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Eine kurze Mütze aß eine Möhre. Der Pfeil „dann“ zeigt auf diesen Satz: Das Baby spielte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 24: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da schliefen die Omas. Der Pfeil „dann“ zeigt auf diesen Satz: Omas flogen in den Zoo. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 25: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Eine kurze Mütze isst eine Möhre. Der Pfeil „dann“ zeigt auf diesen Satz: Das Baby spielte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 26: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Vorher hatte ein Nachbar gespielt. Der Pfeil „dann“ zeigt auf diesen Satz: Der Nachbar spielte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 27: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Die Kakteen waren erblüht. Der Pfeil „dann“ zeigt auf diesen Satz: Die grünen Kakteen verwelkten. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 28: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Schon vorher hattest du eine Schnecke gefüttert. Der Pfeil „dann“ zeigt auf diesen Satz: Du putztest ein Fahrrad. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
-  - Nr. 29: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Letzte Woche sind die frechen Giraffen verschwunden. Der Pfeil „dann“ zeigt auf diesen Satz: Die Giraffen sahen eine Rose. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 30: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Eine Blume ist gewachsen. Der Pfeil „dann“ zeigt auf diesen Satz: Eine Blume verwelkte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 31: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Gestern ist die Oma auf den Stuhl gerannt. Der Pfeil „dann“ zeigt auf diesen Satz: Eine Oma warf den Hut. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 29: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da verschwanden die frechen Giraffen. Der Pfeil „dann“ zeigt auf diesen Satz: Die Giraffen sahen eine Rose. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 30: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da wuchs eine Blume. Der Pfeil „dann“ zeigt auf diesen Satz: Eine Blume verwelkte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 31: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da rannte die Oma auf den Stuhl. Der Pfeil „dann“ zeigt auf diesen Satz: Eine Oma warf den Hut. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 32: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Gerade schmelzen die Schneemänner. Der Pfeil „dann“ zeigt auf diesen Satz: Die Schneemänner schmolzen. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 33: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Vorher hatte ich den Kaktus gegossen. Der Pfeil „dann“ zeigt auf diesen Satz: Ich streichelte einen Frosch. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 34: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Gerade erschrickt der laute Löwe. Der Pfeil „dann“ zeigt auf diesen Satz: Eine Ziege fing ein Kissen. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: jetzt
   - Nr. 35: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Vorher hatte ein Bruder den Hamster gemalt. Der Pfeil „dann“ zeigt auf diesen Satz: Der Bruder kochte eine Tomate. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 36: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Vorher war eine Schwester auf einen Stuhl gelaufen. Der Pfeil „dann“ zeigt auf diesen Satz: Die Schwester reparierte einen sauberen Stuhl. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
-  - Nr. 37: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Gestern sah ein Löwe den Hamster. Der Pfeil „dann“ zeigt auf diesen Satz: Der leise Löwe erwachte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 38: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Die Freundinnen haben den Kaktus gesehen. Der Pfeil „dann“ zeigt auf diesen Satz: Ihr füttertet den jungen Affen. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 37: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Jetzt sieht ein Löwe den Hamster. Der Pfeil „dann“ zeigt auf diesen Satz: Der leise Löwe erwachte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: jetzt
+  - Nr. 38: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da sahen die Freundinnen den Kaktus. Der Pfeil „dann“ zeigt auf diesen Satz: Ihr füttertet den jungen Affen. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 39: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Die Lehrerinnen hatten getanzt. Der Pfeil „dann“ zeigt auf diesen Satz: Die Brüder schrieben den Brief. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 40: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Der Nachbar lacht. Der Pfeil „dann“ zeigt auf diesen Satz: Ein lauter Nachbar las ein Buch. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: jetzt
-  - Nr. 41: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Letzten Sommer seid ihr auf die Badewanne gekommen. Der Pfeil „dann“ zeigt auf diesen Satz: Ihr lieft auf das Regal. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 41: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da kamt ihr auf die Badewanne. Der Pfeil „dann“ zeigt auf diesen Satz: Ihr lieft auf das Regal. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 42: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Vorher hatte eine Nachbarin getanzt. Der Pfeil „dann“ zeigt auf diesen Satz: Eine Nachbarin fing den Rucksack. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
-  - Nr. 43: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Gestern wuchs ein kleiner Baum. Der Pfeil „dann“ zeigt auf diesen Satz: Ein kleiner Baum erblühte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 43: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da wuchs ein kleiner Baum. Der Pfeil „dann“ zeigt auf diesen Satz: Ein kleiner Baum erblühte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 44: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Eine Tante hatte geschlafen. Der Pfeil „dann“ zeigt auf diesen Satz: Die Tante malte den Kühlschrank. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 45: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Der grüne Toaster war zerbrochen. Der Pfeil „dann“ zeigt auf diesen Satz: Ein Toaster zerbrach. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
-  - Nr. 46: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Vorgestern rollte eine Mütze in den Park. Der Pfeil „dann“ zeigt auf diesen Satz: Die Mütze rollte auf die Badewanne. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 47: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Letzten Sommer sind Hamster auf den Tisch gegangen. Der Pfeil „dann“ zeigt auf diesen Satz: Die Hamster hüpften auf einen Tisch. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 46: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da rollte eine Mütze in den Park. Der Pfeil „dann“ zeigt auf diesen Satz: Die Mütze rollte auf die Badewanne. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 47: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Schon vorher waren Hamster auf den Tisch gegangen. Der Pfeil „dann“ zeigt auf diesen Satz: Die Hamster hüpften auf einen Tisch. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 48: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Schon vorher war eine Rose erblüht. Der Pfeil „dann“ zeigt auf diesen Satz: Die Rose verwelkte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 49: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Ich hatte einen Rucksack gesucht. Der Pfeil „dann“ zeigt auf diesen Satz: Ich kletterte in einen Zoo. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 50: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Das Fahrrad war auf das Bett gerollt. Der Pfeil „dann“ zeigt auf diesen Satz: Das Fahrrad wartete. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
-  - Nr. 51: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Ein Igel erschrak. Der Pfeil „dann“ zeigt auf diesen Satz: Ein lauter Lehrer wartete. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 51: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da erschrak ein Igel. Der Pfeil „dann“ zeigt auf diesen Satz: Ein lauter Lehrer wartete. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 52: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Gerade baut ein Lehrer den Kühlschrank. Der Pfeil „dann“ zeigt auf diesen Satz: Der Lehrer aß eine Suppe. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: jetzt
-  - Nr. 53: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Letzte Woche verschwand der blaue Regenschirm. Der Pfeil „dann“ zeigt auf diesen Satz: Wir schliefen. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 53: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da verschwand der blaue Regenschirm. Der Pfeil „dann“ zeigt auf diesen Satz: Wir schliefen. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 54: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Du hattest gesungen. Der Pfeil „dann“ zeigt auf diesen Satz: Du gossest den Kaktus. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 55: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Schon vorher war eine Ziege auf ein Sofa gelaufen. Der Pfeil „dann“ zeigt auf diesen Satz: Die Ziege flog auf das Bett. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 56: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Ihr wart auf ein Sofa gerannt. Der Pfeil „dann“ zeigt auf diesen Satz: Ihr gosst die Blume. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 57: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Gerade kaufen Mädchen einen Rucksack. Der Pfeil „dann“ zeigt auf diesen Satz: Der Esel kam in eine Schule. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: jetzt
-  - Nr. 58: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Letzte Woche sangen freche Freunde. Der Pfeil „dann“ zeigt auf diesen Satz: Die Freunde flogen auf den Tisch. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 58: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da sangen freche Freunde. Der Pfeil „dann“ zeigt auf diesen Satz: Die Freunde flogen auf den Tisch. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 59: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Ich hatte gelächelt. Der Pfeil „dann“ zeigt auf diesen Satz: Ich lief auf den Tisch. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 60: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Die Oma hatte gelacht. Der Pfeil „dann“ zeigt auf diesen Satz: Eine Oma tanzte. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 61: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Die Nachbarin hatte gesungen. Der Pfeil „dann“ zeigt auf diesen Satz: Die Nachbarin lief auf das Regal. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 62: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Eine Katze war in den Garten geflogen. Der Pfeil „dann“ zeigt auf diesen Satz: Eine Katze aß eine Tomate. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 63: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Fahrräder waren auf ein Bett gekommen. Der Pfeil „dann“ zeigt auf diesen Satz: Ich warf den Hut. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
   - Nr. 64: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Vorher war das süße Brot verschwunden. Der Pfeil „dann“ zeigt auf diesen Satz: Das leckere Brot verschwand. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
-  - Nr. 65: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Letzte Woche ist die Lampe in den Zoo gerollt. Der Pfeil „dann“ zeigt auf diesen Satz: Die Schwestern streichelten die Kuh. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
-  - Nr. 66: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Affen hüpften in einen Wald. Der Pfeil „dann“ zeigt auf diesen Satz: Die Bälle zerbrachen. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 65: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da rollte die Lampe in den Zoo. Der Pfeil „dann“ zeigt auf diesen Satz: Die Schwestern streichelten die Kuh. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
+  - Nr. 66: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Da hüpften Affen in einen Wald. Der Pfeil „dann“ zeigt auf diesen Satz: Die Bälle zerbrachen. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Jetzt
   - Nr. 67: Wo liegt der untere Satz auf dem Strahl? Der Pfeil „dann“ zeigt auf den oberen Satz. Eine Banane war in ein Zimmer gefallen. Der Pfeil „dann“ zeigt auf diesen Satz: Ein Kind warf eine Lampe. Plätze: vor dem Dann (vorbei) · vor dem Jetzt · jetzt → Lösung: vor dem Dann (vorbei)
 
 ### Aufgabe plusquam-tippen
@@ -259,19 +267,3 @@ Präteritum nimmt.
   - Nr. 65: Der Platz ist markiert. Schreib die passende Form von „rollen“ in die Lücke. Schon vorher ___ die Lampe in den Zoo ___. Der Pfeil „dann“ zeigt auf diesen Satz: Die Schwestern streichelten die Kuh. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: war gerollt
   - Nr. 66: Der Platz ist markiert. Schreib die passende Form von „hüpfen“ in die Lücke. Vorher ___ Affen in einen Wald ___. Der Pfeil „dann“ zeigt auf diesen Satz: Die Bälle zerbrachen. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: waren gehüpft
   - Nr. 67: Der Platz ist markiert. Schreib die passende Form von „fallen“ in die Lücke. Vorher ___ eine Banane in ein Zimmer ___. Der Pfeil „dann“ zeigt auf diesen Satz: Ein Kind warf eine Lampe. Der Platz ist markiert: vor dem Dann (vorbei) → Lösung: war gefallen
-
-### Aufgabe formen-zuordnen
-
-- Aufgabe: Welche Zeitform ist das?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: sie war gerannt – Plusquamperfekt; sie ist gerannt – Perfekt; sie rannte – Präteritum
-- Erklärung: „war“ (Präteritum von sein) und Partizip II: Plusquamperfekt. „ist“ und Partizip II: Perfekt.
-- Link: [../?via=tutor#formen-zuordnen](../?via=tutor#formen-zuordnen)
-
-### Aufgabe plusquam-platz
-
-- Aufgabe: Stimmt das? Ein Satz im Plusquamperfekt liegt auf dem Strahl am selben Platz wie ein Satz im Präteritum.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Das Plusquamperfekt liegt vor dem Pfeil „dann“, also noch weiter links als das Präteritum.
-- Link: [../?via=tutor#plusquam-platz](../?via=tutor#plusquam-platz)
