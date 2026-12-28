@@ -22,6 +22,9 @@ Vorschläge, noch nicht bestätigt:
 - V-2 Sechs Etappen (siehe Notes). Gebaut wird zuerst ein Stück durch alle Schichten, dann Etappe für Etappe.
 - V-3 Zwei Spielweisen je Stück: „Warten“ (die App wartet auf den richtigen Ton) und „Im Takt“ (Metronom, Tempo wählbar).
 - V-4 Aussehen: ruhig und erwachsen, ohne Figuren und Punktejagd, damit es Kindern und Erwachsenen passt.
+- V-6 `pianobuddy` ersetzen, nicht darauf aufbauen. Seine Idee lebt als Modus „Bunt“ weiter (siehe Notes). `pianobuddy`
+  bleibt online, bis der Modus alles kann, was Kinder dort heute tun.
+- V-7 Farbe ist eine Hilfe, die sich abschalten lässt: im Modus „Bunt“ immer an, im Kurs blendet sie sich schrittweise aus.
 - V-5 Sprache: erst Deutsch; die Texte liegen in Nachrichtendateien, Englisch kann folgen.
 
 ## Notes
@@ -38,11 +41,21 @@ Vorschläge, noch nicht bestätigt:
 ### Abgrenzung
 - Keine App im Katalog lehrt das Klavierspielen. „Musik erleben“, „Intervall-Garten“ und zwei Apps zur Notenlehre behandeln
   Hören, Noten, Rhythmus und Intervalle.
-- `mrsimpson/pianobuddy` (MIT, Vue) zeigt Noten aus MusicXML farbig an und spielt sie vor. Es hat weder MIDI noch Mikrofon,
-  prüft also nicht, was jemand spielt, und hat keinen Lernweg. Die neue App ergänzt es. Als Vorlage taugen der Import von
-  MusicXML und die Kinderlieder; Rechte an deren Sätzen vor der Übernahme prüfen.
 - Aus `lernapps/musik` (MIT-Lizenz) lassen sich Klavierklang, Notenzeile, Klaviatur, Tonhöhenerkennung
   und die Tonfreigabe auf dem iPhone als Vorlage nutzen.
+
+### Bestandsaufnahme `mrsimpson/pianobuddy` (geprüft 2026-12-28)
+- Ziel damals: bunter, einfacher Einstieg für kleine Kinder. Didaktik fehlt (Angabe der Person, die den Auftrag gab).
+- Zustand: MIT, Vue 3, rund 7100 Zeilen in `src` mit Tests. Typprüfung und Build laufen; 129 Tests grün, 34 übersprungen.
+- Gut: farbige Noten im Klaviersystem (OpenSheetMusicDisplay), farbige Balken nach Tonlänge, Import von MusicXML, Druck.
+- Es fehlt die Grundlage für den Kurs: Noten sind je System eine einfache Liste ohne Startzeit. Akkorde klingen nacheinander,
+  Haltebögen und gleichzeitige Stimmen gehen verloren, abgespielt wird nur ein System. Keine Eingabe über MIDI oder Mikrofon.
+- Fehler: Die Tondauer rechnet fest mit 4 Einheiten je Viertel (`src/utils/durationUtils.ts`). Dateien mit 1 oder 2
+  Einheiten spielen vier- oder zweimal zu schnell. Punktierung fehlt in der Balkenlänge.
+- Eigenes Gerüst mit Dexie statt `@lernapps/app-templates`; der Umbau berührt fast jede Schicht.
+- Übernehmen: Farbzuordnung, Balkenansicht, Druck, Entpacken von MXL; als Vorlage, nicht als Kopie.
+- Rechte: „Alle meine Entchen“ nennt einen Arrangeur, eine Rechteinhaberin und MuseScore als Quelle, „Alle Jahre wieder“ MuseScore.
+  Eine Lizenz steht nicht dabei. Nicht übernehmen, eigene Sätze schreiben.
 
 ### Lernweg (Vorschlag)
 1. Ankommen: Sitz und Handhaltung, Fingerzahlen, das C finden, erste Töne nach Gehör.
@@ -75,7 +88,7 @@ Dieser Plan liegt vorläufig hier. Sobald das neue Repo steht, zieht er dorthin 
 
 ## Ideation
 ### Tasks
-- [ ] Vorschläge V-1 bis V-5 und den Lernweg bestätigen lassen
+- [ ] Vorschläge V-1 bis V-7 und den Lernweg bestätigen lassen
 - [ ] Anzeigenamen der App festlegen (Vorschlag: „Zwei Hände“)
 
 ### Completed
@@ -83,6 +96,7 @@ Dieser Plan liegt vorläufig hier. Sobald das neue Repo steht, zieht er dorthin 
 - [x] Zielgruppe, Eingabe, Lernziel und Ort erfragt
 - [x] Katalog, Lernlandkarte, Plattformregeln und Archetypen geprüft
 - [x] Namen des Repos festgelegt: `mrsimpson/Piano`
+- [x] `pianobuddy` geprüft: ersetzen, Idee als Modus behalten (V-6)
 - [x] Lernweg, Umfang und Grenzen entworfen
 
 ## Architecture
