@@ -13,7 +13,7 @@ Von der Person, die den Auftrag gab, entschieden (2026-12-28):
 - KD-1 Zielgruppe: alle, die noch nicht Klavier spielen, Kinder und Erwachsene.
 - KD-2 Eingabe: Tasten auf dem Bildschirm, E-Piano per MIDI, echtes Klavier per Mikrofon.
 - KD-3 Ziel der ersten Version: beidhändig spielen.
-- KD-4 Eigenes Repo unter `mrsimpson`, nicht unter `lernapps`. Der Katalog bekommt später nur einen Eintrag, wie bei
+- KD-4 Eigenes Repo `mrsimpson/Piano`, nicht unter `lernapps`. Der Katalog bekommt später nur einen Eintrag, wie bei
   „Intervall-Garten“ (`mrsimpson/intervalle-wiese`).
 
 Vorschläge, noch nicht bestätigt:
@@ -38,6 +38,9 @@ Vorschläge, noch nicht bestätigt:
 ### Abgrenzung
 - Keine App im Katalog lehrt das Klavierspielen. „Musik erleben“, „Intervall-Garten“ und zwei Apps zur Notenlehre behandeln
   Hören, Noten, Rhythmus und Intervalle.
+- `mrsimpson/pianobuddy` (MIT, Vue) zeigt Noten aus MusicXML farbig an und spielt sie vor. Es hat weder MIDI noch Mikrofon,
+  prüft also nicht, was jemand spielt, und hat keinen Lernweg. Die neue App ergänzt es. Als Vorlage taugen der Import von
+  MusicXML und die Kinderlieder; Rechte an deren Sätzen vor der Übernahme prüfen.
 - Aus `lernapps/musik` (MIT-Lizenz) lassen sich Klavierklang, Notenzeile, Klaviatur, Tonhöhenerkennung
   und die Tonfreigabe auf dem iPhone als Vorlage nutzen.
 
@@ -73,12 +76,13 @@ Dieser Plan liegt vorläufig hier. Sobald das neue Repo steht, zieht er dorthin 
 ## Ideation
 ### Tasks
 - [ ] Vorschläge V-1 bis V-5 und den Lernweg bestätigen lassen
-- [ ] Namen der App und des Repos festlegen
+- [ ] Anzeigenamen der App festlegen (Vorschlag: „Zwei Hände“)
 
 ### Completed
 - [x] Created development plan file
 - [x] Zielgruppe, Eingabe, Lernziel und Ort erfragt
 - [x] Katalog, Lernlandkarte, Plattformregeln und Archetypen geprüft
+- [x] Namen des Repos festgelegt: `mrsimpson/Piano`
 - [x] Lernweg, Umfang und Grenzen entworfen
 
 ## Architecture
@@ -97,7 +101,7 @@ Dieser Plan liegt vorläufig hier. Sobald das neue Repo steht, zieht er dorthin 
 ### Entrance Criteria
 - [ ] Eingabe, Taktmessung und Lernstand sind entworfen, mit Begründung der Entscheidungen
 - [ ] Ein Versuch zeigt, was das Mikrofon beim beidhändigen Spiel leistet
-- [ ] Repo `mrsimpson/<name>` existiert, der Plan ist dorthin umgezogen
+- [ ] Repo `mrsimpson/Piano` existiert, der Plan ist dorthin umgezogen
 
 ### Tasks
 - [ ] *To be added when this phase becomes active*
