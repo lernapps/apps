@@ -35,7 +35,9 @@ Treffende Verben machen eine Erzählung anschaulich. Ein Wortfeld sind Wörter m
 
 ### Spannungsmittel
 
-Fünf Spannungsmittel: Andeutung (etwas wird nur halb verraten), Verzögerung (die Auflösung wird hinausgeschoben), Gedanken und Gefühle, Geräusche, kurze Sätze.
+Spannung heißt, dass eine Frage offenbleibt. Andeutung wirft die Frage früh auf, Verzögerung schiebt die Antwort kurz
+vor dem Höhepunkt hinaus. Werkzeuge dafür sind Gedanken und Gefühle, Geräusche und kurze Sätze; alle zusammen heißen
+Spannungsmittel.
 
 ### Den Höhepunkt dehnen
 

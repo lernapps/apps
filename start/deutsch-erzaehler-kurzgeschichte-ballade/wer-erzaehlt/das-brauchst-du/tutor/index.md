@@ -43,9 +43,13 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Was erfunden ist und was berichtet wird.
 
-Kannst du das schon? Ich kann unterscheiden, ob ein Text fiktional ist oder über die Wirklichkeit berichtet. Fiktional heißt: erfunden.
+In diesem Kapitel stellst du bei jeder Geschichte eine Frage: **Wer redet hier eigentlich mit mir?** Die Antwort
+brauchst du, sobald du mit anderen über ein Buch sprichst. Sonst hältst du leicht für das Leben eines Menschen, was
+nur eine erfundene Figur erzählt. Dafür frischst du hier eines auf.
 
-- **Fiktional** ist ein Text, dessen Welt erfunden ist, zum Beispiel ein Märchen oder ein Roman.
-- **Nicht fiktional** ist ein Text, der über unsere Welt Auskunft geben will, zum Beispiel ein Bericht.
+Kannst du das schon? Ich kann unterscheiden, ob ein Text fiktional ist oder über die Wirklichkeit berichtet.
+Fiktional heißt: erfunden.
 
-Auch eine erfundene Geschichte kann ganz alltäglich sein. Und sie kann echte Orte nennen.
+Ein **fiktionaler** Text erfindet seine Welt, zum Beispiel ein Märchen oder ein Roman. Ein **nicht fiktionaler**
+Text will über unsere Welt Auskunft geben, zum Beispiel ein Bericht. Auch eine erfundene Geschichte kann ganz
+alltäglich sein und echte Orte nennen.

@@ -43,9 +43,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Erkennen, ob ein Text erzählt, beschreibt, informiert, anleitet oder überzeugen will.
 
-### Ein Zettel und eine Geschichte
+Du kannst jetzt erkennen, ob ein Text von der Wirklichkeit berichtet. Zwei Texte über dieselbe Sache können aber ganz
+Verschiedenes von dir wollen. Liegt ein Zettel auf dem Küchentisch, musst du wissen: Sollst du nur Bescheid wissen oder etwas tun?
+Wer das erkennt, reagiert richtig und kann selbst so schreiben, dass andere verstehen, was er will.
 
-Ich kann sagen, was ein Text von mir will.
+### Ein Zettel und eine Geschichte
 
 **Zettel am Kühlschrank:** „Nimm die Butter heraus. Lass sie eine Stunde liegen. Rühre dann den Zucker unter.“
 
@@ -53,20 +55,22 @@ Ich kann sagen, was ein Text von mir will.
 
 - Aufgabe `will-zettel` (unten)
 
-### Fünf Absichten
+### Was der Zettel von dir will
 
-Frage: **Was will der Text von mir?**
+Der Zettel fängt jeden Satz mit einer Aufforderung an: „Nimm …“, „Lass …“, „Rühre …“. Er zeigt dir Schritt für
+Schritt, wie etwas geht: Er **leitet an**. In der Geschichte kommt auch etwas nacheinander vor, aber dort erlebt
+Finn etwas, und du sollst nur mit ihm mitfiebern: Der Text **erzählt**.
 
-- **erzählen:** Du sollst mit jemandem mitfiebern. Eine Figur erlebt etwas nacheinander.
-- **beschreiben:** Du sollst etwas vor dir sehen. Farbe, Form und Größe eines bestimmten Dings oder Tiers, keine Ereignisse.
-- **informieren:** Du sollst etwas wissen. Aussagen, die man nachprüfen kann.
-- **anleiten:** Du sollst etwas tun. „Nimm …“, „Zuerst …, dann …“.
-- **überzeugen:** Du sollst etwas glauben oder mitmachen. Eine Meinung mit „weil“ oder „unbedingt“, oder eine Einladung mit Lob („spannend!“), auch wenn sie mit „Komm!“ beginnt.
+Ein Text kann noch anderes wollen. „Unser Hund Balu hat ein braunes Fell und ein weißes Ohr“ **beschreibt**: Er
+sagt, wie ein bestimmtes Tier, Ding oder ein Mensch aussieht, sodass du es erkennen würdest. „Die Turnhalle ist ab
+Montag geschlossen“ **informiert**: Du sollst eine Tatsache wissen. Wer beschreibt, teilt natürlich auch etwas mit,
+aber er malt ein Bild von etwas Bestimmtem. „Komm zur Lesenacht, sie ist spannend!“ will dich **überzeugen**: Du
+sollst Lust bekommen mitzumachen oder etwas glauben, und der Text gibt dir dafür einen Grund oder lobt die Sache.
 
-**Merke: Merke**
+Viele Texte wollen mehreres. Dann fragst du nach der Hauptabsicht.
 
-Beschreiben malt aus, wie etwas aussieht („Unser Hund Balu hat ein braunes Fell.“). Informieren teilt mit, was man wissen soll („Die Turnhalle ist ab Montag geschlossen.“). Erzählen und Anleiten haben beide Schritte. Frage deshalb: „Soll **ich** etwas tun, oder **erlebt eine Figur**
-etwas?“
+**Merke: Frag, was der Text bei dir erreichen will: dass du mitfieberst, etwas vor dir siehst, etwas weißt, etwas
+Schritt für Schritt tust oder etwas glaubst und mitmachen möchtest.**
 
 ### Übung
 
@@ -152,8 +156,7 @@ etwas?“
   - Nr. 51: Was will jeder Text? erzählt · beschreibt · informiert · leitet an · will überzeugen - Der Mond umkreist die Erde etwa einmal im Monat. - Zuerst legst du die Socke in den Kühlschrank. Dann wartest du drei Minuten. - Komm in die Lesenacht! Sie ist spannend, und du darfst im Schlafsack lesen. - Der Hund hat ein struppiges braunes Fell, kurze Beine und ein schwarzes Ohr. - Als Tom die Tür öffnete, sprang ihm ein Frosch entgegen. → Lösung: - Der Mond umkreist die Erde etwa einmal im Monat. → informiert - Zuerst legst du die Socke in den Kühlschrank. Dann wartest du drei Minuten. → leitet an - Komm in die Lesenacht! Sie ist spannend, und du darfst im Schlafsack lesen. → will überzeugen - Der Hund hat ein struppiges braunes Fell, kurze Beine und ein schwarzes Ohr. → beschreibt - Als Tom die Tür öffnete, sprang ihm ein Frosch entgegen. → erzählt
   - Nr. 52: Was will jeder Text? erzählt · beschreibt · informiert · leitet an · will überzeugen - Nimm ein Geschirrtuch und lege es auf den Tisch. Falte dann die linke Seite nach rechts. - Zuerst rollte der Ball weg, dann lief Ben ihm hinterher. - Der Mond umkreist die Erde etwa einmal im Monat. - Der Rucksack ist silbern. Er hat zwei weiße Streifen. - Komm in die Lesenacht! Sie ist spannend, und du darfst im Schlafsack lesen. → Lösung: - Nimm ein Geschirrtuch und lege es auf den Tisch. Falte dann die linke Seite nach rechts. → leitet an - Zuerst rollte der Ball weg, dann lief Ben ihm hinterher. → erzählt - Der Mond umkreist die Erde etwa einmal im Monat. → informiert - Der Rucksack ist silbern. Er hat zwei weiße Streifen. → beschreibt - Komm in die Lesenacht! Sie ist spannend, und du darfst im Schlafsack lesen. → will überzeugen
   - Nr. 53: Was will jeder Text? erzählt · beschreibt · informiert · leitet an · will überzeugen - Falte das Blatt in der Mitte. Knicke dann die oberen Ecken nach innen. - Eichhörnchen verstecken im Herbst Vorräte für den Winter. - Die Tasche ist dunkelblau, hat zwei Außenfächer und einen gelben Reißverschluss. - Ich finde, wir sollten mehr vorlesen, weil das gute Laune macht. - Zuerst rollte der Ball weg, dann lief Ben ihm hinterher. → Lösung: - Falte das Blatt in der Mitte. Knicke dann die oberen Ecken nach innen. → leitet an - Eichhörnchen verstecken im Herbst Vorräte für den Winter. → informiert - Die Tasche ist dunkelblau, hat zwei Außenfächer und einen gelben Reißverschluss. → beschreibt - Ich finde, wir sollten mehr vorlesen, weil das gute Laune macht. → will überzeugen - Zuerst rollte der Ball weg, dann lief Ben ihm hinterher. → erzählt
-  - Nr. 54: Was will jeder Text? erzählt · beschreibt · informiert · leitet an · will überzeugen - Zuerst legst du die Socke in den Kühlschrank. Dann wartest du drei Minuten. - Ich finde, wir sollten im Freien lernen, weil das allen Spaß macht. - Zuerst rollte der Ball weg, dann lief Ben ihm hinterher. - Eichhörnchen verstecken im Herbst Vorräte für den Winter. - Das Fahrrad ist silbern, hat einen großen Korb und eine kleine Klingel. → Lösung: - Zuerst legst du die Socke in den Kühlschrank. Dann wartest du drei Minuten. → leitet an - Ich finde, wir sollten im Freien lernen, weil das allen Spaß macht. → will überzeugen - Zuerst rollte der Ball weg, dann lief Ben ihm hinterher. → erzählt - Eichhörnchen verstecken im Herbst Vorräte für den Winter. → informiert - Das Fahrrad ist silbern, hat einen großen Korb und eine kleine Klingel. → beschreibt
-- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 53 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe brief-absicht
 
@@ -172,21 +175,21 @@ etwas?“
 - Aufgabe: „Komm mit ins Museum! Dort kannst du echte Dinosaurierknochen sehen, und das ist wirklich spannend.“ Was will der Text vor allem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er will, dass du etwas vor dir siehst. – Die Knochen werden nur genannt, nicht in Farbe und Form beschrieben.
-  - ✗ Er will, dass du etwas weißt. – Du erfährst zwar, was es dort gibt. Aber dafür bräuchte der Satz nicht „Komm mit!“.
-  - ✓ Er will dich dazu bringen mitzukommen. – „Komm mit!“ und „wirklich spannend“ sollen dich überzeugen.
-- Lösung: Er will dich dazu bringen mitzukommen.
+  - ✗ Er will, dass du den Weg dorthin findest. – Der Text sagt nicht, wie man Schritt für Schritt hinkommt.
+  - ✗ Er will, dass du die Knochen kennst. – Du erfährst zwar, was es dort gibt. Aber dafür bräuchte es kein „Komm mit!“.
+  - ✓ Er will, dass du mitkommen möchtest. – „Komm mit!“ und „wirklich spannend“ sollen dir Lust machen.
+- Lösung: Er will, dass du mitkommen möchtest.
 - Erklärung: Ein Text kann Nebenabsichten haben. Gefragt ist, was er vor allem erreichen will.
 - Link: [../?via=tutor#zwei-absichten](../?via=tutor#zwei-absichten)
 
 ### Aufgabe andere-absicht
 
-- Aufgabe: Schreibe zum selben Ding, zum Beispiel zu einem Fahrrad, zwei kurze Texte mit verschiedenen Absichten. Schreibe über jeden Text, was er will.
+- Aufgabe: Am Samstag ist Schulflohmarkt. Aylin will, dass viele kommen, und zeigt dir ihre drei Zettel (ausgedacht): 1. „Der Flohmarkt beginnt am Samstag um 10 Uhr auf dem Schulhof.“ 2. „Stell deinen Tisch an die Wand. Klebe an jedes Teil ein Preisschild.“ 3. „Das Fahrrad ist grün und hat vorne einen Korb aus Draht.“ Sie fragt: „Reicht das, damit viele kommen?“ Antworte ihr: Was will jeder Zettel? Schreibe ihr dann den Zettel, der noch fehlt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die beiden Texte haben verschiedene Absichten. Quelle: [/text/absicht/#erklaerung](../../../text/absicht/#erklaerung)
-  - P2 (Inhalt) Zu jeder Absicht passt mindestens ein erkennbares Zeichen aus der Liste. Quelle: [/text/absicht/#erklaerung](../../../text/absicht/#erklaerung)
-  - P3 (Form) Die Sätze sind vollständig.
-- Musterantwort: Zum Beispiel: - **Beschreiben:** Das Rad ist rot, hat breite Reifen und eine silberne Klingel. - **Überzeugen:** Fahrt mehr mit dem Rad, denn das ist gesund und macht Spaß!
+  - P1 (Inhalt) Zettel 1 informiert, wann und wo der Flohmarkt ist. Zettel 2 leitet Leute an, die schon verkaufen. Quelle: [/text/absicht/#erklaerung](../../../text/absicht/#erklaerung)
+  - P2 (Inhalt) Zettel 3 beschreibt nur das Fahrrad. Keiner der drei will jemanden zum Kommen überreden. Quelle: [/text/absicht/#erklaerung](../../../text/absicht/#erklaerung)
+  - P3 (Inhalt) Meine Einladung nennt Samstag, 10 Uhr, den Schulhof und einen Grund zu kommen. Quelle: [/text/absicht/#erklaerung](../../../text/absicht/#erklaerung)
+- Musterantwort: Zum Beispiel: „Zettel 1 informiert, Zettel 2 leitet an, Zettel 3 beschreibt. Keiner will jemanden überzeugen zu kommen. Dir fehlt eine Einladung: ‚Komm am Samstag um 10 Uhr auf den Schulhof! Beim Flohmarkt findest du Bücher, Spiele und vielleicht dein nächstes Fahrrad, und alles kostet weniger als neu.‘“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#andere-absicht](../?via=tutor#andere-absicht)

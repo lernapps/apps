@@ -1,6 +1,7 @@
 # Die Sprechsituation
 
-Sprechsituation: Wer spricht, zu wem, wo und wann, in welcher Lage und Stimmung; mit Versen belegen.
+Sprechsituation: Wer spricht, zu wem, wo und wann, in welcher Lage und Stimmung. Belegt wird mit Versen. Was im Gedicht
+nicht steht, bleibt offen; Deutungen dürfen vermuten, müssen sich aber auf den Text stützen.
 
 ## Gehört nicht dazu
 

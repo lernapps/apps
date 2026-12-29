@@ -43,34 +43,41 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein Argument aus These, Begründung und Beispiel oder Beleg bauen, und Beispiel und Beleg unterscheiden.
 
-### Was überzeugt mehr?
+Eine Meinung sagen und begründen, das kennst du von der Stellungnahme. Was aber, wenn die Person, die entscheidet,
+antwortet: „Ist das nicht nur bei dir so?“ Ob in der Schülervertretung oder zu Hause beim Verhandeln: Dann brauchst du
+mehr als dein eigenes Erlebnis.
+
+### Zwei Nachrichten an die Schulleiterin
+
+**Beispiel: Zweimal dieselbe Bitte (ausgedacht)**
+
+**Lara:** „Die Bücherei soll länger offen sein, weil viele zu Hause nicht in Ruhe lernen können. Gestern war
+es bei uns so laut, dass ich auf der Treppe saß.“
+
+**Ben:** „Die Bücherei soll länger offen sein, weil viele zu Hause nicht in Ruhe lernen können. Bei einer
+Befragung sagten 120 von 400 Kindern, dass es zu Hause oft laut ist.“
+
+Lara bekommt als Antwort: „Ist das nicht nur bei euch so?“
 
 - Aufgabe `be-raten` (unten)
 
-### Beispiel und Beleg
+### Womit du eine Begründung stützt
 
-- **These**: Deine Meinung in einem Satz. Sie antwortet auf: Was meine ich?
+Vorne steht bei beiden die **These**, also die Meinung: Die Bücherei soll länger offen sein. Nach dem „weil“
+folgt die **Begründung**, der Grund dafür. Sie gilt allgemein, erzählt also keinen Fall und nennt keine Quelle. Ob dieser Grund stimmt, muss sich noch zeigen, und hier trennen sich
+die beiden.
 
-- **Begründung**: Der Grund für die These. Sie antwortet auf: Warum?
-
-Ein Argument hat drei Teile: die **These** (deine Meinung: Was meine ich?), die **Begründung** (Warum?) und
-ein **Beispiel** oder einen **Beleg**, an dem man sieht, dass die Begründung stimmt. Die Begründung gilt
-allgemein: Sie erzählt keinen Fall und nennt keine Quelle.
-
-Zwei Wege, die Begründung „In der Pause reichen die Sitzplätze nicht“ zu stützen:
-- Art | So klingt sie
-- **Beispiel**: erzählt einen einzelnen Fall | Gestern fand Mia keinen Platz und setzte sich auf den Boden.
-- **Beleg**: sagt, woher man es weiß | Der Hausmeister hat nachgezählt: Auf dem Hof gibt es 40 Sitzplätze für 600 Kinder.
+Lara erzählt, was ihr einmal passiert ist. Das ist ein **Beispiel**: Man kann es sich gut vorstellen, aber es
+zeigt nur einen Fall. Ben sagt, woher er es weiß, nämlich aus einer Befragung. Das ist ein **Beleg**. Er stützt
+meist stärker, weil er für viele gilt und man ihn nachprüfen kann.
 
 - **Beleg**: Eine Angabe, die sagt, woher man etwas weiß: eine Zählung oder Befragung, ein Schriftstück oder eine Fachperson, also jemand, der sich damit auskennt.
 
-Ein Beleg stützt meist **stärker** als ein Beispiel, weil er für mehr als einen Fall gilt und man ihn
-nachprüfen kann. Passt er aber nicht zur Begründung, nützt er nichts.
+Eine Zahl allein macht noch keinen Beleg: „Ich habe zehn Minuten angestanden“ bleibt ein einzelner Fall. Und
+auch ein Beleg hilft nur, wenn er genau zu der Begründung passt, neben der er steht. These, Begründung und
+Beispiel oder Beleg zusammen sind ein **Argument**.
 
-**Merke: Typischer Fehler**
-
-Eine Zahl macht aus einem Fall noch keinen Beleg. „Ich habe zehn Minuten angestanden“ erzählt, was **einer
-Person einmal** passiert ist. Das ist ein Beispiel.
+**Merke: Frag beim letzten Satz: Zeigt er einen Fall, oder sagt er, woher man weiß, dass es allgemein so ist?**
 
 ### Übungen
 
@@ -82,18 +89,20 @@ Person einmal** passiert ist. Das ist ein Beispiel.
 
 - Aufgabe `be-stecken` (unten)
 
+### Frau Kramer fragt nach
+
 - Aufgabe `be-eigener-beleg` (unten)
 
 ### Aufgabe be-raten
 
-- Aufgabe: Die Schülervertretung hat 400 Kinder befragt. Lara will, dass die Bücherei länger öffnet, „weil es bei vielen zu Hause zu laut zum Lernen ist“. Welcher Satz zeigt am besten, dass das für viele stimmt?
+- Aufgabe: Die beiden Nachrichten fangen gleich an. Warum passt die Rückfrage bei Ben nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Gestern war es bei uns so laut, dass ich auf der Treppe gelernt habe.“ – Das ist ein einzelner Fall. Er zeigt, dass es Lara so ging, aber nicht, dass es vielen so geht.
-  - ✗ „Ich finde wirklich, dass das ein ganz großes Problem für uns ist.“ – Das sagt nur, wie wichtig Lara das findet. Es zeigt nichts.
-  - ✓ „In der Befragung sagten 120 Kinder, dass es zu Hause oft laut ist.“ – Die Befragung gilt für viele Kinder auf einmal. Und man kann nachfragen, ob die Zahl stimmt.
-- Lösung: „In der Befragung sagten 120 Kinder, dass es zu Hause oft laut ist.“
-- Erklärung: Ein einzelner Fall zeigt, dass so etwas vorkommt. Eine Befragung zeigt, wie viele es betrifft.
+  - ✗ Bens letzter Satz klingt viel höflicher und vorsichtiger als der Satz von Lara. – Höflich sind beide. Frag, über wie viele Menschen der letzte Satz etwas sagt.
+  - ✓ Bens letzter Satz sagt, für wie viele Kinder das gilt und woher man es weiß. – Die Frage „Nur bei euch?“ ist damit schon beantwortet.
+  - ✗ Bens erster Satz sagt viel deutlicher als der von Lara, was nun geschehen soll. – Der erste Satz ist bei beiden Wort für Wort gleich. Vergleich die letzten Sätze.
+- Lösung: Bens letzter Satz sagt, für wie viele Kinder das gilt und woher man es weiß.
+- Erklärung: Die Nachrichten unterscheiden sich nur darin, womit die Begründung gestützt wird.
 - Link: [../?via=tutor#be-raten](../?via=tutor#be-raten)
 
 ### Aufgabe be-sortieren
@@ -110,7 +119,7 @@ Person einmal** passiert ist. Das ist ein Beispiel.
   - Nr. 1: Frage: „Soll die Schule später beginnen?“ Was ist jeder Satz? - „Die Schule soll nicht später beginnen.“ - „Am Montag war Sara erst um halb fünf zu Hause und verpasste ihr Training.“ - „Lehrer Demir hat notiert: In den vier Wochen mit späterem Beginn meldeten sich morgens viel mehr Kinder als sonst.“ - „Am Wandertag, als es später losging, aß Ben zum ersten Mal seit Langem ein Müsli.“ - „Wer später beginnt, ist ausgeschlafen und macht in der ersten Stunde besser mit.“ - „Die Schule soll später beginnen.“ - „Im Elternrat sagten 14 von 20 Eltern, dass sie um halb acht aus dem Haus müssen.“ - „Dann endet der Unterricht später, und am Nachmittag bleibt weniger Zeit.“ → Lösung: - „Die Schule soll nicht später beginnen.“ → These - „Am Montag war Sara erst um halb fünf zu Hause und verpasste ihr Training.“ → Beispiel - „Lehrer Demir hat notiert: In den vier Wochen mit späterem Beginn meldeten sich morgens viel mehr Kinder als sonst.“ → Beleg - „Am Wandertag, als es später losging, aß Ben zum ersten Mal seit Langem ein Müsli.“ → Beispiel - „Wer später beginnt, ist ausgeschlafen und macht in der ersten Stunde besser mit.“ → Begründung - „Die Schule soll später beginnen.“ → These - „Im Elternrat sagten 14 von 20 Eltern, dass sie um halb acht aus dem Haus müssen.“ → Beleg - „Dann endet der Unterricht später, und am Nachmittag bleibt weniger Zeit.“ → Begründung
   - Nr. 2: Frage: „Soll unsere Klasse ein Beet im Schulgarten pflegen?“ Was ist jeder Satz? - „Beim Gärtnern sehen wir selbst, wie Pflanzen wachsen.“ - „Frau Roth vom Imkerverein sagt: Auf dem Lavendel im Schulgarten sitzen im Juni sehr viele Bienen.“ - „Unsere Klasse soll ein Beet im Schulgarten pflegen.“ - „Nach den letzten Ferien waren die Tomaten im Nachbarbeet vertrocknet.“ - „In der Grundschule hat Ole aus einem Kern eine Sonnenblume gezogen und jede Woche gemessen.“ - „Die Pflege kostet Pausen, die einige zum Erholen brauchen.“ - „Unsere Klasse soll kein Beet im Schulgarten pflegen.“ - „Im Gartenplan stehen für jedes Beet drei Pausendienste in der Woche.“ → Lösung: - „Beim Gärtnern sehen wir selbst, wie Pflanzen wachsen.“ → Begründung - „Frau Roth vom Imkerverein sagt: Auf dem Lavendel im Schulgarten sitzen im Juni sehr viele Bienen.“ → Beleg - „Unsere Klasse soll ein Beet im Schulgarten pflegen.“ → These - „Nach den letzten Ferien waren die Tomaten im Nachbarbeet vertrocknet.“ → Beispiel - „In der Grundschule hat Ole aus einem Kern eine Sonnenblume gezogen und jede Woche gemessen.“ → Beispiel - „Die Pflege kostet Pausen, die einige zum Erholen brauchen.“ → Begründung - „Unsere Klasse soll kein Beet im Schulgarten pflegen.“ → These - „Im Gartenplan stehen für jedes Beet drei Pausendienste in der Woche.“ → Beleg
   - Nr. 3: Frage: „Soll unsere Klasse ein Beet im Schulgarten pflegen?“ Was ist jeder Satz? - „Im Gartenplan stehen für jedes Beet drei Pausendienste in der Woche.“ - „Frau Roth vom Imkerverein sagt: Auf dem Lavendel im Schulgarten sitzen im Juni sehr viele Bienen.“ - „In der Grundschule hat Ole aus einem Kern eine Sonnenblume gezogen und jede Woche gemessen.“ - „Beim Gärtnern sehen wir selbst, wie Pflanzen wachsen.“ - „In den Sommerferien gießt niemand das Beet.“ - „Nach den letzten Ferien waren die Tomaten im Nachbarbeet vertrocknet.“ - „Unsere Klasse soll ein Beet im Schulgarten pflegen.“ - „Unsere Klasse soll kein Beet im Schulgarten pflegen.“ → Lösung: - „Im Gartenplan stehen für jedes Beet drei Pausendienste in der Woche.“ → Beleg - „Frau Roth vom Imkerverein sagt: Auf dem Lavendel im Schulgarten sitzen im Juni sehr viele Bienen.“ → Beleg - „In der Grundschule hat Ole aus einem Kern eine Sonnenblume gezogen und jede Woche gemessen.“ → Beispiel - „Beim Gärtnern sehen wir selbst, wie Pflanzen wachsen.“ → Begründung - „In den Sommerferien gießt niemand das Beet.“ → Begründung - „Nach den letzten Ferien waren die Tomaten im Nachbarbeet vertrocknet.“ → Beispiel - „Unsere Klasse soll ein Beet im Schulgarten pflegen.“ → These - „Unsere Klasse soll kein Beet im Schulgarten pflegen.“ → These
-  - Nr. 4: Frage: „Soll der Zoo für die Pinguine ein Eiscafé eröffnen?“ Was ist jeder Satz? - „Der Zoo soll für die Pinguine ein Eiscafé eröffnen.“ - „Der Zoo soll für die Pinguine kein Eiscafé eröffnen.“ - „Die Kellner-Pinguine bekommen dort eine Aufgabe und langweilen sich nicht.“ - „Tierarzt Dr. Kalt hat drei Bauchweh-Fälle nach dem Erdbeerbecher notiert.“ - „Gestern zahlte Pingu mit fünf Muscheln, und der Eishändler wollte dem Zoo dafür nichts verkaufen.“ - „Seit Pinguin Pelle ein Tablett trägt, watschelt er den ganzen Tag fröhlich umher.“ - „Pinguine zahlen mit Muscheln, und damit kann der Zoo nichts kaufen.“ - „Zooleiterin Frau Frost sagt: Im Eisraum messen wir immer genau null Grad.“ → Lösung: - „Der Zoo soll für die Pinguine ein Eiscafé eröffnen.“ → These - „Der Zoo soll für die Pinguine kein Eiscafé eröffnen.“ → These - „Die Kellner-Pinguine bekommen dort eine Aufgabe und langweilen sich nicht.“ → Begründung - „Tierarzt Dr. Kalt hat drei Bauchweh-Fälle nach dem Erdbeerbecher notiert.“ → Beleg - „Gestern zahlte Pingu mit fünf Muscheln, und der Eishändler wollte dem Zoo dafür nichts verkaufen.“ → Beispiel - „Seit Pinguin Pelle ein Tablett trägt, watschelt er den ganzen Tag fröhlich umher.“ → Beispiel - „Pinguine zahlen mit Muscheln, und damit kann der Zoo nichts kaufen.“ → Begründung - „Zooleiterin Frau Frost sagt: Im Eisraum messen wir immer genau null Grad.“ → Beleg
+  - Nr. 4: Frage: „Soll der Zoo für die Pinguine ein Eiscafé eröffnen?“ Was ist jeder Satz? - „Der Zoo soll für die Pinguine ein Eiscafé eröffnen.“ - „Der Zoo soll für die Pinguine kein Eiscafé eröffnen.“ - „Die Kellner-Pinguine bekommen dort eine Aufgabe und langweilen sich nicht.“ - „Tierarzt Dr. Kalt hat drei Bauchweh-Fälle nach dem Erdbeerbecher notiert.“ - „Gestern zahlte Pino mit fünf Muscheln, und der Eishändler wollte dem Zoo dafür nichts verkaufen.“ - „Seit Pinguin Pelle ein Tablett trägt, watschelt er den ganzen Tag fröhlich umher.“ - „Pinguine zahlen mit Muscheln, und damit kann der Zoo nichts kaufen.“ - „Zooleiterin Frau Frost sagt: Im Eisraum messen wir immer genau null Grad.“ → Lösung: - „Der Zoo soll für die Pinguine ein Eiscafé eröffnen.“ → These - „Der Zoo soll für die Pinguine kein Eiscafé eröffnen.“ → These - „Die Kellner-Pinguine bekommen dort eine Aufgabe und langweilen sich nicht.“ → Begründung - „Tierarzt Dr. Kalt hat drei Bauchweh-Fälle nach dem Erdbeerbecher notiert.“ → Beleg - „Gestern zahlte Pino mit fünf Muscheln, und der Eishändler wollte dem Zoo dafür nichts verkaufen.“ → Beispiel - „Seit Pinguin Pelle ein Tablett trägt, watschelt er den ganzen Tag fröhlich umher.“ → Beispiel - „Pinguine zahlen mit Muscheln, und damit kann der Zoo nichts kaufen.“ → Begründung - „Zooleiterin Frau Frost sagt: Im Eisraum messen wir immer genau null Grad.“ → Beleg
   - Nr. 5: Frage: „Soll die Schule später beginnen?“ Was ist jeder Satz? - „Mehr Zeit am Morgen bedeutet ein richtiges Frühstück.“ - „Lehrer Demir hat notiert: In den vier Wochen mit späterem Beginn meldeten sich morgens viel mehr Kinder als sonst.“ - „Am Wandertag, als es später losging, aß Ben zum ersten Mal seit Langem ein Müsli.“ - „Die Schule soll später beginnen.“ - „Die Schule soll nicht später beginnen.“ - „Wer später beginnt, ist ausgeschlafen und macht in der ersten Stunde besser mit.“ - „Am Montag war Sara erst um halb fünf zu Hause und verpasste ihr Training.“ - „Im Elternrat sagten 14 von 20 Eltern, dass sie um halb acht aus dem Haus müssen.“ → Lösung: - „Mehr Zeit am Morgen bedeutet ein richtiges Frühstück.“ → Begründung - „Lehrer Demir hat notiert: In den vier Wochen mit späterem Beginn meldeten sich morgens viel mehr Kinder als sonst.“ → Beleg - „Am Wandertag, als es später losging, aß Ben zum ersten Mal seit Langem ein Müsli.“ → Beispiel - „Die Schule soll später beginnen.“ → These - „Die Schule soll nicht später beginnen.“ → These - „Wer später beginnt, ist ausgeschlafen und macht in der ersten Stunde besser mit.“ → Begründung - „Am Montag war Sara erst um halb fünf zu Hause und verpasste ihr Training.“ → Beispiel - „Im Elternrat sagten 14 von 20 Eltern, dass sie um halb acht aus dem Haus müssen.“ → Beleg
   - Nr. 6: Frage: „Soll die Stadt vor unserer Schule einen Radweg bauen?“ Was ist jeder Satz? - „Seit es in der Gartenstraße einen Radweg gibt, kommt auch Mila mit dem Rad statt im Auto.“ - „Mit einem Radweg kommen mehr Kinder mit dem Rad zur Schule.“ - „Im Plan der Stadt steht: Für den Weg werden zwanzig Parkplätze gestrichen.“ - „Die Stadt soll vor unserer Schule keinen Radweg bauen.“ - „Bei der Baustelle am Markt musste Tims Bus eine Woche lang einen Umweg fahren.“ - „Die Stadt soll vor unserer Schule einen Radweg bauen.“ - „Für den Radweg fallen Parkplätze vor den Läden weg.“ - „Die Verkehrswacht schreibt in ihrem Bericht über unsere Straße: Hier überholen Autos Räder oft zu eng.“ → Lösung: - „Seit es in der Gartenstraße einen Radweg gibt, kommt auch Mila mit dem Rad statt im Auto.“ → Beispiel - „Mit einem Radweg kommen mehr Kinder mit dem Rad zur Schule.“ → Begründung - „Im Plan der Stadt steht: Für den Weg werden zwanzig Parkplätze gestrichen.“ → Beleg - „Die Stadt soll vor unserer Schule keinen Radweg bauen.“ → These - „Bei der Baustelle am Markt musste Tims Bus eine Woche lang einen Umweg fahren.“ → Beispiel - „Die Stadt soll vor unserer Schule einen Radweg bauen.“ → These - „Für den Radweg fallen Parkplätze vor den Läden weg.“ → Begründung - „Die Verkehrswacht schreibt in ihrem Bericht über unsere Straße: Hier überholen Autos Räder oft zu eng.“ → Beleg
   - Nr. 7: Frage: „Soll unsere Schule einen Trinkwasserspender bekommen?“ Was ist jeder Satz? - „In ihrer alten Schule stand Lena einmal zwölf Minuten an und kam nicht zum Essen.“ - „Wer genug trinkt, kann sich im Unterricht besser konzentrieren.“ - „Schulärztin Dr. Sommer schreibt im Elternbrief: Schon wenig Durst macht viele Kinder müde.“ - „Unsere Schule soll einen Trinkwasserspender bekommen.“ - „Laut Angebot der Firma muss der Spender jede Woche geputzt und jedes halbe Jahr geprüft werden.“ - „Seit im Sportverein ein Spender steht, bringt Jonas jedes Mal dieselbe Flasche mit.“ - „Unsere Schule soll keinen Trinkwasserspender bekommen.“ - „Ein Spender muss oft gereinigt werden, und das kostet Arbeit.“ → Lösung: - „In ihrer alten Schule stand Lena einmal zwölf Minuten an und kam nicht zum Essen.“ → Beispiel - „Wer genug trinkt, kann sich im Unterricht besser konzentrieren.“ → Begründung - „Schulärztin Dr. Sommer schreibt im Elternbrief: Schon wenig Durst macht viele Kinder müde.“ → Beleg - „Unsere Schule soll einen Trinkwasserspender bekommen.“ → These - „Laut Angebot der Firma muss der Spender jede Woche geputzt und jedes halbe Jahr geprüft werden.“ → Beleg - „Seit im Sportverein ein Spender steht, bringt Jonas jedes Mal dieselbe Flasche mit.“ → Beispiel - „Unsere Schule soll keinen Trinkwasserspender bekommen.“ → These - „Ein Spender muss oft gereinigt werden, und das kostet Arbeit.“ → Begründung
@@ -146,7 +155,7 @@ Person einmal** passiert ist. Das ist ein Beispiel.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Im Putzplan der Nachbarschule stehen dafür 15 Minuten am Tag. – Ein Schriftstück, das für jeden Tag gilt, und es geht genau um die Arbeit.
   - ✗ Die Schulärztin sagt, dass schon wenig Durst Kinder müde macht. – Das ist ein Beleg, aber für eine andere Begründung: dass Trinken beim Lernen hilft.
-  - ✗ Gestern hat Herr Kaya zehn Minuten lang am Spender gewischt. – Er passt zum Thema, erzählt aber einen einzelnen Tag. Das ist ein Beispiel.
+  - ✗ Gestern hat Herr Weber zehn Minuten lang am Spender gewischt. – Er passt zum Thema, erzählt aber einen einzelnen Tag. Das ist ein Beispiel.
 - Lösung: Im Putzplan der Nachbarschule stehen dafür 15 Minuten am Tag.
 - Erklärung: Ein Beleg muss beides leisten. Er sagt, woher man es weiß, und er passt genau zur Begründung.
 - Link: [../?via=tutor#be-passt](../?via=tutor#be-passt)
@@ -179,18 +188,16 @@ Person einmal** passiert ist. Das ist ein Beispiel.
   - Nr. 15: Frage: „Soll die Schulbücherei länger geöffnet sein?“ Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Viele Kinder haben nach dem Unterricht keinen ruhigen Platz für die Hausaufgaben.“ - „Bei der Umfrage der Schülervertretung sagten 120 von 400 Kindern, dass es zu Hause oft laut ist.“ - „Für die zusätzlichen Stunden braucht man eine Aufsicht, und die fehlt.“ - „Die Schulbücherei soll länger geöffnet sein.“ - „Die Schulleiterin sagt: Für den Nachmittag haben wir niemanden, der die Aufsicht übernehmen kann.“ - „Emre entdeckte seine Lieblingsreihe erst, als er einmal bis zum Bus in der Bücherei saß.“ - „Wer länger stöbern kann, findet eher ein Buch, das ihm gefällt.“ - „Die Schulbücherei soll nicht länger geöffnet sein.“ → Lösung: - These: „Die Schulbücherei soll länger geöffnet sein.“ - Begründung: „Viele Kinder haben nach dem Unterricht keinen ruhigen Platz für die Hausaufgaben.“ - Beispiel oder Beleg: „Bei der Umfrage der Schülervertretung sagten 120 von 400 Kindern, dass es zu Hause oft laut ist.“
   - Nr. 16: Frage: „Soll die Schule später beginnen?“ Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Die Schule soll nicht später beginnen.“ - „Am Wandertag, als es später losging, aß Ben zum ersten Mal seit Langem ein Müsli.“ - „Wer später beginnt, ist ausgeschlafen und macht in der ersten Stunde besser mit.“ - „Dann endet der Unterricht später, und am Nachmittag bleibt weniger Zeit.“ - „Am Montag war Sara erst um halb fünf zu Hause und verpasste ihr Training.“ - „Lehrer Demir hat notiert: In den vier Wochen mit späterem Beginn meldeten sich morgens viel mehr Kinder als sonst.“ - „Die Schule soll später beginnen.“ - „Mehr Zeit am Morgen bedeutet ein richtiges Frühstück.“ → Lösung: - These: „Die Schule soll später beginnen.“ - Begründung: „Wer später beginnt, ist ausgeschlafen und macht in der ersten Stunde besser mit.“ - Beispiel oder Beleg: „Lehrer Demir hat notiert: In den vier Wochen mit späterem Beginn meldeten sich morgens viel mehr Kinder als sonst.“
   - Nr. 17: Frage: „Soll die Schule später beginnen?“ Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Am Montag war Sara erst um halb fünf zu Hause und verpasste ihr Training.“ - „Am Wandertag, als es später losging, aß Ben zum ersten Mal seit Langem ein Müsli.“ - „Wer später beginnt, ist ausgeschlafen und macht in der ersten Stunde besser mit.“ - „Dann endet der Unterricht später, und am Nachmittag bleibt weniger Zeit.“ - „Mehr Zeit am Morgen bedeutet ein richtiges Frühstück.“ - „Die Schule soll nicht später beginnen.“ - „Lehrer Demir hat notiert: In den vier Wochen mit späterem Beginn meldeten sich morgens viel mehr Kinder als sonst.“ - „Die Schule soll später beginnen.“ → Lösung: - These: „Die Schule soll später beginnen.“ - Begründung: „Wer später beginnt, ist ausgeschlafen und macht in der ersten Stunde besser mit.“ - Beispiel oder Beleg: „Lehrer Demir hat notiert: In den vier Wochen mit späterem Beginn meldeten sich morgens viel mehr Kinder als sonst.“
-  - Nr. 18: Frage: „Soll es in der Pause ein Handyverbot geben?“ Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Ein Verbot lässt sich kaum kontrollieren.“ - „Die Pausenaufsicht hat gezählt: In den handyfreien Wochen spielten doppelt so viele Kinder draußen.“ - „Als am Dienstag zwei Stunden ausfielen, sagte Ida am Handy ihrem Vater Bescheid.“ - „In der Pause soll es ein Handyverbot geben.“ - „In der Pause soll es kein Handyverbot geben.“ - „Mit dem Handy kann man bei Stundenausfall zu Hause Bescheid sagen.“ - „Hausmeister Kaya sagt: Der Hof hat fünf Ecken, die man von keinem Fenster aus sieht.“ - „Ohne Handy reden und spielen die Kinder wieder mehr miteinander.“ → Lösung: - These: „In der Pause soll es kein Handyverbot geben.“ - Begründung: „Ein Verbot lässt sich kaum kontrollieren.“ - Beispiel oder Beleg: „Hausmeister Kaya sagt: Der Hof hat fünf Ecken, die man von keinem Fenster aus sieht.“
-- Hier stehen die Nummern 1 bis 18 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 17 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe be-eigener-beleg
 
-- Aufgabe: Jemand begründet: „Wir brauchen mehr Fahrradständer, weil viele Räder keinen Platz haben.“ Schreib ein Beispiel und dazu einen Beleg. Erfinde die Zahlen und Personen, aber sag, woher der Beleg stammen würde.
+- Aufgabe: Tom hat der Schulleiterin Frau Kramer geschrieben: „Wir brauchen mehr Fahrradständer, weil viele Räder keinen Platz haben.“ Sie fragt zurück: „Kommt das wirklich oft vor?“ Tom hat drei Notizen (ausgedacht): - **A:** „Am Dienstag fiel Selins Rad um, weil es an der Mauer lehnte.“ - **B:** „Der Hausmeister sagt: Die Ständer sind schon zwölf Jahre alt.“ - **C:** „Die Fahrrad-AG hat fünf Tage lang morgens gezählt: Es waren immer mehr als 55 Räder, aber es gibt nur 40 Plätze.“ Schreib Toms Antwort an Frau Kramer. Erkläre danach Tom, warum er dafür nicht A und nicht B nehmen soll.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Mein Beispiel erzählt einen einzelnen Fall. Quelle: [/argument/beleg/#regel](../../../argument/beleg/#regel)
-  - P2 (Inhalt) Mein Beleg gilt für mehr als einen Fall. Quelle: [/argument/beleg/#regel](../../../argument/beleg/#regel)
-  - P3 (Inhalt) Beide handeln davon, dass der Platz fehlt. Quelle: [/argument/beleg/#uebung](../../../argument/beleg/#uebung)
-  - P4 (Inhalt) Ich nenne, woher die Zahl oder die Aussage stammt. Quelle: [/argument/beleg/#regel](../../../argument/beleg/#regel)
-- Musterantwort: Beispiel: „Am Freitag lehnte Selins Rad an der Mauer, weil alle Ständer voll waren.“ Beleg: „Die Fahrrad-AG hat eine Woche lang jeden Morgen gezählt: 64 Räder stehen dort, aber es gibt nur 40 Ständer.“
+  - P1 (Inhalt) In der Antwort an Frau Kramer steht die Zählung: an fünf Tagen mehr als 55 Räder, aber nur 40 Plätze. Quelle: [/argument/beleg/#regel](../../../argument/beleg/#regel)
+  - P2 (Inhalt) A ist nur ein einzelner Fall (ein Beispiel). Er zeigt nicht, wie oft Plätze fehlen. Quelle: [/argument/beleg/#regel](../../../argument/beleg/#regel)
+  - P3 (Inhalt) B passt nicht: Wie alt die Ständer sind, sagt nichts darüber, ob der Platz reicht. Quelle: [/argument/beleg/#regel](../../../argument/beleg/#regel)
+- Musterantwort: An Frau Kramer: „Ja, an jedem der fünf gezählten Tage. Die Fahrrad-AG hat fünf Tage lang gezählt: Immer standen mehr als 55 Räder da, es gibt aber nur 40 Plätze.“ An Tom: „A erzählt nur von einem Rad an einem Tag. B sagt, wie alt die Ständer sind, und nicht, ob Platz fehlt.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#be-eigener-beleg](../?via=tutor#be-eigener-beleg)

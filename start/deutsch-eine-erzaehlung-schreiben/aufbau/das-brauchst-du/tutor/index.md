@@ -45,8 +45,11 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: der Schreibplan und der Schreibfahrplan.
 
+Deine Klasse sammelt Geschichten für ein Lesebuch. Bevor du losschreibst, brauchst du einen Plan, sonst weißt du mitten in der
+Geschichte nicht weiter.
+
 Kannst du das schon? Ich kann Ideen mit Cluster oder Mindmap sammeln und daraus einen **Schreibplan** machen.
-Bei einer Geschichte kannst du die Erzählkurve als Schreibplan nutzen: Du verteilst deine Ideen auf die vier Teile.
+Für eine Geschichte zeigt dir die nächste Seite, wie so ein Plan aussieht.
 
 Interaktiv: Der Schreibfahrplan hat vier Stationen: 1 Ziel und Adressat, 2 Plan (hier bist du), 3 Schreiben, 4 Überarbeiten. Anlass: Die Klasse sammelt Geschichten für ein Lesebuch.
 

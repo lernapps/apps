@@ -41,66 +41,54 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Ich oder er?“
 
-Ich-Erzähler und Er-/Sie-Erzähler unterscheiden und ihre Wirkung beschreiben.
+An drei Sätzen über Lena herausfinden, wer erzählt, und wählen, welche Erzählform eine Szene braucht.
 
-### Drei Sätze, eine Szene
+Du weißt: Die Kamera steht in der erzählten Welt. Jetzt kommt es darauf an, **wo** sie dort steht: in einer Figur
+oder daneben. Das entscheidest du selbst, jedes Mal, wenn du ein Erlebnis aufschreibst, und es ändert, was deine
+Leser erfahren und wie nah es ihnen geht.
+
+### Dreimal „ich“, aber von wem?
 
 - Aufgabe `wer-erzaehlt` (unten)
 
-### Zwei Erzählformen
-
-Nach dieser Seite kannst du sagen, **in welcher Form erzählt wird** und **was das bewirkt**.
-Die **Erzählform** beantwortet die Frage: Erzählt jemand als „ich“ oder über „er“ und „sie“?
-
-- Der **Ich-Erzähler** ist selbst eine Figur der Geschichte und erzählt, was um ihn geschieht.
-- Der **Er-/Sie-Erzähler** erzählt über andere. Er nennt die Figuren beim Namen oder sagt „er“ und „sie“.
-
-**Merke: Die Probe**
-
-Lass alles weg, was in Anführungszeichen steht. Steht dann noch „ich“ oder „wir“ da, auch als „mich“,
-„mir“, „mein“, „uns“ oder „unser“? Dann ist es ein Ich-Erzähler. Sonst ein Er-/Sie-Erzähler.
-
-**Beispiel: Der typische Fehler**
-
-„**Ich** komme gleich“, rief Ole.
-
-Hier sagt nur Ole „ich“, in wörtlicher Rede. Lässt du die Rede weg, bleibt „rief Ole“. Also: Er-/Sie-Form.
-
-Der Ich-Erzähler ist **nicht** die Autorin oder der Autor. Eine 50-jährige Frau kann eine Geschichte schreiben,
-in der ein zehnjähriger Junge „ich“ sagt. Sie baut die Kamera. Der Junge ist eine Figur, die sie erfunden hat.
-
-- Aufgabe `ich-und-autorin` (unten)
-
 ### Verstell die Kamera
+
+Probier selbst aus, was die Stellung der Kamera ändert. Stell die Form um und achte darauf, welche Wörter sich ändern (sie sind unterstrichen) und was gleich bleibt.
 
 Interaktiv: Die Szene „Der letzte Bus“ in zwei Fassungen: „Ich sah die Rücklichter des Busses um die Ecke biegen.“ (Ich-Form) und „Mia sah die Rücklichter des Busses um die Ecke biegen.“ (Er-/Sie-Form).
 
-Stell die Form um. Die geänderten Wörter sind unterstrichen: Namen und Fürwörter. Gedanken und Gefühle bleiben gleich, die Form ändert also nicht, was du über die Figur erfährst.
+### In der Figur oder daneben
 
-### Was die Form bewirkt
+Du hast es eben gesehen: Nur Namen und Fürwörter haben sich geändert. Die **Erzählform** beantwortet die Frage:
+Erzählt jemand als „ich“ oder über „er“ und „sie“? Der **Ich-Erzähler** ist selbst eine Figur der Geschichte. Der
+**Er-/Sie-Erzähler** erzählt über andere.
 
-Was kann jede Erzählform, und was nicht?:
-- Form | Wirkung | Grenze
-- Ich-Erzähler | nah und persönlich | weiß nur, was er erlebt, hört oder sich denkt
-- Er-/Sie-Erzähler | kann mehr Abstand halten und überblicken | kann dann weniger vertraut wirken
+Tückisch ist die wörtliche Rede: In „**Ich** komme gleich“, rief Ole, sagt nur Ole „ich“. Darum lass in Gedanken
+alles weg, was in Anführungszeichen steht, und auch Gedanken der Figuren („…, dachte sie“). Steht dann noch „ich“ oder „wir“ da, auch als „mich“, „mir“, „mein“
+oder „unser“, ist es die Ich-Form. Übrig bleibt „rief Ole“, also erzählt hier ein Er-/Sie-Erzähler.
 
-**Beispiel: Überblicken**
+Die Form ändert auch die Wirkung. Ein Ich-Erzähler klingt nah und persönlich, weiß aber nur, was er selbst erlebt,
+hört oder sich denkt. Ein Er-/Sie-Erzähler kann Abstand halten und mehr überblicken: „Mia wartete an der
+Haltestelle. Zur selben Zeit sah ihre Mutter zu Hause auf die Uhr.“ Mia als Ich-Erzählerin könnte das nicht sehen.
+Und auch ein „ich“ ist eine erfundene Figur, nicht die Autorin oder der Autor.
 
-„Mia wartete an der Haltestelle. Zur selben Zeit sah ihre Mutter zu Hause auf die Uhr.“
+**Merke: Lass wörtliche Rede und Gedanken der Figuren weg. Sagt die Stimme dann noch „ich“ oder „wir“, ist es die Ich-Form.**
 
-So erzählt meist ein Er-/Sie-Erzähler. Mia als Ich-Erzählerin könnte nicht sehen, was zu Hause geschieht.
+### Bestimmen und begründen
 
-### Übung
+Jetzt liest du Sätze und Szenen selbst und bestimmst die Form.
 
 - Aufgabe `sortieren` (unten)
 
 - Aufgabe `erzaehler-kamera` (unten)
 
-- Aufgabe `wirkung-begruenden` (unten)
+- Aufgabe `ich-und-autorin` (unten)
 
 - Aufgabe `wer-beobachtet` (unten)
 
-### Jetzt du
+- Aufgabe `wirkung-begruenden` (unten)
+
+### Danas Wettbewerbstext
 
 - Aufgabe `umschreiben` (unten)
 
@@ -111,22 +99,10 @@ So erzählt meist ein Er-/Sie-Erzähler. Mia als Ich-Erzählerin könnte nicht s
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ In Text 2 – Richtig: Außerhalb der Anführungszeichen sagt die Stimme „ich“.
   - ✗ In Text 1 – Das „Ich“ in Text 1 ruft Lena in wörtlicher Rede. Erzählt wird mit „rief Lena“.
-  - ✗ In Text 3 – Hier ruft nur Lena „mir“ und „ich“, in Anführungszeichen. Erzählt wird mit „sagte Lena“.
+  - ✗ In Text 3 – Hier sagt nur Lena „mir“ und „ich“, in Anführungszeichen. Erzählt wird mit „sagte Lena“.
 - Lösung: In Text 2
 - Erklärung: Wer spricht, sagt „ich“. Wer erzählt, erkennst du erst an den Wörtern außerhalb der Anführungszeichen.
 - Link: [../?via=tutor#wer-erzaehlt](../?via=tutor#wer-erzaehlt)
-
-### Aufgabe ich-und-autorin
-
-- Aufgabe: Die Schriftstellerin Kim Berger ist 52. Ihr Buch beginnt: „Ich bin zehn, und morgen haue ich ab.“ Wer ist „ich“?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Kim Berger, so wie sie heute ist – Kim Berger ist 52, die Stimme ist zehn. Autorin und Erzählstimme sind zwei verschiedene.
-  - ✗ Kim Berger, als sie zehn war – Vielleicht steckt Erinnertes darin, aber das verrät der Text nicht. Erzählt eine Figur, gilt sie als erfunden.
-  - ✓ Eine Figur, die Kim Berger erfunden hat – Richtig: Die Ich-Erzählstimme ist eine Figur.
-- Lösung: Eine Figur, die Kim Berger erfunden hat
-- Erklärung: Auch wenn jemand „ich“ sagt, erzählt nicht die Person, die das Buch geschrieben hat.
-- Link: [../?via=tutor#ich-und-autorin](../?via=tutor#ich-und-autorin)
 
 ### Aufgabe sortieren
 
@@ -176,8 +152,7 @@ So erzählt meist ein Er-/Sie-Erzähler. Mia als Ich-Erzählerin könnte nicht s
   - Nr. 37: Wer erzählt, „ich“ oder jemand anderes? Ich-Erzähler · Er-/Sie-Erzähler - „Du schaffst das“, sagte Oma, und ich glaubte ihr kein Wort. - „Uns erwischt keiner“, flüsterte Pia ihrem Hund zu. - „Ich bin unschuldig“, erklärte Ada und versteckte die leere Keksdose. - Wer den Zettel geschrieben hatte, ahnte Frau Lange noch nicht. - Niemand hatte mir gesagt, dass der Turm ohne Geländer war. - „Wo ist meine Brille?“, fragte der alte Herr Petrov. → Lösung: - „Du schaffst das“, sagte Oma, und ich glaubte ihr kein Wort. → Ich-Erzähler - „Uns erwischt keiner“, flüsterte Pia ihrem Hund zu. → Er-/Sie-Erzähler - „Ich bin unschuldig“, erklärte Ada und versteckte die leere Keksdose. → Er-/Sie-Erzähler - Wer den Zettel geschrieben hatte, ahnte Frau Lange noch nicht. → Er-/Sie-Erzähler - Niemand hatte mir gesagt, dass der Turm ohne Geländer war. → Ich-Erzähler - „Wo ist meine Brille?“, fragte der alte Herr Petrov. → Er-/Sie-Erzähler
   - Nr. 38: Wer erzählt, „ich“ oder jemand anderes? Ich-Erzähler · Er-/Sie-Erzähler - Sie wusste nicht, warum ihr Fahrrad plötzlich blau war. - „Wo ist meine Brille?“, fragte der alte Herr Petrov. - Am Abend saßen wir auf dem Dach, und unsere Füße baumelten. - Niemand hatte mir gesagt, dass der Turm ohne Geländer war. - Ben kippte die Kiste um und zählte jede einzelne Murmel. - Dass der Hamster Klavier spielen konnte, überraschte sogar mich. → Lösung: - Sie wusste nicht, warum ihr Fahrrad plötzlich blau war. → Er-/Sie-Erzähler - „Wo ist meine Brille?“, fragte der alte Herr Petrov. → Er-/Sie-Erzähler - Am Abend saßen wir auf dem Dach, und unsere Füße baumelten. → Ich-Erzähler - Niemand hatte mir gesagt, dass der Turm ohne Geländer war. → Ich-Erzähler - Ben kippte die Kiste um und zählte jede einzelne Murmel. → Er-/Sie-Erzähler - Dass der Hamster Klavier spielen konnte, überraschte sogar mich. → Ich-Erzähler
   - Nr. 39: Wer erzählt, „ich“ oder jemand anderes? Ich-Erzähler · Er-/Sie-Erzähler - „Wo ist meine Brille?“, fragte der alte Herr Petrov. - „Uns erwischt keiner“, flüsterte Pia ihrem Hund zu. - Ben kippte die Kiste um und zählte jede einzelne Murmel. - Am Abend saßen wir auf dem Dach, und unsere Füße baumelten. - „Du schaffst das“, sagte Oma, und ich glaubte ihr kein Wort. - „Ich bin unschuldig“, erklärte Ada und versteckte die leere Keksdose. → Lösung: - „Wo ist meine Brille?“, fragte der alte Herr Petrov. → Er-/Sie-Erzähler - „Uns erwischt keiner“, flüsterte Pia ihrem Hund zu. → Er-/Sie-Erzähler - Ben kippte die Kiste um und zählte jede einzelne Murmel. → Er-/Sie-Erzähler - Am Abend saßen wir auf dem Dach, und unsere Füße baumelten. → Ich-Erzähler - „Du schaffst das“, sagte Oma, und ich glaubte ihr kein Wort. → Ich-Erzähler - „Ich bin unschuldig“, erklärte Ada und versteckte die leere Keksdose. → Er-/Sie-Erzähler
-  - Nr. 40: Wer erzählt, „ich“ oder jemand anderes? Ich-Erzähler · Er-/Sie-Erzähler - Mein Bruder behauptet, sein Goldfisch könne rechnen. - „Uns erwischt keiner“, flüsterte Pia ihrem Hund zu. - Ben kippte die Kiste um und zählte jede einzelne Murmel. - Am Abend saßen wir auf dem Dach, und unsere Füße baumelten. - Niemand hatte mir gesagt, dass der Turm ohne Geländer war. - „Ich bin unschuldig“, erklärte Ada und versteckte die leere Keksdose. → Lösung: - Mein Bruder behauptet, sein Goldfisch könne rechnen. → Ich-Erzähler - „Uns erwischt keiner“, flüsterte Pia ihrem Hund zu. → Er-/Sie-Erzähler - Ben kippte die Kiste um und zählte jede einzelne Murmel. → Er-/Sie-Erzähler - Am Abend saßen wir auf dem Dach, und unsere Füße baumelten. → Ich-Erzähler - Niemand hatte mir gesagt, dass der Turm ohne Geländer war. → Ich-Erzähler - „Ich bin unschuldig“, erklärte Ada und versteckte die leere Keksdose. → Er-/Sie-Erzähler
-- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe erzaehler-kamera
 
@@ -207,18 +182,17 @@ So erzählt meist ein Er-/Sie-Erzähler. Mia als Ich-Erzählerin könnte nicht s
   - Nr. 16: Lies die Szene. Stell die Kamera auf die richtige Form. **Der Kürbis** 1. Paul hielt den Kürbis mit beiden Händen fest. 2. Hoffentlich merkte niemand, dass der Kürbis summte. 3. Frau Özdemir kam langsam an seinem Tisch vorbei. 4. „Ich höre etwas“, sagte sie, und Pauls Herz klopfte bis zum Hals. → Lösung: Form: Er/Sie
   - Nr. 17: Lies die Szene. Stell die Kamera auf die richtige Form. **Das Referat** 1. Ich stand vor der Klasse und starrte auf meine Zettel. 2. Die Buchstaben tanzten, und ich hatte Angst, kein Wort herauszubringen. 3. Lukas grinste in der ersten Reihe. 4. „Ich fange jetzt an“, sagte ich, und meine Stimme kiekste. → Lösung: Form: Ich
 
-### Aufgabe wirkung-begruenden
+### Aufgabe ich-und-autorin
 
-- Aufgabe: Ein Junge sucht seinen Hund. Die Geschichte soll klingen, als vertraue er dir alles an, und du sollst genauso wenig wissen wie er. Welche Wahl und Begründung passt?
+- Aufgabe: Die Schriftstellerin Kim Berger ist 52. Ihr Buch beginnt: „Ich bin zehn, und morgen haue ich ab.“ Wer ist „ich“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er-/Sie-Form, weil sie zwischendurch zeigen kann, wo der Hund gerade steckt. – Dann weißt du mehr als der Junge. Genau das soll nicht sein.
-  - ✗ Ich-Form, weil dann die Autorin persönlich zu dir spricht. – Auch in der Ich-Form spricht eine Figur, nicht die Autorin.
-  - ✗ Er-/Sie-Form, weil eine Geschichte mit „ich“ nicht erfunden sein kann. – Auch ein Ich-Erzähler kann ganz erfunden sein.
-  - ✓ Ich-Form, weil der Junge erzählt und nichts verraten kann, was er nicht mitbekommt. – Richtig: Die Grenze der Ich-Form wird hier zum Vorteil.
-- Lösung: Ich-Form, weil der Junge erzählt und nichts verraten kann, was er nicht mitbekommt.
-- Erklärung: Die Form wählt man nach der Wirkung. Nähe und begrenztes Wissen sprechen für die Ich-Form.
-- Link: [../?via=tutor#wirkung-begruenden](../?via=tutor#wirkung-begruenden)
+  - ✓ Eine Figur, die Kim Berger erfunden hat – Richtig: Die Ich-Erzählstimme ist eine Figur.
+  - ✗ Kim Berger, so wie sie heute ist – Kim Berger ist 52, die Stimme ist zehn. Autorin und Erzählstimme sind zwei verschiedene.
+  - ✗ Kim Berger in der Zeit, als sie selbst zehn war – Vielleicht steckt Erinnertes darin, aber das verrät der Text nicht. Erzählt eine Figur, gilt sie als erfunden.
+- Lösung: Eine Figur, die Kim Berger erfunden hat
+- Erklärung: Auch wenn jemand „ich“ sagt, erzählt nicht die Person, die das Buch geschrieben hat.
+- Link: [../?via=tutor#ich-und-autorin](../?via=tutor#ich-und-autorin)
 
 ### Aufgabe wer-beobachtet
 
@@ -232,15 +206,31 @@ So erzählt meist ein Er-/Sie-Erzähler. Mia als Ich-Erzählerin könnte nicht s
 - Erklärung: Entscheidend ist nicht, um wen es geht, sondern ob die erzählende Stimme selbst dazugehört.
 - Link: [../?via=tutor#wer-beobachtet](../?via=tutor#wer-beobachtet)
 
+### Aufgabe wirkung-begruenden
+
+- Aufgabe: Ein Junge sucht seinen Hund. Die Geschichte soll klingen, als vertraue er dir alles an, und du sollst genauso wenig wissen wie er. Welche Wahl und Begründung passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Er-/Sie-Form, weil sie zwischendurch zeigen kann, wo der Hund gerade steckt. – Dann weißt du mehr als der Junge. Genau das soll nicht sein.
+  - ✗ Ich-Form, weil dann die Autorin persönlich zu dir spricht. – Auch in der Ich-Form spricht eine Figur, nicht die Autorin.
+  - ✗ Er-/Sie-Form, weil eine Geschichte mit „ich“ nicht erfunden sein kann. – Auch ein Ich-Erzähler kann ganz erfunden sein.
+  - ✓ Ich-Form, weil der Junge erzählt und nichts verraten kann, was er nicht mitbekommt. – Richtig: Die Grenze der Ich-Form wird hier zum Vorteil.
+- Lösung: Ich-Form, weil der Junge erzählt und nichts verraten kann, was er nicht mitbekommt.
+- Erklärung: Die Form wählt man nach der Wirkung. Nähe und begrenztes Wissen sprechen für die Ich-Form.
+- Link: [../?via=tutor#wirkung-begruenden](../?via=tutor#wirkung-begruenden)
+
 ### Aufgabe umschreiben
 
-- Aufgabe: Schreib diese Szene in die Ich-Form um: „Tom öffnete die Tür. In der Küche saß ein Fuchs und las die Zeitung. Tom schloss die Tür wieder.“ Häng zwei eigene Sätze an. Erkläre danach in einem Satz, was in deiner Fassung anders wirkt als vorher.
+- Aufgabe: Deine Freundin Dana schreibt für einen Schreibwettbewerb. Sie will: „Man soll mit Tom mitfiebern und bis zum Ende **nicht** wissen, was in dem Paket ist.“ Ihr Entwurf verrät es aber zu früh. Schreib die Szene für Dana in der Ich-Form um und erkläre ihr in ein bis zwei Sätzen, was du weggelassen hast und warum.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Außerhalb der wörtlichen Rede sagt die Erzählstimme „ich“. Quelle: [/erzaehlform/ich-oder-er/#regel](../../../erzaehlform/ich-oder-er/#regel)
-  - P2 (Inhalt) Deine zwei neuen Sätze verraten nichts, was die Figur nicht wissen kann. Quelle: [/erzaehlform/ich-oder-er/#wirkung](../../../erzaehlform/ich-oder-er/#wirkung)
-  - P3 (Inhalt) Deine Erklärung vergleicht beide Fassungen. Quelle: [/erzaehlform/ich-oder-er/#wirkung](../../../erzaehlform/ich-oder-er/#wirkung)
-- Musterantwort: Zum Beispiel: „**Ich** öffnete die Tür. In der Küche saß ein Fuchs und las die Zeitung. **Ich** schloss die Tür wieder. Hatte **ich** das wirklich gesehen? Hinter dem Holz hörte **ich** Papier rascheln.“ Vergleich: Vorher schaute man Tom zu. Jetzt erschrickt man mit ihm, weil er selbst erzählt und zweifelt.
-- Tipp der App: Ersetze zuerst jedes „Tom“. Prüfe danach, ob sich auch die Verbformen ändern.
+  - P1 (Inhalt) Tom erzählt selbst: Außerhalb der wörtlichen Rede steht „ich“ statt „Tom“. Quelle: [/erzaehlform/ich-oder-er/#regel](../../../erzaehlform/ich-oder-er/#regel)
+  - P2 (Inhalt) Der Gedanke von Herrn Yildiz und der Klavierhocker fehlen, denn Tom kann beides nicht wissen. Quelle: [/erzaehlform/ich-oder-er/#regel](../../../erzaehlform/ich-oder-er/#regel)
+  - P3 (Inhalt) Geblieben ist, was Tom sehen kann (Paket, schwer, zweimal abgesetzt) und was er sich dabei fragt. Quelle: [/erzaehlform/ich-oder-er/#regel](../../../erzaehlform/ich-oder-er/#regel)
+  - P4 (Inhalt) Ich habe Dana erklärt: In der Ich-Form wissen die Leser nicht mehr als Tom, darum rätseln sie mit ihm. Quelle: [/erzaehlform/ich-oder-er/#regel](../../../erzaehlform/ich-oder-er/#regel)
+- Musterantwort: Zum Beispiel: „**Ich** stand am Fenster. Herr Yildiz schleppte ein großes Paket ins Haus und musste zweimal absetzen. Was konnte da so schwer sein? **Ich** drückte die Nase an die Scheibe.“ An Dana: „Den Gedanken von Herrn Yildiz habe ich gestrichen, weil Tom ihn nicht hören kann. Jetzt wissen die Leser nur so viel wie Tom und rätseln mit ihm.“
+- Tipp der App: Frag bei jedem Satz, ob Tom ihn vom Fenster aus sehen, hören oder selbst denken kann.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#umschreiben](../?via=tutor#umschreiben)

@@ -1,7 +1,7 @@
-# Signale für Erfundenes
+# Bericht oder Erzählung?
 
-Fiktionalitätssignale: Unmögliches, Wissen über Gedanken anderer, typischer Anfang, Gattungsangabe. Ein Signal zeigt,
-dass erzählt wird, nicht, ob es so passieren könnte.
+Fiktionalitätssignale: Unmögliches, Wissen über Gedanken, die niemand gesagt hat, typischer Anfang, Gattungsangabe.
+Ein Signal zeigt, dass erzählt wird, nicht, ob es so passieren könnte. Fehlt ein Signal, beweist das nichts.
 
 ## Gehört nicht dazu
 

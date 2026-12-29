@@ -43,14 +43,26 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Argumente steigernd ordnen und mit Überleitungen verbinden.
 
-### Zwei Reihenfolgen
+Du weißt jetzt, welches Argument schwer wiegt. Wenn du vor der Klasse sprichst, sagst du oft mehrere. Dann kommt es auch
+auf die Reihenfolge an, damit am Ende nicht das Schwächste im Ohr bleibt.
+
+### Zweimal dieselbe Rede
+
+**Beispiel: Zwei Fassungen (ausgedacht)**
+
+**Rede 1:** „Wir brauchen neue Bänke. Viele finden keinen Platz zum Essen. Außerdem wackeln einige. Und
+schön sind die alten auch nicht.“
+
+**Rede 2:** „Wir brauchen neue Bänke. Schön sind die alten nicht. Außerdem wackeln einige. Vor allem aber
+finden viele keinen Platz zum Essen.“
 
 - Aufgabe `os-raten` (unten)
 
 ### Steigernd aufbauen
 
-**These, dann Argumente von leicht nach schwer.** Gleich schwere dürfen die Plätze tauschen. Zwischen den
-Argumenten stehen Überleitungen, die die Steigerung zeigen.
+Rede 2 ist **steigernd** gebaut: erst das leichteste Argument, dann ein schwereres, das stärkste zuletzt, weil es
+am Ende im Kopf bleibt. Gleich schwere dürfen die Plätze tauschen. Damit die Zuhörenden merken, dass es aufwärts
+geht, verbindest du die Argumente mit Überleitungen:
 
 Überleitungen in der Reihenfolge eines Textes:
 - Stelle | Überleitung
@@ -59,10 +71,9 @@ Argumenten stehen Überleitungen, die die Steigerung zeigen.
 - ein schwereres | Noch wichtiger ist, dass …
 - das stärkste, zuletzt | Vor allem aber …
 
-**Merke: Typischer Fehler**
+„Vor allem aber“ verspricht das Stärkste. Steht es vor etwas Leichtem, warten alle auf etwas, das nicht kommt.
 
-„Vor allem aber“ vor ein leichtes Argument zu setzen. Die Überleitung verspricht dann etwas, das nicht
-kommt.
+**Merke: Erst die These, dann die Argumente von leicht nach schwer.**
 
 ### Übungen
 
@@ -76,18 +87,20 @@ kommt.
 
 - Aufgabe `os-gegen` (unten)
 
+### Leos Nachricht
+
 - Aufgabe `os-text` (unten)
 
 ### Aufgabe os-raten
 
-- Aufgabe: Leo will im Klassenrat für neue Bänke sein. Er hat ein schwaches und ein starkes Argument. Wie baut er seinen Beitrag?
+- Aufgabe: Beide Reden nennen dieselben Gründe. Warum wirkt Rede 2 am Ende stärker?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er sagt nur das starke, denn ein schwaches schadet jedem Beitrag. – Auch ein schwächeres Argument kann helfen, wenn es vorangeht.
-  - ✗ Er beginnt mit dem starken und hört mit dem schwachen ruhig auf. – Dann klingt der Beitrag am Ende schwächer, als er ist. Was bleibt im Ohr?
-  - ✓ Er beginnt mit dem schwachen und endet mit dem starken. – So wird der Beitrag immer stärker, und das Beste bleibt am Ende im Kopf.
-- Lösung: Er beginnt mit dem schwachen und endet mit dem starken.
-- Erklärung: Diese Reihenfolge heißt steigernd.
+  - ✗ Sie nennt ganz zum Schluss noch einen zusätzlichen neuen Grund. – Zähl nach. Beide Reden haben drei Gründe.
+  - ✗ Sie lässt den schwachen Grund über das Aussehen einfach weg. – Der Grund steht auch in Rede 2, nur an einer anderen Stelle.
+  - ✓ Sie hört mit dem Grund auf, der am meisten zählt. – In Rede 1 wird es nach dem ersten Grund immer schwächer.
+- Lösung: Sie hört mit dem Grund auf, der am meisten zählt.
+- Erklärung: Dieselben Gründe wirken verschieden, je nachdem, was zuletzt kommt.
 - Link: [../?via=tutor#os-raten](../?via=tutor#os-raten)
 
 ### Aufgabe os-ordnen3
@@ -129,8 +142,7 @@ kommt.
   - Nr. 26: These: „Die Wolke Wanda soll Schulpflicht bekommen.“ Ordne die Argumente so, dass das stärkste zuletzt kommt. - „Der Wetterdienst notiert: Wanda kennt keinen Stundenplan und macht bei jedem Fest alle nass.“ - „Wanda findet dort eine nette Sitznachbarin und hat endlich jemanden zum Plaudern.“ - „In der Schule könnte Wanda lernen, wann die Felder der Bauern in der Gegend Regen brauchen.“ → Lösung: - „Wanda findet dort eine nette Sitznachbarin und hat endlich jemanden zum Plaudern.“ - „In der Schule könnte Wanda lernen, wann die Felder der Bauern in der Gegend Regen brauchen.“ - „Der Wetterdienst notiert: Wanda kennt keinen Stundenplan und macht bei jedem Fest alle nass.“
   - Nr. 27: These: „Die Schule soll nicht später beginnen.“ Ordne die Argumente so, dass das stärkste zuletzt kommt. - „Die Busfirma schreibt: Bei späterem Beginn fährt kein Bus, und 200 Kinder kämen nicht her.“ - „Zwei Familien müssten ihr gemeinsames Frühstück verschieben und sich daran gewöhnen.“ - „Der Unterricht würde nachmittags länger dauern, und viele müssten ihr Training aufgeben.“ → Lösung: - „Zwei Familien müssten ihr gemeinsames Frühstück verschieben und sich daran gewöhnen.“ - „Der Unterricht würde nachmittags länger dauern, und viele müssten ihr Training aufgeben.“ - „Die Busfirma schreibt: Bei späterem Beginn fährt kein Bus, und 200 Kinder kämen nicht her.“
   - Nr. 28: These: „Jede Klasse soll Schließfächer bekommen.“ Ordne die Argumente so, dass das stärkste zuletzt kommt. - „Eine Umfrage zeigt: Manche vergessen ihr Buch zu Hause und können dann nicht mitarbeiten.“ - „Die Klassenräume sehen mit neuen Schränken an der Wand aufgeräumter aus als jetzt.“ - „Die Schulärztin sagt: Schwere Ranzen machen fast allen Kindern mit der Zeit Rückenschmerzen.“ → Lösung: - „Die Klassenräume sehen mit neuen Schränken an der Wand aufgeräumter aus als jetzt.“ - „Eine Umfrage zeigt: Manche vergessen ihr Buch zu Hause und können dann nicht mitarbeiten.“ - „Die Schulärztin sagt: Schwere Ranzen machen fast allen Kindern mit der Zeit Rückenschmerzen.“
-  - Nr. 29: These: „Vor der Schule soll Tempo 30 gelten.“ Ordne die Argumente so, dass das stärkste zuletzt kommt. - „Bei Tempo 30 wäre es in den Räumen zur Straße leiser, und viele könnten sich besser sammeln.“ - „Die Polizei hat gemessen: Viele fahren hier zu schnell, und jedes Kind muss über diese Straße.“ - „Wer heimgeht, kann sich auf dem Gehweg angenehmer mit den anderen unterhalten.“ → Lösung: - „Wer heimgeht, kann sich auf dem Gehweg angenehmer mit den anderen unterhalten.“ - „Bei Tempo 30 wäre es in den Räumen zur Straße leiser, und viele könnten sich besser sammeln.“ - „Die Polizei hat gemessen: Viele fahren hier zu schnell, und jedes Kind muss über diese Straße.“
-- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 28 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe os-ordnen4
 
@@ -187,19 +199,19 @@ kommt.
 
 ### Aufgabe os-ueberleitung3
 
-- Aufgabe: Drei Argumente stehen schon steigernd: „… gibt es im Garten Blumen. Außerdem haben alle dort einen ruhigen Ort. … lernen ganze Klassen in Biologie mehr, das zeigt ein Test.“ Welche Wörter gehören in die Lücken?
+- Aufgabe: Drei Argumente stehen schon steigernd: „Zunächst gibt es im Garten Blumen. … haben alle dort einen ruhigen Ort. … lernen ganze Klassen in Biologie mehr, das zeigt ein Test.“ Welche Wörter gehören in die Lücken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Vor allem aber … / Zunächst … – „Vor allem aber“ kündigt das stärkste an. Es steht am Schluss.
-  - ✗ Zunächst … / Außerdem … – „Außerdem“ reiht nur an. Es zeigt nicht, dass das Stärkste kommt.
-  - ✓ Zunächst … / Vor allem aber … – Das leichte Argument eröffnet, das stärkste wird zuletzt angekündigt.
-- Lösung: Zunächst … / Vor allem aber …
+  - ✗ Vor allem aber … / Außerdem … – „Vor allem aber“ kündigt das stärkste an. Es steht am Schluss.
+  - ✗ Zum Beispiel … / Außerdem … – „Zum Beispiel“ kündigt einen Fall an, kein weiteres Argument.
+  - ✓ Außerdem … / Vor allem aber … – Erst wird etwas hinzugefügt, dann das Stärkste angekündigt.
+- Lösung: Außerdem … / Vor allem aber …
 - Erklärung: Die Überleitungen zeigen, wie die Argumente wiegen.
 - Link: [../?via=tutor#os-ueberleitung3](../?via=tutor#os-ueberleitung3)
 
 ### Aufgabe os-gegen
 
-- Aufgabe: Jemand ist gegen die längere Pause. Welche Reihenfolge ist steigernd? A: Die Busfirma schreibt: Dann verpassen viele den Bus. B: Ich finde das Warten langweilig. C: Nachmittags bleibt weniger Zeit.
+- Aufgabe: Jemand ist gegen die längere Pause. Welche Reihenfolge ist steigernd? A: Die Busfirma schreibt: Dann verpassen viele den Bus. B: Ich finde so eine lange Pause langweilig. C: Nachmittags bleibt weniger Zeit.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ C, dann B, dann A – Am Anfang steht nicht das leichteste. Welches betrifft nur eine Person?
@@ -211,13 +223,12 @@ kommt.
 
 ### Aufgabe os-text
 
-- Aufgabe: Schreib einen kurzen Text mit These und drei Argumenten zur Frage „Soll es eine Stunde Sport mehr geben?“. Ordne steigernd und verbinde mit Überleitungen. Zahlen und Personen darfst du erfinden.
+- Aufgabe: Leo will seinem Klassenlehrer Herrn Brandt schreiben und zeigt dir vorher die Nachricht (ausgedacht): „Die große Pause soll zehn Minuten länger werden. Vor allem aber ist es um diese Zeit draußen schön. Außerdem haben in einer Umfrage 14 von 26 aus unserer Klasse gesagt, dass sie ihr Brot nicht schaffen und hungrig im Unterricht sitzen. Noch wichtiger ist, dass ich dann länger Tischtennis spielen kann.“ Bau die Nachricht um und erkläre Leo in zwei Sätzen, warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Mein Text beginnt mit einer klaren These. Quelle: [/argument/beleg/#regel](../../../argument/beleg/#regel)
-  - P2 (Inhalt) Die Argumente werden von leicht nach schwer stärker. Quelle: [/ordnen/steigern/#regel](../../../ordnen/steigern/#regel)
-  - P3 (Inhalt) Überleitungen zeigen die Steigerung, „vor allem aber“ steht vor dem stärksten. Quelle: [/ordnen/steigern/#regel](../../../ordnen/steigern/#regel)
-  - P4 (Inhalt) Jedes Argument hat eine Begründung. Quelle: [/argument/pruefen/#regel](../../../argument/pruefen/#regel)
-- Musterantwort: Ich bin für eine Stunde Sport mehr. Zunächst macht Sport vielen Spaß. Außerdem sitzen wir sonst den ganzen Vormittag. Vor allem aber kann sich danach jeder besser konzentrieren: Die Schulärztin sagt, dass Bewegung wach macht.
+  - P1 (Inhalt) Der Hunger steht zuletzt: Er trifft viele, stört das Lernen und ist mit der Umfrage belegt. Quelle: [/ordnen/steigern/#regel](../../../ordnen/steigern/#regel)
+  - P2 (Inhalt) Das Tischtennis steht vor den beiden anderen, weil es dort nur um Leo geht. Quelle: [/ordnen/steigern/#regel](../../../ordnen/steigern/#regel)
+  - P3 (Inhalt) „Vor allem aber“ steht jetzt vor dem Hunger und nicht mehr vor dem schönen Wetter. Quelle: [/ordnen/steigern/#regel](../../../ordnen/steigern/#regel)
+- Musterantwort: „Die große Pause soll zehn Minuten länger werden. Zunächst könnte ich dann länger Tischtennis spielen. Außerdem ist es um diese Zeit draußen schön. Vor allem aber schaffen viele ihr Brot nicht: In einer Umfrage haben 14 von 26 aus unserer Klasse gesagt, dass sie hungrig im Unterricht sitzen.“ An Leo: „Das Tischtennis nützt nur dir, deshalb steht es vorn. Der Hunger trifft viele und stört beim Lernen, deshalb kommt er zum Schluss.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#os-text](../?via=tutor#os-text)

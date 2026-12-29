@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
 - „Wer hat es geschrieben, wer erzählt?“ · Aufgaben A1, A2
-- „Signale für Erfundenes“ · Aufgaben A3, A4
+- „Bericht oder Erzählung?“ · Aufgaben A3, A4
 
 ### Kapitel „Erzählform“
 
@@ -83,5 +83,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - A1: Aufgabe sortieren der Seite „Wer hat es geschrieben, wer erzählt?“
 - A2: Aufgabe kuehlschrank der Seite „Wer hat es geschrieben, wer erzählt?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe sortieren der Seite „Signale für Erfundenes“
-- A4: Aufgabe sortieren der Seite „Signale für Erfundenes“
+- A3: Aufgabe sortieren der Seite „Bericht oder Erzählung?“
+- A4: Aufgabe sortieren der Seite „Bericht oder Erzählung?“

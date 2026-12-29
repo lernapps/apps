@@ -43,36 +43,41 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Einen schwachen Eintrag prüfen und selbst einen guten schreiben.
 
-### Was fehlt?
+Die vier Rubriken kennst du. Ein gefülltes Fach ist aber noch kein guter Eintrag. Stell dir vor, du schlägst in zwei
+Wochen nach, weil ihr über das Buch sprecht: Hilft dir dann „Das war voll cool“?
 
-Ich kann einen Eintrag im Lesetagebuch prüfen und selbst schreiben.
+### Was fehlt?
 
 **Eintrag:** „Kapitel 4. Das war voll cool.“
 
 - Aufgabe `fehlt-was` (unten)
 
-### Vier Prüffragen
+### Was diesem Eintrag fehlt
 
-**Merke: Merke**
+Aus „Kapitel 4. Das war voll cool.“ erfährst du später nicht, was geschah und was dir daran gefiel. Ein Eintrag
+hilft dir, wenn er auch dann noch verständlich ist. Dafür nennt er, **was passiert**, und zwar in **eigenen
+Worten**, denn nur dann hast du es selbst verstanden. Er enthält einen **eigenen Gedanken** und sagt, **wo** die
+Stelle steht, damit du sie wiederfindest. Aus dem schwachen Eintrag wird so: „Kapitel 4: Nela klingelt bei Herrn Brandt und gibt ihm die
+Dose. Ich fand das mutig, weil sie sich traut, obwohl er brummt.“
 
-1. Steht drin, **was passiert**?
-2. Sind es **eigene Worte**?
-3. Steht ein **eigener Gedanke** dabei?
-4. Ist die **Stelle** angegeben (Kapitel oder Seite)?
-
-**Beispiel: Schwach und besser**
-
-**Schwach:** „Kapitel 4. Das war voll cool.“
-
-**Besser:** „Kapitel 3: Nela entdeckt, dass die Dose Herrn Brandt gehört. Ich finde, sie sollte sie zurückgeben.“
+**Merke: Prüf jeden Eintrag auf Ereignis, eigene Worte, eigenen Gedanken und Stelle.**
 
 ### Übung
+
+> Herr Brandt bat Nela in die Küche und machte Kakao.
+> Hanna sei seine Frau gewesen, erzählte er, und sie sei vor drei Jahren gestorben.
+> Den Schlüssel habe sie gut versteckt, damit er ihn nicht zu früh finde.
+> Er holte eine kleine Holzkiste aus dem Schrank.
+> Der Schlüssel passte.
+> In der Kiste lag ein Brief.
+> Herr Brandt las ihn leise, und dann las er ihn Nela noch einmal laut vor.
+> „Die Samen sind von unserem Apfelbaum“, stand darin.
+>
+> – Für diese App geschrieben, Die blaue Dose, Kapitel 5, 2026
 
 - Aufgabe `was-fehlt` (unten)
 
 - Aufgabe `guter-eintrag` (unten)
-
-- Aufgabe `eintrag-verbessern` (unten)
 
 - Aufgabe `eigener-eintrag` (unten)
 
@@ -90,9 +95,9 @@ Ich kann einen Eintrag im Lesetagebuch prüfen und selbst schreiben.
 
 ### Aufgabe was-fehlt
 
-- Aufgabe: Jedem Eintrag fehlt vor allem eines. Ordne zu.
+- Aufgabe: Jedem Eintrag fehlt vor allem eines. Ordne zu. Kapitel 5 steht darüber zum Vergleichen.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen. Ich fand das nett von ihm.“ (Im Buch steht: ‚Herr Brandt bat Nela in die Küche und machte Kakao.‘) – eigene Worte; „Nela findet die Dose und versteckt sie. Ich finde das falsch.“ – die Angabe der Stelle; „Kapitel 6: Die drei pflanzen die Samen.“ – ein eigener Gedanke; „Kapitel 2: Ich finde Ilyas klug.“ – was passiert
+- Lösung: „Kapitel 5: Herr Brandt bat Nela in die Küche und machte Kakao. Hanna sei seine Frau gewesen. Ich fand das nett von ihm.“ – eigene Worte; „Nela findet die Dose und versteckt sie. Ich finde das falsch.“ – die Angabe der Stelle; „Kapitel 6: Die drei pflanzen die Samen.“ – ein eigener Gedanke; „Kapitel 2: Ich finde Ilyas klug.“ – was passiert
 - Erklärung: Prüfe jeden Eintrag mit den vier Fragen: Ereignis, eigene Worte, eigener Gedanke, Stelle.
 - Link: [../?via=tutor#was-fehlt](../?via=tutor#was-fehlt)
 
@@ -109,27 +114,20 @@ Ich kann einen Eintrag im Lesetagebuch prüfen und selbst schreiben.
 - Erklärung: Dem Eintrag fehlen die Stelle und ein eigener Gedanke.
 - Link: [../?via=tutor#guter-eintrag](../?via=tutor#guter-eintrag)
 
-### Aufgabe eintrag-verbessern
-
-- Aufgabe: Verbessere den Eintrag „Kapitel 4. Das war voll cool.“ Schreibe ihn so, dass er alle vier Prüffragen erfüllt.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
-- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Was in Kapitel 4 passiert, steht in eigenen Worten da. Quelle: [/tagebuch/eintraege/#erklaerung](../../../tagebuch/eintraege/#erklaerung)
-  - P2 (Inhalt) Ein eigener Gedanke mit Begründung steht dabei. Quelle: [/tagebuch/eintraege/#erklaerung](../../../tagebuch/eintraege/#erklaerung)
-  - P3 (Form) Die Sätze sind vollständig.
-- Musterantwort: Zum Beispiel: Kapitel 4: Nela bringt Herrn Brandt im Gewitter die Dose zurück. Ich finde das mutig, weil sie Angst hatte.
-- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eintrag-verbessern](../?via=tutor#eintrag-verbessern)
-
 ### Aufgabe eigener-eintrag
 
-- Aufgabe: Schreibe einen Eintrag zu einem Kapitel aus „Die blaue Dose“. Prüfe ihn selbst mit den vier Fragen.
+- Aufgabe: Ben zeigt dir seinen Eintrag (ausgedacht) und fragt: „Ist der so gut?“ Vergleiche mit Kapitel 5 oben auf dieser Seite. Sag Ben, was fehlt, und schreibe ihm einen besseren Eintrag.
+- Material:
+  - > Herr Brandt bat Nela in die Küche und machte Kakao. Er holte eine kleine Holzkiste aus dem Schrank. Ich fand das
+  - > Kapitel gut.
+  - >
+  - > – Für diese App geschrieben, Bens Eintrag, 2026
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Es steht drin, was passiert, in eigenen Worten. Quelle: [/tagebuch/eintraege/#erklaerung](../../../tagebuch/eintraege/#erklaerung)
-  - P2 (Inhalt) Ein eigener Gedanke steht dabei. Quelle: [/tagebuch/eintraege/#erklaerung](../../../tagebuch/eintraege/#erklaerung)
-  - P3 (Inhalt) Das Kapitel ist angegeben. Quelle: [/tagebuch/eintraege/#erklaerung](../../../tagebuch/eintraege/#erklaerung)
-  - P4 (Form) Ganze Sätze mit Satzzeichen.
-- Musterantwort: Zum Beispiel: Kapitel 3: Nela sieht auf einem Foto, dass die Dose Herrn Brandt gehört. Ich glaube, sie schämt sich, weil sie sie versteckt hat.
+  - P1 (Inhalt) Die Angabe „Kapitel 5“ fehlt. Quelle: [/tagebuch/eintraege/#erklaerung](../../../tagebuch/eintraege/#erklaerung)
+  - P2 (Inhalt) Die ersten beiden Sätze sind aus dem Buch abgeschrieben. Besser sind eigene Worte. Quelle: [/tagebuch/eintraege/#erklaerung](../../../tagebuch/eintraege/#erklaerung)
+  - P3 (Inhalt) Das Wichtigste fehlt: Der Schlüssel passt zur Kiste, und darin liegt Hannas Brief. Quelle: [/tagebuch/eintraege/#erklaerung](../../../tagebuch/eintraege/#erklaerung)
+  - P4 (Inhalt) „Gut“ reicht nicht als Gedanke. Es braucht ein „weil“, das sich auf das Kapitel bezieht. Quelle: [/tagebuch/eintraege/#erklaerung](../../../tagebuch/eintraege/#erklaerung)
+- Musterantwort: „Du hast das Kapitel nicht genannt, fast alles abgeschrieben, und das Wichtigste fehlt. Besser: ‚Kapitel 5: Herr Brandt erzählt Nela von seiner Frau Hanna. Mit dem Schlüssel aus der Dose öffnet er eine Kiste, in der ein Brief von Hanna liegt. Ich fand das schön, weil er endlich mit jemandem über sie spricht.‘“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-eintrag](../?via=tutor#eigener-eintrag)

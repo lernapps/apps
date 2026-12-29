@@ -2,13 +2,15 @@
 
 ## Ich oder er?
 
-Ich-Erzähler und Er-/Sie-Erzähler unterscheiden, auch bei „ich“ in wörtlicher Rede. Der Ich-Erzähler ist nicht die
-Autorin oder der Autor. Wirkung beider Formen.
+Ich-Erzähler und Er-/Sie-Erzähler unterscheiden, auch bei „ich“ in wörtlicher Rede. Der Ich-Erzähler ist eine Figur
+und nicht die Autorin oder der Autor. Er weiß nur, was er erlebt, hört oder sich denkt. Ein Er-/Sie-Erzähler kann mehr
+überblicken.
 
 ## Innensicht oder Außensicht, nah oder fern?
 
-Sicht (innen oder außen) und Abstand (nah oder fern) der Erzählstimme bestimmen; Wirkung mit Begründung. Keine
-Begriffe wie auktorial oder personal.
+Sicht (innen oder außen) und Abstand (nah oder fern) der Erzählstimme bestimmen und ihre Wirkung begründen. Innen heißt:
+Gedanken, Gefühle, Wünsche stehen da. Außen heißt: nur, was man sehen und hören kann. Keine Begriffe wie auktorial oder
+personal.
 
 ## Gehört nicht dazu
 

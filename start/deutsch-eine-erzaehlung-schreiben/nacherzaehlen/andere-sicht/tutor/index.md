@@ -43,9 +43,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine Geschichte aus der Sicht einer Figur erzählen, die nur weiß, was sie wissen kann.
 
+Beim Nacherzählen standest du außen und hast alles gesehen. Wie war es für jemanden mittendrin? Das kennst du von einem Streit:
+Jede Person erzählt ihn anders, weil jede nur ihren Teil mitbekommen hat.
+
 ### Die Mutter erzählt
 
-So steht es im Märchen über die **Mutter**. Erzählt sie selbst davon, sagt sie „ich“.
+So steht es im Märchen über die **Mutter**.
 
 > Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht.
 >
@@ -55,17 +58,12 @@ So steht es im Märchen über die **Mutter**. Erzählt sie selbst davon, sagt si
 
 ### Kann die Figur das wissen?
 
-Wenn du aus der **Sicht einer Figur** erzählst, sagst du „ich“. Stell dir bei jedem Satz die Frage: **Kann die Figur das wissen?**
+Die Beeren am Bach kann die Mutter nicht kennen, den Brei an ihren Füßen schon. Wenn du aus
+der **Sicht einer Figur** erzählst, prüfst du darum jeden Satz mit einer Frage: **Kann die Figur das wissen?** Sie weiß,
+was sie sieht, hört, denkt und fühlt. Was anderswo passiert oder was andere denken, weiß sie nicht. Vermuten darf sie
+(„Vielleicht ist meine Tochter noch im Wald“), aber behaupten darf sie es nicht. Die Handlung der Vorlage bleibt.
 
-- Sie weiß, was sie sieht, hört und selbst denkt.
-- Sie weiß nicht, was anderswo passiert oder was andere denken.
-- Die Handlung der Vorlage bleibt gleich.
-
-**So nicht** (Mutter): „Ich kochte Brei, während meine Tochter gerade am Waldrand umkehrte.“ Das kann sie nicht sehen.
-
-**Merke: Vermuten ist erlaubt**
-
-Die Mutter kann sagen: „Vielleicht ist meine Tochter noch im Wald.“ Sie weiß es nicht, sie vermutet es.
+**Merke: Nur was die Figur erleben oder vermuten kann.**
 
 ### Übung
 
@@ -79,19 +77,17 @@ Die Mutter kann sagen: „Vielleicht ist meine Tochter noch im Wald.“ Sie wei�
 
 - Aufgabe `sicht-schreiben` (unten)
 
-Deine **Erzähl-Checkliste**, Frage 4: Halte ich die Reihenfolge der Vorlage ein, erzähle ich mit eigenen Worten, und weiß meine Erzählfigur nur, was sie wissen kann?
-
 ### Aufgabe wer-ich
 
-- Aufgabe: „Ich stand bis zu den Knöcheln im Brei und wusste nicht weiter.“ Warum passt der Satz zur Mutter?
+- Aufgabe: Die Mutter erzählt später selbst. Einen dieser Sätze kann sie so nicht sagen. Welchen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er beschreibt, was sie selbst erlebt und fühlt. – Sie steht im Brei und weiß nicht weiter: Das erlebt sie selbst.
-  - ✗ Er beschreibt, was das Mädchen im Wald erlebt. – Im Wald ist von Brei in der Küche keine Rede.
-  - ✗ Er erzählt, was die alte Frau denkt. – Die alte Frau kommt in der Küche nicht vor.
-  - ✗ Er fasst das Ende der ganzen Geschichte zusammen. – Am Ende hört der Topf auf. Hier ist die Not noch da.
-- Lösung: Er beschreibt, was sie selbst erlebt und fühlt.
-- Erklärung: Eine Ich-Erzählerin erzählt, was sie selbst sieht, tut, denkt und fühlt.
+  - ✓ „Während ich aß, pflückte mein Kind gerade Beeren am Bach.“ – Die Mutter war nicht dabei. Sie weiß nicht, was das Mädchen draußen tat.
+  - ✗ „Der Brei stieg mir in der Küche bis zu den Knöcheln.“ – Das spürt und sieht sie selbst.
+  - ✗ „Ich war längst satt, aber der Topf kochte immer weiter.“ – Das erlebt sie selbst.
+  - ✗ „Das Wort zum Aufhören wollte mir einfach nicht einfallen.“ – Ihre eigenen Gedanken kennt sie.
+- Lösung: „Während ich aß, pflückte mein Kind gerade Beeren am Bach.“
+- Erklärung: Wer „ich“ sagt, kann nur erzählen, was er selbst erlebt, denkt oder vermutet.
 - Link: [../?via=tutor#wer-ich](../?via=tutor#wer-ich)
 
 ### Aufgabe wissen
@@ -130,13 +126,16 @@ Deine **Erzähl-Checkliste**, Frage 4: Halte ich die Reihenfolge der Vorlage ein
 
 ### Aufgabe sicht-schreiben
 
-- Aufgabe: Erzähle aus der Sicht des **Mädchens**, wie es heimkommt und die Stadt voller Brei sieht. Schreib vier bis sechs Sätze in der Ich-Form.
+- Aufgabe: Die Nachbarin steht vor der Tür und ruft: „Was war bei euch bloß los? Mein ganzer Flur klebt! Hat deine Tochter das angestellt?“ Antworte als Mutter in vier bis sechs Sätzen.
+- Material:
+  - > Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht. … Endlich, wie nur noch ein einziges Haus übrig ist, da kommt das Kind heim und spricht nur: „Töpfchen, steh“, da steht es und hört auf zu kochen.
+  - >
+  - > – Brüder Grimm, Der süße Brei, 1857
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du schreibst in der Ich-Form. Quelle: [/nacherzaehlen/andere-sicht/#regel](../../../nacherzaehlen/andere-sicht/#regel)
-  - P2 (Inhalt) Alles, was du erzählst, kann das Mädchen wissen. Quelle: [/nacherzaehlen/andere-sicht/#regel](../../../nacherzaehlen/andere-sicht/#regel)
-  - P3 (Inhalt) Die Handlung passt zur Vorlage. Quelle: [/nacherzaehlen/andere-sicht/#regel](../../../nacherzaehlen/andere-sicht/#regel)
-  - P4 (Form) Du erzählst in der Vergangenheit und in ganzen Sätzen.
-- Musterantwort: *Eine Möglichkeit:* Schon von Weitem roch ich süßen Brei. Als ich um die Ecke bog, klebte er bis zu den Fenstern. „Mutter!“, rief ich und watete durch die Gasse. Vor unserer Tür rief ich: „Töpfchen, steh!“ Zum Glück hörte das Töpfchen sofort auf.
+  - P1 (Inhalt) Ich (die Mutter) sage, dass ich selbst „Töpfchen, koche“ gesagt habe und das Wort zum Aufhören nicht wusste. Quelle: [/nacherzaehlen/andere-sicht/#regel](../../../nacherzaehlen/andere-sicht/#regel)
+  - P2 (Inhalt) Ich sage der Nachbarin, dass meine Tochter fort war und den Topf erst am Ende angehalten hat. Quelle: [/nacherzaehlen/andere-sicht/#regel](../../../nacherzaehlen/andere-sicht/#regel)
+  - P3 (Inhalt) Ich erzähle nichts, was die Mutter nicht wissen kann, etwa was das Mädchen draußen gedacht hat. Quelle: [/nacherzaehlen/andere-sicht/#regel](../../../nacherzaehlen/andere-sicht/#regel)
+- Musterantwort: *Eine Möglichkeit:* „Ach, Nachbarin, das war ich! Ich habe ‚Töpfchen, koche‘ gesagt, und als ich satt war, wusste ich das Wort zum Aufhören nicht. Der Brei stieg mir bis zu den Knöcheln, und ich konnte nichts tun. Meine Tochter war unterwegs und hat damit nichts zu tun. Erst als sie heimkam und ‚Töpfchen, steh‘ rief, war Ruhe.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sicht-schreiben](../?via=tutor#sicht-schreiben)

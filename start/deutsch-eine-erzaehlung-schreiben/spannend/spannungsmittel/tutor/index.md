@@ -43,56 +43,43 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Andeutung, Verzögerung, Gedanken und Gefühle, Geräusche und kurze Sätze einsetzen.
 
+Treffende Verben lassen die Leser sehen, was passiert. Damit sie auch weiterlesen wollen, braucht es noch etwas. Du kennst
+es aus der Pause: Manchen hört man bis zum Schluss zu, anderen nur drei Sätze lang.
+
 ### Wann klopft dein Herz?
 
 - Aufgabe `start` (unten)
 
-### Fünf Mittel
+### Die Frage offen halten
 
-Mit **Spannungsmitteln** hältst du die Frage „Wie geht es weiter?“ offen.
+Die offene Schuppentür weckt eine Frage: Wer war da? Alles, was diese Frage offen hält, heißt
+**Spannungsmittel**. Dabei kannst du zwei Dinge mit der Frage tun. Mit einer **Andeutung** wirfst du sie früh auf und
+verrätst nur halb, was kommt: „Dabei sollte das erst der Anfang sein.“ Mit einer **Verzögerung** schiebst du kurz vor
+dem Höhepunkt die Antwort hinaus, Schritt für Schritt.
 
-- **Andeutung:** halb verraten, was kommt. Meist früh.
-- **Verzögerung:** die Auflösung hinausschieben. Kurz vor dem Höhepunkt.
-- **Gedanken und Gefühle:** zeigen, was in dir vorgeht.
-- **Geräusche:** die Leser mithören lassen.
-- **Kurze Sätze:** vor allem am Höhepunkt.
+Womit man das macht, sind drei Werkzeuge: **Gedanken und Gefühle** („Was, wenn er noch da war?“), **Geräusche**
+(„Knarr. Dann ein Kratzen an der Wand.“) und **kurze Sätze** („Stille. Ein Schatten. Ich rannte.“). Eine Verzögerung
+besteht oft aus diesen Werkzeugen: „Ich griff nach der Klinke. Irgendwo tropfte Wasser. Was, wenn er noch da war?“
 
-**Häufiger Fehler:** gleich auflösen („Es knackte. Es war nur die Katze.“).
-
-Bild: Die Erzählkurve: flach in der Einleitung, steigend im Spannungsaufbau, oben beim Höhepunkt, fallend im Schluss. Bildunterschrift: Wo welches Mittel wirkt: Andeutung früh, Verzögerung kurz vor dem höchsten Punkt, kurze Sätze ganz oben.
-
-**Beispiel: So klingt es, und so nicht**
-
-**Andeutung:** Dabei sollte das erst der Anfang sein.
-*Nicht:* Dann kam ein Hund, und alles wurde gut.
-
-**Verzögerung:** Ich griff nach der Klinke. Irgendwo tropfte Wasser. Ich zögerte.
-*Nicht:* Ich machte die Tür auf und sah den Hund.
-
-**Gedanken und Gefühle:** Mir wurde ganz kalt. Was, wenn er noch da war?
-*Nicht:* Ich stand im Flur.
-
-**Geräusche:** Knarr. Dann ein Kratzen an der Wand.
-*Nicht:* Es war etwas zu hören.
-
-**Kurze Sätze:** Stille. Ein Schatten. Ich rannte.
-*Nicht:* Nachdem es still geworden war, sah ich einen Schatten und beschloss, ein wenig zu laufen.
+**Merke: Stell zuerst die Frage, und gib die Antwort so spät wie möglich.**
 
 ### Übung
 
 - Aufgabe `mittel-zuordnen` (unten)
 
+- Aufgabe `andeuten` (unten)
+
 - Aufgabe `wirkung` (unten)
 
 - Aufgabe `verzoegern` (unten)
 
-Eine ganze Geschichte:
-
-(1) Am Abend sollte ich nur schnell den Müll hinausbringen. (2) Später wünschte ich, ich hätte bis morgen gewartet. (3) In der Tonne rumpelte es. (4) Ich fasste den Deckel, ließ wieder los, sah mich um und fasste noch einmal zu. (5) Deckel auf. Zwei Augen. Ein Fauchen. (6) Es war der dicke Waschbär aus Nachbars Garten.
+> (1) Am Abend sollte ich nur schnell den Müll hinausbringen. (2) Später wünschte ich, ich hätte bis zum nächsten Morgen gewartet. (3) In der Tonne rumpelte es. (4) Ich fasste den Deckel, ließ wieder los, sah mich um und fasste noch einmal zu. (5) Deckel auf. Zwei Augen. Ein Fauchen. (6) Es war der dicke Waschbär aus Nachbars Garten.
+>
+> – Für diese App geschrieben, 2026
 
 - Aufgabe `satz-vier` (unten)
 
-- Aufgabe `wo-kurz` (unten)
+- Aufgabe `spannung-ordnen` (unten)
 
 ### Jetzt du
 
@@ -103,7 +90,7 @@ Eine ganze Geschichte:
 - Aufgabe: Ein Kind kommt abends in den Schuppen. Welcher Anfang macht dich neugierig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Im Schuppen lag wie immer unser alter, grüner Gartenschlauch. – Alles ist gesagt. Es gibt nichts zu erwarten.
+  - ✗ Im Schuppen lag unser Gartenschlauch. Er lag dort wie immer. – Alles ist gesagt. Es gibt nichts zu erwarten.
   - ✓ Die Schuppentür stand offen. Dabei schloss Opa sie immer ab. – Du fragst dich sofort: Wer war da? Etwas ist anders als sonst.
   - ✗ Der Schuppen ist aus Holz, hat ein Fenster und ist grün gestrichen. – Das beschreibt nur, wie er aussieht.
   - ✗ Im Schuppen war eine Katze, die sich dort ausruhte. – Die Auflösung steht schon da. Es bleibt keine Frage offen.
@@ -113,12 +100,25 @@ Eine ganze Geschichte:
 
 ### Aufgabe mittel-zuordnen
 
-- Aufgabe: Welches Spannungsmittel steckt in der Stelle?
+- Aufgabe: Mit welchem Werkzeug wird die Frage offen gehalten?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen. – Andeutung; Ich hob den Deckel erst nur einen winzigen Spalt weit an, rückte meine Brille zurecht und sah noch einmal zur Tür. – Verzögerung; Warum nur hatte ich den Zettel nicht gelesen, und was würde Mama jetzt von mir denken? – Gedanken und Gefühle; Unter meinem Bett schabte etwas, und gleich darauf quietschte leise eine Sprungfeder. – Geräusche; Licht aus. Tür zu. Niemand da. – kurze Sätze
-- Erklärung: Jedes Mittel hält die Spannung auf seine Weise.
-- Tipp der App: Frag: Wird etwas angedeutet, verzögert, gedacht, gehört oder knapp gesagt?
+- Lösung: Was, wenn gar nicht Opa die Tür geöffnet hatte? – Gedanken und Gefühle; Drinnen schabte etwas, und dann quietschte leise eine Feder. – Geräusche; Stille. Ein Schatten. Schritte. – kurze Sätze
+- Erklärung: Alle drei halten die Frage offen.
+- Tipp der App: Frag bei jedem Satz: Was genau bekommt man beim Lesen mit, und wie ist der Satz gebaut?
 - Link: [../?via=tutor#mittel-zuordnen](../?via=tutor#mittel-zuordnen)
+
+### Aufgabe andeuten
+
+- Aufgabe: Vier Sätze aus einer Geschichte mit einer Dose. Welcher deutet nur an, was noch kommt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ich hob den Deckel erst nur einen winzigen Spalt und sah noch einmal zur Tür. – Das Öffnen läuft schon: Es wird verzögert.
+  - ✓ Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen. – Halb verraten: Unangenehmes kommt.
+  - ✗ In der Dose lag ein Frosch, der mich mit großen Augen anstarrte. – Damit ist die Frage beantwortet.
+  - ✗ Die Dose stand wie immer im Schrank neben den Tellern. – Dieser Satz stellt keine Frage.
+- Lösung: Hätte ich gewusst, was in der Dose war, hätte ich sie zugelassen.
+- Erklärung: Andeuten fragt früh, Verzögern schiebt hinaus.
+- Link: [../?via=tutor#andeuten](../?via=tutor#andeuten)
 
 ### Aufgabe wirkung
 
@@ -148,38 +148,36 @@ Eine ganze Geschichte:
 
 ### Aufgabe satz-vier
 
-- Aufgabe: Welches Spannungsmittel steckt an Stelle 4?
+- Aufgabe: Was passiert an Stelle 4 mit der Frage, was in der Tonne ist?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Andeutung – Die Andeutung steht an Stelle 2: Er verrät halb, was noch kommt.
-  - ✓ Verzögerung – Greifen, loslassen, umsehen: Das Öffnen wird hinausgeschoben.
-  - ✗ Geräusche – An Stelle 4 hörst du nichts. Das Rumpeln steht an Stelle 3.
-  - ✗ kurze Sätze – An Stelle 4 steht ein langer Satz. Die kurzen stehen an Stelle 5.
-- Lösung: Verzögerung
-- Erklärung: Die Verzögerung steht kurz vor der Auflösung.
+  - ✗ Sie taucht an dieser Stelle zum ersten Mal auf. – Die Frage entsteht schon an Stelle 3.
+  - ✓ Sie bleibt offen, die Antwort wird hinausgeschoben. – Greifen, loslassen, umsehen: Das Öffnen wird hinausgeschoben.
+  - ✗ Sie wird beantwortet. – Die Antwort kommt erst an Stelle 6.
+  - ✗ Sie wird durch eine neue Frage ersetzt. – Es geht um dieselbe Tonne.
+- Lösung: Sie bleibt offen, die Antwort wird hinausgeschoben.
+- Erklärung: Verzögert wird kurz davor.
 - Link: [../?via=tutor#satz-vier](../?via=tutor#satz-vier)
 
-### Aufgabe wo-kurz
+### Aufgabe spannung-ordnen
 
-- Aufgabe: An Stelle 5 werden die Sätze plötzlich ganz kurz. In welchem Teil der Kurve sind wir?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ in der Einleitung – Die Einleitung ist Stelle 1: ruhig und ohne Problem.
-  - ✗ am Anfang des Spannungsaufbaus – Er beginnt beim Rumpeln an Stelle 3.
-  - ✓ am Höhepunkt – Der Deckel geht auf, jetzt entscheidet sich, was in der Tonne ist.
-  - ✗ im Schluss – Der Schluss ist Stelle 6: Die Spannung löst sich.
-- Lösung: am Höhepunkt
-- Erklärung: Kurze Sätze setzt du dort ein, wo es am spannendsten ist.
-- Link: [../?via=tutor#wo-kurz](../?via=tutor#wo-kurz)
+- Aufgabe: Bring die Sätze so in Reihenfolge, dass die Antwort erst ganz am Ende kommt.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Ich wollte nur schnell mein Rad aus dem Keller holen., 2. Auf der Treppe hörte ich unten ein Scheppern., 3. Meine Hand ging zum Lichtschalter und zuckte wieder zurück., 4. Licht an. Zwischen den Eimern saß unser Kater.
+- Erklärung: Ruhe, Frage, Zögern, Antwort.
+- Link: [../?via=tutor#spannung-ordnen](../?via=tutor#spannung-ordnen)
 
 ### Aufgabe mittel-schreiben
 
-- Aufgabe: In deiner Brotdose bewegt sich etwas. Schreib drei bis fünf Sätze, bevor du den Deckel öffnest. Nutze zwei Spannungsmittel.
+- Aufgabe: Ida will ihre Stelle ins Lesebuch bringen und fragt: „Warum ist das so langweilig?“ Antworte Ida in einem Satz, und schreib dann eine bessere Fassung in fünf bis acht Sätzen. Der Käfer darf bleiben.
+- Material:
+  - „In meiner Brotdose bewegte sich etwas. Ich machte sie auf. Es war nur ein Marienkäfer.“
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du hast zwei verschiedene Spannungsmittel verwendet. Quelle: [/spannend/spannungsmittel/#regel](../../../spannend/spannungsmittel/#regel)
-  - P2 (Inhalt) Es wird noch nicht verraten, was in der Dose ist. Quelle: [/spannend/spannungsmittel/#regel](../../../spannend/spannungsmittel/#regel)
-  - P3 (Form) Du erzählst in der Vergangenheit und in ganzen Sätzen.
-- Musterantwort: *Eine Möglichkeit (Geräusche, Gedanken):* Schab, schab. Ich starrte auf meine Brotdose. Hatte ich heute Morgen wirklich nur Brot eingepackt? Vorsichtig legte ich die Hand auf den Deckel.
+  - P1 (Inhalt) Ich habe Ida geschrieben, dass man schon im dritten Satz erfährt, was in der Dose ist. Quelle: [/spannend/spannungsmittel/#regel](../../../spannend/spannungsmittel/#regel)
+  - P2 (Inhalt) In meiner Fassung kommt der Marienkäfer erst ganz am Ende vor. Quelle: [/spannend/spannungsmittel/#regel](../../../spannend/spannungsmittel/#regel)
+  - P3 (Inhalt) Vor dem Öffnen schieben mindestens zwei Schritte die Antwort hinaus, darunter ein Geräusch oder ein Gedanke zur Dose. Quelle: [/spannend/spannungsmittel/#regel](../../../spannend/spannungsmittel/#regel)
+  - P4 (Inhalt) Direkt vor der Auflösung stehen kurze Sätze. Quelle: [/spannend/spannungsmittel/#regel](../../../spannend/spannungsmittel/#regel)
+- Musterantwort: *Eine Möglichkeit:* „Ida, man erfährt schon im dritten Satz, was es ist.“ In meiner Brotdose bewegte sich etwas. Schab, schab. Hatte ich heute Morgen wirklich nur Brot eingepackt? Ich legte die Hand auf den Deckel und zog sie wieder weg. Deckel auf. Ein roter Punkt. Ein Marienkäfer!
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#mittel-schreiben](../?via=tutor#mittel-schreiben)

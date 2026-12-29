@@ -41,31 +41,32 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Wer spricht im Gedicht?“
 
-Das lyrische Ich vom Autor unterscheiden.
+Das lyrische Ich von der Dichterin oder dem Dichter unterscheiden, auch ohne das Wort „ich“.
 
-### Ein Ich im Gedicht
+In der Ballade sprachen Figuren. In vielen Gedichten spricht nur eine Stimme, und oft sagt sie „ich“. Wie bei
+Liedtexten heißt das nicht, dass jemand über sein eigenes Leben singt. Wenn du das auseinanderhältst, deutest du
+Gedichte, ohne dem Menschen etwas anzudichten.
+
+### Ein Ich, das Regen sammelt
 
 - Aufgabe `kaktus` (unten)
 
-### Das lyrische Ich
+### Die Stimme im Gedicht
 
-Nach dieser Seite kannst du **das lyrische Ich vom Menschen unterscheiden, der das Gedicht geschrieben hat**.
+Ein Kaktus kann kein Gedicht schreiben. Jemand hat ihn sprechen lassen. Die Stimme, die im Gedicht spricht, heißt
+**lyrisches Ich** (auch: lyrischer Sprecher). Sie ist wie die Erzählstimme nicht einfach die Dichterin oder der
+Dichter. Sie kann „ich“ oder „wir“ sagen, aber auch ganz ohne diese Wörter sprechen.
 
-Das **lyrische Ich** (auch: lyrischer Sprecher) ist die Stimme, die im Gedicht spricht. Wie die Erzählstimme ist
-sie nicht einfach die Dichterin oder der Dichter. Sie kann „ich“ oder „wir“ sagen, sie kann aber auch ganz ohne
-diese Wörter sprechen.
+Wenn du unsicher bist, frag: **Steht das im Gedicht, oder weißt du es nur über den Menschen, der es geschrieben
+hat?**
 
-**Merke: Die Probe**
-
-Frage: Steht das im Gedicht, oder weißt du es nur über den Menschen, der es geschrieben hat?
-
-### Übung
+### Trennen
 
 - Aufgabe `sortieren` (unten)
 
 ### Ein Gedicht ohne „ich“
 
-**Der römische Brunnen** von Conrad Ferdinand Meyer
+**Der römische Brunnen** von Conrad Ferdinand Meyer. Markiere beim Lesen die Bilder, die du siehst.
 
 Interaktiv: Aufsteigt der Strahl und fallend gießt Er voll der Marmorschale Rund, Die, sich verschleiernd, überfließt In einer zweiten Schale Grund; Die zweite gibt, sie wird zu reich, Der dritten wallend ihre Flut, Und jede nimmt und gibt zugleich Und strömt und ruht.
 
@@ -76,8 +77,8 @@ Interaktiv: Aufsteigt der Strahl und fallend gießt Er voll der Marmorschale Run
 - Aufgabe: Ein Gedicht beginnt: „Ich bin ein Kaktus und sammle Regen.“ Wer ist „ich“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Dichterin selbst, so wie sie im Alltag ist – Im Alltag ist sie kein Kaktus. Sprechen tut die Stimme, die sie erfunden hat.
   - ✓ Eine Sprechstimme, die die Dichterin erfunden hat – Richtig: Das Ich im Gedicht darf alles sein.
+  - ✗ Die Dichterin selbst, die hier aus ihrem eigenen Alltag erzählt – Im Alltag ist sie kein Kaktus. Sprechen tut die Stimme, die sie erfunden hat.
   - ✗ Ein echter Kaktus, denn so steht es da – Gedichte dürfen alles sprechen lassen. Der Kaktus ist die Stimme, aber erfunden.
 - Lösung: Eine Sprechstimme, die die Dichterin erfunden hat
 - Erklärung: Wie beim Erzählen ist die Stimme im Gedicht eine erfundene.
@@ -145,8 +146,7 @@ Interaktiv: Aufsteigt der Strahl und fallend gießt Er voll der Marmorschale Run
   - Nr. 51: Gehört die Aussage zum Dichter oder zum lyrischen Ich? Dichterin oder Dichter · lyrisches Ich - Wartet in der letzten Strophe auf eine Antwort, die nicht kommt. - Sagt: „Ich habe die Fenster offen gelassen, damit jemand kommt.“ - Hat sich für Reime am Ende der Verse entschieden. - Hat den ganzen Winter auf einem Kaktus gesessen. - Hat mit 30 Jahren ein Mädchen sprechen lassen, obwohl er ein Mann war. - Friert unter dem Sternenhimmel und spricht den Mond mit „du“ an. → Lösung: - Wartet in der letzten Strophe auf eine Antwort, die nicht kommt. → lyrisches Ich - Sagt: „Ich habe die Fenster offen gelassen, damit jemand kommt.“ → lyrisches Ich - Hat sich für Reime am Ende der Verse entschieden. → Dichterin oder Dichter - Hat den ganzen Winter auf einem Kaktus gesessen. → lyrisches Ich - Hat mit 30 Jahren ein Mädchen sprechen lassen, obwohl er ein Mann war. → Dichterin oder Dichter - Friert unter dem Sternenhimmel und spricht den Mond mit „du“ an. → lyrisches Ich
   - Nr. 52: Gehört die Aussage zum Dichter oder zum lyrischen Ich? Dichterin oder Dichter · lyrisches Ich - Sagt: „Ich habe die Fenster offen gelassen, damit jemand kommt.“ - Hat sich für Reime am Ende der Verse entschieden. - Hat den ganzen Winter auf einem Kaktus gesessen. - Friert unter dem Sternenhimmel und spricht den Mond mit „du“ an. - Feiert jedes Jahr in unserer Welt Geburtstag. - Wartet in der letzten Strophe auf eine Antwort, die nicht kommt. → Lösung: - Sagt: „Ich habe die Fenster offen gelassen, damit jemand kommt.“ → lyrisches Ich - Hat sich für Reime am Ende der Verse entschieden. → Dichterin oder Dichter - Hat den ganzen Winter auf einem Kaktus gesessen. → lyrisches Ich - Friert unter dem Sternenhimmel und spricht den Mond mit „du“ an. → lyrisches Ich - Feiert jedes Jahr in unserer Welt Geburtstag. → Dichterin oder Dichter - Wartet in der letzten Strophe auf eine Antwort, die nicht kommt. → lyrisches Ich
   - Nr. 53: Gehört die Aussage zum Dichter oder zum lyrischen Ich? Dichterin oder Dichter · lyrisches Ich - Hat mit 30 Jahren ein Mädchen sprechen lassen, obwohl er ein Mann war. - Hat den ganzen Winter auf einem Kaktus gesessen. - Hat sich für Reime am Ende der Verse entschieden. - Friert unter dem Sternenhimmel und spricht den Mond mit „du“ an. - Feiert jedes Jahr in unserer Welt Geburtstag. - Wartet in der letzten Strophe auf eine Antwort, die nicht kommt. → Lösung: - Hat mit 30 Jahren ein Mädchen sprechen lassen, obwohl er ein Mann war. → Dichterin oder Dichter - Hat den ganzen Winter auf einem Kaktus gesessen. → lyrisches Ich - Hat sich für Reime am Ende der Verse entschieden. → Dichterin oder Dichter - Friert unter dem Sternenhimmel und spricht den Mond mit „du“ an. → lyrisches Ich - Feiert jedes Jahr in unserer Welt Geburtstag. → Dichterin oder Dichter - Wartet in der letzten Strophe auf eine Antwort, die nicht kommt. → lyrisches Ich
-  - Nr. 54: Gehört die Aussage zum Dichter oder zum lyrischen Ich? Dichterin oder Dichter · lyrisches Ich - Sagt: „Ich habe die Fenster offen gelassen, damit jemand kommt.“ - Hat sich für Reime am Ende der Verse entschieden. - Hat den ganzen Winter auf einem Kaktus gesessen. - Friert unter dem Sternenhimmel und spricht den Mond mit „du“ an. - Hat mit 30 Jahren ein Mädchen sprechen lassen, obwohl er ein Mann war. - Lässt das Gedicht in einem Buch drucken. → Lösung: - Sagt: „Ich habe die Fenster offen gelassen, damit jemand kommt.“ → lyrisches Ich - Hat sich für Reime am Ende der Verse entschieden. → Dichterin oder Dichter - Hat den ganzen Winter auf einem Kaktus gesessen. → lyrisches Ich - Friert unter dem Sternenhimmel und spricht den Mond mit „du“ an. → lyrisches Ich - Hat mit 30 Jahren ein Mädchen sprechen lassen, obwohl er ein Mann war. → Dichterin oder Dichter - Lässt das Gedicht in einem Buch drucken. → Dichterin oder Dichter
-- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 53 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe brunnen-sprecher
 

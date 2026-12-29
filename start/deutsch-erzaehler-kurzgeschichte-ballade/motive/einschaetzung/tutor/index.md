@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
 - „Wer hat es geschrieben, wer erzählt?“
-- „Signale für Erfundenes“
+- „Bericht oder Erzählung?“
 
 ### Kapitel „Erzählform“
 

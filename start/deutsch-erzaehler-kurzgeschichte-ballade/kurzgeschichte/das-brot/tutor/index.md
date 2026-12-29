@@ -41,16 +41,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Eine Kurzgeschichte: Das Brot“
 
-Wolfgang Borcherts „Das Brot“ lesen und die Merkmale belegen.
+Borcherts „Das Brot“ lesen, verstehen, was nicht gesagt wird, und Merkmale mit Stellen belegen.
 
-### Bevor du liest
+Bisher hattest du Merkmale an einzelnen Sätzen. Jetzt liest du eine ganze Geschichte, und darin steht das Wichtigste
+nicht ausgesprochen da. Das kennst du auch aus dem Alltag: Menschen sagen nicht immer, was sie meinen. Wer das lesen
+kann, versteht mehr, in Geschichten und manchmal auch am Küchentisch.
 
-Nach dieser Seite kannst du **Merkmale der Kurzgeschichte an einem Text belegen**.
+### Ein Rätsel zum Mitnehmen
+
+Nachts steht eine Frau in der Küche und sieht etwas auf dem Tisch. Warum sagt sie nicht, was sie sieht? Lies mit dieser
+Frage.
 
 Wolfgang Borchert schrieb die Geschichte kurz nach dem Zweiten Weltkrieg. Damals war Essen sehr knapp, und
 Brot wurde abgezählt.
 
 ### Der Text
+
+Du kannst beim Lesen markieren, was dir auffällt, etwa den Wendepunkt. Deine Markierungen bleiben auf deinem Gerät.
 
 **Das Brot** von Wolfgang Borchert
 
@@ -58,9 +65,9 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 
 ### Fragen zum Text
 
-- Aufgabe `lage` (unten)
-
 - Aufgabe `kippt` (unten)
+
+- Aufgabe `lage` (unten)
 
 - Aufgabe `form-sicht` (unten)
 
@@ -68,9 +75,24 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 
 - Aufgabe `marking-exercise` (unten)
 
+**Warum sie nichts sagt:** Sie will ihn nicht beschämen. Darum redet sie mit ihm über den Wind, obwohl beide
+mehr wissen, als sie aussprechen.
+
 ### Jetzt du
 
 - Aufgabe `belege` (unten)
+
+### Aufgabe kippt
+
+- Aufgabe: An welcher Stelle kippt für die Frau alles?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Als sie den Brotteller, das Messer und die Krümel sieht. – Richtig: Ab jetzt weiß sie, dass er heimlich gegessen hat, und muss entscheiden, was sie sagt.
+  - ✗ Als sie aufwacht und auf die Uhr achtet. – Da weiß sie noch nichts. Etwas stört sie, aber nichts hat sich geändert.
+  - ✗ Als beide wieder im Bett liegen und über den Wind draußen reden. – Da hat sie sich längst entschieden mitzuspielen.
+- Lösung: Als sie den Brotteller, das Messer und die Krümel sieht.
+- Erklärung: Am Wendepunkt ändert sich, was eine Figur weiß oder tut.
+- Link: [../?via=tutor#kippt](../?via=tutor#kippt)
 
 ### Aufgabe lage
 
@@ -84,21 +106,9 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 - Erklärung: Was die Figuren sagen, ist nicht immer, was sie meinen.
 - Link: [../?via=tutor#lage](../?via=tutor#lage)
 
-### Aufgabe kippt
-
-- Aufgabe: An welcher Stelle kippt für die Frau alles?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Als sie den Brotteller, das Messer und die Krümel sieht. – Richtig: Ab jetzt weiß sie, dass er heimlich gegessen hat, und muss entscheiden, was sie sagt.
-  - ✗ Als sie aufwacht und auf die Uhr achtet. – Da weiß sie noch nichts. Etwas stört sie, aber nichts hat sich geändert.
-  - ✗ Als beide wieder im Bett liegen und vom Wind reden. – Da hat sie sich längst entschieden mitzuspielen.
-- Lösung: Als sie den Brotteller, das Messer und die Krümel sieht.
-- Erklärung: Am Wendepunkt ändert sich, was eine Figur weiß oder tut.
-- Link: [../?via=tutor#kippt](../?via=tutor#kippt)
-
 ### Aufgabe form-sicht
 
-- Aufgabe: „Sie sieht doch schon alt aus, dachte er“ (Zeile 34). Und in Zeile 30 steht, was sie über ihn findet. Wie wird erzählt?
+- Aufgabe: „Aber das liegt vielleicht an den Haaren“ (Zeile 35) ist ein Gedanke von ihm. In Zeile 30 steht, was sie über ihn findet. Wie wird erzählt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Er-/Sie-Form, und die Stimme sieht in beide hinein. – Richtig: Du erfährst die Gedanken von ihm und von ihr.
@@ -113,9 +123,9 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 - Aufgabe: Was tut die Frau am nächsten Abend, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie stellt ihn wegen der Lüge zur Rede. – Kein Vorwurf steht da. Sie spricht vom Abendbrot.
-  - ✓ Sie gibt ihm eine Scheibe mehr und behauptet, sie vertrage das Brot nicht. – Richtig: Sie verzichtet, damit er satt wird, und verschont sein Gesicht.
+  - ✗ Sie stellt ihn wegen der Lüge zur Rede, damit er sich entschuldigt. – Kein Vorwurf steht da. Sie spricht vom Abendbrot.
   - ✗ Sie isst selbst vier Scheiben, um ihm zu zeigen, dass es reicht. – Sie schiebt ihm das Brot hin und isst selbst weniger.
+  - ✓ Sie gibt ihm eine Scheibe mehr und behauptet, sie vertrage das Brot nicht. – Richtig: Sie verzichtet, damit er satt wird, und verschont sein Gesicht.
 - Lösung: Sie gibt ihm eine Scheibe mehr und behauptet, sie vertrage das Brot nicht.
 - Erklärung: An dieser Stelle zeigt sich Liebe durch eine Tat.
 - Link: [../?via=tutor#wende](../?via=tutor#wende)
@@ -136,13 +146,15 @@ Interaktiv: Plötzlich wachte sie auf. Es war halb drei. Sie überlegte, warum s
 
 ### Aufgabe belege
 
-- Aufgabe: Zeige, dass „Das Brot“ eine Kurzgeschichte ist. Such dir **drei Merkmale** aus. Nenne zu jedem eine Textstelle mit Zeile und erkläre in einem Satz, warum sie passt.
+- Aufgabe: Milan schreibt im Klassenforum den Beitrag unten. Antworte ihm in vier bis sechs Sätzen und zeig an zwei Stellen mit Zeilenangabe, was er übersehen hat.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Drei Merkmale sind genannt. Quelle: [/kurzgeschichte/merkmale/#regel](../../../kurzgeschichte/merkmale/#regel)
-  - P2 (Inhalt) Jedes Merkmal hat eine Textstelle mit Zeile. Quelle: [/kurzgeschichte/das-brot/#text](../../../kurzgeschichte/das-brot/#text)
-  - P3 (Inhalt) Jede Stelle ist erklärt, nicht nur abgeschrieben. Quelle: [/kurzgeschichte/merkmale/#regel](../../../kurzgeschichte/merkmale/#regel)
-- Musterantwort: Zum Beispiel: - Unvermittelter Anfang: „Plötzlich wachte sie auf.“ (Zeile 1). Niemand wird vorgestellt. - Alltägliche Situation (Zeile 19–22): „Auf dem Küchentisch stand der Brotteller.“ Es geht um Brot und Krümel. - Offenes Ende: „Erst nach einer Weile setzte sie sich unter die Lampe an den Tisch.“ (Zeile 95). Was sie dabei denken, bleibt offen.
-- Tipp der App: Nimm den Anfang, die Figuren oder das Ende. Dazu findest du leicht Belege.
+  - P1 (Inhalt) Es passiert etwas: Er hat heimlich Brot gegessen und lügt, sie merkt es und spielt mit (etwa Z. 41 oder 73). Quelle: [/kurzgeschichte/das-brot/#text](../../../kurzgeschichte/das-brot/#text)
+  - P2 (Inhalt) Am nächsten Abend gibt sie ihm ihre Scheiben und sagt, sie vertrage das Brot nicht (Z. 81–86): Sie verzichtet, ohne ihn bloßzustellen. Quelle: [/kurzgeschichte/das-brot/#text](../../../kurzgeschichte/das-brot/#text)
+  - P3 (Inhalt) Das Ende fehlt nicht, es ist offen: Was die beiden voneinander wissen, sagt niemand, der Leser soll es selbst denken. Quelle: [/kurzgeschichte/aufbau/#regel](../../../kurzgeschichte/aufbau/#regel)
+- Musterantwort: Zum Beispiel: „Milan, unter dem Gerede über den Wind passiert viel: Der Mann hat heimlich Brot gegessen und lügt, und seine Frau merkt es (‚weil sie nicht ertragen konnte, dass er log‘, Zeile 41). Sie stellt ihn nicht zur Rede. Am nächsten Abend gibt sie ihm vier Scheiben und sagt, sie vertrage das Brot nicht (Zeile 81 bis 86). So hilft sie ihm, ohne ihn zu beschämen. Und das Ende fehlt nicht: Dass sie sich erst nach einer Weile zu ihm setzt, sagt nicht, was sie denkt. Das sollst du selbst überlegen.“
+- Tipp der App: Such erst, was der Mann tut und was er behauptet, und dann, was sie am nächsten Abend tut.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#belege](../?via=tutor#belege)

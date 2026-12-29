@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=gemeinsam`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=unterschied`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/motive/motive-vergleichen/?via=tutor#gemeinsam`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/motive/motive-vergleichen/?via=tutor#unterschied`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -41,11 +41,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Ein Motiv, zwei Geschichten“
 
-Dasselbe Motiv in zwei Geschichten finden und vergleichen.
+Zwei Heimkehrgeschichten lesen, vergleichen und eine dritte einordnen.
 
-### Zwei Geschichten
+Ein Motiv hast du in einzelnen Sätzen gefunden. Spannend wird es, wenn zwei Geschichten dasselbe Motiv ganz
+verschieden erzählen: Erst dann merkst du, was jemand beim Schreiben daraus macht, und kannst eine Geschichte nach
+der Stimmung aussuchen.
 
-Nach dieser Seite kannst du **dasselbe Motiv in zwei Texten erkennen und vergleichen**.
+### Zweimal kommt jemand heim
+
+Beide Male kommt jemand zurück. Lies und achte darauf, wer etwas sagt, wer schweigt und was die anderen tun.
 
 **Der Koffer**
 
@@ -55,25 +59,23 @@ Interaktiv: Herr Baum stellte den Koffer auf den Küchentisch. Der Stuhl am Fens
 
 Interaktiv: Dreimal war der Kater Mimo durch den Regen gelaufen, immer am falschen Gartenzaun vorbei. Beim vierten Mal roch er die Fischsuppe von Frau Berg. Die Haustür stand einen Spalt offen. „Na, du Herumtreiber“, rief Frau Berg, „jetzt reicht es aber!“ Dann nahm sie ihn auf den Arm, nass, wie er war, und lachte und weinte zugleich.
 
-### Vergleichen
+### Gleiches Motiv, anderer Ton
 
-- Aufgabe `gemeinsam` (unten)
+Das Motiv ist dasselbe. Der Unterschied liegt darin, **wie** erzählt wird.
 
 - Aufgabe `unterschied` (unten)
 
+### Laut oder leise erzählt
+
+Dasselbe Motiv kann über **Worte** erzählt werden oder über **Gesten**. Beim Kater ruft, lacht und weint Frau Berg,
+im „Koffer“ sagen die Geschwister wenig: Die Schwester sieht ihn nicht an und schiebt ihm doch den Zucker hin, „so wie früher“.
+Daran siehst du, was zwischen den beiden noch da ist.
+
+**Merke: Beim Vergleichen fragst du, was die Figuren sagen, was sie tun und was sie verschweigen.**
+
+### Eine dritte Heimkehr
+
 - Aufgabe `heimkehr-vergleich` (unten)
-
-### Aufgabe gemeinsam
-
-- Aufgabe: Welches Motiv tragen beide Geschichten?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Reise – Beide Figuren sind zwar unterwegs gewesen, doch erzählt wird, was beim Ankommen geschieht.
-  - ✓ Heimkehr – Richtig: Beide kommen an den vertrauten Ort zurück.
-  - ✗ Verwandlung – Keiner wird zu einem anderen.
-- Lösung: Heimkehr
-- Erklärung: Entscheidend ist das Zurückkommen nach einer Weile.
-- Link: [../?via=tutor#gemeinsam](../?via=tutor#gemeinsam)
 
 ### Aufgabe unterschied
 
@@ -81,7 +83,7 @@ Interaktiv: Dreimal war der Kater Mimo durch den Regen gelaufen, immer am falsch
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Im „Koffer“ ist alles gedämpft, beim Kater wird laut gerufen, gelacht und geweint und geschimpft. – Richtig: Schweigen und Zucker dort, Ruf, Lachen und Weinen hier.
-  - ✗ Im „Koffer“ wird gestritten, beim Kater bleibt alles stumm. – Umgekehrt. Die Schwester schreit nicht, Frau Berg ruft sehr wohl.
+  - ✗ Im „Koffer“ streiten die Geschwister laut und lange miteinander, während beim Kater von Anfang bis Ende niemand auch nur ein Wort sagt. – Umgekehrt. Die Schwester schreit nicht, Frau Berg ruft sehr wohl.
   - ✗ Beide Ankünfte sind genau gleich erzählt. – Vergleiche, wie laut und wie ausführlich die Figuren reagieren.
 - Lösung: Im „Koffer“ ist alles gedämpft, beim Kater wird laut gerufen, gelacht und geweint und geschimpft.
 - Erklärung: Dasselbe Motiv kann ganz verschieden klingen.
@@ -89,13 +91,16 @@ Interaktiv: Dreimal war der Kater Mimo durch den Regen gelaufen, immer am falsch
 
 ### Aufgabe heimkehr-vergleich
 
-- Aufgabe: Vergleiche beide Geschichten in drei bis vier Sätzen. Nenne das Motiv, belege es je mit einer Textstelle und sag, wie die Ankunft jeweils erzählt wird.
+- Aufgabe: Für die Lesenacht will Elif Ninas Geschichte unten nach einer der beiden vorlesen, und zwar nach der, der sie ähnlicher ist. Schreib Elif in drei bis vier Sätzen, welche du wählst, und belege es.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Das Motiv ist genannt. Quelle: [/motive/motive-erkennen/#regel](../../../motive/motive-erkennen/#regel)
-  - P2 (Inhalt) Zu jeder Geschichte steht eine Textstelle. Quelle: [/motive/motive-vergleichen/#lesen](../../../motive/motive-vergleichen/#lesen)
-  - P3 (Inhalt) Ein Unterschied in der Gestaltung ist beschrieben. Quelle: [/motive/motive-vergleichen/#uebung](../../../motive/motive-vergleichen/#uebung)
-- Musterantwort: Beide Geschichten haben das Motiv Heimkehr. Im „Koffer“ kommt Herr Baum nach elf Jahren zurück („Der Stuhl am Fenster war noch da“), beim „Kater“ kommt Mimo durch den Regen heim („roch er die Fischsuppe“). Die erste Ankunft ist leise und zögernd, die zweite laut und herzlich.
-- Tipp der App: Suche zuerst je einen Satz, an dem man merkt, dass jemand wieder da ist.
+  - P1 (Inhalt) Ich habe an Nina belegt, dass nicht gefragt wird: „Ihre Mutter fragte nichts“, sie stellt nur den Teller hin und dreht das Radio leiser. Quelle: [/motive/motive-vergleichen/#regel](../../../motive/motive-vergleichen/#regel)
+  - P2 (Inhalt) Ich habe eine Gemeinsamkeit zwischen Ninas Geschichte und der gewählten an je einer Stelle gezeigt. Beim „Koffer“ etwa: Die Schwester schiebt wortlos den Zucker hin. Quelle: [/motive/motive-vergleichen/#regel](../../../motive/motive-vergleichen/#regel)
+  - P3 (Inhalt) Ich habe einen Unterschied genannt, etwa: Herr Baum war elf Jahre fort, Nina war nur im Ferienlager. Quelle: [/motive/motive-vergleichen/#lesen](../../../motive/motive-vergleichen/#lesen)
+  - P4 (Inhalt) Wenn ich den Kater gewählt habe, habe ich erklärt, was trotz Rufen, Lachen und Weinen gleich ist. Quelle: [/motive/motive-vergleichen/#lesen](../../../motive/motive-vergleichen/#lesen)
+- Musterantwort: Zum Beispiel: „Elif, lies sie nach dem ‚Koffer‘. Beide Male kommt jemand heim, Nina ‚kam … zurück‘. Auch hier wird nicht viel gesagt: Die Mutter stellt einen Teller hin, die Schwester schiebt den Zucker herüber. Anders ist, dass Herr Baum elf Jahre weg war, Nina nur im Ferienlager.“ Wer den Kater wählt, muss erklären, was daran ähnlich ist, etwa die Wärme, obwohl dort laut gerufen wird.
+- Tipp der App: Schau, was die Person zu Hause tut, ohne etwas zu sagen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#heimkehr-vergleich](../?via=tutor#heimkehr-vergleich)

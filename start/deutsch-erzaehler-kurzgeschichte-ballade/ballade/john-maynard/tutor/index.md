@@ -41,20 +41,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „John Maynard: Ballade und Bericht“
 
-Fontanes „John Maynard“ lesen, die Handlung ordnen und mit einer Erzählung vergleichen.
+Fontanes „John Maynard“ lesen und zeigen, was die Ballade kann, was eine Meldung nicht kann.
 
-### Der Text
+Beim „Erlkönig“ ging es darum, wer spricht. Jetzt geht es darum, **wie** eine Ballade spannend bleibt, obwohl du
+schon am Anfang erfährst, wie es ausgeht. Das hilft dir, wenn du selbst etwas erzählst und jemand das Ende schon kennt.
 
-Nach dieser Seite kannst du **die Handlung einer Ballade ordnen** und erklären, was die Ballade anders kann als
-eine Erzählung.
+### Warum noch weiterlesen?
 
-Der **Höhepunkt** ist die Stelle höchster Spannung. Er ist verwandt mit dem Wendepunkt, an dem die Lage kippt.
+Gleich am Anfang steht, dass John Maynard sie gerettet hat und gestorben ist. Lies trotzdem weiter und achte
+darauf, was dich dann noch spannt.
+
+Du kannst beim Lesen markieren, was wiederkehrt und wer ruft. Manche Rufe haben die Anführungszeichen zweimal hintereinander. Deine Markierungen bleiben auf deinem Gerät.
 
 **John Maynard** von Theodor Fontane
 
 Interaktiv: John Maynard! „Wer ist John Maynard?“ „John Maynard war unser Steuermann, Aushielt er bis er das Ufer gewann, Er hat uns gerettet, er trägt die Kron’, Er starb für uns, unsre Liebe sein Lohn. John Maynard.“ Die „Schwalbe“ fliegt über den Erie-See, Gischt schäumt um den Bug wie Flocken von Schnee, Von Detroit fliegt sie nach Buffalo – Die Herzen aber sind frei und froh, Und die Passagiere, mit Kindern und Frau’n Im Dämmerlicht schon das Ufer schau’n Und plaudernd an John Maynard heran Tritt alles: „Wie weit noch, Steuermann?“ Der schaut nach vorn und schaut in die Rund’: „Noch dreißig Minuten … Halbe Stund’.“ Alle Herzen sind froh, alle Herzen sind frei – Da klingt’s aus dem Schiffsraum her wie Schrei, „Feuer“ war es, was da klang, Ein Qualm aus Kajütt’ und Luke drang, Ein Qualm, dann Flammen lichterloh, Und noch zwanzig Minuten bis Buffalo. Und die Passagiere, buntgemengt, Am Bugspriet stehn sie zusammengedrängt, Am Bugspriet vorn ist noch Luft und Licht, Am Steuer aber lagert sich’s dicht, Und ein Jammern wird laut: „Wo sind wir? wo?“ Und noch fünfzehn Minuten bis Buffalo, Der Zugwind wächst, doch die Qualmwolke steht, Der Kapitän nach dem Steuer späht, Er sieht nicht mehr seinen Steuermann, Aber durchs Sprachrohr fragt er an: „Noch da, John Maynard?“ „Ja, Herr. Ich bin.“ „„Auf den Strand. In die Brandung.““ „Ich halte drauf hin.“ Und das Schiffsvolk jubelt: „Halt aus. Halloh.“ Und noch zehn Minuten bis Buffalo. „„Noch da, John Maynard?““ Und Antwort schallt’s Mit ersterbender Stimme: „Ja, Herr, ich halt’s“ Und in die Brandung, was Klippe was Stein, Jagt er die „Schwalbe“ mitten hinein, Soll Rettung kommen, so kommt sie nur so. Rettung: der Strand von Buffalo. Das Schiff geborsten. Das Feuer verschweelt. Gerettet alle. Nur Einer fehlt! Alle Glocken gehn; ihre Töne schwell’n Himmelan aus Kirchen und Kapell’n, Ein Klingen und Läuten, sonst schweigt die Stadt, Ein Dienst nur, den sie heute hat: Zehntausend folgen oder mehr Und kein Aug’ im Zuge, das tränenleer. Sie lassen den Sarg in Blumen hinab, Mit Blumen schließen sie das Grab, Und mit goldner Schrift in den Marmorstein Schreibt die Stadt ihren Dankspruch ein: „Hier ruht John Maynard. In Qualm und Brand, Hielt er das Steuer fest in der Hand, Er hat uns gerettet, er trägt die Kron’, Er starb für uns, unsre Liebe sein Lohn. John Maynard.“
 
-### Übung
+### Wie die Spannung entsteht
+
+Weil du das Ende kennst, fragst du nicht mehr, **ob** es gut ausgeht, sondern **wie**. Eine Ballade kann dich dabei
+führen: mit Zeilen, die wiederkehren und sich dabei verändern, und mit Stimmen, die mitten im Geschehen rufen.
+
+Die Stelle höchster Spannung heißt **Höhepunkt**: Hier entscheidet sich, wie es ausgeht. Er ist verwandt mit dem
+Wendepunkt, an dem die Lage kippt. Such ihn gleich selbst.
+
+### Handlung und Wirkung
 
 - Aufgabe `handlungstreppe` (unten)
 
@@ -62,12 +73,7 @@ Interaktiv: John Maynard! „Wer ist John Maynard?“ „John Maynard war unser 
 
 - Aufgabe `ende-zuerst` (unten)
 
-### Ballade und Erzählung
-
-Derselbe Augenblick:
-- Fassung | Wortlaut
-- Erzählung | Der Steuermann hielt das Steuer fest, obwohl der Rauch ihn kaum atmen ließ. Er wusste, dass der Strand die einzige Hoffnung war.
-- Ballade | „„Noch da, John Maynard?““ Und Antwort schallt’s / Mit ersterbender Stimme: „Ja, Herr, ich halt’s“
+### Reicht eine Meldung?
 
 - Aufgabe `ballade-vergleichen` (unten)
 
@@ -131,17 +137,16 @@ Derselbe Augenblick:
   - Nr. 48: Ordne die Schritte aus „John Maynard“ von unten nach oben. Markiere dann den Höhepunkt. - Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. - Alle sind gerettet, nur einer fehlt. - Maynard jagt das Schiff in die Brandung bis an den Strand. - Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. - Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. - Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. → Lösung: 1. Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. 2. Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. 3. Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. 4. Maynard jagt das Schiff in die Brandung bis an den Strand. 5. Alle sind gerettet, nur einer fehlt. 6. Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. Höhepunkt: Maynard jagt das Schiff in die Brandung bis an den Strand.
   - Nr. 49: Ordne die Schritte aus „John Maynard“ von unten nach oben. Markiere dann den Höhepunkt. - Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. - Alle sind gerettet, nur einer fehlt. - Maynard jagt das Schiff in die Brandung bis an den Strand. - Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. - Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. - Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. → Lösung: 1. Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. 2. Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. 3. Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. 4. Maynard jagt das Schiff in die Brandung bis an den Strand. 5. Alle sind gerettet, nur einer fehlt. 6. Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. Höhepunkt: Maynard jagt das Schiff in die Brandung bis an den Strand.
   - Nr. 50: Ordne die Schritte aus „John Maynard“ von unten nach oben. Markiere dann den Höhepunkt. - Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. - Alle sind gerettet, nur einer fehlt. - Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. - Maynard jagt das Schiff in die Brandung bis an den Strand. - Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. - Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. → Lösung: 1. Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. 2. Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. 3. Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. 4. Maynard jagt das Schiff in die Brandung bis an den Strand. 5. Alle sind gerettet, nur einer fehlt. 6. Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. Höhepunkt: Maynard jagt das Schiff in die Brandung bis an den Strand.
-  - Nr. 51: Ordne die Schritte aus „John Maynard“ von unten nach oben. Markiere dann den Höhepunkt. - Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. - Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. - Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. - Maynard jagt das Schiff in die Brandung bis an den Strand. - Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. - Alle sind gerettet, nur einer fehlt. → Lösung: 1. Die „Schwalbe“ fährt mit frohen Passagieren über den Erie-See. 2. Aus dem Schiffsraum dringt Qualm, dann brennt das Schiff. 3. Der Kapitän befiehlt, auf den Strand zu steuern, und Maynard antwortet. 4. Maynard jagt das Schiff in die Brandung bis an den Strand. 5. Alle sind gerettet, nur einer fehlt. 6. Die Stadt begräbt Maynard und ehrt ihn mit einer Inschrift. Höhepunkt: Maynard jagt das Schiff in die Brandung bis an den Strand.
-- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 50 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe countdown
 
 - Aufgabe: Stell dir die Ballade ohne die Zeilen „Und noch … Minuten bis Buffalo“ vor. Was ginge verloren?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ohne sie ginge nur die Information verloren, wie weit Buffalo ist. – Die Zeilen nennen Minuten, nicht Meilen, und sie kehren wieder. Das hat eine Wirkung.
   - ✓ Ohne sie fehlte der Takt der ablaufenden Zeit, der die Spannung steigert. – Richtig: Die kleiner werdende Zahl drängt zum Höhepunkt.
-  - ✗ Ohne sie wäre die Ballade keine Ballade mehr, sondern ein Gespräch. – Erzählung und Verse blieben. Es fehlte aber die Wirkung der wiederkehrenden Zeile.
+  - ✗ Es fehlte bloß die Auskunft, wie weit es noch ist. – Die Zeilen kehren mit immer kleinerer Zahl wieder. Das hat eine Wirkung.
+  - ✗ Ohne sie wäre die Ballade keine Ballade mehr, sondern nur noch ein langes Gespräch. – Erzählung und Verse blieben. Es fehlte aber die Wirkung der wiederkehrenden Zeile.
 - Lösung: Ohne sie fehlte der Takt der ablaufenden Zeit, der die Spannung steigert.
 - Erklärung: Wiederholungen mit kleinen Änderungen bauen Spannung auf.
 - Link: [../?via=tutor#countdown](../?via=tutor#countdown)
@@ -151,22 +156,23 @@ Derselbe Augenblick:
 - Aufgabe: Schon der Anfang verrät, dass John Maynard das Schiff gerettet hat und gestorben ist. Was bewirkt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Spannung ist weg, deshalb ist die Strophe ein Fehler. – Die Spannung verschiebt sich: Du fragst nicht ob, sondern wie.
+  - ✗ Die Spannung ist damit ganz weg. – Die Spannung verschiebt sich: Du fragst nicht ob, sondern wie.
+  - ✗ Du erfährst vorher, was der Steuermann beim Steuern denkt. – Gedanken nennt der Anfang nicht.
   - ✓ Du liest mit der Frage, wie er das geschafft hat, und ahnst bei jeder Minute, was es kostet. – Richtig: Wissen macht die Minuten noch schwerer.
-  - ✗ Du erfährst dadurch, was er beim Steuern denkt. – Gedanken nennt der Anfang nicht.
 - Lösung: Du liest mit der Frage, wie er das geschafft hat, und ahnst bei jeder Minute, was es kostet.
 - Erklärung: Ein vorweggenommenes Ende lenkt den Blick auf das Wie.
 - Link: [../?via=tutor#ende-zuerst](../?via=tutor#ende-zuerst)
 
 ### Aufgabe ballade-vergleichen
 
-- Aufgabe: Was macht die Ballade hier anders als diese Erzählfassung? Nenne zwei Dinge und belege sie mit Versen aus „John Maynard“.
+- Aufgabe: Lio hat für die Schülerzeitung die Ballade als Meldung zusammengefasst und meint, mehr braucht man nicht. Antworte Lio: Nenne zwei Dinge, die der Meldung fehlen, belege jedes mit einem Vers und sag, was es beim Lesen bewirkt.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du nennst zwei Unterschiede. Quelle: [/ballade/merkmale/#regel](../../../ballade/merkmale/#regel)
-  - P2 (Inhalt) Zu beiden gibt es einen Vers als Beleg. Quelle: [/ballade/john-maynard/#text](../../../ballade/john-maynard/#text)
-  - P3 (Inhalt) Du erklärst, was der Unterschied beim Lesen bewirkt. Quelle: [/ballade/john-maynard/#vergleich](../../../ballade/john-maynard/#vergleich)
-- Musterantwort: Zum Beispiel: 1. Die Ballade zeigt nur Frage und Antwort: „Noch da, John Maynard?“ Was er weiß und fühlt, erklärt sie nicht, du musst es dir denken. 2. Sie reimt und zählt die Minuten: „Und noch zehn Minuten bis Buffalo.“ Der Rhythmus treibt voran wie ein Takt. Die Erzählung erklärt dagegen ruhig, was der Steuermann weiß.
-- Tipp der App: Achte darauf, was erklärt wird und was nicht, und auf die wiederkehrende Zeile.
+  - P1 (Inhalt) Ein erstes Ding, das der Meldung fehlt, mit Vers und Wirkung (etwa die herunterzählenden Minuten: Bei jeder Zahl frage ich mich, ob er es schafft). Quelle: [/ballade/john-maynard/#text](../../../ballade/john-maynard/#text)
+  - P2 (Inhalt) Ein zweites, ebenfalls mit Vers und Wirkung (etwa „mit ersterbender Stimme: ‚Ja, Herr, ich halt’s‘“: Ich höre, was es ihn kostet; oder „Zehntausend folgen oder mehr“: Ich merke, was er der Stadt bedeutet). Quelle: [/ballade/john-maynard/#text](../../../ballade/john-maynard/#text)
+- Musterantwort: Zum Beispiel: „Lio, in der Meldung steht nur, was geschah. Die Ballade zählt herunter: ‚Und noch zehn Minuten bis Buffalo.‘ Ich frage mich bei jeder Zahl, ob er es schafft. Und sie lässt ihn antworten: ‚Ja, Herr, ich halt’s‘, mit ersterbender Stimme. Da höre ich, was ihn das kostet.“
+- Tipp der App: Lies die Strophen mit den Minuten und den Rufen noch einmal laut.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ballade-vergleichen](../?via=tutor#ballade-vergleichen)

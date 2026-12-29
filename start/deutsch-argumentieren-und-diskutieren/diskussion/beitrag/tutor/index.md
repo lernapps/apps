@@ -43,29 +43,39 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 In drei Schritten antworten: aufgreifen, entkräften, eigenes Argument.
 
-### Was bringt weiter?
+Entkräften kannst du. In einer echten Diskussion soll die andere Person außerdem merken, dass du ihr zugehört hast. Sonst
+redet ihr nur nacheinander.
+
+### Wer hat zugehört?
+
+**Beispiel: In der Pause (ausgedacht)**
+
+**Uwe:** „Ein Trinkbrunnen kostet viel.“
+
+**Noor:** „Ein Trinkbrunnen wäre aber schön.“
+
+**Finn:** „Du meinst, wir können ihn nicht bezahlen. Der Förderverein sucht gerade ein Projekt.“
 
 - Aufgabe `bt-raten` (unten)
 
-### Drei Schritte
+### Ein Beitrag in drei Schritten
+
+Noor sagt nur noch einmal, dass ein Brunnen gut wäre. Finn macht es in zwei Schritten: erst **aufgreifen**, was Uwe
+gesagt hat, dann **antworten**. Ein vollständiger Beitrag geht einen Schritt weiter und bringt noch ein eigenes
+Argument.
 
 Ein Beitrag in drei Schritten:
 - Schritt | Beispiel
 - Aufgreifen | „Du sagst, der Brunnen kostet viel.“
-- Antworten | „Der Förderverein hat angeboten, ihn zu bezahlen.“
+- Antworten | „Der Förderverein sucht gerade ein Projekt.“
 - Eigenes Argument | „Außerdem braucht man dann weniger Plastikflaschen.“
 
-So bringt ein Beitrag nicht weiter:
-- Fehler | Beispiel
-- Nur wiederholen | „Trotzdem ist der Brunnen gut.“
-- Über etwas anderes reden | „Die Bänke sind auch alt.“
-- Die Person angreifen | „Du bist ja immer dagegen.“
+- **Anknüpfen**: Einen Gedanken aufnehmen, den jemand gesagt hat, und ihn weiterführen.
 
-**Anknüpfen** heißt: Du nimmst einen Gedanken auf, den jemand gesagt hat, und führst ihn weiter.
+Anknüpfen kannst du auch an jemanden, der auf deiner Seite steht. Nicht weiter bringt es dagegen, nur zu
+wiederholen, über etwas anderes zu reden oder die Person anzugreifen („Du bist ja immer dagegen“).
 
-**Merke: Typischer Fehler**
-
-Mit „Aber du …“ die Person angreifen. Ein Beitrag richtet sich gegen das Argument, nicht gegen den Menschen.
+**Merke: Erst sagen, was du gehört hast, dann darauf antworten, dann dein Grund.**
 
 ### Übungen
 
@@ -77,18 +87,20 @@ Mit „Aber du …“ die Person angreifen. Ein Beitrag richtet sich gegen das A
 
 - Aufgabe `bt-anknuepfen` (unten)
 
+### Du bist dran
+
 - Aufgabe `bt-beitrag` (unten)
 
 ### Aufgabe bt-raten
 
-- Aufgabe: Nach „Ein Trinkbrunnen kostet viel.“ sagt Noor: „Ein Trinkbrunnen wäre aber schön.“ Was fehlt?
+- Aufgabe: Bei wem merkt Uwe, dass sein Einwand angekommen ist?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Noor geht nicht auf die Kosten ein. – Das Gegenargument bleibt stehen, als hätte es niemand gesagt.
-  - ✗ Noor sagt nicht, ob Noor für den Brunnen ist. – Dass Noor dafür ist, hört man an „wäre schön“.
-  - ✗ Noor spricht die andere Person nicht mit Namen an. – Ein Name wäre nett, die Kosten bleiben trotzdem offen.
-- Lösung: Noor geht nicht auf die Kosten ein.
-- Erklärung: Erst aufgreifen, dann antworten.
+  - ✓ Bei Finn, denn Finn sagt den Einwand mit eigenen Worten und antwortet darauf. – „Du meinst …“ zeigt, was angekommen ist, und danach folgt eine Antwort dazu.
+  - ✗ Bei Noor, denn Noor bleibt freundlich und spricht weiter über den Brunnen. – Beim Thema bleibt Noor, aber die Kosten kommen nicht vor.
+  - ✗ Bei beiden, denn Noor und Finn reden schließlich beide über den Brunnen. – Über den Brunnen reden heißt noch nicht, auf die Kosten einzugehen.
+- Lösung: Bei Finn, denn Finn sagt den Einwand mit eigenen Worten und antwortet darauf.
+- Erklärung: Zuhören hört man daran, dass der Einwand wieder auftaucht.
 - Link: [../?via=tutor#bt-raten](../?via=tutor#bt-raten)
 
 ### Aufgabe bt-reihenfolge
@@ -181,9 +193,7 @@ Mit „Aber du …“ die Person angreifen. Ein Beitrag richtet sich gegen das A
   - Nr. 50: Mo sagt: „Draußen lernen fällt bei Regen sowieso aus.“ Du bist für eine Stunde draußen. Welchen Beitrag sagst du jetzt am besten? - Du magst einfach keine frische Luft, Mo, deshalb redest du jetzt die ganze Zeit vom Regen. - Draußen lernen macht aber vielen Spaß, und Spaß ist beim Lernen doch wirklich wichtig. - Bei Regen gehen wir in den Pavillon. Und im Freien können wir echte Pflanzen untersuchen. Warum hilft er vor allem? - Er hat einen Plan für Regen und einen weiteren Grund. - Er nennt den Spaß und zeigt, dass Regen dann nicht stört. - Er spricht Mo an und zeigt, dass der Regen ein Vorwand ist. → Lösung: Bei Regen gehen wir in den Pavillon. Und im Freien können wir echte Pflanzen untersuchen. Er hat einen Plan für Regen und einen weiteren Grund.
   - Nr. 51: Uwe sagt: „Mit Handyverbot kann bei Stundenausfall niemand zu Hause anrufen.“ Du bist für das Verbot. Welchen Beitrag sagst du jetzt am besten? - Stimmt, anrufen muss man können. Dann lassen wir das mit dem Verbot wohl besser ganz sein. - Ich finde ein Verbot trotzdem gut, sogar richtig gut, und ich bleibe auch bei meiner Meinung. - Anrufen muss man können. Das geht im Sekretariat, und in der Pause reden dann wieder alle. Warum hilft er vor allem? - Er wiederholt die Meinung und macht sie so stärker als den Anruf. - Er nimmt die Sorge ernst und lässt deshalb vom Verbot ab. - Er löst die Sorge um den Anruf und sagt, was man gewinnt. → Lösung: Anrufen muss man können. Das geht im Sekretariat, und in der Pause reden dann wieder alle. Er löst die Sorge um den Anruf und sagt, was man gewinnt.
   - Nr. 52: Pia sagt: „In den Ferien vertrocknet der Schulgarten.“ Du bist für den Garten. Welchen Beitrag sagst du jetzt am besten? - In den Ferien kann die Betreuung gießen. Und im Herbst ernten wir fürs Schulfest. - Außerdem lernt man im Garten viel über Pflanzen, und das hilft uns im Biologieunterricht. - Du hast wohl keine Lust zu gießen, Pia, sonst wäre dir sicher längst etwas eingefallen. Warum hilft er vor allem? - Er findet jemanden zum Gießen und nennt einen Nutzen. - Er spricht Pias Fleiß an und gibt Pia so die Aufgabe zu gießen. - Er lobt den Garten und zeigt, dass Biologie die Ferien ersetzt. → Lösung: In den Ferien kann die Betreuung gießen. Und im Herbst ernten wir fürs Schulfest. Er findet jemanden zum Gießen und nennt einen Nutzen.
-  - Nr. 53: Lio sagt: „Für längere Öffnung fehlt eine Aufsicht.“ Du bist für die längere Öffnung. Welchen Beitrag sagst du jetzt am besten? - Außerdem gibt es dort viele Bücher, die man zu Hause nicht hat, auch ganz neue. - Eine Aufsicht wird sich schon finden, da mache ich mir wirklich überhaupt keine Sorgen. - Zwei Eltern haben angeboten aufzupassen. So finden auch Buskinder einen ruhigen Platz. Warum hilft er vor allem? - Er nennt die Bücher und ersetzt damit die fehlende Aufsicht. - Er nennt eine Aufsicht und zeigt, wem die Öffnung nützt. - Er klingt zuversichtlich und nimmt Lio damit die Sorge. → Lösung: Zwei Eltern haben angeboten aufzupassen. So finden auch Buskinder einen ruhigen Platz. Er nennt eine Aufsicht und zeigt, wem die Öffnung nützt.
-  - Nr. 54: Mo sagt: „Draußen lernen fällt bei Regen sowieso aus.“ Du bist für eine Stunde draußen. Welchen Beitrag sagst du jetzt am besten? - Bei Regen gehen wir in den Pavillon. Und im Freien können wir echte Pflanzen untersuchen. - Draußen lernen macht aber vielen Spaß, und Spaß ist beim Lernen doch wirklich wichtig. - Du magst einfach keine frische Luft, Mo, deshalb redest du jetzt die ganze Zeit vom Regen. Warum hilft er vor allem? - Er spricht Mo an und zeigt, dass der Regen ein Vorwand ist. - Er hat einen Plan für Regen und einen weiteren Grund. - Er nennt den Spaß und zeigt, dass Regen dann nicht stört. → Lösung: Bei Regen gehen wir in den Pavillon. Und im Freien können wir echte Pflanzen untersuchen. Er hat einen Plan für Regen und einen weiteren Grund.
-- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 52 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe bt-anknuepfen
 
@@ -199,13 +209,13 @@ Mit „Aber du …“ die Person angreifen. Ein Beitrag richtet sich gegen das A
 
 ### Aufgabe bt-beitrag
 
-- Aufgabe: Die Klasse diskutiert: „Soll es statt Noten nur noch Rückmeldungen in Worten geben?“ Jemand sagt: „Dann weiß niemand, wie gut man wirklich ist.“ Du bist für die Rückmeldungen. Sag deinen Beitrag laut oder schreib ihn auf, in drei Schritten.
+- Aufgabe: Die Klasse diskutiert: „Soll es statt Noten nur noch Rückmeldungen in Worten geben?“ Du bist dafür. Gerade wurde gesagt (ausgedacht): - **Mira:** „In Worten kann man sagen, was schon gut klappt. Eine 3 sagt das nicht.“ - **Jonas:** „Mein Onkel sagt, für eine Bewerbung braucht man Noten.“ Du bist dran. Knüpf an Mira an, antworte auf Jonas und sag deinen Beitrag laut oder schreib ihn auf.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich greife den Satz mit eigenen Worten auf. Quelle: [/diskussion/beitrag/#regel](../../../diskussion/beitrag/#regel)
-  - P2 (Inhalt) Ich antworte genau darauf, auf einem der drei Wege. Quelle: [/diskussion/entkraeften/#regel](../../../diskussion/entkraeften/#regel)
-  - P3 (Inhalt) Ich bringe ein neues Argument mit Begründung und Beispiel. Quelle: [/argument/beleg/#regel](../../../argument/beleg/#regel)
-  - P4 (Inhalt) Ich greife niemanden an. Quelle: [/diskussion/beitrag/#regel](../../../diskussion/beitrag/#regel)
-- Musterantwort: „Du meinst, ohne Note weiß man seinen Stand nicht. In einer Rückmeldung steht aber genau, was schon klappt und was noch fehlt. Außerdem kann man damit weiterüben, zum Beispiel: Steht dort ‚Deine Gründe fehlen‘, übe ich beim nächsten Text das Begründen.“
+  - P1 (Inhalt) Ich greife Jonas' Sorge auf: Ohne Noten könnte es bei der Bewerbung Probleme geben. Quelle: [/diskussion/beitrag/#regel](../../../diskussion/beitrag/#regel)
+  - P2 (Inhalt) Meine Antwort trifft die Bewerbung, zum Beispiel mit Noten nur im letzten Zeugnis, und sagt nicht bloß, dass Worte besser sind. Quelle: [/diskussion/entkraeften/#regel](../../../diskussion/entkraeften/#regel)
+  - P3 (Inhalt) Ich führe Miras Gedanken weiter, zum Beispiel: In Worten steht auch, was man als Nächstes üben kann. Quelle: [/diskussion/beitrag/#regel](../../../diskussion/beitrag/#regel)
+  - P4 (Inhalt) Ich greife niemanden an, auch nicht den Onkel. Quelle: [/diskussion/beitrag/#regel](../../../diskussion/beitrag/#regel)
+- Musterantwort: „Mira hat recht, in Worten sieht man, was klappt, und dort kann auch stehen, was ich als Nächstes üben soll. Jonas, du sorgst dich um die Bewerbung. Dafür könnte es im letzten Zeugnis vor der Bewerbung zusätzlich Noten geben, und davor nur Worte.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#bt-beitrag](../?via=tutor#bt-beitrag)

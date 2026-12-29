@@ -43,28 +43,35 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein Argument prüfen, ob Begründung und Beleg wirklich zur These passen, und selbst eines schreiben.
 
-### Da stimmt etwas nicht
+Du weißt, woraus ein Argument besteht. Drei Teile hintereinander reichen aber nicht: Im Klassenrat klingt manches gut,
+und alle nicken, obwohl gar nichts begründet wurde.
+
+### Zwei Wortmeldungen
+
+**Beispiel: Im Klassenrat (ausgedacht)**
+
+**Nele:** „Wir brauchen Bänke auf dem Hof, weil auf einen Schulhof einfach Bänke gehören.“
+
+**Jan:** „Wir brauchen Bänke auf dem Hof, weil viele in der Pause keinen Sitzplatz finden. Die
+Klassensprecher haben nachgefragt: Eine Bank kostet 300 Euro.“
 
 - Aufgabe `ap-raten` (unten)
 
-### Drei Fragen zum Prüfen
+### Hält das Argument?
 
-Geh ein Argument der Reihe nach durch. Jede Frage findet einen anderen Fehler.
-
-So prüfst du ein Argument:
-- Frage | Fehler, so klingt er
-- Antwortet die Begründung auf „Warum?“ | Zirkel: „Sport tut gut, weil Sport einfach gesund macht.“
-- Spricht sie für dieselbe Seite wie die These? | These dafür, Begründung dagegen.
-- Zeigt Beispiel oder Beleg genau diese Begründung? | Begründung: Der Weg ist sicherer. Beleg: Er kostet 2000 Euro.
-
-Auch Druck ist kein Grund: Wer droht, schmeichelt oder etwas verspricht, **überredet** nur.
+Hinter Neles „weil“ steht nichts Neues: Dass Bänke auf den Hof gehören, ist ja gerade ihre Meinung. Fragst du
+noch einmal „Warum?“, kommt dieselbe Antwort.
 
 - **Zirkel**: Eine Begründung, die die These nur mit anderen Wörtern wiederholt. Sie dreht sich im Kreis.
 
-**Merke: Typischer Fehler**
+Jan hat einen echten Grund, die fehlenden Plätze. Sein letzter Satz handelt auch von Bänken, zeigt aber, was
+eine Bank kostet, und nicht, dass Plätze fehlen. Dasselbe Thema reicht also nicht.
 
-Dasselbe **Thema** reicht nicht. Ein Beleg über Radwege kann trotzdem zur falschen Begründung gehören. Frag:
-Sieht man daran, dass **genau diese** Begründung stimmt?
+Prüf deshalb der Reihe nach: Sagt der Grund nach „weil“ etwas Neues? Spricht er für dieselbe Seite wie die
+These, also dafür, wenn du dafür bist? Und sieht man am Beispiel oder Beleg genau diesen Grund? Wer droht,
+schmeichelt oder etwas verspricht, nennt übrigens gar keinen Grund, sondern **überredet** nur.
+
+**Merke: Frag nicht, ob ein Satz gut klingt, sondern was er stützt.**
 
 ### Übungen
 
@@ -78,18 +85,20 @@ Sieht man daran, dass **genau diese** Begründung stimmt?
 
 - Aufgabe `ap-fehlerarten` (unten)
 
+### Kims Entwurf
+
 - Aufgabe `ap-eigenes` (unten)
 
 ### Aufgabe ap-raten
 
-- Aufgabe: „Hausaufgaben sind schlecht, weil sie nicht gut sind.“ Was fehlt diesem Argument?
+- Aufgabe: Beide sagen „weil“. Trotzdem stimmt bei beiden etwas nicht. Was?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Beispiel, das an einem Fall zeigt, dass es so ist. – Ein Beispiel stützt eine Begründung. Hier gibt es aber noch gar keine, die es stützen könnte.
-  - ✗ Eine These, denn der Satz sagt nicht, was gemeint ist. – Die These ist da: „Hausaufgaben sind schlecht.“
-  - ✓ Eine Begründung, denn „nicht gut“ heißt dasselbe wie „schlecht“. – Nach dem „weil“ steht die These noch einmal. Auf „Warum?“ antwortet der Satz nicht.
-- Lösung: Eine Begründung, denn „nicht gut“ heißt dasselbe wie „schlecht“.
-- Erklärung: Ein „weil“ macht noch keine Begründung.
+  - ✗ Nele sagt gar nicht, was nun auf dem Hof geschehen soll. Jan nennt für seine Meinung keinen Grund. – Beide wollen Bänke, und Jan nennt einen Grund: die fehlenden Plätze.
+  - ✗ Neles Grund ist viel zu kurz, um etwas zu zählen. Jans Zahl ist zu klein, um ein Beleg zu sein. – Auf Länge und Größe kommt es nicht an. Frag, was der Satz stützt.
+  - ✓ Neles Grund sagt nur ihre Meinung noch einmal. Jans letzter Satz zeigt etwas anderes als sein Grund. – Nele dreht sich im Kreis, und Jans Zahl handelt vom Preis statt von den Plätzen.
+- Lösung: Neles Grund sagt nur ihre Meinung noch einmal. Jans letzter Satz zeigt etwas anderes als sein Grund.
+- Erklärung: Ein „weil“ und eine Zahl machen noch kein haltbares Argument.
 - Link: [../?via=tutor#ap-raten](../?via=tutor#ap-raten)
 
 ### Aufgabe ap-zirkel
@@ -144,9 +153,7 @@ Sieht man daran, dass **genau diese** Begründung stimmt?
   - Nr. 27: Das Argument soll dafür sein: „Soll es in der Pause ein Handyverbot geben?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „In der Pause soll es ein Handyverbot geben.“ - Begründung: „Ohne Handy reden und spielen die Kinder wieder mehr miteinander.“ - Beispiel oder Beleg: „Letzte Woche hat jemand Noah in der Pause heimlich beim Essen gefilmt.“ → Lösung: Beispiel oder Beleg
   - Nr. 28: Das Argument soll dagegen sein: „Soll es in der Pause ein Handyverbot geben?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „In der Pause soll es kein Handyverbot geben.“ - Begründung: „Heimliches Filmen wird viel schwerer.“ - Beispiel oder Beleg: „Hausmeister Kaya sagt: Der Hof hat fünf Ecken, die man von keinem Fenster aus sieht.“ → Lösung: Begründung
   - Nr. 29: Das Argument soll dafür sein: „Soll die Schulbücherei länger geöffnet sein?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Die Schulbücherei soll länger geöffnet sein.“ - Begründung: „Längere Öffnungszeiten sind einfach besser.“ - Beispiel oder Beleg: „Bei der Umfrage der Schülervertretung sagten 120 von 400 Kindern, dass es zu Hause oft laut ist.“ → Lösung: Begründung
-  - Nr. 30: Das Argument soll dagegen sein: „Soll der Zoo für die Pinguine ein Eiscafé eröffnen?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Zooleiterin Frau Frost sagt: Im Eisraum messen wir immer genau null Grad.“ - Begründung: „Zu viel Eis schlägt den Pinguinen auf den Magen.“ - Beispiel oder Beleg: „Tierarzt Dr. Kalt hat drei Bauchweh-Fälle nach dem Erdbeerbecher notiert.“ → Lösung: These
-  - Nr. 31: Das Argument soll dagegen sein: „Soll die Schule später beginnen?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Die Schule soll nicht später beginnen.“ - Begründung: „Später anfangen ist einfach besser.“ - Beispiel oder Beleg: „Im Elternrat sagten 14 von 20 Eltern, dass sie um halb acht aus dem Haus müssen.“ → Lösung: Begründung
-- Hier stehen die Nummern 1 bis 31 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ap-thema
 
@@ -154,7 +161,7 @@ Sieht man daran, dass **genau diese** Begründung stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Begründung sagt nur mit anderen Worten, was schon die These sagt. – Die These will ein Klassentier, die Begründung nennt, was man dabei lernt. Das ist etwas Neues.
-  - ✗ Eine Tierärztin ist keine Fachperson für Fragen rund um Tiere. – Doch, eine Tierärztin kennt sich mit Tieren aus. Das Problem liegt woanders.
+  - ✗ Der Beleg erzählt nur einen einzelnen Fall und ist deshalb bloß ein Beispiel. – Er sagt, was für Hamster allgemein gilt, und wer das sagt. Das Problem liegt woanders.
   - ✓ Der Beleg handelt von Hamstern, zeigt aber nichts über Verantwortung. – Gleiches Thema, falsche Stelle: Dass Hamster tagsüber schlafen, sagt nichts darüber, ob man Verantwortung lernt.
 - Lösung: Der Beleg handelt von Hamstern, zeigt aber nichts über Verantwortung.
 - Erklärung: Ein Beleg muss die Begründung stützen, nicht nur zum Thema passen.
@@ -211,13 +218,12 @@ Sieht man daran, dass **genau diese** Begründung stimmt?
 
 ### Aufgabe ap-eigenes
 
-- Aufgabe: Frage aus der Schule: „Soll es vor der ersten Stunde eine stille Lesezeit geben?“ Such dir eine Seite aus und schreib ein vollständiges Argument. Dann schreib eine Begründung für die **andere** Seite.
+- Aufgabe: Kim will in der Schülerzeitung für eine stille Lesezeit werben und bittet dich, den Entwurf vorher zu lesen (ausgedacht): „Vor der ersten Stunde soll es eine stille Lesezeit geben. Erstens ist Lesen am Morgen gut, weil es einfach gut ist, morgens zu lesen. Zweitens kommt man dann ruhiger in den Unterricht. Unsere Stadtbücherei hat nämlich 9000 Bücher.“ Schreib Kim zurück: Was hält bei „erstens“ und bei „zweitens“ nicht, und warum? Schlag für „zweitens“ einen neuen letzten Satz vor.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Meine These sagt klar, ob ich dafür oder dagegen bin. Quelle: [/argument/beleg/#regel](../../../argument/beleg/#regel)
-  - P2 (Inhalt) Meine Begründung antwortet auf „Warum?“ und wiederholt die These nicht. Quelle: [/argument/pruefen/#regel](../../../argument/pruefen/#regel)
-  - P3 (Inhalt) Mein Beispiel oder Beleg zeigt genau diese Begründung. Quelle: [/argument/pruefen/#regel](../../../argument/pruefen/#regel)
-  - P4 (Inhalt) Die Begründung für die andere Seite spricht wirklich gegen meine These. Quelle: [/argument/pruefen/#regel](../../../argument/pruefen/#regel)
-- Musterantwort: Dafür: „Es soll eine Lesezeit geben, weil man dann ruhig in den Tag startet. Frau Sander hat notiert: In der Testwoche musste sie in der ersten Stunde nur halb so oft um Ruhe bitten.“ Andere Seite: „Wer früh liest, muss früher da sein und schläft weniger.“
+  - P1 (Inhalt) Erstens: „gut, weil es gut ist“ wiederholt nur die Meinung. Das ist ein Zirkel. Quelle: [/argument/pruefen/#regel](../../../argument/pruefen/#regel)
+  - P2 (Inhalt) Zweitens: Der Grund (ruhiger in den Unterricht) ist neu, aber die 9000 Bücher zeigen nichts über Ruhe. Quelle: [/argument/pruefen/#regel](../../../argument/pruefen/#regel)
+  - P3 (Inhalt) Mein neuer Satz zeigt, dass man nach dem Lesen ruhiger ist: als Fall oder mit der Angabe, woher man es weiß. Quelle: [/argument/beleg/#regel](../../../argument/beleg/#regel)
+- Musterantwort: „Hallo Kim, bei ‚erstens‘ drehst du dich im Kreis: Du sagst zweimal, dass Lesen am Morgen gut ist. Bei ‚zweitens‘ ist der Grund gut, aber die Zahl der Bücher zeigt nicht, dass jemand ruhiger wird. Besser: ‚Unsere Lehrerin hat eine Woche lang mitgeschrieben: Nach einer Lesezeit musste sie nur halb so oft um Ruhe bitten.‘“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ap-eigenes](../?via=tutor#ap-eigenes)

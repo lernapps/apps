@@ -1,6 +1,7 @@
 # Eine Kurzgeschichte: Das Brot
 
-„Das Brot“ (Borchert) lesen; Merkmale der Kurzgeschichte an Textstellen belegen.
+„Das Brot“ (Borchert): Der Mann isst nachts heimlich Brot und lügt, die Frau merkt es, spielt mit und gibt ihm am
+nächsten Abend ihr Brot. Merkmale der Kurzgeschichte an Textstellen belegen und erklären.
 
 ## Gehört nicht dazu
 

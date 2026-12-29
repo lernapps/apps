@@ -41,50 +41,39 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Innensicht oder Außensicht, nah oder fern?“
 
-Sicht und Abstand der Erzählstimme bestimmen und ihre Wirkung beschreiben.
+Sicht und Abstand der Erzählstimme bestimmen und eine Szene filmbar machen.
+
+„Ich“ oder „er“ ist erst der erste Regler. Zwei Texte können beide in der Er-Form erzählen und sich doch ganz
+verschieden anfühlen: Bei einem leidest du mit, beim anderen schaust du nur zu. Wenn du weißt, woran das liegt,
+kannst du diese Wirkung selbst herstellen, etwa für eine Szene, die spannend bleiben soll.
 
 ### Zweimal dieselbe Sekunde
 
 - Aufgabe `wer-weiss` (unten)
 
-### Zwei neue Regler
+### Hinein oder nur hinschauen, nah oder fern
 
-Nach dieser Seite kannst du sagen, **ob die Kamera in eine Figur hineinschaut oder sie nur von außen sieht** und **ob sie nah oder fern ist**.
+Satz 2 schaut **in Neles Kopf**, Satz 1 nur **auf sie**. Das ist der Regler **Sicht**: **Innensicht** zeigt, was
+eine Figur denkt, fühlt oder wünscht. **Außensicht** zeigt nur, was man sehen und hören kann, auch die wörtliche
+Rede. Zum Prüfen stellst du dir eine Filmkamera vor, die keine Gedanken lesen kann: Was sie nicht aufnehmen
+könnte, ist Innensicht. „Er seufzte“ kann sie aufnehmen. „Er seufzte, weil er sich überfordert fühlte“ nicht.
 
-Die Regler:
-- Regler | Stufe | Woran du es merkst
-- Sicht | innen | Gedanken, Gefühle, Wünsche einer Figur stehen da.
-- Sicht | außen | Nur was man sehen und hören kann, auch die wörtliche Rede.
-- Abstand | nah | Ein Augenblick mit kleinen Einzelheiten.
-- Abstand | fern | Viele Leute, viel Zeit oder viel Raum auf einmal.
+Der zweite Regler ist der **Abstand**. **Nah** erzählt die Stimme einen Augenblick mit kleinen Einzelheiten,
+**fern** viele Leute, viel Zeit oder viel Raum auf einmal.
 
-**Merke: Die Probe**
+Beides zusammen macht die Wirkung. Innen und nah lässt dich miterleben. Außen und nah lässt dich genau beobachten
+und selbst deuten, das kann spannend sein. Innen und fern erzählt Gefühle nur zusammengefasst. Außen und fern
+überblickt viel und fühlt mit niemandem besonders.
 
-Frag bei jedem Satz: Könnte eine Kamera ohne Gedankenlesen das filmen? Wenn nicht, ist die Sicht innen.
-
-**Beispiel: Der typische Fehler**
-
-„Er seufzte.“
-
-Das ist noch **keine** Innensicht: Einen Seufzer hört man. Erst „Er seufzte, weil er sich überfordert fühlte“
-erzählt von innen.
+**Merke: Könnte eine Kamera ohne Gedankenlesen das aufnehmen? Wenn nein, ist die Sicht innen.**
 
 ### Verstell die Regler
 
 Interaktiv: Die Szene „Der letzte Bus“ in mehreren Fassungen, zum Beispiel von innen: „Ich schämte mich.“ Von außen steht nur da, was man sieht: das Mädchen zieht das Handy aus der Tasche.
 
-Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann zurück auf innen und den Abstand auf fern (von außen und fern gibt es diese Szene nicht): Jetzt erzählt die Stimme einen ganzen Winter auf einmal.
+Stell die Sicht auf außen. Welcher Gedanke ist verschwunden, und was weißt du jetzt nicht mehr? Stell dann die Sicht zurück auf innen und den Abstand auf fern: Jetzt erzählt die Stimme einen ganzen Winter auf einmal.
 
-### Was die Regler bewirken
-
-Wirkung:
-- Einstellung | Wirkung
-- innen und nah | Du erlebst mit, fühlst dich der Figur nahe.
-- außen und nah | Du beobachtest genau und musst selbst deuten. Das kann spannend sein.
-- innen und fern | Du erfährst, was jemand fühlt, aber nur zusammengefasst.
-- außen und fern | Du überblickst viel, fühlst mit niemandem besonders.
-
-### Übung
+### Kamera einstellen
 
 - Aufgabe `erzaehler-kamera` (unten)
 
@@ -94,7 +83,7 @@ Wirkung:
 
 - Aufgabe `welche-kamera` (unten)
 
-### Jetzt du
+### Für den Stummfilm
 
 - Aufgabe `sicht-umschreiben` (unten)
 
@@ -204,31 +193,33 @@ Wirkung:
   - Nr. 37: Die Regler stehen fest. Wähle die Fassung, die zu dieser Kamera passt. Form: Er/Sie, Sicht: außen, Abstand: nah **Fassung 1** 1. In der dritten Stunde saßen achtundzwanzig Kinder in Raum 12, und einer von ihnen hatte einen summenden Kürbis dabei. 2. Frau Özdemir ging zwischen den Tischreihen hin und her. 3. Draußen auf dem Hof räumte der Hausmeister Laub zusammen. 4. Bis zur Pause hatte sich das Summen in der ganzen Schule herumgesprochen. **Fassung 2** 1. Ich hielt den Kürbis mit beiden Händen fest. 2. Der Kürbis summte leise. 3. Frau Özdemir kam langsam an meinem Tisch vorbei und blieb stehen. 4. „Ich höre etwas“, sagte sie, und ich schob den Kürbis unter die Jacke. **Fassung 3** 1. Paul hielt den Kürbis mit beiden Händen fest. 2. Hoffentlich merkte niemand, dass der Kürbis summte. 3. Frau Özdemir kam langsam an seinem Tisch vorbei. 4. „Ich höre etwas“, sagte sie, und Pauls Herz klopfte bis zum Hals. **Fassung 4** 1. Paul hielt den Kürbis mit beiden Händen fest. 2. Der Kürbis summte leise. 3. Frau Özdemir kam langsam an seinem Tisch vorbei und blieb stehen. 4. „Ich höre etwas“, sagte sie, und Paul schob den Kürbis unter die Jacke. → Lösung: Fassung 4
   - Nr. 38: Die Regler stehen fest. Wähle die Fassung, die zu dieser Kamera passt. Form: Ich, Sicht: außen, Abstand: nah **Fassung 1** 1. Ich stand vor der Klasse und starrte auf meine Zettel. 2. Die Buchstaben tanzten, und ich hatte Angst, kein Wort herauszubringen. 3. Lukas grinste in der ersten Reihe. 4. „Ich fange jetzt an“, sagte ich, und meine Stimme kiekste. **Fassung 2** 1. Ich stand vor der Klasse und hielt meine Zettel vor das Gesicht. 2. Die Zettel zitterten. 3. Lukas grinste in der ersten Reihe. 4. „Ich fange jetzt an“, sagte ich, und meine Stimme kiekste. **Fassung 3** 1. Jonas stand vor der Klasse und hielt seine Zettel vor das Gesicht. 2. Die Zettel zitterten. 3. Lukas grinste in der ersten Reihe. 4. „Ich fange jetzt an“, sagte Jonas, und seine Stimme kiekste. → Lösung: Fassung 2
   - Nr. 39: Die Regler stehen fest. Wähle die Fassung, die zu dieser Kamera passt. Form: Ich, Sicht: innen, Abstand: nah **Fassung 1** 1. Ich hielt den Kürbis mit beiden Händen fest. 2. Der Kürbis summte leise. 3. Frau Özdemir kam langsam an meinem Tisch vorbei und blieb stehen. 4. „Ich höre etwas“, sagte sie, und ich schob den Kürbis unter die Jacke. **Fassung 2** 1. Ich hielt den Kürbis mit beiden Händen fest. 2. Hoffentlich merkte niemand, dass der Kürbis summte. 3. Frau Özdemir kam langsam an meinem Tisch vorbei. 4. „Ich höre etwas“, sagte sie, und mein Herz klopfte bis zum Hals. **Fassung 3** 1. Paul hielt den Kürbis mit beiden Händen fest. 2. Hoffentlich merkte niemand, dass der Kürbis summte. 3. Frau Özdemir kam langsam an seinem Tisch vorbei. 4. „Ich höre etwas“, sagte sie, und Pauls Herz klopfte bis zum Hals. → Lösung: Fassung 2
-  - Nr. 40: Die Regler stehen fest. Wähle die Fassung, die zu dieser Kamera passt. Form: Er/Sie, Sicht: innen, Abstand: nah **Fassung 1** 1. Jonas stand vor der Klasse und hielt seine Zettel vor das Gesicht. 2. Die Zettel zitterten. 3. Lukas grinste in der ersten Reihe. 4. „Ich fange jetzt an“, sagte Jonas, und seine Stimme kiekste. **Fassung 2** 1. Jonas stand vor der Klasse und starrte auf seine Zettel. 2. Die Buchstaben tanzten, und er hatte Angst, kein Wort herauszubringen. 3. Lukas grinste in der ersten Reihe. 4. „Ich fange jetzt an“, sagte Jonas, und seine Stimme kiekste. **Fassung 3** 1. Ich stand vor der Klasse und starrte auf meine Zettel. 2. Die Buchstaben tanzten, und ich hatte Angst, kein Wort herauszubringen. 3. Lukas grinste in der ersten Reihe. 4. „Ich fange jetzt an“, sagte ich, und meine Stimme kiekste. → Lösung: Fassung 2
-- Hier stehen die Nummern 1 bis 40 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe welche-kamera
 
 - Aufgabe: Ein Autor will, dass du selbst rätselst, warum ein Mann nachts im Garten gräbt. Welche Einstellung und Begründung passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sicht innen, weil du dann alle Gedanken des Mannes mitliest. – Dann wüsstest du sofort, warum er gräbt. Es gäbe nichts zu rätseln.
+  - ✗ Sicht innen, weil du dann seine Gedanken liest und mit ihm zusammen weiter rätseln kannst. – Dann wüsstest du sofort, warum er gräbt. Es gäbe nichts zu rätseln.
   - ✓ Sicht außen, weil du nur sein Verhalten siehst und den Grund selbst erschließen musst. – Richtig: Außensicht lässt die Gründe offen.
   - ✗ Sicht innen, weil die Außensicht nichts Spannendes zeigen kann. – Gerade verschwiegene Gründe machen neugierig.
-  - ✗ Sicht außen, weil dann die Autorin oder der Autor selbst in den Garten schaut. – Die Kamera steht in der erzählten Welt. Der Mensch, der schreibt, bleibt draußen.
+  - ✗ Sicht außen, weil dann der Autor selbst in den Garten schaut. – Die Kamera steht in der erzählten Welt. Der Mensch, der schreibt, bleibt draußen.
 - Lösung: Sicht außen, weil du nur sein Verhalten siehst und den Grund selbst erschließen musst.
 - Erklärung: Die Sicht entscheidet, wie viel du über die Gründe einer Figur erfährst.
 - Link: [../?via=tutor#welche-kamera](../?via=tutor#welche-kamera)
 
 ### Aufgabe sicht-umschreiben
 
-- Aufgabe: Diese Szene ist von innen erzählt: „Emre merkte, dass alle ihn ansahen. Ihm wurde heiß, und er wünschte sich weit weg.“ Erzähle sie in zwei bis drei Sätzen **von außen**. Erkläre danach in einem Satz, was sich für dich ändert.
+- Aufgabe: Eure Klasse dreht Jonas' Text als kurzen Film ohne Ton und ohne Erzählstimme. Schreib die Szene für Jonas so um, dass die Kamera alles aufnehmen kann, auch das, was Aylin verbergen will, und sag ihm in einem Satz, was beim Zuschauen anders ist als beim Lesen.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Kein Satz nennt Gedanken oder Gefühle direkt. Quelle: [/erzaehlform/kamera/#regel](../../../erzaehlform/kamera/#regel)
-  - P2 (Inhalt) Man kann die Gefühle trotzdem an Zeichen erraten. Quelle: [/erzaehlform/kamera/#regel](../../../erzaehlform/kamera/#regel)
-  - P3 (Inhalt) Dein Erklärsatz nennt die Wirkung. Quelle: [/erzaehlform/kamera/#wirkung](../../../erzaehlform/kamera/#wirkung)
-- Musterantwort: Zum Beispiel: „Alle Köpfe drehten sich zu Emre. Er zog am Kragen, sein Gesicht glühte, und er schaute zur Tür.“ Wirkung: Ich muss selbst schließen, dass es ihm peinlich ist. Das lässt mehr Raum, ist aber weniger vertraut.
-- Tipp der App: Ersetze jedes Gefühl durch etwas, das man sehen kann, zum Beispiel an Gesicht oder Händen.
+  - P1 (Inhalt) Kein Gefühlswort bleibt stehen: nicht „sauer“, „Angst“ oder „erleichtert“. Quelle: [/erzaehlform/kamera/#regel](../../../erzaehlform/kamera/#regel)
+  - P2 (Inhalt) Ärger und Sorge sieht man an Zeichen, etwa am Blick aufs Handy oder an der Uhr. Quelle: [/erzaehlform/kamera/#regel](../../../erzaehlform/kamera/#regel)
+  - P3 (Inhalt) Man merkt, dass sie erleichtert ist und es verstecken will, etwa an zwei Zeichen, die nicht zusammenpassen. Quelle: [/erzaehlform/kamera/#regel](../../../erzaehlform/kamera/#regel)
+  - P4 (Inhalt) Mein Satz an Jonas sagt: Die Zuschauer müssen die Gefühle selbst deuten und können sich dabei irren. Quelle: [/erzaehlform/kamera/#regel](../../../erzaehlform/kamera/#regel)
+- Musterantwort: Zum Beispiel: „Aylin steht vor dem Kino. Sie schaut auf die Uhr, dann aufs Handy, dann wieder die Straße hinunter und tritt gegen eine Dose. Ben kommt angelaufen. Ihre Schultern sinken, sie atmet aus. Dann verschränkt sie die Arme und schaut weg.“ An Jonas: „Beim Lesen erfährst du, was sie fühlt. Im Film musst du es aus Uhr, Schultern und Armen erraten und kannst auch danebenliegen.“
+- Tipp der App: Ersetze jedes Gefühl durch etwas, das man an Händen, Gesicht oder Körper sehen kann.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sicht-umschreiben](../?via=tutor#sicht-umschreiben)

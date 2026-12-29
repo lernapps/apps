@@ -43,29 +43,28 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wo und wann eine Geschichte spielt und wer Haupt- und wer Nebenfigur ist.
 
+Die Treppe zeigt dir, was geschieht. Stell dir nun vor, du sollst zu einer Geschichte ein Bild malen: Wo spielt
+es, wann, und wer kommt in die Mitte? Viele Geschichten sagen das nicht geradeheraus. Dann musst du es selbst
+herausfinden.
+
 ### Wo und wann?
 
-Ich kann herausfinden (erschließen), wo und wann eine Geschichte spielt und wer die Hauptfigur ist.
-
-„Der letzte Bus war längst weg. Die Verkäuferin wischte schon die Theke ab, und im Regal
-standen nur noch zwei Brötchen. Jule zählte ihr Geld.“
+„‚Wir schließen gleich‘, sagte die Verkäuferin und wischte die Theke ab. Der letzte Bus war längst weg, und im
+Regal standen nur noch zwei Brötchen. Jule zählte ihr Geld.“
 
 - Aufgabe `wo-ist-jule` (unten)
 
-### Der Fuß der Treppe
+### Woher du weißt, wo Jule ist
 
-Die Handlungstreppe kennst du schon. Unten an ihr, am **Fuß**, stehen drei Fragen: **Wo? Wann? Wer?**
+Das Wort „Bäckerei“ steht nirgends. Die Theke, die Verkäuferin und die Brötchen verraten den Ort. Dass der letzte
+Bus längst weg ist und geputzt wird, spricht für den späten Tag. Solche Stellen heißen **Hinweise**: etwas, das man
+sieht, hört, riecht oder das Leute gerade tun. Aus ihnen **erschließt** du, was nicht dasteht.
 
-Ort und Zeit stehen oft nicht direkt da. Du erschließt sie aus **Hinweisen**: Was sieht man? Was machen die
-Leute? Welches Licht, welche Geräusche? „Die Laternen gingen an“ heißt zum Beispiel: Es wird dunkel, es ist Abend.
+Ort, Zeit und Figuren bilden den **Fuß** der Handlungstreppe, denn ohne sie hängen die Schritte in der Luft. Bei
+den Figuren ist Jule die, um die es geht: Sie will etwas, und die Geschichte folgt ihr. Die Verkäuferin ist eine
+**Nebenfigur**, obwohl sie zuerst redet: Sie kommt dazu, hilft oder stört.
 
-Die **Hauptfigur** ist die Figur, um die es vor allem geht. Sie will etwas, und die Geschichte folgt ihr.
-**Nebenfiguren** kommen dazu, helfen oder stören.
-
-**Merke: Merke**
-
-- Ort und Zeit: Suche den Hinweis, der es verrät.
-- Hauptfigur: Frage „Um wen geht es vor allem?“, nicht „Wer redet zuerst?“
+**Merke: Nenne zu Ort und Zeit immer den Hinweis. Die Hauptfigur ist nicht einfach die, die zuerst redet.**
 
 - **Hauptfigur**: Die Figur, um die es in einer Geschichte vor allem geht.
 
@@ -103,11 +102,11 @@ Jetzt mit der Treppe. Ordne die Schritte und fülle den Fuß. Ort und Zeit stehe
 
 ### Aufgabe hinweise-zeit
 
-- Aufgabe: Welcher Hinweis verrät welche Zeit? Ordne zu.
+- Aufgabe: Welcher Hinweis verrät welche Tageszeit? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Bäcker schließt gerade die Ladentür auf, und die Brötchen dampfen noch. – früher Morgen; Die Schatten auf dem Hof sind ganz kurz, und alle suchen den Schatten. – Mittag im Sommer; Im Treppenhaus riecht es nach Abendbrot, und jemand schaltet das Licht an. – Abend; Der Atem steht als Wolke in der Luft, und die Pfützen knacken unter den Schuhen. – kalter Wintertag
-- Erklärung: Ort und Zeit stehen oft nicht wörtlich da. Ein Hinweis, den man sehen oder hören kann, verrät sie.
-- Tipp der App: Suche in jedem Satz, was man sehen oder hören kann. Welche Zeit passt dazu?
+- Lösung: Der Bäcker schließt gerade die Ladentür auf, und die Brötchen dampfen noch. – früher Morgen; Die Schatten auf dem Hof sind ganz kurz, und aus der Mensa riecht es nach Suppe. – Mittag; Im Treppenhaus geht das Licht an, und aus den Küchen klappert Geschirr. – Abend; Alle Fenster ringsum sind dunkel, eine Eule ruft, und die Straße ist leer. – mitten in der Nacht
+- Erklärung: Die Tageszeit steht oft nicht wörtlich da. Ein Hinweis, den man sehen oder hören kann, verrät sie.
+- Tipp der App: Suche in jedem Satz, was man sehen oder hören kann. Wann am Tag ist das so?
 - Link: [../?via=tutor#hinweise-zeit](../?via=tutor#hinweise-zeit)
 
 ### Aufgabe ort-ole
@@ -195,17 +194,22 @@ Jetzt mit der Treppe. Ordne die Schritte und fülle den Fuß. Ort und Zeit stehe
   - Nr. 49: Ordne die Geschichte „Die vergessene Brotdose“ auf der Treppe. - Er rennt zurück, doch der Hausmeister will gerade die Tür abschließen. - Auf dem Heimweg knurrt sein Magen, und er merkt, dass die Dose fehlt. - Jonas packt beim Klingeln seine Sachen und lässt die Brotdose unter der Bank stehen. - Jonas holt die Dose unter seiner Bank hervor und bedankt sich. - Frau Demir, die noch Hefte korrigiert hat, hält ihm die Tür auf. → Lösung: 1. Jonas packt beim Klingeln seine Sachen und lässt die Brotdose unter der Bank stehen. 2. Auf dem Heimweg knurrt sein Magen, und er merkt, dass die Dose fehlt. 3. Er rennt zurück, doch der Hausmeister will gerade die Tür abschließen. 4. Frau Demir, die noch Hefte korrigiert hat, hält ihm die Tür auf. 5. Jonas holt die Dose unter seiner Bank hervor und bedankt sich. Ort: in der Schule Zeit: nach dem Unterricht Jonas: Hauptfigur Frau Demir: Nebenfigur
   - Nr. 50: Ordne die Geschichte „Die vergessene Brotdose“ auf der Treppe. - Frau Demir, die noch Hefte korrigiert hat, hält ihm die Tür auf. - Er rennt zurück, doch der Hausmeister will gerade die Tür abschließen. - Jonas holt die Dose unter seiner Bank hervor und bedankt sich. - Auf dem Heimweg knurrt sein Magen, und er merkt, dass die Dose fehlt. - Jonas packt beim Klingeln seine Sachen und lässt die Brotdose unter der Bank stehen. → Lösung: 1. Jonas packt beim Klingeln seine Sachen und lässt die Brotdose unter der Bank stehen. 2. Auf dem Heimweg knurrt sein Magen, und er merkt, dass die Dose fehlt. 3. Er rennt zurück, doch der Hausmeister will gerade die Tür abschließen. 4. Frau Demir, die noch Hefte korrigiert hat, hält ihm die Tür auf. 5. Jonas holt die Dose unter seiner Bank hervor und bedankt sich. Ort: in der Schule Zeit: nach dem Unterricht Jonas: Hauptfigur Frau Demir: Nebenfigur
   - Nr. 51: Ordne die Geschichte „Der Sprung“ auf der Treppe. - Ihr Freund Ali ruft: „Du schaffst das!“, und Berta springt. - Oben zittern ihre Knie, und sie will wieder hinunter. - Prustend taucht sie auf und grinst. - Die Turmuhr schlägt sechs, gleich wird geschlossen, und Berta steigt hastig die Leiter hinauf. - Berta steht barfuß auf der Wiese in der Schlange, es riecht nach Chlor, und die Bademeisterin pfeift. → Lösung: 1. Berta steht barfuß auf der Wiese in der Schlange, es riecht nach Chlor, und die Bademeisterin pfeift. 2. Die Turmuhr schlägt sechs, gleich wird geschlossen, und Berta steigt hastig die Leiter hinauf. 3. Oben zittern ihre Knie, und sie will wieder hinunter. 4. Ihr Freund Ali ruft: „Du schaffst das!“, und Berta springt. 5. Prustend taucht sie auf und grinst. Ort: im Freibad Zeit: am frühen Abend Berta: Hauptfigur Ali: Nebenfigur
-  - Nr. 52: Ordne die Geschichte „Der Sprung“ auf der Treppe. - Prustend taucht sie auf und grinst. - Ihr Freund Ali ruft: „Du schaffst das!“, und Berta springt. - Oben zittern ihre Knie, und sie will wieder hinunter. - Die Turmuhr schlägt sechs, gleich wird geschlossen, und Berta steigt hastig die Leiter hinauf. - Berta steht barfuß auf der Wiese in der Schlange, es riecht nach Chlor, und die Bademeisterin pfeift. → Lösung: 1. Berta steht barfuß auf der Wiese in der Schlange, es riecht nach Chlor, und die Bademeisterin pfeift. 2. Die Turmuhr schlägt sechs, gleich wird geschlossen, und Berta steigt hastig die Leiter hinauf. 3. Oben zittern ihre Knie, und sie will wieder hinunter. 4. Ihr Freund Ali ruft: „Du schaffst das!“, und Berta springt. 5. Prustend taucht sie auf und grinst. Ort: im Freibad Zeit: am frühen Abend Berta: Hauptfigur Ali: Nebenfigur
-- Hier stehen die Nummern 1 bis 52 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe fuss-eigen
 
-- Aufgabe: Schreibe den Anfang einer Geschichte in zwei bis drei Sätzen. Verrate Ort und Zeit nur durch Hinweise. Schreibe darunter, wo und wann sie spielt und wer die Hauptfigur ist.
+- Aufgabe: Euer Lesekreis druckt eine Geschichte. Nele soll das Bild dazu zeichnen und fragt dich: „Wo und wann spielt das, und wen zeichne ich groß in die Mitte?“ Lies unten den Anfang (ausgedacht). Antworte Nele und nenne zu jeder Angabe den Hinweis, der sie verrät.
+- Material:
+  - > „Noch ein Ball, dann ist Schluss!“, rief die Trainerin. Pia wrang ihr Trikot aus. Hinter den hohen Fenstern war es
+  - > schwarz, nur die Lampen am Parkplatz brannten. Oben auf der Tribüne gähnte ihr Vater und sah auf die Uhr. Pia
+  - > wollte diesen einen Punkt unbedingt noch holen.
+  - >
+  - > – Für diese App geschrieben, Pias Training, 2026
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ort und Zeit stehen nicht wörtlich im Anfang, man erkennt sie an Hinweisen. Quelle: [/handlung/ort-zeit-figuren/#erklaerung](../../../handlung/ort-zeit-figuren/#erklaerung)
-  - P2 (Inhalt) Die Hauptfigur ist die Figur, um die es vor allem geht. Quelle: [/handlung/ort-zeit-figuren/#erklaerung](../../../handlung/ort-zeit-figuren/#erklaerung)
-  - P3 (Form) Die Sätze sind vollständig.
-- Musterantwort: Zum Beispiel: „Die Laternen gingen an. Zwischen den Regalen suchte Ayla ihre Mutter, während die Verkäufer die Kisten stapelten.“ Ort: ein Supermarkt. Zeit: Abend. Hauptfigur: Ayla.
+  - P1 (Inhalt) Ort: eine Sporthalle. Das verraten Trainerin, Trikot, Tribüne und die hohen Fenster. Quelle: [/handlung/ort-zeit-figuren/#erklaerung](../../../handlung/ort-zeit-figuren/#erklaerung)
+  - P2 (Inhalt) Zeit: am Abend. Draußen ist es schwarz, die Lampen brennen, und der Vater gähnt. Quelle: [/handlung/ort-zeit-figuren/#erklaerung](../../../handlung/ort-zeit-figuren/#erklaerung)
+  - P3 (Inhalt) In die Mitte kommt Pia: Die Geschichte folgt ihr, und sie will etwas. Die Trainerin redet nur zuerst. Quelle: [/handlung/ort-zeit-figuren/#erklaerung](../../../handlung/ort-zeit-figuren/#erklaerung)
+- Musterantwort: „Zeichne eine Sporthalle: Es gibt eine Trainerin, ein Trikot, eine Tribüne und hohe Fenster. Es ist Abend, denn hinter den Fenstern ist es schwarz, die Lampen brennen und der Vater gähnt. In die Mitte gehört Pia, weil die Geschichte ihr folgt und sie den Punkt holen will. Die Trainerin ruft zwar zuerst, ist aber eine Nebenfigur.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#fuss-eigen](../?via=tutor#fuss-eigen)

@@ -43,9 +43,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Erzählung, Gedicht und Theaterstück an ihren Merkmalen erkennen, auch in schwierigen Fällen.
 
-### Dreimal derselbe Inhalt
+Bisher ging es darum, was ein Text will. Jetzt geht es darum, wie er gebaut ist. Das brauchst du, sobald du etwas
+auswählst: Sucht deine Gruppe für einen Theaterabend etwas zum Spielen mit verteilten Rollen, taugt nicht jeder Text,
+in dem jemand spricht.
 
-Ich kann eine Erzählung, ein Gedicht und ein Theaterstück an ihren Merkmalen unterscheiden.
+### Dreimal derselbe Inhalt
 
 **A**
 Die Schnecke kroch zum Briefkasten und spähte hinein. Da lag, rund und gelb, der Mond. Sie konnte es kaum glauben.
@@ -62,19 +64,24 @@ FROSCH (lacht): Du spinnst.
 
 - Aufgabe `welche-form` (unten)
 
-### Die drei Großformen
+### Ein Mond, drei Bauweisen
 
-- **Epik**: Die erzählenden Texte, zum Beispiel Erzählung und Roman. Eine Erzählstimme berichtet in Fließtext.
+Alle drei Texte handeln von einer Schnecke und dem Mond im Briefkasten. Sie unterscheiden sich nicht im Inhalt,
+sondern in der Bauweise. In A berichtet jemand, was die Schnecke tut und denkt. In B endet jede Zeile an einer
+festen Stelle, auch wenn auf der Seite noch Platz wäre. In C erzählt niemand: Die Figuren reden selbst, vor jeder
+Rede steht der Name, und in Klammern steht, wie man sie spielt. Diese drei Bauweisen heißen Epik, Lyrik und
+Dramatik.
 
-- **Lyrik**: Die Gedichte. Sie sind in Verse geteilt, oft auch in Strophen (Abschnitte), oft mit Reim.
+Auch ein Gedicht kann etwas erzählen, wie Text B von der Schnecke. Entscheidend sind dann die Verse.
 
-- **Dramatik**: Die Theaterstücke. Vor jeder Rede steht, wer spricht. Regieanweisungen, meist in Klammern, sagen, wie gespielt wird.
+**Merke: Frag zuerst, ob der Text in Verse geteilt ist, dann, ob Namen vor der Rede stehen. Sonst ist es eine
+Erzählung. Ein Reim oder wörtliche Rede allein entscheiden nichts.**
 
-**Merke: Merke**
+- **Epik**: Die erzählenden Texte, zum Beispiel Erzählung und Roman.
 
-Frage nacheinander: **Erzählt jemand? Sprechen die Figuren selbst mit Namen davor? Ist der Text in Verse
-geteilt?** Ein Reim allein entscheidet nichts: Gedichte reimen sich nicht immer. Wörtliche Rede in Anführungszeichen
-macht noch kein Theaterstück.
+- **Lyrik**: Die Gedichte. Ihre Zeilen heißen Verse, Abschnitte aus Versen heißen Strophen.
+
+- **Dramatik**: Die Theaterstücke. Ihre Spielhinweise, meist in Klammern, heißen Regieanweisungen.
 
 - Aufgabe `woertliche-rede` (unten)
 
@@ -113,14 +120,14 @@ Die Verse auf den Karten sind für diese App geschrieben. Nur die drei Spatzen s
 
 ### Aufgabe welche-form
 
-- Aufgabe: Ein Vers ist eine Zeile eines Gedichts. Welcher Text ist in Verse geteilt?
+- Aufgabe: Welchen der drei Texte könnten zwei Kinder sofort mit verteilten Rollen spielen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Text A – Text A läuft als Fließtext. Die Zeilen enden, wo die Seite endet.
-  - ✗ Text C – In Text C stehen Namen vor den Sätzen. Die Zeilen folgen der Rede.
-  - ✓ Text B – In Text B endet jede Zeile an einer festen Stelle. Das sind Verse.
-- Lösung: Text B
-- Erklärung: Ein Vers ist eine Zeile eines Gedichts. Er endet dort, wo der Dichter ihn enden lässt.
+  - ✗ Text A – In Text A berichtet jemand, was die Schnecke tut. Für zwei Spielende gibt es keine Rede.
+  - ✗ Text B – In Text B stehen Verse, aber kein Name sagt, wer was spricht.
+  - ✓ Text C – Vor jedem Satz steht, wer ihn spricht, und in Klammern, wie.
+- Lösung: Text C
+- Erklärung: Woran das liegt, ist der Unterschied zwischen den drei Bauweisen.
 - Link: [../?via=tutor#welche-form](../?via=tutor#welche-form)
 
 ### Aufgabe woertliche-rede
@@ -140,9 +147,9 @@ Die Verse auf den Karten sind für diese App geschrieben. Nur die drei Spatzen s
 - Aufgabe: Woran erkennst du an diesen beiden Texten, dass es Gedichte sind?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie sind kurz. – Auch Erzählungen können sehr kurz sein.
+  - ✗ Sie sind sehr kurz. – Auch Erzählungen können sehr kurz sein.
   - ✓ Sie sind in Verse geteilt. – Jede Zeile endet an einer festen Stelle, nicht am Seitenrand.
-  - ✗ Es kommt Natur vor. – Natur kommt auch in Erzählungen und Theaterstücken vor.
+  - ✗ Sie haben Reime. – Diese beiden reimen sich zwar, aber nicht jedes Gedicht tut das.
 - Lösung: Sie sind in Verse geteilt.
 - Erklärung: Das sichere Merkmal ist die Einteilung in Verse.
 - Link: [../?via=tutor#woran-lyrik](../?via=tutor#woran-lyrik)
@@ -202,8 +209,7 @@ Die Verse auf den Karten sind für diese App geschrieben. Nur die drei Spatzen s
   - Nr. 44: Erzählung, Gedicht oder Theaterstück? Epik (Erzählung) · Lyrik (Gedicht) · Dramatik (Theaterstück) - LENA (flüstert): Hast du das gehört? TOM: Das war nur der Wind. - LENA (ärgerlich): Wo ist mein Schlüssel? FRAU KAYA: Frag doch den Hund! - Paul rannte am Montag schnell bis zur Ecke, weil dort der Bus hielt. - Der Regen klopft, ich warte. Die Straße glänzt und niemand kommt. - Als Paul am Morgen die Augen aufschlug, stand ein Kamel vor seinem Bett. Es kaute in aller Ruhe an seinem Schulheft. → Lösung: - LENA (flüstert): Hast du das gehört? TOM: Das war nur der Wind. → Dramatik (Theaterstück) - LENA (ärgerlich): Wo ist mein Schlüssel? FRAU KAYA: Frag doch den Hund! → Dramatik (Theaterstück) - Paul rannte am Montag schnell bis zur Ecke, weil dort der Bus hielt. → Epik (Erzählung) - Der Regen klopft, ich warte. Die Straße glänzt und niemand kommt. → Lyrik (Gedicht) - Als Paul am Morgen die Augen aufschlug, stand ein Kamel vor seinem Bett. Es kaute in aller Ruhe an seinem Schulheft. → Epik (Erzählung)
   - Nr. 45: Erzählung, Gedicht oder Theaterstück? Epik (Erzählung) · Lyrik (Gedicht) · Dramatik (Theaterstück) - „Komm endlich!“, rief Lena. Ihr Bruder zog gemächlich den zweiten Schuh an. - In einem leeren Haselstrauch da sitzen drei Spatzen, Bauch an Bauch. - MUTTER (ruft): Wo bleibst du denn? TOM: Ich suche meinen zweiten Schuh! - SCHNECKE (flüstert): Ich habe den Mond im Briefkasten gefunden. FROSCH (staunt): Im Briefkasten? - Am Fenster klebt ein gelbes Blatt, der Herbst ist da, ich habe ihn satt. → Lösung: - „Komm endlich!“, rief Lena. Ihr Bruder zog gemächlich den zweiten Schuh an. → Epik (Erzählung) - In einem leeren Haselstrauch da sitzen drei Spatzen, Bauch an Bauch. → Lyrik (Gedicht) - MUTTER (ruft): Wo bleibst du denn? TOM: Ich suche meinen zweiten Schuh! → Dramatik (Theaterstück) - SCHNECKE (flüstert): Ich habe den Mond im Briefkasten gefunden. FROSCH (staunt): Im Briefkasten? → Dramatik (Theaterstück) - Am Fenster klebt ein gelbes Blatt, der Herbst ist da, ich habe ihn satt. → Lyrik (Gedicht)
   - Nr. 46: Erzählung, Gedicht oder Theaterstück? Epik (Erzählung) · Lyrik (Gedicht) · Dramatik (Theaterstück) - Der Regen klopft, ich warte. Die Straße glänzt und niemand kommt. - „Komm endlich!“, rief Lena. Ihr Bruder zog gemächlich den zweiten Schuh an. - Am Morgen öffnete Berta leise die Tür und lauschte in den Flur. - MUTTER (ruft): Wo bleibst du denn? TOM: Ich suche meinen zweiten Schuh! - Am Fenster klebt ein gelbes Blatt, der Herbst ist da, ich habe ihn satt. → Lösung: - Der Regen klopft, ich warte. Die Straße glänzt und niemand kommt. → Lyrik (Gedicht) - „Komm endlich!“, rief Lena. Ihr Bruder zog gemächlich den zweiten Schuh an. → Epik (Erzählung) - Am Morgen öffnete Berta leise die Tür und lauschte in den Flur. → Epik (Erzählung) - MUTTER (ruft): Wo bleibst du denn? TOM: Ich suche meinen zweiten Schuh! → Dramatik (Theaterstück) - Am Fenster klebt ein gelbes Blatt, der Herbst ist da, ich habe ihn satt. → Lyrik (Gedicht)
-  - Nr. 47: Erzählung, Gedicht oder Theaterstück? Epik (Erzählung) · Lyrik (Gedicht) · Dramatik (Theaterstück) - „Komm endlich!“, rief Lena. Ihr Bruder zog gemächlich den zweiten Schuh an. - Der Kater gähnt, die Uhr tickt leise, ich träume von einer langen Reise. - In einem leeren Haselstrauch da sitzen drei Spatzen, Bauch an Bauch. - LENA (flüstert): Hast du das gehört? TOM: Das war nur der Wind. - Der Regen klopft, ich warte. Die Straße glänzt und niemand kommt. → Lösung: - „Komm endlich!“, rief Lena. Ihr Bruder zog gemächlich den zweiten Schuh an. → Epik (Erzählung) - Der Kater gähnt, die Uhr tickt leise, ich träume von einer langen Reise. → Lyrik (Gedicht) - In einem leeren Haselstrauch da sitzen drei Spatzen, Bauch an Bauch. → Lyrik (Gedicht) - LENA (flüstert): Hast du das gehört? TOM: Das war nur der Wind. → Dramatik (Theaterstück) - Der Regen klopft, ich warte. Die Straße glänzt und niemand kommt. → Lyrik (Gedicht)
-- Hier stehen die Nummern 1 bis 47 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe merkmale-drama
 
@@ -220,12 +226,17 @@ Die Verse auf den Karten sind für diese App geschrieben. Nur die drei Spatzen s
 
 ### Aufgabe eigene-form
 
-- Aufgabe: Nimm den Satz „Eine Ente verliert im Regen ihren Hut.“ und mache daraus ein kurzes Theaterstück mit zwei Figuren oder ein Gedicht mit vier Versen.
+- Aufgabe: Für den Theaterabend gibt dir Ben sein „Theaterstück“ (ausgedacht). Lies es unten. Erkläre Ben, warum das noch kein Theaterstück ist, und schreibe die Stelle so um, dass zwei Kinder sie spielen können.
+- Material:
+  - > „Hast du meinen Hut gesehen?“, fragte die Ente. Der Frosch zuckte mit den Schultern. „Frag doch die Schnecke“,
+  - > sagte er und tauchte ab. Die Ente watschelte los.
+  - >
+  - > – Für diese App geschrieben, Bens Theaterstück, 2026
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Beim Theaterstück stehen Namen vor der Rede, beim Gedicht Verse untereinander. Quelle: [/formen/drei-formen/#erklaerung](../../../formen/drei-formen/#erklaerung)
-  - P2 (Inhalt) Der Inhalt aus dem Satz ist noch erkennbar. Quelle: [/formen/drei-formen/#einstieg](../../../formen/drei-formen/#einstieg)
-  - P3 (Form) Satzzeichen sind gesetzt.
-- Musterantwort: Ein Beispiel als Theaterstück: ENTE (erschrocken): Mein Hut! Er schwimmt davon!\ FROSCH: Ich hole ihn, wenn du mir ein Lied singst.
+  - P1 (Inhalt) Hier erzählt jemand, was Ente und Frosch tun. Es ist eine Erzählung, auch wenn die Figuren sprechen. Quelle: [/formen/drei-formen/#erklaerung](../../../formen/drei-formen/#erklaerung)
+  - P2 (Inhalt) Vor jeder Rede steht jetzt ENTE oder FROSCH. „fragte die Ente“ und „sagte er“ sind weg. Quelle: [/formen/drei-formen/#erklaerung](../../../formen/drei-formen/#erklaerung)
+  - P3 (Inhalt) Schulterzucken, Abtauchen und Loswatscheln stehen als Regieanweisungen in Klammern. Quelle: [/formen/drei-formen/#erklaerung](../../../formen/drei-formen/#erklaerung)
+- Musterantwort: „Ben, bei dir erzählt noch jemand, was passiert, darum ist es eine Erzählung. So kann man es spielen: ENTE: Hast du meinen Hut gesehen?\ FROSCH (zuckt mit den Schultern): Frag doch die Schnecke. (Er taucht ab.)\ (Die Ente watschelt los.)“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-form](../?via=tutor#eigene-form)

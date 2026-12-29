@@ -43,13 +43,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zeigen, dass ein Gegenargument nicht stimmt, weniger wiegt oder sich lösen lässt.
 
-### Welche Antwort trifft?
+Du weißt jetzt, was die Gegenseite sagen wird. Bleibt die Frage, was du antwortest, wenn jemand mit „Aber …“ kommt,
+damit der Einwand nicht einfach stehen bleibt.
+
+### Zwei Antworten auf denselben Einwand
+
+**Beispiel: Im Klassenrat (ausgedacht)**
+
+**Ben:** „Ein Klassentier geht nicht, weil es am Wochenende allein ist.“
+
+**Ada:** „Ein Klassentier ist aber toll, fast alle wollen eines!“
+
+**Cem:** „Am Wochenende nimmt es reihum eine Familie mit nach Hause.“
 
 - Aufgabe `ek-raten` (unten)
 
-### Drei Wege
+### Drei Wege, einen Einwand zu treffen
 
-- **Entkräften**: Auf ein Gegenargument antworten: Es stimmt nicht, wiegt weniger oder lässt sich lösen.
+- **Entkräften**: So auf ein Gegenargument antworten, dass es danach weniger oder gar nicht mehr zählt.
+
+Ada wiederholt, wie schön sie das Tier findet. Cem antwortet auf genau das Problem, nennt einen Ausweg und nimmt
+ihm so die Kraft: Er **entkräftet** das Gegenargument. Welchen Weg du nimmst, hängt davon ab, was du ehrlich sagen kannst:
 
 Drei Wege, ein Gegenargument zu entkräften:
 - Weg | Beispiel
@@ -57,11 +71,9 @@ Drei Wege, ein Gegenargument zu entkräften:
 - Es wiegt weniger | „Man muss Stühle tragen.“ – „Das ist wenig gegen eine Stunde an der Luft.“
 - Es gibt einen Ausweg | „Bei Regen fällt alles aus.“ – „Dann nehmen wir den Pavillon.“
 
-Erst entkräften, dann mit einem **eigenen Argument** weitermachen. So bleibt dein Grund im Gespräch.
+Danach machst du mit einem eigenen Argument weiter, damit wieder dein Grund im Gespräch ist.
 
-**Merke: Typischer Fehler**
-
-Die eigene Meinung lauter wiederholen: „Das kostet zu viel.“ – „Ich will es aber trotzdem!“ Die Kosten bleiben unberührt.
+**Merke: Erst das treffen, was die andere Person gesagt hat, dann das Eigene.**
 
 ### Übungen
 
@@ -69,18 +81,20 @@ Die eigene Meinung lauter wiederholen: „Das kostet zu viel.“ – „Ich will
 
 - Aufgabe `ek-stecken` (unten)
 
+### Kein Rad auf dem Hof?
+
 - Aufgabe `ek-eigene` (unten)
 
 ### Aufgabe ek-raten
 
-- Aufgabe: Jemand sagt: „Ein Klassentier geht nicht, weil es am Wochenende allein ist.“ Welche Antwort trifft das?
+- Aufgabe: Ada und Cem sind beide für das Tier. Wessen Antwort lässt Bens Sorge bestehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Jedes Wochenende nimmt eine andere Familie das Tier mit nach Hause. – Die Antwort löst genau das Problem, das genannt wurde.
-  - ✗ Ein Klassentier ist aber toll, und fast alle wünschen sich eines. – Das Wochenende bleibt ungelöst. Wünsche helfen dem Tier nicht.
-  - ✗ In der Schule füttern es unter der Woche viele Kinder sehr gern. – Das sagt nichts über Samstag und Sonntag.
-- Lösung: Jedes Wochenende nimmt eine andere Familie das Tier mit nach Hause.
-- Erklärung: Eine Entkräftung antwortet auf genau das, was die Gegenseite sagt.
+  - ✗ Cems Antwort, denn Cem lobt das Tier darin mit keinem einzigen Wort. – Lob ändert nichts am Wochenende. Cem spricht genau davon.
+  - ✗ Beide Antworten, denn Ben hat mit dem Wochenende ja einfach recht. – Dass es ein Wochenende gibt, stimmt. Cem zeigt aber, wie das Tier dann versorgt ist.
+  - ✓ Adas Antwort, denn am Wochenende ist das Tier danach weiter allein. – Ada sagt, was für das Tier spricht, aber nichts zum Wochenende.
+- Lösung: Adas Antwort, denn am Wochenende ist das Tier danach weiter allein.
+- Erklärung: Eine Antwort hilft nur, wenn sie das trifft, was gesagt wurde.
 - Link: [../?via=tutor#ek-raten](../?via=tutor#ek-raten)
 
 ### Aufgabe ek-art
@@ -95,9 +109,9 @@ Die eigene Meinung lauter wiederholen: „Das kostet zu viel.“ – „Ich will
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Pia: „Der Schulgarten vertrocknet in den Sommerferien.“ - Rui: „Die Ferienbetreuung ist jeden Tag im Haus und kann gießen.“ - Sam: „Ein Garten wäre auch gut für die Bienen.“ - Pia: „Also wird aus dem Garten sowieso nichts.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Rui: „Die Ferienbetreuung ist jeden Tag im Haus und kann gießen.“ (Sie nennt einen Ausweg.)
   - Nr. 2: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Eli: „Später anfangen geht nicht, weil dann kein Bus mehr fährt.“ - Fin: „Laut Fahrplan fährt noch ein Bus um Viertel nach acht.“ - Gül: „Ich bin morgens immer furchtbar müde.“ - Eli: „Ich bleibe dabei, ich bin dagegen.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Fin: „Laut Fahrplan fährt noch ein Bus um Viertel nach acht.“ (Sie zeigt, dass es nicht stimmt.)
-  - Nr. 3: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Hana: „Der Radweg nimmt dem Bäcker einen Parkplatz weg.“ - Ivo: „Das finden seine Kunden sicher ärgerlich.“ - Jule: „Beim Bäcker gibt es übrigens die besten Brötchen.“ - Kim: „Der sichere Schulweg von 300 Kindern ist doch mehr wert als ein Parkplatz.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Kim: „Der sichere Schulweg von 300 Kindern ist doch mehr wert als ein Parkplatz.“ (Sie zeigt, dass es weniger wiegt.)
+  - Nr. 3: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Hana: „Der Radweg nimmt dem Bäcker einen Parkplatz weg.“ - Ivo: „Das finden die Kunden, die mit dem Auto kommen, sicher ziemlich ärgerlich.“ - Jule: „Beim Bäcker gibt es übrigens die besten Brötchen weit und breit, finde ich.“ - Kim: „Der sichere Schulweg von 300 Kindern ist doch mehr wert als ein Parkplatz.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Kim: „Der sichere Schulweg von 300 Kindern ist doch mehr wert als ein Parkplatz.“ (Sie zeigt, dass es weniger wiegt.)
   - Nr. 4: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Lio: „Die Bücherei mittags zu öffnen bringt nichts, weil niemand kommt.“ - Mo: „Ich bin mittags lieber draußen auf dem Hof.“ - Nia: „In der Probewoche wurden jeden Mittag etwa 25 Kinder gezählt.“ - Ole: „Neue Bücher sind außerdem ziemlich teuer.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Nia: „In der Probewoche wurden jeden Mittag etwa 25 Kinder gezählt.“ (Sie zeigt, dass es nicht stimmt.)
-  - Nr. 5: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Tara: „Ohne Handy kann man in der Pause nicht das Wetter nachsehen.“ - Uwe: „Das nervt wirklich.“ - Vera: „Das ist ein kleiner Nachteil. Dass wieder alle miteinander reden, zählt viel mehr.“ - Tara: „Ich finde Handys in der Pause eben praktisch.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Vera: „Das ist ein kleiner Nachteil. Dass wieder alle miteinander reden, zählt viel mehr.“ (Sie zeigt, dass es weniger wiegt.)
+  - Nr. 5: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Tara: „Ohne Handy kann man in der Pause nicht das Wetter nachsehen.“ - Uwe: „Das nervt wirklich alle, die ohne Jacke auf den Hof gegangen sind.“ - Vera: „Das ist ein kleiner Nachteil. Dass wieder alle miteinander reden, zählt viel mehr.“ - Tara: „Ich finde Handys in der Pause eben praktisch.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Vera: „Das ist ein kleiner Nachteil. Dass wieder alle miteinander reden, zählt viel mehr.“ (Sie zeigt, dass es weniger wiegt.)
   - Nr. 6: Eine Sprechblase antwortet wirklich auf ein Gegenargument. Tippe sie an und sag, wie. - Ada: „Ein Wasserspender ist eine gute Idee.“ - Ben: „Aber davor gäbe es in jeder Pause eine lange Schlange.“ - Cem: „Dann stellen wir zwei auf, an jedem Ende des Flurs einen.“ - Dana: „Außerdem schmeckt Wasser aus dem Spender vielen besser.“ Wie entkräftet die Person? - Sie zeigt, dass es nicht stimmt. - Sie zeigt, dass es weniger wiegt. - Sie nennt einen Ausweg. → Lösung: Cem: „Dann stellen wir zwei auf, an jedem Ende des Flurs einen.“ (Sie nennt einen Ausweg.)
 
 ### Aufgabe ek-stecken
@@ -166,18 +180,16 @@ Die eigene Meinung lauter wiederholen: „Das kostet zu viel.“ – „Ich will
   - Nr. 53: Frage: „Soll die Schulbücherei länger geöffnet sein?“ Deine These: „Die Schulbücherei soll länger geöffnet sein.“ Die Gegenseite widerspricht. Steck eine Entkräftung und dann ein eigenes Argument. - „Auch wenn viele gleich fahren, hilft ein offener Raum denen, die auf den späten Bus warten.“ - „Wer länger stöbern kann, findet eher ein Buch, das ihm gefällt.“ - „Für die zusätzlichen Stunden braucht man eine Aufsicht, und die fehlt.“ - „Viele Kinder haben nach dem Unterricht keinen ruhigen Platz für die Hausaufgaben.“ - „Eltern oder ältere Schüler können die Aufsicht übernehmen, dafür braucht man keine Lehrkraft.“ → Lösung: - Entkräftung: „Auch wenn viele gleich fahren, hilft ein offener Raum denen, die auf den späten Bus warten.“ - Eigenes Argument: „Wer länger stöbern kann, findet eher ein Buch, das ihm gefällt.“
   - Nr. 54: Frage: „Soll die Stadt vor unserer Schule einen Radweg bauen?“ Deine These: „Die Stadt soll vor unserer Schule keinen Radweg bauen.“ Die Gegenseite widerspricht. Steck eine Entkräftung und dann ein eigenes Argument. - „Für den Radweg fallen Parkplätze vor den Läden weg.“ - „Während der Bauzeit kommt man schlechter zur Schule.“ - „Wer weit weg wohnt, fährt auch mit Radweg nicht mit dem Rad.“ - „Mit einem Radweg kommen mehr Kinder mit dem Rad zur Schule.“ - „Sicherer wird die Straße auch mit Tempo 30, ohne einen neuen Weg.“ → Lösung: - Entkräftung: „Sicherer wird die Straße auch mit Tempo 30, ohne einen neuen Weg.“ - Eigenes Argument: „Für den Radweg fallen Parkplätze vor den Läden weg.“
   - Nr. 55: Frage: „Soll die Schulbücherei länger geöffnet sein?“ Deine These: „Die Schulbücherei soll nicht länger geöffnet sein.“ Die Gegenseite widerspricht. Steck eine Entkräftung und dann ein eigenes Argument. - „Bücher kann man ausleihen und zu Hause in Ruhe aussuchen.“ - „Wer Hausaufgaben machen will, kann dafür auch die Hausaufgabenbetreuung nutzen.“ - „Nachmittags fahren die meisten Kinder gleich nach Hause.“ - „Wer länger stöbern kann, findet eher ein Buch, das ihm gefällt.“ - „Für die zusätzlichen Stunden braucht man eine Aufsicht, und die fehlt.“ → Lösung: - Entkräftung: „Wer Hausaufgaben machen will, kann dafür auch die Hausaufgabenbetreuung nutzen.“ - Eigenes Argument: „Nachmittags fahren die meisten Kinder gleich nach Hause.“
-  - Nr. 56: Frage: „Soll unsere Klasse ein Beet im Schulgarten pflegen?“ Deine These: „Unsere Klasse soll ein Beet im Schulgarten pflegen.“ Die Gegenseite widerspricht. Steck eine Entkräftung und dann ein eigenes Argument. - „Blühende Beete bieten Insekten Futter.“ - „Wenn die ganze Klasse abwechselt, ist jedes Kind nur alle paar Wochen dran.“ - „Die Ferienbetreuung kann das Beet gießen, sie ist ohnehin im Haus.“ - „Die Pflege kostet Pausen, die einige zum Erholen brauchen.“ - „Beim Gärtnern sehen wir selbst, wie Pflanzen wachsen.“ → Lösung: - Entkräftung: „Die Ferienbetreuung kann das Beet gießen, sie ist ohnehin im Haus.“ - Eigenes Argument: „Blühende Beete bieten Insekten Futter.“
-  - Nr. 57: Frage: „Soll die Stadt vor unserer Schule einen Radweg bauen?“ Deine These: „Die Stadt soll vor unserer Schule keinen Radweg bauen.“ Die Gegenseite widerspricht. Steck eine Entkräftung und dann ein eigenes Argument. - „Sicherer wird die Straße auch mit Tempo 30, ohne einen neuen Weg.“ - „Für den Radweg fallen Parkplätze vor den Läden weg.“ - „Während der Bauzeit kommt man schlechter zur Schule.“ - „Wer weit weg wohnt, fährt auch mit Radweg nicht mit dem Rad.“ - „Mit einem Radweg kommen mehr Kinder mit dem Rad zur Schule.“ → Lösung: - Entkräftung: „Sicherer wird die Straße auch mit Tempo 30, ohne einen neuen Weg.“ - Eigenes Argument: „Für den Radweg fallen Parkplätze vor den Läden weg.“
-- Hier stehen die Nummern 1 bis 57 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 55 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ek-eigene
 
-- Aufgabe: Thema: Die Schule will das Fahrradfahren auf dem Hof verbieten. Du bist dagegen. Jemand sagt: „Radfahren auf dem Hof ist gefährlich für die Kleinen.“ Schreib oder sprich eine Entkräftung und danach ein eigenes Argument.
+- Aufgabe: Die Schule will das Radfahren auf dem Hof verbieten. Du bist dagegen. In der Versammlung sagt der Lehrer Herr Brandt: „Das ist zu gefährlich. Die Kleinen rennen überall herum.“ Du hast zwei Notizen (ausgedacht): - Der Hausmeister hat im letzten Jahr keinen Unfall mit einem Rad aufgeschrieben. - Am Rand des Hofs führt ein Weg zu den Ständern, auf dem niemand spielt. Schreib oder sprich deine Antwort an Herrn Brandt und danach ein eigenes Argument. Schreib dann für dich auf, was die Notiz des Hausmeisters **nicht** beweist.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Meine Antwort nennt die Gefahr für die Kleinen und geht darauf ein. Quelle: [/diskussion/entkraeften/#regel](../../../diskussion/entkraeften/#regel)
-  - P2 (Inhalt) Ich nutze einen der drei Wege. Quelle: [/diskussion/entkraeften/#regel](../../../diskussion/entkraeften/#regel)
-  - P3 (Inhalt) Mein eigenes Argument bringt etwas Neues. Quelle: [/argument/pruefen/#regel](../../../argument/pruefen/#regel)
-- Musterantwort: „Stimmt, die Kleinen müssen geschützt werden. Deshalb könnte das Rad nur an der Seite geschoben oder auf einer markierten Spur gefahren werden. Außerdem kommt man so schneller zu den Ständern, und niemand muss das Rad draußen anschließen.“
+  - P1 (Inhalt) Ich nehme die Sorge um die Kleinen ernst und antworte darauf, zum Beispiel mit dem Weg am Rand als Ausweg. Quelle: [/diskussion/entkraeften/#regel](../../../diskussion/entkraeften/#regel)
+  - P2 (Inhalt) Kein aufgeschriebener Unfall beweist nicht, dass nichts passieren kann oder dass es nie knapp war. Quelle: [/argument/pruefen/#regel](../../../argument/pruefen/#regel)
+  - P3 (Inhalt) Mein eigenes Argument bringt etwas Neues und handelt nicht noch einmal von der Gefahr. Quelle: [/diskussion/entkraeften/#regel](../../../diskussion/entkraeften/#regel)
+- Musterantwort: „Die Kleinen müssen geschützt werden, da haben Sie recht. Deshalb könnten Räder nur noch auf dem Weg am Rand fahren, dort spielt niemand. Außerdem kommen so alle schnell zu den Ständern und niemand muss sein Rad draußen an der Straße anschließen.“ Für mich: Dass nichts aufgeschrieben ist, heißt nicht, dass nie jemand fast angefahren wurde.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ek-eigene](../?via=tutor#ek-eigene)

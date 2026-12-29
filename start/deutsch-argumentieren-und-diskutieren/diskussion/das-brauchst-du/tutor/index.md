@@ -43,9 +43,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Gesprächsregeln, Zuhören und eine Meinung mündlich begründen.
 
-Kannst du das schon? **Gesprächsregeln:** Ich lasse andere ausreden, bleibe beim Thema und greife niemanden an.
-**Aktives Zuhören:** Ich sage mit eigenen Worten, was ich verstanden habe. **Meinung begründen:** Ich sage, was ich
-denke, und warum.
+Gleich diskutierst du mit Leuten, die anderer Meinung sind. Damit daraus kein Streit wird, in dem alle durcheinanderreden,
+brauchst du die **Gesprächsregeln**, das **aktive Zuhören** und das **mündliche Begründen** deiner Meinung.
+Kannst du das schon?
 
 Drei Dinge, die du hier brauchst:
 - Das kannst du | So klingt es

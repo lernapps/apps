@@ -1,6 +1,7 @@
 # Ein Motiv, zwei Geschichten
 
-Dasselbe Motiv (Heimkehr) in zwei Geschichten erkennen, belegen und die Gestaltung vergleichen.
+Dasselbe Motiv (Heimkehr) in mehreren Geschichten erkennen, mit Stellen belegen und vergleichen, wie verschieden es
+erzählt wird: laut oder leise, was gesagt und was verschwiegen wird.
 
 ## Gehört nicht dazu
 

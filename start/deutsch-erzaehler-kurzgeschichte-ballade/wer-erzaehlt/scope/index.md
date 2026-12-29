@@ -6,12 +6,14 @@ Wiederholung: Eine erzählte Welt ist erfunden, auch wenn sie unserer Welt ähne
 
 ## Wer hat es geschrieben, wer erzählt?
 
-Autorin oder Autor lebt in unserer Welt und erfindet; die Erzählstimme gehört zur erzählten Welt. Auch ein „Ich“ ist nicht die Autorin.
+Die Autorin oder der Autor lebt in unserer Welt und erfindet. Die Erzählstimme gehört zur erzählten Welt. Auch ein
+„Ich“ im Text ist nicht die Autorin oder der Autor. Aus der erzählten Welt folgt nichts über das Leben des Menschen,
+der geschrieben hat.
 
-## Signale für Erfundenes
+## Bericht oder Erzählung?
 
-Fiktionalitätssignale: Unmögliches, Wissen über Gedanken anderer, typischer Anfang, Gattungsangabe. Ein Signal zeigt,
-dass erzählt wird, nicht, ob es so passieren könnte.
+Fiktionalitätssignale: Unmögliches, Wissen über Gedanken, die niemand gesagt hat, typischer Anfang, Gattungsangabe.
+Ein Signal zeigt, dass erzählt wird, nicht, ob es so passieren könnte. Fehlt ein Signal, beweist das nichts.
 
 ## Gehört nicht dazu
 

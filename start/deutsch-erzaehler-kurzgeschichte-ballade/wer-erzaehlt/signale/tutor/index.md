@@ -1,6 +1,6 @@
-# Signale für Erfundenes – für deinen KI-Tutor
+# Bericht oder Erzählung? – für deinen KI-Tutor
 
-Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Erzähler, Kurzgeschichte, Ballade“ von lernapps.net, gerade auf der Seite „Signale für Erfundenes“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
+Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Erzähler, Kurzgeschichte, Ballade“ von lernapps.net, gerade auf der Seite „Bericht oder Erzählung?“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
@@ -39,63 +39,59 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - `klar-und-woertlich`: Schreib wörtlich: keine Ironie, keine Redewendungen. Im Gegensatz zu oben fragst du am Anfang mit zwei oder drei Antworten zur Auswahl und nennst immer „Abschnitt x von y“.
 - `rechnen-anschaulich`: Zeig Zahlen der Seite als Menge, z. B. „37 sind 3 Zehner und 7 Einer“, aber nie das Ergebnis einer Aufgabe. Ein Schritt pro Nachricht, nie Zeitdruck.
 
-## Kontext: die Seite „Signale für Erfundenes“
+## Kontext: die Seite „Bericht oder Erzählung?“
 
-Erkennen, dass ein Text erzählt und erfindet.
+An zwei Texten über denselben Stromausfall Signale finden, die zeigen, dass erzählt und erfunden wird.
 
-### Kann das sein?
+Du weißt jetzt: Die Stimme im Text ist nicht der Mensch, der schreibt. Aber woran merkst du, dass eine Stimme
+erfindet und nicht berichtet? Diese Frage stellt sich, wenn in der Klassengruppe ein Text herumgeht und jemand
+schreibt: „Krass, ist das wirklich passiert?“
 
-- Aufgabe `was-verraet` (unten)
+### Ein Stromausfall, zwei Texte
 
-### Vier Signale
-
-Nach dieser Seite kannst du **Signale nennen**, die zeigen, dass ein Text erzählt und erfindet.
-
-Woran du es merken kannst:
-- Signal | Beispiel
-- Unmögliches | Ein Stuhl läuft davon.
-- Gedanken | „Er fürchtete sich.“
-- Anfang | „Es war einmal …“
-- Gattung | „Roman“ unter dem Titel
-
-**Merke: Die Proben**
-
-Kann das in unserer Welt sein? Wer kann wissen, was jemand denkt? Fängt so ein Bericht an? Nennt das Wort
-eine erzählende Textsorte?
-
-**Beispiel: Der typische Fehler**
-
-„Das ist ganz normal, das muss wahr sein.“
-
-Falsch: Auch eine Geschichte über den Schulbus kann von vorn bis hinten erfunden sein. Ein fehlendes
-Signal beweist nichts.
-
-### Übung
-
-- Aufgabe `sortieren` (unten)
-
-### Ein Ereignis, zwei Texte
-
-Zwei Texte über denselben Stromausfall:
+Zwei Texte über denselben Stromausfall (ausgedacht):
 - Text | Wortlaut
 - A | Am Dienstagabend fiel im Viertel Nord für 40 Minuten der Strom aus. Ursache war nach Angaben der Stadtwerke ein defektes Kabel.
 - B | Als das Licht ausging, war Jonas erleichtert. Endlich, dachte er, würde niemand seine Fünf in Mathe sehen. Seine Mutter suchte Kerzen und ahnte nichts.
 
 - Aufgabe `textpaar-signal` (unten)
 
+### Was eine erzählende Stimme verrät
+
+Text B verrät sich, weil er mehr weiß, als ein Mensch wissen kann. Solche Stellen heißen
+**Fiktionalitätssignale**: Sie zeigen dir, dass erzählt und erfunden wird.
+
+Das deutlichste ist **Unmögliches**: Ein Stuhl läuft davon. Ebenso verraten **Gedanken**, die niemand
+ausgesprochen hat: „Er fürchtete sich insgeheim.“ Ein Bericht darf nur schreiben, was jemand gesehen, gehört oder
+gesagt bekommen hat. Manchmal verrät schon der **Anfang** die Erzählung („Es war einmal“), und manchmal sagt es die
+**Gattungsangabe** selbst, etwa „Roman“ unter dem Titel.
+
+Echte Straßen, Uhrzeiten und alltägliche Dinge sind dagegen kein Beweis: Auch eine Geschichte über den Schulbus
+kann von vorn bis hinten erfunden sein.
+
+**Merke: Ein Signal zeigt, dass erzählt wird. Fehlt es, beweist das nichts.**
+
+### Welches Signal?
+
+- Aufgabe `sortieren` (unten)
+
+- Aufgabe `echte-strasse` (unten)
+
+### Die Rolltreppe
+
 - Aufgabe `signale-begruenden` (unten)
 
-### Aufgabe was-verraet
+### Aufgabe textpaar-signal
 
-- Aufgabe: „Frau Weiß schloss den Laden ab und dachte an das Abendbrot. Ihr Nachbar am Fenster überlegte, ob er sie grüßen sollte.“ Was verrät, dass der Text erzählt und erfindet?
+- Aufgabe: Einer der beiden Texte ist eine Erzählung. Woran sieht man das am deutlichsten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Stimme weiß, was beide denken. – Richtig: In unserer Welt sieht niemand in zwei Köpfe zugleich.
-  - ✗ Die Geschichte kann gar nicht so passieren. – Laden abschließen und grüßen sind ganz alltäglich.
-  - ✗ Im Satz steht das Wort „ich“. – Hier steht kein „ich“. Außerdem verrät „ich“ allein nichts Erfundenes.
-- Lösung: Die Stimme weiß, was beide denken.
-- Erklärung: Auch eine wahrscheinliche Geschichte kann erfunden sein. Ein Signal zeigt, dass erzählt wird.
-- Link: [../?via=tutor#was-verraet](../?via=tutor#was-verraet)
+  - ✓ An Text B, denn die Stimme weiß, was Jonas denkt und was die Mutter nicht ahnt. – Richtig: Gefragt hat ihn niemand. So etwas weiß nur eine erfundene Stimme.
+  - ✗ An der Fünf in Mathe in Text B, denn Noten stehen nie in Berichten. – Auch ein Bericht kann von Noten handeln. Auf das Thema allein kommt es nicht an.
+  - ✗ An der Länge von Text A, denn ein Bericht ist immer kürzer als eine Erzählung. – Berichte können lang sein, Erzählungen kurz. Die Länge sagt nichts.
+- Lösung: An Text B, denn die Stimme weiß, was Jonas denkt und was die Mutter nicht ahnt.
+- Erklärung: Text A nennt, was jemand prüfen kann, mit Zeit, Ort und Quelle. Text B schaut in Köpfe.
+- Link: [../?via=tutor#textpaar-signal](../?via=tutor#textpaar-signal)
 
 ### Aufgabe sortieren
 
@@ -152,27 +148,29 @@ Zwei Texte über denselben Stromausfall:
   - Nr. 44: Woran merkst du, dass hier erzählt wird? Unmögliches geschieht · Gedanken von anderen · typischer Anfang · Gattungsangabe · kein Signal - Über dem Text in der Zeitschrift steht klein: „Erzählung“. - Herr Baum aus Köln hat zweimal hintereinander im Lotto gewonnen. - Um Punkt acht lief der Schatten meiner Tante ohne sie zum Bäcker. - Auf dem Buchdeckel steht unter dem Titel: „Roman“. - Vor langer, langer Zeit lebte am Fluss ein Fischer. - Lina lächelte, doch innen zählte sie die Sekunden, bis Onkel Max endlich ginge. → Lösung: - Über dem Text in der Zeitschrift steht klein: „Erzählung“. → Gattungsangabe - Herr Baum aus Köln hat zweimal hintereinander im Lotto gewonnen. → kein Signal - Um Punkt acht lief der Schatten meiner Tante ohne sie zum Bäcker. → Unmögliches geschieht - Auf dem Buchdeckel steht unter dem Titel: „Roman“. → Gattungsangabe - Vor langer, langer Zeit lebte am Fluss ein Fischer. → typischer Anfang - Lina lächelte, doch innen zählte sie die Sekunden, bis Onkel Max endlich ginge. → Gedanken von anderen
 - Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
-### Aufgabe textpaar-signal
+### Aufgabe echte-strasse
 
-- Aufgabe: Text B ist eine Erzählung. Woran sieht man das am deutlichsten?
+- Aufgabe: Emil liest eine Geschichte, die am Hauptbahnhof spielt, und sagt: „Den Bahnhof gibt es, also ist sie wahr.“ Was antwortest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ An der Fünf in Mathe, denn Noten gehören nicht in Berichte. – Auch ein Bericht kann von Noten handeln. Auf den Inhalt allein kommt es nicht an.
-  - ✗ An der Länge, denn Berichte sind immer kürzer. – Berichte können lang sein, Erzählungen kurz. Die Länge sagt nichts.
-  - ✓ Die Stimme weiß, was Jonas denkt und was die Mutter nicht ahnt. – Richtig: Das kann nur eine erfundene Stimme wissen.
-- Lösung: Die Stimme weiß, was Jonas denkt und was die Mutter nicht ahnt.
-- Erklärung: Text A nennt, was jemand prüfen kann, mit Zeit, Ort und Quelle. Text B schaut in Köpfe.
-- Link: [../?via=tutor#textpaar-signal](../?via=tutor#textpaar-signal)
+  - ✓ Ein echter Ort beweist nichts, denn auch erfundene Geschichten können dort spielen. – Richtig: Ob erzählt wird, zeigt sich daran, was die Stimme wissen kann und was geschieht.
+  - ✗ Stimmt, ein Text mit einem echten Ort kann keine erfundene Geschichte sein. – Viele Geschichten spielen an Orten, die es gibt.
+  - ✗ Stimmt nur, wenn in der Geschichte auch eine genaue Uhrzeit genannt wird. – Auch eine genaue Uhrzeit kann erfunden sein.
+- Lösung: Ein echter Ort beweist nichts, denn auch erfundene Geschichten können dort spielen.
+- Erklärung: Echte Orte und Zeiten machen eine Geschichte glaubhaft, aber nicht wahr.
+- Link: [../?via=tutor#echte-strasse](../?via=tutor#echte-strasse)
 
 ### Aufgabe signale-begruenden
 
-- Aufgabe: Schreib zu Text A drei bis vier Sätze, die aus dem Bericht eine Erzählung machen. Nenne danach die Signale, die du eingebaut hast, und erkläre, warum deine Sätze jetzt erzählt und erfunden klingen.
+- Aufgabe: In eurer Klassengruppe leitet Noor den Text unten weiter und schreibt: „Ist das wirklich passiert? Die Marktstraße gibt's doch!“ Antworte Noor in drei bis vier Sätzen: Ist das ein Bericht?
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Deine Sätze enthalten mindestens eines der vier Signale. Quelle: [/wer-erzaehlt/signale/#regel](../../../wer-erzaehlt/signale/#regel)
-  - P2 (Inhalt) Du nennst das Signal beim Namen. Quelle: [/wer-erzaehlt/signale/#regel](../../../wer-erzaehlt/signale/#regel)
-  - P3 (Inhalt) Du sagst, warum das Signal im Bericht nicht stehen könnte. Quelle: [/wer-erzaehlt/signale/#textpaar](../../../wer-erzaehlt/signale/#textpaar)
-- Musterantwort: Zum Beispiel: „Frau Krüger tastete nach dem Sicherungskasten. Sie hoffte, ihr Sohn werde ihr Zittern nicht sehen. Der Kühlschrank seufzte erleichtert.“ Signale: Gedanken von anderen („Sie hoffte“) und Unmögliches („Der Kühlschrank seufzte“). Ein Bericht darf nur aufschreiben, was jemand beobachten oder prüfen kann.
-- Tipp der App: Lass die Stimme in einen Kopf schauen oder etwas Unmögliches geschehen.
+  - P1 (Inhalt) Die Rolltreppe mit schlechtem Gewissen ist unmöglich, also wird hier erzählt. Quelle: [/wer-erzaehlt/signale/#regel](../../../wer-erzaehlt/signale/#regel)
+  - P2 (Inhalt) Was Herr Wenzel denkt, könnte ein Bericht nur wissen, wenn er es gesagt hätte. Davon steht nichts da. Quelle: [/wer-erzaehlt/signale/#regel](../../../wer-erzaehlt/signale/#regel)
+  - P3 (Inhalt) Die echte Straße und die Uhrzeit beweisen nicht, dass es passiert ist. Quelle: [/wer-erzaehlt/signale/#regel](../../../wer-erzaehlt/signale/#regel)
+- Musterantwort: Zum Beispiel: „Nein, das ist eine erfundene Geschichte, Noor. Eine Rolltreppe kann kein schlechtes Gewissen haben. Und woher soll der Text wissen, was Herr Wenzel über seinen Goldfisch denkt? Die Marktstraße gibt es, aber das macht die Geschichte nicht wahr.“
+- Tipp der App: Suche den Satz, den niemand beobachtet haben kann.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#signale-begruenden](../?via=tutor#signale-begruenden)

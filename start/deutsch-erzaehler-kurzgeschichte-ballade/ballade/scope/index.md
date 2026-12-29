@@ -6,15 +6,19 @@ Wiederholung: Vers, Strophe und Reim in einem Gedicht.
 
 ## Drei in einem
 
-Die Ballade verbindet Erzählen (Handlung), Gedicht (Vers, Strophe, Reim) und Drama (Rede und Gegenrede).
+Die Ballade verbindet Erzählen (eine Handlung), Gedicht (Vers, Strophe, oft Reim) und Drama (Figuren reden, wie auf der
+Bühne). Reim allein macht keine Ballade.
 
 ## Erlkönig: Stimmen in der Nacht
 
-„Erlkönig“: Rede und Gegenrede von Vater, Sohn und Erlkönig, die Erzählstimme, die Figur Erlkönig.
+„Erlkönig“: Rede und Gegenrede von Vater, Sohn und Erlkönig und die Erzählstimme. Ob es den Erlkönig gibt oder das Kind
+im Fieber spricht, lässt der Text offen; beide Deutungen sind möglich, wenn sie sich auf Verse stützen. Der Vater sieht
+nur Nebel und Weiden, das Kind sieht und hört den Erlkönig, am Ende ist das Kind tot.
 
 ## John Maynard: Ballade und Bericht
 
-„John Maynard“: Handlung in Stufen, Höhepunkt, Vergleich mit einer Erzählung über dasselbe Geschehen.
+„John Maynard“: Handlung in Stufen, Höhepunkt, die ablaufenden Minuten, Rede und Antwort, Vergleich mit einer Meldung
+oder Erzählung über dasselbe Geschehen.
 
 ## Gehört nicht dazu
 

@@ -43,14 +43,15 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Epik, Lyrik, Dramatik und wie man eine Handlung erschließt.
 
-Kannst du das schon?
+Mit der Kamera kannst du jetzt sagen, **wie** erzählt wird. In diesem Kapitel fragst du zusätzlich: **Was für eine
+Geschichte** ist das? Wer das weiß, wundert sich nicht, wenn ein Text ohne Anfang beginnt und ohne Schluss aufhört.
+Dafür frischst du hier zwei Dinge auf.
 
-**Epik, Lyrik, Dramatik:** Ich kann sagen, zu welcher Gattung ein Text gehört.
-- Epik erzählt, zum Beispiel ein Roman oder eine Kurzgeschichte.
-- Lyrik sind Gedichte in Versen.
-- Dramatik sind Stücke, in denen Figuren sprechen und auf der Bühne handeln.
+Kannst du das schon? Zu **Epik, Lyrik, Dramatik**: Ich kann sagen, zu welcher Gattung ein Text gehört. Epik erzählt,
+zum Beispiel ein Roman oder eine Kurzgeschichte. Lyrik sind Gedichte in Versen. Dramatik sind Stücke, in denen
+Figuren sprechen und auf der Bühne handeln.
 
-**Handlung erschließen:** Ich kann sagen, wer wann wo handelt und was der Reihe nach geschieht.
-Frage dazu: Wer? Wo? Wann? Was geschieht zuerst, was danach, was ändert sich?
+Zu **Handlung erschließen**: Ich kann sagen, wer wann wo handelt und was der Reihe nach geschieht. Frage dazu: Wer?
+Wo? Wann? Was geschieht zuerst, was danach, was ändert sich?
 
 Eine Kurzgeschichte gehört zur Epik.

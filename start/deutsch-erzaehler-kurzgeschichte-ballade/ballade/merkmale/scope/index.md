@@ -1,6 +1,7 @@
 # Drei in einem
 
-Die Ballade verbindet Erzählen (Handlung), Gedicht (Vers, Strophe, Reim) und Drama (Rede und Gegenrede).
+Die Ballade verbindet Erzählen (eine Handlung), Gedicht (Vers, Strophe, oft Reim) und Drama (Figuren reden, wie auf der
+Bühne). Reim allein macht keine Ballade.
 
 ## Gehört nicht dazu
 

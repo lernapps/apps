@@ -1,6 +1,8 @@
 # Wer hat es geschrieben, wer erzählt?
 
-Autorin oder Autor lebt in unserer Welt und erfindet; die Erzählstimme gehört zur erzählten Welt. Auch ein „Ich“ ist nicht die Autorin.
+Die Autorin oder der Autor lebt in unserer Welt und erfindet. Die Erzählstimme gehört zur erzählten Welt. Auch ein
+„Ich“ im Text ist nicht die Autorin oder der Autor. Aus der erzählten Welt folgt nichts über das Leben des Menschen,
+der geschrieben hat.
 
 ## Gehört nicht dazu
 

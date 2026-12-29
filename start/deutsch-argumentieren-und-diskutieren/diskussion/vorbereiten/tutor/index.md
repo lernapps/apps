@@ -43,23 +43,37 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Vor der Diskussion überlegen, was die Gegenseite sagen wird.
 
-### Was kommt von drüben?
+Im Leserbrief hattest du Zeit zum Nachdenken. In einer Diskussion widerspricht dir jemand sofort, und wer dann zum ersten
+Mal über den Einwand nachdenkt, gerät ins Stocken. Darauf kannst du dich vorbereiten.
+
+### Gut begründet und trotzdem stumm
+
+**Beispiel: In der Klassenstunde (ausgedacht)**
+
+**Mia:** „Die Pause soll zehn Minuten länger werden. Man kann in Ruhe essen, sich bewegen und danach besser
+aufpassen.“
+
+**Cem:** „Dann ist die Schule später aus, und ich verpasse den Bus.“
+
+**Mia:** „Äh … aber man kann dann in Ruhe essen.“
 
 - Aufgabe `vb-raten` (unten)
 
 ### Der Stichwortzettel
 
-Stichwortzettel für eine Diskussion über längere Pausen:
+Mias Gründe sind nicht falsch, aber keiner antwortet auf den Bus. Wer sich vorbereitet, legt deshalb auch die
+Gründe der anderen auf die Waage und fragt: Welcher davon wiegt am schwersten, und was antworte ich? Dafür
+reichen Stichworte. In einer Diskussion liest niemand einen Text ab.
+
+Mias Stichwortzettel, mit Vorbereitung:
 - Feld | Stichworte
 - Meine These | Pause zehn Minuten länger
 - Argument 1 | in Ruhe essen
-- Argument 2, stärker | danach besser aufpassen, Testwoche
+- Argument 2, stärker | danach besser aufpassen
 - Gegenargument | Bus wird verpasst
 - Meine Antwort | erste Stunde zehn Minuten früher
 
-**Merke: Typischer Fehler**
-
-Nur die eigene Seite sammeln. Dann steht man beim ersten Gegenargument ohne Antwort da.
+**Merke: Leg dir die Antwort auf das stärkste Gegenargument zurecht, bevor die Diskussion beginnt.**
 
 ### Übungen
 
@@ -69,18 +83,20 @@ Nur die eigene Seite sammeln. Dann steht man beim ersten Gegenargument ohne Antw
 
 - Aufgabe `vb-dieselben` (unten)
 
+### Vor der Diskussion am Freitag
+
 - Aufgabe `vb-zettel` (unten)
 
 ### Aufgabe vb-raten
 
-- Aufgabe: Du bist dafür, dass die Pause zehn Minuten länger wird. Welches Argument wird die Gegenseite wohl bringen?
+- Aufgabe: Mia hat drei Gründe und kommt trotzdem ins Stocken. Warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Eine längere Pause gibt allen mehr Zeit, in Ruhe zu essen. – Das spricht für deine Seite, die Gegenseite würde es nicht nennen.
-  - ✓ Dann wäre der Unterricht später zu Ende, und manche verpassen den Bus. – Das spricht gegen deinen Vorschlag. Darauf solltest du eine Antwort haben.
-  - ✗ Manche Kinder essen lieber Äpfel als belegte Brote. – Das stimmt vielleicht, hat aber mit der Pausenlänge nichts zu tun.
-- Lösung: Dann wäre der Unterricht später zu Ende, und manche verpassen den Bus.
-- Erklärung: Wer das Gegenargument kennt, wird davon nicht überrascht.
+  - ✗ Für ihre Meinung hatte sie viel zu wenige Gründe gesammelt. – Drei Gründe sind genug. Keiner davon hat aber mit dem Bus zu tun.
+  - ✓ Sie hatte nur über ihre Seite nachgedacht und nicht über die andere. – Auf den Bus war sie nicht vorbereitet.
+  - ✗ Ihren schwersten Grund hatte sie nicht ans Ende gestellt. – Auch in anderer Reihenfolge hätte keiner ihrer Gründe auf den Bus geantwortet.
+- Lösung: Sie hatte nur über ihre Seite nachgedacht und nicht über die andere.
+- Erklärung: Eigene Gründe allein beantworten keinen Einwand.
 - Link: [../?via=tutor#vb-raten](../?via=tutor#vb-raten)
 
 ### Aufgabe vb-waage
@@ -189,13 +205,12 @@ Nur die eigene Seite sammeln. Dann steht man beim ersten Gegenargument ohne Antw
 
 ### Aufgabe vb-zettel
 
-- Aufgabe: Die Frage lautet: „Soll die Klasse einmal im Monat draußen lernen?“ Such dir eine Seite aus und schreib deinen Stichwortzettel: These, zwei Argumente, das stärkste Gegenargument und deine Antwort.
+- Aufgabe: Am Freitag fragt die Klasse: „Soll es einmal im Monat eine Unterrichtsstunde draußen geben?“ Du bist dafür. Im Klassenchat steht schon (ausgedacht): - **Ali:** „Als wir draußen Pflanzen bestimmt haben, habe ich endlich Ahorn und Linde unterscheiden können.“ - **Bea:** „Draußen gibt es Mücken.“ - **Can:** „Neben dem Hof ist bis zum Sommer eine Baustelle. Da versteht man kein Wort.“ - **Dora:** „Mein Fahrrad hat einen Platten.“ Schreib deinen Stichwortzettel: These, zwei Argumente, das stärkste Gegenargument und deine Antwort.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Meine These sagt klar, wofür ich bin. Quelle: [/argument/beleg/#regel](../../../argument/beleg/#regel)
-  - P2 (Inhalt) Ich habe zwei Argumente, das stärkere steht an zweiter Stelle. Quelle: [/ordnen/steigern/#regel](../../../ordnen/steigern/#regel)
-  - P3 (Inhalt) Ich habe ein Gegenargument, das wirklich gegen mich spricht. Quelle: [/diskussion/vorbereiten/#regel](../../../diskussion/vorbereiten/#regel)
-  - P4 (Inhalt) Meine Antwort passt genau zu diesem Gegenargument. Quelle: [/diskussion/entkraeften/#regel](../../../diskussion/entkraeften/#regel)
-- Musterantwort: These: Einmal im Monat draußen lernen. Argument 1: Die Stunde wird abwechslungsreicher. Argument 2: Pflanzen und Messen versteht man am echten Ding. Gegenargument: Bei Regen fällt die Stunde aus. Antwort: Für Regen gibt es den Plan B im Klassenzimmer.
+  - P1 (Inhalt) Als stärkstes Gegenargument habe ich Cans Baustelle gewählt: Wenn man nichts versteht, lernt niemand. Mücken stören nur. Quelle: [/diskussion/vorbereiten/#regel](../../../diskussion/vorbereiten/#regel)
+  - P2 (Inhalt) Meine Antwort löst genau den Lärm, zum Beispiel mit einem ruhigen Ort weiter weg oder mit dem Beginn nach der Baustelle. Quelle: [/diskussion/vorbereiten/#regel](../../../diskussion/vorbereiten/#regel)
+  - P3 (Inhalt) Alis Erlebnis stützt eines meiner zwei Argumente. Doras Platten lasse ich weg, er hat mit der Frage nichts zu tun. Quelle: [/argument/beleg/#regel](../../../argument/beleg/#regel)
+- Musterantwort: These: einmal im Monat eine Stunde draußen. Argument 1: Abwechslung zum Klassenzimmer. Argument 2: An echten Dingen versteht man mehr (Beispiel: Ali, Ahorn und Linde). Gegenargument: Baustellenlärm neben dem Hof. Antwort: bis zum Sommer in den Park hinter der Turnhalle, weit weg von der Baustelle.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#vb-zettel](../?via=tutor#vb-zettel)

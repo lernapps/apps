@@ -43,30 +43,46 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die vier Teile eines Leserbriefs und was in jeden gehört.
 
-### Worauf antwortet er?
+Argumente ordnen kannst du. Bisher saß dir jemand gegenüber, der wusste, worum es geht. Steht aber etwas in der Zeitung,
+das deine Bücherei oder dein Freibad betrifft, schreibst du an die Redaktion, und die kennt dich nicht.
+
+### Eine Zuschrift gibt Rätsel auf
+
+**Beispiel: Post an die Redaktion (ausgedacht)**
+
+**Betreff:** Bücherei
+
+Sehr geehrte Redaktion,
+
+das sehe ich anders. Die Bücherei muss nachmittags länger offen sein, weil viele zu Hause keinen ruhigen Platz
+haben.
+
+Mit freundlichen Grüßen
+
+Alex Muster
 
 - Aufgabe `la-bezug` (unten)
 
-### Vier Teile im Text
+### Was die Redaktion wissen muss
 
-- **Bezug**: Titel, Zeitung und Datum des Artikels, auf den du antwortest.
+- **Bezug**: Titel, Zeitung und Datum des Artikels, auf den du antwortest, am besten mit seiner Aussage.
 
-Nach Betreff und Anrede („Sehr geehrte Redaktion,“) kommen vier Teile. Am Ende stehen Grußformel und Name.
+Eine Redakteurin liest deinen Brief mit vier Fragen im Kopf: Worum geht es? Was meinst du? Warum? Und was soll
+nun passieren? In dieser Reihenfolge antwortest du. Davor stehen Betreff und Anrede, dahinter Gruß und Name, wie
+bei jedem sachlichen Brief.
 
 Die vier Teile eines Leserbriefs:
 - Teil | Aufgabe | Beispiel
-- **Bezug** | Titel, Zeitung, Datum | in Ihrem Artikel „Kein Platz für Räder“ im Stadtboten vom 3. Mai schreiben Sie …
-- **Position** | Meine Meinung | Ich finde, die Stadt muss handeln.
-- **Argumente** | steigernd geordnet | Zunächst … Vor allem aber …
-- **Schluss** | Forderung oder Appell | Die Stadt sollte noch in diesem Jahr neue Ständer aufstellen.
+- **Bezug** | Worum geht es? | in Ihrem Artikel „Kein Platz für Räder“ im Stadtboten vom 3. Mai schreiben Sie …
+- **Position** | Was meine ich? | Ich finde, die Stadt muss handeln.
+- **Argumente** | Warum? (steigernd) | Zunächst … Vor allem aber …
+- **Schluss** | Was soll passieren? | Die Stadt sollte noch in diesem Jahr neue Ständer aufstellen.
 
-- **Appell**: Ein Aufruf an die Lesenden, etwas zu tun.
+- **Appell**: Ein Aufruf an die Lesenden, selbst etwas zu tun.
 
-Eine **Forderung** sagt, was geschehen soll. Ein **Appell** ruft die Lesenden auf, etwas zu tun.
+Der Schluss ist entweder eine **Forderung**, die sagt, was geschehen soll, oder ein Appell.
 
-**Merke: Typischer Fehler**
-
-Den Bezug nur andeuten („neulich stand etwas in der Zeitung“) oder ihn ganz vergessen.
+**Merke: Man muss deinen Brief verstehen, ohne den Artikel neben sich zu haben.**
 
 ### Übungen
 
@@ -78,18 +94,20 @@ Den Bezug nur andeuten („neulich stand etwas in der Zeitung“) oder ihn ganz 
 
 - Aufgabe `la-appell` (unten)
 
+### Das Freibad öffnet später
+
 - Aufgabe `la-eigener-bezug` (unten)
 
 ### Aufgabe la-bezug
 
-- Aufgabe: Ein Brief an die Zeitung beginnt so: „Das sehe ich anders. Die Bücherei muss länger offen sein.“ Was weiß die Redaktion dann noch nicht?
+- Aufgabe: Die Redaktion versteht die Meinung und kann mit dem Brief trotzdem wenig anfangen. Was fehlt ihr?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Auf welchen Artikel die Person antwortet. – Die Zeitung hat viele Artikel gedruckt. Ohne Titel und Datum weiß niemand, welcher gemeint ist.
+  - ✓ Auf welchen Artikel die Person antwortet. – Die Zeitung hat viele Artikel gedruckt. „Das sehe ich anders“ kann jeden davon meinen.
   - ✗ Welche Meinung die Person zur Bücherei hat. – Die Meinung steht da: Die Bücherei muss länger offen sein.
-  - ✗ Ob die Person höflich oder unhöflich schreibt. – Der Ton ist zu erkennen. Gefehlt hat etwas anderes.
+  - ✗ Aus welchem Grund die Person das verlangt. – Ein Grund steht da: Viele haben zu Hause keinen ruhigen Platz.
 - Lösung: Auf welchen Artikel die Person antwortet.
-- Erklärung: Dafür gibt es den Bezug.
+- Erklärung: Ohne Anlass weiß niemand, worauf der Brief antwortet.
 - Link: [../?via=tutor#la-bezug](../?via=tutor#la-bezug)
 
 ### Aufgabe la-teile
@@ -106,9 +124,9 @@ Den Bezug nur andeuten („neulich stand etwas in der Zeitung“) oder ihn ganz 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ In Ihrem Artikel „Ampel für alle“ im Anzeiger schreiben Sie, die Ampel sei zu teuer. – Das Datum fehlt.
-  - ✗ In Ihrem Artikel „Ampel für alle“ vom 12. März schreiben Sie, die Ampel sei zu teuer. – Die Zeitung fehlt. Mehrere Zeitungen könnten so einen Artikel haben.
-  - ✓ In Ihrem Artikel „Ampel für alle“ im Anzeiger vom 12. März nennen Sie die Ampel zu teuer. – Titel, Zeitung und Datum stehen da, dazu die Aussage, auf die der Brief antwortet.
-- Lösung: In Ihrem Artikel „Ampel für alle“ im Anzeiger vom 12. März nennen Sie die Ampel zu teuer.
+  - ✗ In Ihrem Artikel im Anzeiger vom 12. März schreiben Sie, die Ampel sei zu teuer. – Der Titel fehlt. In einer Ausgabe stehen viele Artikel.
+  - ✓ In Ihrem Artikel „Ampel für alle“ im Anzeiger vom 12. März schreiben Sie, die Ampel sei zu teuer. – Titel, Zeitung und Datum stehen alle da.
+- Lösung: In Ihrem Artikel „Ampel für alle“ im Anzeiger vom 12. März schreiben Sie, die Ampel sei zu teuer.
 - Erklärung: Titel, Zeitung und Datum gehören in den Bezug.
 - Link: [../?via=tutor#la-bezugssatz](../?via=tutor#la-bezugssatz)
 
@@ -134,12 +152,12 @@ Den Bezug nur andeuten („neulich stand etwas in der Zeitung“) oder ihn ganz 
 
 ### Aufgabe la-eigener-bezug
 
-- Aufgabe: Im Stadtboten vom 8. Juni stand der Artikel „Freibad bleibt länger geschlossen“. Du bist anderer Meinung. Schreib den Bezugssatz und deine Position in zwei Sätzen.
+- Aufgabe: Im Stadtboten vom 8. Juni steht (ausgedacht): „**Freibad öffnet erst im Juli.** Eine Pumpe muss ersetzt werden, und das Teil kommt später als geplant. Die Schwimmkurse für Kinder im Juni fallen deshalb aus.“ Du wärst in einem dieser Kurse gewesen. Schreib den Anfang deines Leserbriefs, also Bezug und Position, und dann den Schluss.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Mein Bezug nennt Titel, Zeitung und Datum. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
-  - P2 (Inhalt) Ich sage, was der Artikel schreibt, auf das ich antworte. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
-  - P3 (Inhalt) Meine Position ist in einem klaren Satz formuliert. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
-- Musterantwort: „In Ihrem Artikel ‚Freibad bleibt länger geschlossen‘ im Stadtboten vom 8. Juni schreiben Sie, das Bad öffne erst im Juli. Ich finde, es muss früher öffnen.“
+  - P1 (Inhalt) Mein Bezug nennt „Freibad öffnet erst im Juli“, den Stadtboten, den 8. Juni und den Grund: eine Pumpe. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
+  - P2 (Inhalt) Meine Position sagt in einem Satz klar, was ich zu den ausfallenden Kursen oder zur späten Öffnung meine. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
+  - P3 (Inhalt) Mein Schluss verlangt etwas, das in dieser Lage hilft, zum Beispiel neue Termine für die ausgefallenen Kurse. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
+- Musterantwort: „In Ihrem Artikel ‚Freibad öffnet erst im Juli‘ im Stadtboten vom 8. Juni schreiben Sie, dass wegen einer Pumpe die Schwimmkurse im Juni ausfallen. Ich finde, die Kinder dürfen ihren Kurs dadurch nicht verlieren.“ Schluss: „Die Stadt sollte jedem Kind aus den ausgefallenen Kursen einen neuen Termin im Sommer anbieten.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#la-eigener-bezug](../?via=tutor#la-eigener-bezug)

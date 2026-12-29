@@ -43,20 +43,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein kurzes Buch Kapitel für Kapitel lesen, Fragen beantworten und die Treppe bauen.
 
-### Die blaue Dose
+Bisher waren die Geschichten so kurz, dass du sie auf einmal überblicken konntest. Ein Buch liest du über Tage, und am
+Montag weißt du vielleicht nicht mehr, was am Freitag geschah. Dafür brauchst du, was du geübt hast: die Treppe und die
+Figurenkarte, Kapitel für Kapitel.
 
-Ich kann ein Buch Kapitel für Kapitel lesen und das Wichtige festhalten.
+### Ein Zettel in einer Dose
 
-**Die blaue Dose** ist ein kurzes Buch in sechs Kapiteln.
+**Die blaue Dose** ist ein kurzes Buch in sechs Kapiteln. Am Anfang findet ein Mädchen unter einem Baum eine Dose.
+Darin liegen ein Schlüssel, Samen und ein Zettel: „Für später. H.“
 
 - Aufgabe `vermutung` (unten)
 
-### So liest du mit
+### So verlierst du den Faden nicht
 
-**Merke: Merke**
+Der Zettel stellt eine Frage, deren Antwort erst später kommt. Bis dahin musst du dir manches merken. Halte deshalb
+nach jedem Kapitel dreierlei fest: das Ereignis, das etwas verändert, denn das kommt auf die Treppe; etwas Neues
+über eine Figur, denn das kommt auf ihre Karte; und eine Frage, die noch offen ist. Stellen, die du wiederfinden
+willst, kannst du beim Lesen markieren.
 
-Nach jedem Kapitel: **Was ist das wichtigste Ereignis?** Was erfahre ich Neues über eine Figur? Welche Frage
-habe ich? Du kannst beim Lesen Stellen markieren.
+**Merke: Nach jedem Kapitel ein Ereignis, etwas über eine Figur und eine Frage.**
 
 ### Lesen
 
@@ -84,14 +89,14 @@ Lege die Kapitel 1 bis 3 auf die Treppe.
 
 ### Aufgabe vermutung
 
-- Aufgabe: Was hilft dir beim Lesen eines langen Buches am meisten?
+- Aufgabe: Was kannst du aus dem Zettel schon sicher schließen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nach jedem Kapitel kurz festhalten, was passiert ist. – So verlierst du den Faden nicht und kannst später nachschlagen.
-  - ✗ Alle Namen und Gegenstände eines Kapitels abschreiben. – Abschreiben dauert lang, und du erkennst nicht, was wichtig ist.
-  - ✗ Erst am Ende überlegen, worum es ging. – Am Ende hast du viele Einzelheiten vergessen.
-- Lösung: Nach jedem Kapitel kurz festhalten, was passiert ist.
-- Erklärung: Kapitel für Kapitel festhalten hilft bei jedem langen Buch.
+  - ✓ Jemand hat die Sachen absichtlich aufgehoben. – „Für später“ sagt, dass jemand sie noch brauchen wollte.
+  - ✗ Die Dose gehört jetzt dem Mädchen. – Gefunden ist nicht geschenkt. Der Zettel ist nicht an sie gerichtet.
+  - ✗ Ein Kind hat die Dose beim Spielen verloren. – Verlorenes trägt selten eine Nachricht „Für später“.
+- Lösung: Jemand hat die Sachen absichtlich aufgehoben.
+- Erklärung: Wer „H.“ ist, weißt du noch nicht. Solche offenen Fragen ziehen dich durch ein Buch.
 - Link: [../?via=tutor#vermutung](../?via=tutor#vermutung)
 
 ### Aufgabe frage-1
@@ -158,10 +163,10 @@ Lege die Kapitel 1 bis 3 auf die Treppe.
 - Aufgabe: Warum wird Nela „heiß im Gesicht“, als sie das Foto sieht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil es in der Wohnung sehr warm ist. – Von der Wärme steht nichts da. Lies Kapitel 3 noch einmal.
-  - ✓ Weil ihr klar wird, dass sie etwas behalten hat, das Herrn Brandt gehört. – Sie schämt sich, ohne dass das Wort dasteht.
-  - ✗ Weil sie sich über das schöne Foto freut. – Der nächste Satz sagt etwas anderes: Die Dose gehörte nicht ihr.
-- Lösung: Weil ihr klar wird, dass sie etwas behalten hat, das Herrn Brandt gehört.
+  - ✗ Weil es in der Wohnung an diesem Morgen sehr warm ist. – Von der Wärme steht nichts da. Lies Kapitel 3 noch einmal.
+  - ✓ Weil sie merkt, dass sie etwas von Herrn Brandt behalten hat. – Sie schämt sich, ohne dass das Wort dasteht.
+  - ✗ Weil sie sich über das schöne alte Foto von Herzen freut. – Der nächste Satz sagt etwas anderes: Die Dose gehörte nicht ihr.
+- Lösung: Weil sie merkt, dass sie etwas von Herrn Brandt behalten hat.
 - Erklärung: Gefühle stehen oft zwischen den Zeilen.
 - Link: [../?via=tutor#frage-3](../?via=tutor#frage-3)
 
@@ -183,12 +188,12 @@ Lege die Kapitel 1 bis 3 auf die Treppe.
 
 ### Aufgabe vermute-weiter
 
-- Aufgabe: Was wird Nela jetzt tun? Schreibe zwei bis drei Sätze und nenne eine Stelle aus Kapitel 3, die deine Vermutung stützt.
+- Aufgabe: Nach Kapitel 3 schreibt dir jemand aus deiner Klasse: „Das ist doch nur alter Kram. Nela soll die Dose einfach behalten.“ Antworte mit dem, was du seit Kapitel 3 weißt. Nenne auch, wer „H.“ sein könnte und woran du das siehst.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Vermutung passt zu dem, was bisher geschah. Quelle: [/buch/kapitel-eins-drei/#lesen](../../../buch/kapitel-eins-drei/#lesen)
-  - P2 (Inhalt) Eine Stelle aus Kapitel 3 wird genannt. Quelle: [/buch/kapitel-eins-drei/#lesen](../../../buch/kapitel-eins-drei/#lesen)
-  - P3 (Form) Die Sätze sind vollständig.
-- Musterantwort: Zum Beispiel: Ich glaube, Nela gibt die Dose zurück, denn im Text steht: „Die Dose gehörte nicht ihr.“
+  - P1 (Inhalt) Auf dem Foto pflanzen Herr Brandt und eine Frau lachend einen jungen Baum. Quelle: [/buch/kapitel-eins-drei/#lesen](../../../buch/kapitel-eins-drei/#lesen)
+  - P2 (Inhalt) Auf der Rückseite steht „Hanna und ich, unser Apfelbaum“: Das „H.“ auf dem Zettel passt zu Hanna. Quelle: [/buch/kapitel-eins-drei/#lesen](../../../buch/kapitel-eins-drei/#lesen)
+  - P3 (Inhalt) Nela soll die Dose Herrn Brandt geben: Sie hängt mit ihm und Hanna zusammen und gehört nicht Nela. Quelle: [/buch/kapitel-eins-drei/#lesen](../../../buch/kapitel-eins-drei/#lesen)
+- Musterantwort: „Das ist nicht irgendein Kram. Unter der Samentüte lag ein Foto: Herr Brandt pflanzt mit einer Frau den Baum. Hinten steht ‚Hanna und ich, unser Apfelbaum‘, also ist ‚H.‘ wahrscheinlich Hanna. Die Dose hat mit Herrn Brandt zu tun und gehört nicht Nela. Sie sollte sie ihm geben, auch wenn sie sich vor ihm fürchtet.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#vermute-weiter](../?via=tutor#vermute-weiter)

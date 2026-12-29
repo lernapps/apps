@@ -45,7 +45,7 @@ Figur ist), Wünsche (was sie will) und Beziehungen (wie sie zu anderen steht). 
 ### Eigenschaft und Wunsch erschließen
 
 Eigenschaften und Wünsche stehen oft nicht wörtlich da. Man schließt sie aus dem, was eine Figur tut, sagt und denkt.
-Eine Lage wie „hungrig“ oder „müde“ ist keine Eigenschaft.
+Ein Zustand wie „hungrig“ oder „müde“ ist keine Eigenschaft.
 
 ### Ein Verhalten bewerten
 

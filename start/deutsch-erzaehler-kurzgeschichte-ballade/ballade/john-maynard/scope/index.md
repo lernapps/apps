@@ -1,6 +1,7 @@
 # John Maynard: Ballade und Bericht
 
-„John Maynard“: Handlung in Stufen, Höhepunkt, Vergleich mit einer Erzählung über dasselbe Geschehen.
+„John Maynard“: Handlung in Stufen, Höhepunkt, die ablaufenden Minuten, Rede und Antwort, Vergleich mit einer Meldung
+oder Erzählung über dasselbe Geschehen.
 
 ## Gehört nicht dazu
 

@@ -41,44 +41,45 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Drei in einem“
 
-Merkmale der Ballade nennen.
+An kurzen Versen entdecken, was eine Ballade verbindet, und für die Theater-AG eine aussuchen.
 
-### Was ist das für ein Text?
+In einem Gedicht kann viel passieren. Wenn du weißt, was eine **Ballade** verbindet, kannst du sie so vorlesen, dass
+alle mitfiebern, und erklären, warum manche Gedichte sich zum Spielen eignen und andere nicht.
+
+### Was steckt alles darin?
 
 - Aufgabe `drei-dinge` (unten)
 
 ### Erzählen, dichten, spielen
 
-Nach dieser Seite kannst du **die Merkmale einer Ballade nennen** und zeigen, wie sie drei Dinge verbindet.
+In diesen vier Versen passiert etwas, jemand spricht, und die Zeilen reimen sich. Diese drei Seiten gehören zur
+Ballade, die Rede kommt meistens vor, muss aber nicht. **Erzählend** ist sie, weil es eine Handlung mit einem Höhepunkt gibt. **Lyrisch** ist sie, weil
+sie in Versen und Strophen steht und sich meist reimt. **Dramatisch** ist sie, weil Figuren oft in Rede und Gegenrede
+sprechen, als stünden sie auf der Bühne.
 
-Was die Ballade verbindet:
-- Feld | Zeichen
-- erzählend | Handlung mit Höhepunkt
-- lyrisch | Verse, Strophen, oft Reime
-- dramatisch | Rede und Gegenrede
+Ein Liebesgedicht kann sich reimen, ohne eine Ballade zu sein, denn darin geschieht vielleicht gar nichts. Prüfe
+also alle drei Seiten einzeln.
 
-**Beispiel: Der typische Fehler**
+**Merke: Reim allein genügt nicht. Frag: Geschieht etwas? Sind es Verse? Spricht jemand (meistens ja)?**
 
-„Es reimt sich, also ist es eine Ballade.“
-
-Falsch: Auch ein Liebesgedicht reimt sich. Erst wenn auch etwas geschieht, und meist auch jemand spricht, wird daraus eine Ballade.
-
-### Übung
+### Die drei Seiten prüfen
 
 - Aufgabe `sortieren` (unten)
 
 - Aufgabe `nur-reim` (unten)
 
+### Für den Balladenabend
+
 - Aufgabe `eigene-ballade` (unten)
 
 ### Aufgabe drei-dinge
 
-- Aufgabe: „‚Wer ist da?‘ – ‚Ich! Lass mich ein, der Regen rinnt, ich bin allein.‘ Sie schob den Riegel nicht zurück.“ Was steckt alles darin?
+- Aufgabe: Was steckt alles in diesen Versen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nur ein Gespräch, wie im Theater – Am Ende wird auch erzählt, was sie tut, und die Zeilen reimen sich.
-  - ✓ Ein Gespräch, eine Handlung und Reime – Richtig: „ein“ und „allein“ reimen sich, zwei sprechen, und etwas geschieht.
-  - ✗ Nur eine Erzählung in Sätzen – Erzählt wird auch, aber die Rede und die Reime gehören ebenso dazu.
+  - ✓ Ein Gespräch, eine Handlung und Reime – Richtig: „ein“ und „allein“, „an“ und „aufgetan“ reimen sich, jemand bittet um Einlass, und sie öffnet die Tür.
+  - ✗ Ein Gespräch und Reime, aber keine Handlung – Es wird auch erzählt, was sie tut, und die Verse reimen sich.
+  - ✗ Eine Handlung und Reime, aber niemand spricht – Lies die ersten beiden Verse: Da spricht jemand.
 - Lösung: Ein Gespräch, eine Handlung und Reime
 - Erklärung: Diese Mischung ist typisch für Balladen.
 - Link: [../?via=tutor#drei-dinge](../?via=tutor#drei-dinge)
@@ -128,30 +129,32 @@ Falsch: Auch ein Liebesgedicht reimt sich. Erst wenn auch etwas geschieht, und m
   - Nr. 34: Alle Stellen sind Verse, also lyrisch. Was steckt außerdem darin? nur Erzählen · nur Rede wie im Theater · Erzählen und Rede - Dem Vater grauset’s; er reitet geschwind, / Er hält in Armen das ächzende Kind, - Am Steuer aber lagert sich’s dicht, / Und ein Jammern wird laut: „Wo sind wir? wo?“ - Mein Vater, mein Vater, und hörest du nicht, / Was Erlenkönig mir leise verspricht? — - „Willst, feiner Knabe, du mit mir gehn? / Meine Töchter sollen dich warten schön;“ - Mein Sohn, was birgst du so bang dein Gesicht? — / Siehst, Vater, du den Erlkönig nicht? - Er sieht nicht mehr seinen Steuermann, / Aber durchs Sprachrohr fragt er an: / „Noch da, John Maynard?“ → Lösung: - Dem Vater grauset’s; er reitet geschwind, / Er hält in Armen das ächzende Kind, → nur Erzählen - Am Steuer aber lagert sich’s dicht, / Und ein Jammern wird laut: „Wo sind wir? wo?“ → Erzählen und Rede - Mein Vater, mein Vater, und hörest du nicht, / Was Erlenkönig mir leise verspricht? — → nur Rede wie im Theater - „Willst, feiner Knabe, du mit mir gehn? / Meine Töchter sollen dich warten schön;“ → nur Rede wie im Theater - Mein Sohn, was birgst du so bang dein Gesicht? — / Siehst, Vater, du den Erlkönig nicht? → nur Rede wie im Theater - Er sieht nicht mehr seinen Steuermann, / Aber durchs Sprachrohr fragt er an: / „Noch da, John Maynard?“ → Erzählen und Rede
   - Nr. 35: Alle Stellen sind Verse, also lyrisch. Was steckt außerdem darin? nur Erzählen · nur Rede wie im Theater · Erzählen und Rede - Dem Vater grauset’s; er reitet geschwind, / Er hält in Armen das ächzende Kind, - Am Steuer aber lagert sich’s dicht, / Und ein Jammern wird laut: „Wo sind wir? wo?“ - Und das Schiffsvolk jubelt: „Halt aus. Halloh.“ / Und noch zehn Minuten bis Buffalo. - Mein Sohn, was birgst du so bang dein Gesicht? — / Siehst, Vater, du den Erlkönig nicht? - Er hat den Knaben wohl in dem Arm, / Er fasst ihn sicher, er hält ihn warm. - Und die Passagiere, buntgemengt, / Am Bugspriet stehn sie zusammengedrängt, → Lösung: - Dem Vater grauset’s; er reitet geschwind, / Er hält in Armen das ächzende Kind, → nur Erzählen - Am Steuer aber lagert sich’s dicht, / Und ein Jammern wird laut: „Wo sind wir? wo?“ → Erzählen und Rede - Und das Schiffsvolk jubelt: „Halt aus. Halloh.“ / Und noch zehn Minuten bis Buffalo. → Erzählen und Rede - Mein Sohn, was birgst du so bang dein Gesicht? — / Siehst, Vater, du den Erlkönig nicht? → nur Rede wie im Theater - Er hat den Knaben wohl in dem Arm, / Er fasst ihn sicher, er hält ihn warm. → nur Erzählen - Und die Passagiere, buntgemengt, / Am Bugspriet stehn sie zusammengedrängt, → nur Erzählen
   - Nr. 36: Alle Stellen sind Verse, also lyrisch. Was steckt außerdem darin? nur Erzählen · nur Rede wie im Theater · Erzählen und Rede - Mein Vater, mein Vater, und hörest du nicht, / Was Erlenkönig mir leise verspricht? — - Er sieht nicht mehr seinen Steuermann, / Aber durchs Sprachrohr fragt er an: / „Noch da, John Maynard?“ - „Willst, feiner Knabe, du mit mir gehn? / Meine Töchter sollen dich warten schön;“ - Und das Schiffsvolk jubelt: „Halt aus. Halloh.“ / Und noch zehn Minuten bis Buffalo. - Mein Sohn, was birgst du so bang dein Gesicht? — / Siehst, Vater, du den Erlkönig nicht? - Er hat den Knaben wohl in dem Arm, / Er fasst ihn sicher, er hält ihn warm. → Lösung: - Mein Vater, mein Vater, und hörest du nicht, / Was Erlenkönig mir leise verspricht? — → nur Rede wie im Theater - Er sieht nicht mehr seinen Steuermann, / Aber durchs Sprachrohr fragt er an: / „Noch da, John Maynard?“ → Erzählen und Rede - „Willst, feiner Knabe, du mit mir gehn? / Meine Töchter sollen dich warten schön;“ → nur Rede wie im Theater - Und das Schiffsvolk jubelt: „Halt aus. Halloh.“ / Und noch zehn Minuten bis Buffalo. → Erzählen und Rede - Mein Sohn, was birgst du so bang dein Gesicht? — / Siehst, Vater, du den Erlkönig nicht? → nur Rede wie im Theater - Er hat den Knaben wohl in dem Arm, / Er fasst ihn sicher, er hält ihn warm. → nur Erzählen
-  - Nr. 37: Alle Stellen sind Verse, also lyrisch. Was steckt außerdem darin? nur Erzählen · nur Rede wie im Theater · Erzählen und Rede - Mein Sohn, was birgst du so bang dein Gesicht? — / Siehst, Vater, du den Erlkönig nicht? - Dem Vater grauset’s; er reitet geschwind, / Er hält in Armen das ächzende Kind, - Mein Vater, mein Vater, und hörest du nicht, / Was Erlenkönig mir leise verspricht? — - Er sieht nicht mehr seinen Steuermann, / Aber durchs Sprachrohr fragt er an: / „Noch da, John Maynard?“ - Und die Passagiere, buntgemengt, / Am Bugspriet stehn sie zusammengedrängt, - Und das Schiffsvolk jubelt: „Halt aus. Halloh.“ / Und noch zehn Minuten bis Buffalo. → Lösung: - Mein Sohn, was birgst du so bang dein Gesicht? — / Siehst, Vater, du den Erlkönig nicht? → nur Rede wie im Theater - Dem Vater grauset’s; er reitet geschwind, / Er hält in Armen das ächzende Kind, → nur Erzählen - Mein Vater, mein Vater, und hörest du nicht, / Was Erlenkönig mir leise verspricht? — → nur Rede wie im Theater - Er sieht nicht mehr seinen Steuermann, / Aber durchs Sprachrohr fragt er an: / „Noch da, John Maynard?“ → Erzählen und Rede - Und die Passagiere, buntgemengt, / Am Bugspriet stehn sie zusammengedrängt, → nur Erzählen - Und das Schiffsvolk jubelt: „Halt aus. Halloh.“ / Und noch zehn Minuten bis Buffalo. → Erzählen und Rede
-- Hier stehen die Nummern 1 bis 37 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe nur-reim
 
 - Aufgabe: „Der Müller lief die ganze Nacht, / er hat das Kind nach Haus gebracht.“ So geht es über sechs Strophen, doch niemand spricht. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Keine Ballade, denn ohne wörtliche Rede gibt es keine. – Rede ist häufig, aber nicht der einzige Teil. Handlung und Gedichtform sind hier da.
-  - ✗ Ganz sicher eine Ballade, denn es reimt sich. – Reime allein reichen nicht. Entscheidend ist auch die Handlung.
-  - ✓ Sie erzählt und ist ein Gedicht, nur die Rede fehlt: Sie hat zwei der drei Seiten einer Ballade. – Richtig: So kannst du genau begründen, was dafür und was dagegen spricht.
-- Lösung: Sie erzählt und ist ein Gedicht, nur die Rede fehlt: Sie hat zwei der drei Seiten einer Ballade.
+  - ✗ Keine Ballade, denn ohne wörtliche Rede, in der Figuren sprechen, gibt es überhaupt keine Ballade. – Rede ist häufig, aber nicht Pflicht. Handlung und Gedichtform sind hier da.
+  - ✗ Ganz sicher eine Ballade, denn jedes lange Gedicht, das sich reimt, ist eine. – Reime allein reichen nicht. Entscheidend ist auch die Handlung.
+  - ✓ Wahrscheinlich eine Ballade: Sie erzählt in Versen. Rede ist häufig, aber nicht Pflicht. – Richtig: Handlung und Verse sind da. Gesprochen wird in Balladen nur meistens.
+- Lösung: Wahrscheinlich eine Ballade: Sie erzählt in Versen. Rede ist häufig, aber nicht Pflicht.
 - Erklärung: Prüfe jedes der drei Felder einzeln.
 - Link: [../?via=tutor#nur-reim](../?via=tutor#nur-reim)
 
 ### Aufgabe eigene-ballade
 
-- Aufgabe: Schreib vier Verse, in denen alle drei Felder vorkommen: Etwas geschieht, jemand spricht, und zwei Verse reimen sich. Sag danach, wo du welches Feld findest.
+- Aufgabe: Die Theater-AG plant einen Balladenabend. Zwei Gedichte stehen zur Wahl. Schreib der AG, welches eine Ballade ist, warum das andere nicht und wie man die Ballade auf zwei oder drei Sprecher verteilen kann.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Es geschieht etwas. Quelle: [/ballade/merkmale/#regel](../../../ballade/merkmale/#regel)
-  - P2 (Inhalt) Eine Figur spricht in wörtlicher Rede. Quelle: [/ballade/merkmale/#regel](../../../ballade/merkmale/#regel)
-  - P3 (Inhalt) Mindestens zwei Verse reimen sich. Quelle: [/ballade/merkmale/#regel](../../../ballade/merkmale/#regel)
-- Musterantwort: Zum Beispiel: „Am Morgen fiel der erste Schnee,\ da rief der Knecht: ‚Das Eis am See!‘\ Er lief und zog den Jungen raus\ und trug ihn nass nach Haus.“ Erzählend: Der Knecht rettet. Dramatisch: Er ruft. Lyrisch: Schnee/See, raus/Haus.
-- Tipp der App: Beginne mit einem Ruf, dann erzähle, was die Figur tut.
+  - P1 (Inhalt) B ist eine Ballade: Es geschieht etwas (Wasser, Flucht, das Haus bricht) mit einem Höhepunkt. Quelle: [/ballade/merkmale/#regel](../../../ballade/merkmale/#regel)
+  - P2 (Inhalt) B hat Rede und Gegenrede („Komm raus!“, „Ich bleibe hier!“) und Reime (Tür/hier, raus/Haus). Quelle: [/ballade/merkmale/#regel](../../../ballade/merkmale/#regel)
+  - P3 (Inhalt) A reimt sich, aber nichts passiert und niemand spricht: Es ist ein Stimmungsgedicht, keine Ballade. Quelle: [/ballade/merkmale/#regel](../../../ballade/merkmale/#regel)
+  - P4 (Inhalt) Verteilung für B: eine Stimme erzählt, eine ruft als Müllerin, eine antwortet als Knecht. Quelle: [/ballade/merkmale/#regel](../../../ballade/merkmale/#regel)
+- Musterantwort: Zum Beispiel: „Nehmt B. Dort steigt der Bach, die Müllerin ruft ‚Komm raus!‘, der Knecht widerspricht, und am Ende bricht das Haus. Dazu reimen sich die Verse. Gedicht A klingt schön, aber es passiert nichts und niemand redet. Für B reicht eine Erzählstimme, eine Müllerin und ein Knecht.“
+- Tipp der App: Prüfe beide Gedichte mit denselben drei Fragen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-ballade](../?via=tutor#eigene-ballade)

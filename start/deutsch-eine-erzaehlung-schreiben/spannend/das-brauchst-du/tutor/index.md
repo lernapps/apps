@@ -45,6 +45,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: die Zeichen bei der wörtlichen Rede.
 
+Dein Plan steht. Jetzt geht es darum, wie die Sätze klingen, und in einer spannenden Geschichte sprechen die Figuren. Damit man beim Lesen sofort sieht, wer was sagt, müssen die
+Zeichen stimmen.
+
 Kannst du das schon? Ich setze bei der **wörtlichen Rede** die Zeichen richtig. Der **Begleitsatz** sagt, wer spricht.
 
 - **Vorn:** Mia rief: „Komm schnell!“

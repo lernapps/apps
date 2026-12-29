@@ -43,26 +43,32 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Einen Zeitungsartikel lesen, Position wählen, Argumente stecken und ordnen und selbst schreiben.
 
-### Der Artikel
+Du hast fremde Briefe geprüft. Jetzt geht es um einen Plan, der deinen Schulweg ändern würde. Wer mitreden will, bevor
+die Stadt entscheidet, schreibt jetzt.
 
-**Stadtbote, 14. April: „Radweg vor der Schule geplant“**
+### Das steht in der Zeitung
 
-Die Stadt will vor der Schule einen Radweg bauen. Dafür fallen zwanzig Parkplätze weg, und die Zufahrt zur Schule wird schmaler. Die Bauzeit soll
-sechs Wochen dauern. Einige Läden sorgen sich um ihre Kundschaft, der Elternrat begrüßt den Plan.
+**Stadtbote, 14. April: „Radweg vor der Schule geplant“** (ausgedacht)
+
+Die Stadt will vor der Schule einen Radweg bauen. Dafür fallen zwanzig Parkplätze weg, und die Zufahrt zur Schule
+wird schmaler. Die Bauzeit soll sechs Wochen dauern. Einige Läden sorgen sich um ihre Kundschaft, der Elternrat
+begrüßt den Plan.
 
 - Aufgabe `eb-worum` (unten)
 
-### Position wählen, dann planen
+### Stellung nehmen und die anderen mitdenken
 
-Erst wählst du deine Position: dafür oder dagegen. Dann baust du Argumente wie in Kapitel 1 und ordnest
-sie wie in Kapitel 2 steigernd. Die Gegenseite hat auch Argumente. Du übst hier beide Seiten: Du ordnest
-zuerst die Gründe gegen den Radweg, dann die Gründe dafür.
+Der Artikel stellt einen Plan vor und nennt zwei Meinungen dazu. Du sagst, ob du dafür oder dagegen bist, und
+stützt das mit Argumenten, das stärkste zuletzt. Dabei hilft es, die Gegenseite ernst zu nehmen. Wer für den
+Radweg schreibt, weiß: Manche fürchten um die Parkplätze. Wer dagegen schreibt, weiß: Manche halten ihn für
+sicherer. Ein Satz, der so eine Sorge nennt und beantwortet, zeigt, dass du nachgedacht hast. Wie man das genauer
+macht, übst du im nächsten Kapitel.
 
-**Merke: Typischer Fehler**
-
-Den Artikel nacherzählen, statt zu sagen, was du davon hältst und warum.
+**Merke: Erzähl den Artikel nicht nach. Sag, was du davon hältst und warum.**
 
 ### Planen
+
+Steck zuerst ein Argument zum Radweg. Ordne danach zur Probe die Gründe **gegen** ihn und dann die Gründe **dafür**.
 
 - Aufgabe `eb-stecken` (unten)
 
@@ -70,11 +76,13 @@ Den Artikel nacherzählen, statt zu sagen, was du davon hältst und warum.
 
 - Aufgabe `eb-ordnen-pro` (unten)
 
+### Dein Leserbrief zum Radweg
+
 - Aufgabe `eb-brief` (unten)
 
 ### Aufgabe eb-worum
 
-- Aufgabe: Worauf muss dein Leserbrief antworten?
+- Aufgabe: Im Artikel kommt manches vor. Worauf muss dein Leserbrief antworten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Auf den Streit zwischen Läden und Elternrat um die Kundschaft. – Der Streit kommt im Artikel vor, aber du nimmst zum Plan Stellung, nicht zum Streit der anderen.
@@ -123,8 +131,7 @@ Den Artikel nacherzählen, statt zu sagen, was du davon hältst und warum.
   - Nr. 26: Steck ein Argument zur Frage „Soll die Stadt vor unserer Schule einen Radweg bauen?“. Entscheide dich: dafür oder dagegen. Tippe einen Baustein an, dann ein Feld. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Seit es in der Gartenstraße einen Radweg gibt, kommt auch Mila mit dem Rad statt im Auto.“ - „Die Stadt soll vor unserer Schule keinen Radweg bauen.“ - „Mit einem Radweg kommen mehr Kinder mit dem Rad zur Schule.“ - „Während der Bauzeit kommt man schlechter zur Schule.“ - „Für den Radweg fallen Parkplätze vor den Läden weg.“ - „Bei der Baustelle am Markt musste Tims Bus eine Woche lang einen Umweg fahren.“ - „Im Plan der Stadt steht: Für den Weg werden zwanzig Parkplätze gestrichen.“ - „Die Stadt soll vor unserer Schule einen Radweg bauen.“ → Lösung: - These: „Die Stadt soll vor unserer Schule einen Radweg bauen.“ - Begründung: „Mit einem Radweg kommen mehr Kinder mit dem Rad zur Schule.“ - Beispiel oder Beleg: „Seit es in der Gartenstraße einen Radweg gibt, kommt auch Mila mit dem Rad statt im Auto.“
   - Nr. 27: Steck ein Argument zur Frage „Soll die Stadt vor unserer Schule einen Radweg bauen?“. Entscheide dich: dafür oder dagegen. Tippe einen Baustein an, dann ein Feld. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Die Verkehrswacht schreibt in ihrem Bericht über unsere Straße: Hier überholen Autos Räder oft zu eng.“ - „Auf einem eigenen Weg sind Kinder auf dem Rad sicherer vor Autos.“ - „Mit einem Radweg kommen mehr Kinder mit dem Rad zur Schule.“ - „Die Stadt soll vor unserer Schule einen Radweg bauen.“ - „Für den Radweg fallen Parkplätze vor den Läden weg.“ - „Im Plan der Stadt steht: Für den Weg werden zwanzig Parkplätze gestrichen.“ - „Seit es in der Gartenstraße einen Radweg gibt, kommt auch Mila mit dem Rad statt im Auto.“ - „Die Stadt soll vor unserer Schule keinen Radweg bauen.“ → Lösung: - These: „Die Stadt soll vor unserer Schule einen Radweg bauen.“ - Begründung: „Auf einem eigenen Weg sind Kinder auf dem Rad sicherer vor Autos.“ - Beispiel oder Beleg: „Die Verkehrswacht schreibt in ihrem Bericht über unsere Straße: Hier überholen Autos Räder oft zu eng.“
   - Nr. 28: Steck ein Argument zur Frage „Soll die Stadt vor unserer Schule einen Radweg bauen?“. Entscheide dich: dafür oder dagegen. Tippe einen Baustein an, dann ein Feld. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Bei der Baustelle am Markt musste Tims Bus eine Woche lang einen Umweg fahren.“ - „Seit es in der Gartenstraße einen Radweg gibt, kommt auch Mila mit dem Rad statt im Auto.“ - „Auf einem eigenen Weg sind Kinder auf dem Rad sicherer vor Autos.“ - „Die Stadt soll vor unserer Schule einen Radweg bauen.“ - „Mit einem Radweg kommen mehr Kinder mit dem Rad zur Schule.“ - „Während der Bauzeit kommt man schlechter zur Schule.“ - „Die Stadt soll vor unserer Schule keinen Radweg bauen.“ - „Die Verkehrswacht schreibt in ihrem Bericht über unsere Straße: Hier überholen Autos Räder oft zu eng.“ → Lösung: - These: „Die Stadt soll vor unserer Schule einen Radweg bauen.“ - Begründung: „Auf einem eigenen Weg sind Kinder auf dem Rad sicherer vor Autos.“ - Beispiel oder Beleg: „Die Verkehrswacht schreibt in ihrem Bericht über unsere Straße: Hier überholen Autos Räder oft zu eng.“
-  - Nr. 29: Steck ein Argument zur Frage „Soll die Stadt vor unserer Schule einen Radweg bauen?“. Entscheide dich: dafür oder dagegen. Tippe einen Baustein an, dann ein Feld. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Die Verkehrswacht schreibt in ihrem Bericht über unsere Straße: Hier überholen Autos Räder oft zu eng.“ - „Seit es in der Gartenstraße einen Radweg gibt, kommt auch Mila mit dem Rad statt im Auto.“ - „Die Stadt soll vor unserer Schule einen Radweg bauen.“ - „Mit einem Radweg kommen mehr Kinder mit dem Rad zur Schule.“ - „Im Plan der Stadt steht: Für den Weg werden zwanzig Parkplätze gestrichen.“ - „Für den Radweg fallen Parkplätze vor den Läden weg.“ - „Auf einem eigenen Weg sind Kinder auf dem Rad sicherer vor Autos.“ - „Die Stadt soll vor unserer Schule keinen Radweg bauen.“ → Lösung: - These: „Die Stadt soll vor unserer Schule einen Radweg bauen.“ - Begründung: „Mit einem Radweg kommen mehr Kinder mit dem Rad zur Schule.“ - Beispiel oder Beleg: „Seit es in der Gartenstraße einen Radweg gibt, kommt auch Mila mit dem Rad statt im Auto.“
-- Hier stehen die Nummern 1 bis 29 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 28 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe eb-ordnen
 
@@ -172,14 +179,13 @@ Den Artikel nacherzählen, statt zu sagen, was du davon hältst und warum.
 
 ### Aufgabe eb-brief
 
-- Aufgabe: Schreib deinen Leserbrief zum Artikel „Radweg vor der Schule geplant“ (Stadtbote, 14. April), mit Betreff, Anrede und Gruß. Wähl deine Seite und bring zwei oder drei Argumente. Unterschreib mit „Alex Muster“.
+- Aufgabe: Schreib deinen Leserbrief zum Artikel „Radweg vor der Schule geplant“, mit Betreff, Anrede und Gruß. Unterschreib mit „Alex Muster“. Dein Notizzettel (ausgedacht): - Die Verkehrswacht schreibt: In unserer Straße überholen Autos Räder oft zu eng. - Einige aus deiner Klasse würden mit einem Radweg lieber radeln, als sich fahren zu lassen. - Die Bäckerin gegenüber fürchtet, dass ohne Parkplätze Kundschaft ausbleibt. - Während der sechs Wochen Bauzeit müssen viele Kinder Umwege gehen. - Hinter dem Supermarkt, drei Minuten entfernt, sind morgens viele Plätze frei. - Die Stadt könnte stattdessen Tempo 30 vor der Schule einführen. - Der neue Weg soll rot gestrichen werden. Wähl deine Seite, nimm aus dem Zettel, was passt, und geh auf eine Sorge der Gegenseite ein.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Mein Brief nennt Titel, Zeitung und Datum des Artikels. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
-  - P2 (Inhalt) Meine Position ist klar, die Argumente haben Begründungen und steigen an. Quelle: [/ordnen/steigern/#regel](../../../ordnen/steigern/#regel)
-  - P3 (Inhalt) Am Schluss steht eine Forderung oder ein Appell. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
-  - P4 (Form) Der Ton ist sachlich, mit Betreff, Anrede und Gruß.
-  - P5 (Inhalt) Ich habe geprüft, ob die Gegenseite ein starkes Argument hat. Quelle: [/leserbrief/eigener-brief/#regel](../../../leserbrief/eigener-brief/#regel)
-- Musterantwort: Betreff: Ihr Artikel zum Radweg Sehr geehrte Redaktion, in Ihrem Artikel „Radweg vor der Schule geplant“ im Stadtboten vom 14. April berichten Sie über den Plan der Stadt. Ich bin dafür. Zunächst kämen dann mehr Kinder mit dem Rad, weil sie nicht mehr zwischen Autos fahren müssten. Vor allem aber wären sie sicherer: Die Verkehrswacht schreibt, dass Autos hier Räder oft zu eng überholen. Die Läden haben eine berechtigte Sorge, deshalb sollten Parkplätze hinter dem Supermarkt ausgeschildert werden. Die Stadt sollte den Radweg noch vor den Ferien beschließen. Mit freundlichen Grüßen Alex Muster
+  - P1 (Inhalt) Mein Bezug nennt Titel, Stadtbote, 14. April und den Plan: ein Radweg, für den zwanzig Parkplätze wegfallen. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
+  - P2 (Inhalt) Ich habe zwei Argumente gesteigert: dafür erst die radelnde Klasse, dann die Verkehrswacht; dagegen erst die Bäckerin, dann die Umwege. Quelle: [/ordnen/steigern/#regel](../../../ordnen/steigern/#regel)
+  - P3 (Inhalt) Ich antworte auf eine Sorge der Gegenseite: dafür auf die Parkplätze (Supermarkt), dagegen auf die Sicherheit (Tempo 30). Quelle: [/leserbrief/eigener-brief/#regel](../../../leserbrief/eigener-brief/#regel)
+  - P4 (Inhalt) Am Schluss sage ich, was die Stadt nun tun soll. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
+- Musterantwort: Betreff: Ihr Artikel zum Radweg Sehr geehrte Redaktion, in Ihrem Artikel „Radweg vor der Schule geplant“ im Stadtboten vom 14. April berichten Sie, dass die Stadt einen Radweg bauen will und dafür zwanzig Parkplätze wegfallen. Ich bin dafür. Die Bäckerin sorgt sich um ihre Kundschaft. Hinter dem Supermarkt sind aber morgens viele Plätze frei, nur drei Minuten entfernt. Zunächst würden mehr aus meiner Klasse radeln, statt sich fahren zu lassen. Vor allem aber wären wir sicherer: Die Verkehrswacht schreibt, dass Autos in unserer Straße Räder oft zu eng überholen. Die Stadt sollte den Radweg bald beschließen und den Weg zum Supermarkt ausschildern. Mit freundlichen Grüßen Alex Muster
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eb-brief](../?via=tutor#eb-brief)

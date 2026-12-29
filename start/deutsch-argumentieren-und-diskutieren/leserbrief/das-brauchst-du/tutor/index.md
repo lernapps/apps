@@ -43,6 +43,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: der sachliche Brief und die sachliche E-Mail.
 
+Gleich schreibst du an eine Zeitung. Die Redaktion kennt dich nicht. Eine saubere Form zeigt ihr, dass du ernst
+genommen werden willst.
+
 Kannst du das schon? **Sachlicher Brief und E-Mail:** Ich kann einen sachlichen Brief oder eine E-Mail mit
 Betreff, Anrede und Grußformel schreiben.
 

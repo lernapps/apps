@@ -1,6 +1,8 @@
 # Motive erkennen
 
-Ein Motiv ist ein wiederkehrender Baustein von Geschichten: Freundschaft, Reise, Verwandlung, Heimkehr, Verbot.
+Ein Motiv ist ein Baustein, der in vielen Geschichten wiederkehrt: Freundschaft, Reise, Verwandlung, Heimkehr, Verbot.
+Es zeigt sich am Geschehen, nicht an einem einzelnen Wort. Ein Text kann zwei Motive tragen. Reise erzählt das
+Unterwegssein, Heimkehr das Ankommen am vertrauten Ort.
 
 ## Gehört nicht dazu
 

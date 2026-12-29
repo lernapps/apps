@@ -41,10 +41,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/deutsch/c/kernaussagen-wiedergeben/
 
-Kannst du das schon? Ich kann nach dem Lesen die wichtigsten Aussagen eines Textes in eigenen Worten wiedergeben.
+Du hast ein ganzes Buch gelesen. Willst du dir beim nächsten Buch merken, was passiert ist, schreibst du ein paar
+Notizen. Damit daraus kein seitenlanges Abschreiben wird, musst du kurz sagen können, worum es geht.
 
-Ein Lesetagebuch ist ein Heft, in dem du beim Lesen eines Buches Notizen machst. Dafür schreibst du in eigenen Worten auf, was passiert ist. Du schreibst nicht ab und lässt
-Nebensächliches weg.
+Kannst du das schon? Prüfe dich mit der Frage unten.
+
+Gib dabei in eigenen Worten wieder, was passiert ist. Du schreibst nicht ab und lässt Nebensächliches weg.
 
 Kurztest: „Nela suchte am Samstag unter dem alten Apfelbaum ihre Murmel und fand dabei eine blaue Dose.“ Welcher Satz gibt das Wichtigste in eigenen Worten wieder?
 - Nela suchte am Samstag unter dem alten Apfelbaum ihre Murmel und fand dabei eine blaue Dose.: Das ist abgeschrieben, nicht in eigenen Worten.

@@ -45,6 +45,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Eigenschaften und Gefühle von Figuren.
 
+Nach dem Nacherzählen gehst du einen Schritt weiter. Wenn du eine Geschichte weiterschreibst, müssen die Figuren dieselben bleiben. Dafür musst du wissen, wie sie
+sind.
+
 Kannst du das schon? Ich kann beschreiben, wie eine Figur ist, was sie fühlt und warum sie so handelt.
 
 - **Eigenschaft:** wie jemand meistens ist, zum Beispiel hilfsbereit.

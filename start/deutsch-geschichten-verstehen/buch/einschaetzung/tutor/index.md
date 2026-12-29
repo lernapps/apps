@@ -78,5 +78,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe treppe-buch-ganz der Seite „Überblick und dein Buch“
+- A1: Aufgabe auswahl-ueberblick der Seite „Überblick und dein Buch“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A2: Aufgabe karte-buch der Seite „Überblick und dein Buch“

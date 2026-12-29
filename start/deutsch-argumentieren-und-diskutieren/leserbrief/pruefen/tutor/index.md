@@ -43,13 +43,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 In einem Leserbrief den Bezug, den Ton und die Reihenfolge prüfen.
 
-### Zwei Töne
+Du kennst die vier Teile. Ob dein Brief ernst genommen wird, hängt aber auch daran, wie er klingt und ob etwas den
+guten Grund verdeckt. Lies ihn deshalb vor dem Abschicken so, wie die Redaktion ihn liest.
+
+### Mikas Brief
+
+**Beispiel: So will Mika ihn abschicken (ausgedacht)**
+
+**Betreff:** Schulweg
+
+Sehr geehrte Redaktion,
+
+ich habe neulich was über den Schulweg gelesen. Das ist doch total doof gelaufen. Ich bin gegen die neue
+Baustelle am Markt, denn die Busse fahren Umwege und viele kommen zu spät. Außerdem finde ich die Bagger auf der Baustelle sehr laut.
+
+Mit freundlichen Grüßen
+
+Mika
 
 - Aufgabe `lp-ton` (unten)
 
-### Prüfen mit Fragen
+### Prüfen mit fünf Fragen
 
-Geh den Brief Teil für Teil durch.
+Eine Redaktion liest nicht nur den Grund. Sie merkt auch, ob sie weiß, worum es geht, ob jemand sachlich bleibt
+und was am Ende verlangt wird. Wer flapsig schreibt, wird weniger ernst genommen. Deshalb prüfst du einen
+Brief Teil für Teil:
 
 Prüffragen für einen Leserbrief:
 - Teil | Frage
@@ -59,46 +77,35 @@ Prüffragen für einen Leserbrief:
 - Schluss | Steht da eine Forderung oder ein Appell?
 - Ton | Ist er sachlich, höflich und ohne Umgangssprache?
 
-**Merke: Typischer Fehler**
+**Merke: Ein guter Grund wirkt nur, wenn der Rest des Briefs ihn nicht verdeckt.**
 
-Nur den Inhalt prüfen und den Ton vergessen. Ein gutes Argument im Schimpfton überzeugt kaum.
-
-### Der Brief von Mika
-
-**Betreff:** Schulweg
-
-Sehr geehrte Redaktion,
-
-ich habe neulich was über den Schulweg gelesen. Das ist doch total doof gelaufen. Ich bin gegen die neue
-Baustelle am Markt, denn die Busse fahren Umwege und viele kommen zu spät. Außerdem finde ich Bagger laut.
-
-Mit freundlichen Grüßen
-
-Mika
+### Übungen
 
 - Aufgabe `lp-maengel` (unten)
 
+- Aufgabe `lp-schluss` (unten)
+
 - Aufgabe `lp-reihenfolge` (unten)
 
-- Aufgabe `lp-schluss` (unten)
+### Robin bittet um Rat
 
 - Aufgabe `lp-verbessern` (unten)
 
 ### Aufgabe lp-ton
 
-- Aufgabe: Welcher Satz passt in einen Leserbrief über eine gestrichene Buslinie?
+- Aufgabe: In diesem Brief steckt ein starker Grund, den man beim Lesen leicht übersieht. Welcher ist es?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Im Rathaus hat beim Bus offenbar wieder niemand nachgedacht. – Ein Vorwurf ohne Grund. Damit hört niemand auf die Argumente.
-  - ✓ Ohne die Linie 4 müssen viele Kinder eine halbe Stunde länger laufen. – Eine Tatsache, ruhig formuliert, mit der Folge für viele.
-  - ✗ Wer so etwas beschließt, sollte sich wirklich einmal schämen. – Das greift Personen an und nennt kein Argument.
-- Lösung: Ohne die Linie 4 müssen viele Kinder eine halbe Stunde länger laufen.
-- Erklärung: Im Leserbrief überzeugen Gründe, nicht Beschimpfungen.
+  - ✗ „Ich bin gegen die neue Baustelle am Markt.“ – Das ist Mikas Meinung, noch kein Grund.
+  - ✓ „Die Busse fahren Umwege und viele kommen zu spät.“ – Viele sind betroffen, und sie verpassen Unterricht.
+  - ✗ „Außerdem finde ich die Bagger auf der Baustelle sehr laut.“ – Das ist ein Grund, aber ein leichter. Stell die drei Fragen.
+- Lösung: „Die Busse fahren Umwege und viele kommen zu spät.“
+- Erklärung: Der Grund ist gut. Die Frage ist, was um ihn herum steht.
 - Link: [../?via=tutor#lp-ton](../?via=tutor#lp-ton)
 
 ### Aufgabe lp-maengel
 
-- Aufgabe: Was fehlt oder stimmt nicht in Mikas Brief?
+- Aufgabe: Lies Mikas Brief oben noch einmal. Was fehlt oder stimmt nicht?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Bezug: Titel, Zeitung und Datum fehlen. – „Neulich was gelesen“ nennt keinen Artikel.
@@ -111,6 +118,18 @@ Mika
 - Erklärung: Bezug, Ton, Reihenfolge und Schluss müssen verbessert werden.
 - Link: [../?via=tutor#lp-maengel](../?via=tutor#lp-maengel)
 
+### Aufgabe lp-schluss
+
+- Aufgabe: Welcher Schluss passt zu Mikas Brief?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Stadt sollte dafür sorgen, dass die Busse in der Bauzeit früher fahren. – Eine klare Forderung, die auf das Problem der Verspätungen antwortet.
+  - ✗ Die Stadt sollte auf der Baustelle bitte leisere Bagger für die Arbeit einsetzen. – Das antwortet nur auf den Lärm. Die Verspätungen bleiben.
+  - ✗ Alle sollten einmal gründlich darüber nachdenken, wie man Baustellen plant. – Das klingt nach Appell, aber niemand weiß, was nun geschehen soll.
+- Lösung: Die Stadt sollte dafür sorgen, dass die Busse in der Bauzeit früher fahren.
+- Erklärung: Der Schluss sagt, was geschehen soll.
+- Link: [../?via=tutor#lp-schluss](../?via=tutor#lp-schluss)
+
 ### Aufgabe lp-reihenfolge
 
 - Aufgabe: So könnte Mikas Brief überarbeitet aussehen. Bring die Sätze in die richtige Reihenfolge. Die Argumente sollen sich steigern.
@@ -119,26 +138,15 @@ Mika
 - Erklärung: Erst Bezug, dann Position. Der Lärm stört nur manche, die Verspätungen treffen viele und das Lernen. Deshalb stehen sie zuletzt vor der Forderung.
 - Link: [../?via=tutor#lp-reihenfolge](../?via=tutor#lp-reihenfolge)
 
-### Aufgabe lp-schluss
-
-- Aufgabe: Welcher Schluss passt zu Mikas Brief?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Stadt sollte dafür sorgen, dass die Busse in der Bauzeit früher fahren. – Eine höfliche, klare Forderung, die auf das Problem antwortet.
-  - ✗ Ich finde, dass Baustellen allgemein etwas Unangenehmes sind. – Eine Meinung über Baustellen. Sie fordert nichts und passt nicht zu den Kindern.
-  - ✗ Also echt, so eine Baustelle braucht wirklich kein Mensch. – Wieder Umgangssprache, und es wird nichts gefordert.
-- Lösung: Die Stadt sollte dafür sorgen, dass die Busse in der Bauzeit früher fahren.
-- Erklärung: Der Schluss sagt, was geschehen soll.
-- Link: [../?via=tutor#lp-schluss](../?via=tutor#lp-schluss)
-
 ### Aufgabe lp-verbessern
 
-- Aufgabe: Schreib Mikas ersten Satz nach der Anrede neu, mit vollständigem Bezug. Erfinde Titel, Zeitung und Datum. Schreib danach die sachliche Fassung von „Das ist doch total doof gelaufen.“
+- Aufgabe: Robin zeigt dir einen Brief, bevor er an den Anzeiger geht (ausgedacht): **Betreff:** Hallenbad am Sonntag Sehr geehrte Redaktion, in Ihrem Artikel „Hallenbad soll sonntags schließen“ im Anzeiger vom 2. Februar schreiben Sie, dass die Stadt so Geld sparen will. Das halte ich für falsch. Das Bad darf sonntags nicht schließen, weil man ein Bad sonntags einfach nicht schließen darf. Viele haben nur sonntags Zeit: In einer Umfrage des Schwimmvereins sagten das 80 von 120 Mitgliedern. Wer so etwas plant, kann wohl selbst nicht schwimmen. Mit freundlichen Grüßen Robin Schreib Robin, was gelungen ist und was anders werden muss. Formuliere neu, was du ändern würdest.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Mein Satz nennt Titel, Zeitung und Datum. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
-  - P2 (Form) Der Satz beginnt nach dem Komma der Anrede klein.
-  - P3 (Inhalt) Die zweite Fassung ist sachlich und ohne Umgangssprache. Quelle: [/leserbrief/pruefen/#regel](../../../leserbrief/pruefen/#regel)
-- Musterantwort: „in Ihrem Artikel ‚Baustelle am Markt‘ im Stadtboten vom 4. September berichten Sie über die neuen Umwege. Diese Umwege halte ich für ein Problem.“
+  - P1 (Inhalt) Gelungen: Der Bezug ist vollständig, und die Umfrage belegt, dass viele nur sonntags Zeit haben. Quelle: [/leserbrief/pruefen/#regel](../../../leserbrief/pruefen/#regel)
+  - P2 (Inhalt) Der Satz mit „weil man ein Bad sonntags einfach nicht schließen darf“ ist ein Zirkel und kann weg. Quelle: [/argument/pruefen/#regel](../../../argument/pruefen/#regel)
+  - P3 (Inhalt) „kann wohl selbst nicht schwimmen“ greift Menschen an und nennt keinen Grund. Quelle: [/leserbrief/pruefen/#regel](../../../leserbrief/pruefen/#regel)
+  - P4 (Inhalt) Am Ende fehlt, was geschehen soll. Ich habe eine Forderung oder einen Appell zum Sonntag geschrieben. Quelle: [/leserbrief/aufbau/#regel](../../../leserbrief/aufbau/#regel)
+- Musterantwort: „Robin, dein Bezug stimmt, und die Umfrage ist stark. Streich den ‚weil‘-Satz, er sagt zweimal dasselbe. Auch der letzte Satz muss weg, er beleidigt und erklärt nichts. Schreib stattdessen: ‚Ich bitte die Stadt, das Bad wenigstens am Sonntagvormittag offen zu lassen.‘“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#lp-verbessern](../?via=tutor#lp-verbessern)

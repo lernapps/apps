@@ -43,6 +43,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Verben aus den Wortfeldern gehen und sagen passend zur Stimmung wählen.
 
+Dein Plan steht auf der Kurve. Ob jemand beim Lesen die Stelle vor sich sieht, entscheidet jetzt jedes einzelne Wort.
+Du merkst es, wenn dir jemand etwas erzählt und du fragen musst: „Ja, aber wie hat er das gemacht?“
+
 ### Was siehst du?
 
 „Der Kater ging zum Vogelhaus.“ Was tut er da? Schlendert er? Rennt er? Bei **ging** sieht man wenig.
@@ -51,9 +54,17 @@ Verben aus den Wortfeldern gehen und sagen passend zur Stimmung wählen.
 
 ### Wortfelder
 
-Ein **Wortfeld** sind Wörter mit ähnlicher Bedeutung. Frag dich zuerst: Wie fühlt sich die Figur, und wie soll die Stelle klingen? Wähle dann das Verb.
+Beim Kater war es so: „schlich“ sagt dir auch, dass er nicht bemerkt werden will. Solche Wörter findest du in
+einem **Wortfeld**, also bei Wörtern mit ähnlicher Bedeutung. Frag dich zuerst, wie sich die Figur fühlt und wie
+die Stelle klingen soll, und such dann in der passenden Zeile. Nicht jedes „sagte“ muss weg: Tausch es dort aus,
+wo man hören soll, **wie** jemand spricht.
 
-*Schwere Wörter:* wispern, raunen: ganz leise sprechen · verkünden: feierlich mitteilen · prahlen: angeben · stolzieren: stolz und steif gehen · tappen: unsicher und leise gehen · schlurfen: die Füße nachziehen · poltern: laut lärmen · bummeln: langsam spazieren · flehen: dringend bitten · hauchen: fast ohne Ton sprechen · murren, maulen: unzufrieden reden · stammeln: stockend sprechen.
+*Schwere Wörter:* wispern, raunen: ganz leise sprechen · verkünden: feierlich mitteilen · prahlen: angeben ·
+stolzieren: stolz und steif gehen · tappen: unsicher und leise gehen · schlurfen: die Füße nachziehen · poltern:
+laut lärmen · bummeln: langsam spazieren · flehen: dringend bitten · hauchen: fast ohne Ton sprechen · murren,
+maulen: unzufrieden reden · stammeln: stockend sprechen.
+
+**Merke: Erst die Stimmung klären, dann das Verb wählen.**
 
 Wortfeld gehen:
 - So fühlt es sich an | Verben
@@ -66,17 +77,14 @@ Wortfeld gehen:
 
 Wortfeld sagen:
 - So fühlt es sich an | Verben
-- leise, geheim | flüstern, wispern, raunen
+- leise, geheim | flüstern, wispern, raunen, hauchen
 - laut | rufen, brüllen, schreien
 - ängstlich | stammeln, stottern
 - genervt | murren, maulen, stöhnen
 - bittend | flehen, betteln
 - für sich | murmeln
 - fröhlich | jubeln, lachen
-
-**Merke: Nicht übertreiben**
-
-Nicht jedes „sagte“ muss weg. Tausch es dort aus, wo man hören soll, **wie** jemand spricht.
+- angeberisch | prahlen
 
 ### Übung
 
@@ -259,7 +267,7 @@ Nicht jedes „sagte“ muss weg. Tausch es dort aus, wo man hören soll, **wie*
 
 ### Aufgabe verbessern
 
-- Aufgabe: „Nachts ging ich durch den Flur, ohne Opa zu wecken, und ging wieder ins Bett, als eine Diele knarrte.“ Welche Fassung passt?
+- Aufgabe: „Nachts ging ich durch den Flur, ohne Opa zu wecken, und ging wieder ins Bett, als eine Diele knarrte.“ In welcher Fassung merkt man, dass ich Opa nicht wecken will?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Nachts stapfte ich durch den Flur und kroch wieder ins Bett, als eine Diele knarrte. – Wer stapft, weckt Opa bestimmt auf.
@@ -272,13 +280,15 @@ Nicht jedes „sagte“ muss weg. Tausch es dort aus, wo man hören soll, **wie*
 
 ### Aufgabe verben-schreiben
 
-- Aufgabe: Schreib drei Sätze: Du hast etwas Zerbrochenes im Wohnzimmer entdeckt und willst nicht erwischt werden. Verwende je ein treffendes Verb für gehen und für sagen.
+- Aufgabe: Greta schickt dir ihre Stelle fürs Lesebuch: „Alles klingt gleich, und ich will doch, dass man merkt, dass ich nicht erwischt werden will.“ Schreib die Stelle mit treffenden Verben neu. Begründe eines deiner Verben in einem Satz. Ein „sagte“ darf bleiben, wenn man dort nicht hören muss, wie jemand spricht.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ein Verb aus dem Wortfeld gehen passt zur Stimmung. Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
-  - P2 (Inhalt) Ein Verb aus dem Wortfeld sagen passt zur Stimmung. Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
-  - P3 (Inhalt) Du hast Wörter gewählt, die mehr zeigen als „ging“ und „sagte“. Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
-  - P4 (Form) Du erzählst in der Vergangenheit und in ganzen Sätzen.
-- Musterantwort: *Eine Möglichkeit:* Ich schlich ins Wohnzimmer. Auf dem Boden lag Mamas Lieblingsvase in drei Teilen. „Oh nein“, hauchte ich.
+  - P1 (Inhalt) Für die beiden „ging“ habe ich leise oder eilige Verben (etwa schlich, tappte, huschte), denn die Erzählerin will nicht erwischt werden. Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
+  - P2 (Inhalt) Mein Verb bei „Oh nein“ zeigt Schreck oder ist leise (etwa stammelte, hauchte, flüsterte). Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
+  - P3 (Inhalt) Mamas Satz ist eine Frage aus dem Flur: Ich habe „fragte“ oder „rief“ genommen oder „sagte“ gelassen und kann sagen, warum. Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
+  - P4 (Inhalt) Mein Grund nennt, wie sich die Erzählerin fühlt oder was sie will. Quelle: [/spannend/treffende-verben/#regel](../../../spannend/treffende-verben/#regel)
+- Musterantwort: *Eine Möglichkeit:* Ich schlich zurück ins Wohnzimmer, um die Scherben zu verstecken. Auf dem Boden lag Mamas Vase in Scherben. „Oh nein“, hauchte ich. Da hörte ich Mama im Flur. Ich huschte hinter das Sofa. „Bist du da?“, rief Mama. „Ich habe ‚huschte‘ gewählt, weil es schnell und leise ist: Ich will nicht erwischt werden.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#verben-schreiben](../?via=tutor#verben-schreiben)

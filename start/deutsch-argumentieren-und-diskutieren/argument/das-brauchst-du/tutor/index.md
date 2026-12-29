@@ -43,6 +43,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: die schriftliche Stellungnahme.
 
+Willst du etwas ändern, etwa in der Klasse oder zu Hause, reicht „Ich will aber“ selten. In diesem Kapitel baust du
+Argumente, die halten. Dafür brauchst du die Stellungnahme.
+
 Kannst du das schon? **Schriftliche Stellungnahme:** Ich kann schriftlich zu einer Frage Stellung nehmen und
 meine Meinung begründen.
 
@@ -50,5 +53,9 @@ So ist eine Stellungnahme aufgebaut:
 - Teil | Beispiel
 - Einleitung mit der Frage | Soll unsere Klasse eine Pflanze bekommen?
 - Meinung (These) | Ich finde: Ja.
-- Argumente: Begründung (Warum?) und Beispiel | Denn wir lernen, Verantwortung zu übernehmen. In unserer Klasse gießt jede Woche ein anderes Kind den Farn.
+- Argumente: Begründung und Beispiel | Denn wir lernen, Verantwortung zu übernehmen. In unserer Klasse gießt jede Woche ein anderes Kind den Farn.
 - Schluss: Zusammenfassung oder Wunsch | Deshalb wünsche ich mir eine Pflanze.
+
+- **These**: Deine Meinung in einem Satz. Sie antwortet auf: Was meine ich?
+
+- **Begründung**: Der Grund für die These. Sie antwortet auf: Warum?

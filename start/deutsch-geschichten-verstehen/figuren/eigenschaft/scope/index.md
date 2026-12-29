@@ -1,7 +1,7 @@
 # Eigenschaft und Wunsch erschließen
 
 Eigenschaften und Wünsche stehen oft nicht wörtlich da. Man schließt sie aus dem, was eine Figur tut, sagt und denkt.
-Eine Lage wie „hungrig“ oder „müde“ ist keine Eigenschaft.
+Ein Zustand wie „hungrig“ oder „müde“ ist keine Eigenschaft.
 
 ## Gehört nicht dazu
 

@@ -1,7 +1,8 @@
 # Ich oder er?
 
-Ich-Erzähler und Er-/Sie-Erzähler unterscheiden, auch bei „ich“ in wörtlicher Rede. Der Ich-Erzähler ist nicht die
-Autorin oder der Autor. Wirkung beider Formen.
+Ich-Erzähler und Er-/Sie-Erzähler unterscheiden, auch bei „ich“ in wörtlicher Rede. Der Ich-Erzähler ist eine Figur
+und nicht die Autorin oder der Autor. Er weiß nur, was er erlebt, hört oder sich denkt. Ein Er-/Sie-Erzähler kann mehr
+überblicken.
 
 ## Gehört nicht dazu
 

@@ -43,8 +43,10 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Vers, Strophe und Reim.
 
-Kannst du das schon? Ich kann in einem Gedicht Verse, Strophen und Reime erkennen.
+Bisher waren es Erzählungen in Sätzen. In diesem Kapitel kommt ein Text, der erzählt und dabei wie ein Gedicht klingt
+und wie eine Szene auf der Bühne. So ähnlich kennst du Lieder, in denen eine Geschichte passiert und jemand ruft.
+Dafür frischst du hier eines auf.
 
-- **Vers:** eine Zeile des Gedichts.
-- **Strophe:** mehrere Verse, die zusammengehören, durch eine Leerzeile getrennt.
-- **Reim:** Die Endwörter klingen gleich, zum Beispiel „Wind“ und „Kind“.
+Kannst du das schon? Ich kann in einem Gedicht Verse, Strophen und Reime erkennen. Ein **Vers** ist eine Zeile des
+Gedichts, eine **Strophe** sind mehrere Verse, die zusammengehören, durch eine Leerzeile getrennt, und beim **Reim**
+klingen die Endwörter gleich, zum Beispiel „Wind“ und „Kind“.

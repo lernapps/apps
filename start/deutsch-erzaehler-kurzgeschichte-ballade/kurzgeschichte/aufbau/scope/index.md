@@ -1,6 +1,7 @@
 # Ohne Einleitung, mit Wendepunkt
 
-Aufbau der Kurzgeschichte: oft ohne Einleitung, Wendepunkt, offenes Ende. Fehlende Teile sind gewollt.
+Aufbau der Kurzgeschichte: oft ohne Einleitung, mit Wendepunkt und offenem Ende. Die fehlenden Teile sind gewollt und
+lassen den Leser selbst denken.
 
 ## Gehört nicht dazu
 

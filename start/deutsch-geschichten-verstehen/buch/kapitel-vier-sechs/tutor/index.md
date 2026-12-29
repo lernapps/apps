@@ -43,20 +43,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Geschichte zu Ende lesen, den Höhepunkt finden und die Treppe vollenden.
 
+Seit Kapitel 3 weißt du, wem die Dose gehört, und Nela weiß es auch. Jetzt kommt der Teil eines Buches, bei dem man nicht
+gern aufhört. Achte darauf, an welcher Stelle es dir so geht, und ob die Figuren am Ende noch so sind wie am Anfang.
+
 ### Wie geht es weiter?
 
-Ich kann erkennen, wo eine lange Geschichte am spannendsten ist und wie sie sich löst.
-
-Du weißt jetzt: Die Dose gehört Herrn Brandt.
+Nela hat die Dose noch unter ihrem Bett. Über Herrn Brandt sagen alle im Haus, er sei unfreundlich.
 
 - Aufgabe `erinnern` (unten)
 
-### Höhepunkt und Auflösung
+### Warum du weiterlesen willst
 
-**Merke: Merke**
+Nela hat zwei Gründe zu zögern, und du weißt nicht, wie Herr Brandt sie empfangen wird. Solange so eine Frage offen
+ist, steigt die Spannung. Die Stelle, an der sie am größten ist, kennst du von der Treppe: der **Höhepunkt**.
+Danach werden die Fragen nach und nach beantwortet. Diesen Teil nennt man **Auflösung**. Oft erfährst du dabei auch,
+dass eine Figur anders ist, als man am Anfang dachte.
 
-Der **Höhepunkt** ist der Moment, in dem noch offen ist, wie es ausgeht. Danach kommt die **Auflösung**: Die
-Fragen werden beantwortet.
+**Merke: Vor dem Höhepunkt ist offen, wie es ausgeht. Die Auflösung beantwortet, was offen war.**
 
 ### Lesen
 
@@ -89,22 +92,22 @@ Lege die Kapitel 4 bis 6 auf die Treppe und markiere den Höhepunkt.
 - Aufgabe: Warum fällt es Nela schwer, die Dose zurückzubringen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie mag den Schlüssel so gern. – Davon steht nichts da. Schau im Übungsbuch in Kapitel 2 nach.
-  - ✗ Sie weiß nicht, wo Herr Brandt wohnt. – Er wohnt im Erdgeschoss, das weiß sie.
-  - ✓ Sie hat die Dose ohne Erlaubnis genommen, und Herr Brandt gilt als unfreundlich. – Beides macht den Gang zu ihm schwer.
-- Lösung: Sie hat die Dose ohne Erlaubnis genommen, und Herr Brandt gilt als unfreundlich.
+  - ✗ Sie hat den Schlüssel inzwischen verloren und schämt sich dafür. – Davon steht nichts da. Schau im Übungsbuch in Kapitel 2 nach.
+  - ✗ Sie weiß nicht, in welcher Wohnung Herr Brandt zu finden ist. – Er wohnt im Erdgeschoss, das weiß sie.
+  - ✓ Sie hat die Dose heimlich genommen, und er gilt als unfreundlich. – Beides macht den Gang zu ihm schwer.
+- Lösung: Sie hat die Dose heimlich genommen, und er gilt als unfreundlich.
 - Erklärung: Die Gründe stehen in den ersten drei Kapiteln.
 - Link: [../?via=tutor#erinnern](../?via=tutor#erinnern)
 
 ### Aufgabe frage-4
 
-- Aufgabe: Warum öffnet Herr Brandt die Tür zuerst nicht ganz?
+- Aufgabe: Warum bleibt die Tür auch dann noch einen Spalt offen, als Nela ihm die Dose hinhält?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Herr Brandt weiß noch nicht, ob er Nela hereinlassen will. – Er sieht lange auf die Dose: Er ist überrascht und zögert.
-  - ✗ Die Tür klemmt wegen des Gewitters. – Davon steht nichts da. Lies Kapitel 4 noch einmal.
-  - ✗ Er will die Dose nicht sehen. – Er sieht sie lange an.
-- Lösung: Herr Brandt weiß noch nicht, ob er Nela hereinlassen will.
+  - ✓ Er ist überrascht und weiß noch nicht, was er tun soll. – Er sieht lange auf die Dose, bevor er die Tür ganz öffnet.
+  - ✗ Die Tür klemmt, weil es draußen stürmt und heftig regnet. – Davon steht nichts da. Lies Kapitel 4 noch einmal.
+  - ✗ Er will die Dose nicht sehen und schaut lieber woandershin. – Er sieht sie lange an.
+- Lösung: Er ist überrascht und weiß noch nicht, was er tun soll.
 - Erklärung: Was eine Figur tut, zeigt, was in ihr vorgeht.
 - Link: [../?via=tutor#frage-4](../?via=tutor#frage-4)
 
@@ -188,21 +191,21 @@ Lege die Kapitel 4 bis 6 auf die Treppe und markiere den Höhepunkt.
 - Aufgabe: Was ist nach dem Höhepunkt geklärt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wie Herr Brandt wirklich ist und wozu der Schlüssel gehört. – Kapitel 5 beantwortet die offenen Fragen.
-  - ✗ Warum Nela gern gräbt. – Das war keine offene Frage der Geschichte.
-  - ✗ Wo Ilyas zur Schule geht. – Davon erzählt das Buch nichts.
-- Lösung: Wie Herr Brandt wirklich ist und wozu der Schlüssel gehört.
+  - ✓ Wie Herr Brandt wirklich ist und wozu der Schlüssel passt. – Kapitel 5 beantwortet die offenen Fragen.
+  - ✗ Warum Nela so gern unter dem Apfelbaum nach Sachen gräbt. – Das war keine offene Frage der Geschichte.
+  - ✗ In welche Schule Ilyas geht und wer in seiner Klasse sitzt. – Davon erzählt das Buch nichts.
+- Lösung: Wie Herr Brandt wirklich ist und wozu der Schlüssel passt.
 - Erklärung: Die Auflösung beantwortet, was bis zum Höhepunkt offen war.
 - Link: [../?via=tutor#aufloesung](../?via=tutor#aufloesung)
 
 ### Aufgabe brief-deutung
 
-- Aufgabe: Erkläre in zwei bis drei Sätzen, was Hanna mit „Pflanz sie im Frühling, und nicht allein“ wohl gemeint hat. Nenne eine Stelle aus der Geschichte, die deine Erklärung stützt.
+- Aufgabe: In eurem Lesekreis sagt jemand: „Herr Brandt ist von Anfang bis Ende ein Griesgram.“ Stimmt das? Antworte mit Stellen aus dem ganzen Buch.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Erklärung passt zu Herrn Brandts Alleinsein. Quelle: [/buch/kapitel-vier-sechs/#lesen](../../../buch/kapitel-vier-sechs/#lesen)
-  - P2 (Inhalt) Eine Stelle aus der Geschichte wird genannt. Quelle: [/buch/kapitel-vier-sechs/#lesen](../../../buch/kapitel-vier-sechs/#lesen)
-  - P3 (Form) Die Sätze sind vollständig.
-- Musterantwort: Zum Beispiel: Hanna wollte, dass ihr Mann nicht einsam bleibt. Er soll die Samen mit anderen pflanzen. In Kapitel 6 holt er Nela und Ilyas dazu.
+  - P1 (Inhalt) Am Anfang passt es: Er grüßt nie, schimpft über jeden Ball oder öffnet nur einen Spalt und brummt. Quelle: [/buch/kapitel-vier-sechs/#lesen](../../../buch/kapitel-vier-sechs/#lesen)
+  - P2 (Inhalt) Dann ändert sich etwas: Er macht die Tür ganz auf, kocht Kakao und erzählt Nela von Hanna. Quelle: [/buch/kapitel-vier-sechs/#lesen](../../../buch/kapitel-vier-sechs/#lesen)
+  - P3 (Inhalt) „Bis Ende“ stimmt nicht: Er holt Nela und Ilyas zum Pflanzen und lächelt. Quelle: [/buch/kapitel-vier-sechs/#lesen](../../../buch/kapitel-vier-sechs/#lesen)
+- Musterantwort: „Am Anfang stimmt es: Er schimpft über jeden Ball und öffnet Nela nur einen Spalt. Als er die Dose sieht, macht er die Tür ganz auf, kocht Kakao und erzählt von seiner Frau Hanna. Im Frühling holt er Nela und Ilyas, pflanzt mit ihnen die Samen und lächelt. Ein Griesgram bis zum Schluss ist er also nicht.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#brief-deutung](../?via=tutor#brief-deutung)

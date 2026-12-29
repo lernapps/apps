@@ -43,6 +43,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Finden, was eine Geschichte nicht erzählt, und es passend ergänzen.
 
+Aus einer anderen Sicht hast du gemerkt: Jede Figur kennt nur einen Teil. Manches erzählt eine Geschichte sogar gar nicht.
+So geht es dir, wenn jemand nicht zur Verabredung kommt und du dir selbst Gründe ausmalst, manchmal die falschen.
+
 ### Was fehlt hier?
 
 > **Die Schachtel.** Ben und Aylin wollten sich um drei am Brunnen treffen, um zusammen für den Vorlesewettbewerb zu üben. Aylin war pünktlich da und wartete bis fünf. Am nächsten Morgen legte Ben wortlos eine kleine Schachtel auf ihren Tisch und ging schnell an seinen Platz. Bis zur großen Pause sah er nicht ein einziges Mal zu ihr hinüber.
@@ -53,13 +56,12 @@ Finden, was eine Geschichte nicht erzählt, und es passend ergänzen.
 
 ### Die Lücke füllen
 
-Eine **Leerstelle** ist eine Lücke in der Geschichte. Du darfst sie füllen, aber:
+Warum Ben nicht kam, steht nirgends. Diese Lücke heißt **Leerstelle**, und du darfst sie füllen. Gut gefüllt ist sie,
+wenn die Ergänzung keinem Satz widerspricht und zu dem passt, was die Figur tut. „Ben musste mit seiner Oma zum Arzt“
+passt. „Ben saß um drei am Brunnen“ passt nicht, denn dann hätte Aylin ihn gesehen. Außerdem hältst du auseinander,
+was im Text steht und was du nur **vermutest**.
 
-- Deine Ergänzung **widerspricht dem Text nicht**.
-- Sie passt zu dem, wie die Figur **handelt**.
-- Du weißt, was im Text steht und was du nur **vermutest**.
-
-**Passt:** Ben musste mit seiner Oma zum Arzt. **So nicht:** Ben saß um drei am Brunnen. Dann hätte Aylin ihn gesehen.
+**Merke: Eine Vermutung ist gut, wenn du eine Textstelle nennen kannst, zu der sie passt.**
 
 - **Leerstelle**: Etwas, das eine Geschichte nicht erzählt und das du selbst ergänzen kannst.
 
@@ -108,7 +110,7 @@ Eine **Leerstelle** ist eine Lücke in der Geschichte. Du darfst sie füllen, ab
 - Aufgabe: Ben geht zu seinem Platz. Welcher Gedanke passt am besten zu seinem Verhalten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Gleich erzähle ich ihr alles ganz laut vor der ganzen Klasse.“ – Er legt die Schachtel wortlos hin und sieht weg. Er will gerade nicht reden.
+  - ✗ „Gleich erzähle ich es ihr. Ganz laut, vor der ganzen Klasse.“ – Er legt die Schachtel wortlos hin und sieht weg. Er will gerade nicht reden.
   - ✓ „Hoffentlich versteht sie, was ich ihr damit sagen will. Ich traue mich nicht.“ – Er sagt nichts, geht schnell und sieht weg: Er ist unsicher.
   - ✗ „Mir ist völlig egal, ob Aylin mir das jemals verzeiht.“ – Dann würde er ihr kaum etwas mitbringen.
   - ✗ „Die Schachtel ist für jemand anderen, ich lege sie nur kurz bei ihr ab.“ – Dann hätte er keinen Grund, bis zur Pause wegzusehen.
@@ -139,13 +141,18 @@ Eine **Leerstelle** ist eine Lücke in der Geschichte. Du darfst sie füllen, ab
 
 ### Aufgabe luecke-schreiben
 
-- Aufgabe: Was ist in der Schachtel, und was geschah, bevor Ben sie mitbrachte? Schreib vier bis sechs Sätze.
+- Aufgabe: Du hast die Geschichte gelesen. Aylins Freundin Lea schreibt eine Nachricht. Antworte Lea: Was steht wirklich im Text, was vermutet sie nur? Schreib dann in zwei bis drei Sätzen, was am Nachmittag passiert sein kann.
+- Material:
+  - > **Die Schachtel.** Ben und Aylin wollten sich um drei am Brunnen treffen, um zusammen für den Vorlesewettbewerb zu üben. Aylin war pünktlich da und wartete bis fünf. Am nächsten Morgen legte Ben wortlos eine kleine Schachtel auf ihren Tisch und ging schnell an seinen Platz. Bis zur großen Pause sah er nicht ein einziges Mal zu ihr hinüber.
+  - >
+  - > – Für diese App geschrieben, 2026
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Deine Ergänzung widerspricht keinem Satz der Geschichte. Quelle: [/fortsetzen/leerstellen/#regel](../../../fortsetzen/leerstellen/#regel)
-  - P2 (Inhalt) Sie passt zu Bens Verhalten am Morgen. Quelle: [/fortsetzen/leerstellen/#regel](../../../fortsetzen/leerstellen/#regel)
-  - P3 (Inhalt) Man erfährt, warum er nicht am Brunnen war. Quelle: [/fortsetzen/leerstellen/#regel](../../../fortsetzen/leerstellen/#regel)
-  - P4 (Form) Du erzählst in der Vergangenheit und in ganzen Sätzen.
-- Musterantwort: *Eine Möglichkeit:* Ben hatte am Nachmittag seine Oma ins Krankenhaus begleitet und das Treffen völlig vergessen. Abends fiel es ihm ein. Weil er sich schämte, bastelte er aus Pappe ein kleines Lesezeichen und schrieb darauf: „Heute um drei? Diesmal komme ich.“
+  - P1 (Inhalt) Sicher ist: Ben kam nicht, legte wortlos eine Schachtel hin und sah weg. Dass er Aylin nicht mag, vermutet Lea nur. Quelle: [/fortsetzen/leerstellen/#regel](../../../fortsetzen/leerstellen/#regel)
+  - P2 (Inhalt) Gegen Leas Vermutung nenne ich die Stelle „legte Ben wortlos eine kleine Schachtel auf ihren Tisch“: Wer jemanden nicht mag, bringt kaum etwas mit. Quelle: [/fortsetzen/leerstellen/#regel](../../../fortsetzen/leerstellen/#regel)
+  - P3 (Inhalt) Ich erkläre sein Wegsehen anders (etwa: Er schämt sich) und nenne dazu eine Stelle aus dem Text. Quelle: [/fortsetzen/leerstellen/#regel](../../../fortsetzen/leerstellen/#regel)
+  - P4 (Inhalt) Mein Nachmittag erklärt sein Fehlen, lässt Aylins Warten bis fünf wahr und steht als Vermutung da (etwa mit „vielleicht“). Quelle: [/fortsetzen/leerstellen/#regel](../../../fortsetzen/leerstellen/#regel)
+- Musterantwort: *Eine Möglichkeit:* „Lea, dass er mich nicht mag, steht nirgends. Er hat mir wortlos eine Schachtel hingelegt, und wer jemanden nicht mag, bringt ihm kaum etwas mit. Dass er schnell an seinen Platz ging und nicht hersah, heißt vielleicht, dass er sich schämt.“ Vielleicht ist Ben am Nachmittag mit dem Rad gestürzt und musste mit seiner Mutter zum Arzt. Abends tat es ihm leid, und er bastelte etwas für Aylin.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#luecke-schreiben](../?via=tutor#luecke-schreiben)

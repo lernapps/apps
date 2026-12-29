@@ -43,14 +43,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit drei Fragen prüfen, wie schwer ein Argument wiegt.
 
-### Was wiegt mehr?
+Du kannst prüfen, ob ein Argument hält. Oft halten aber mehrere. Wenn die Bürgermeisterin nur kurz Zeit hat oder du im
+Klassenrat nur einmal drankommst, musst du wissen, welches am meisten zählt.
+
+### Alle drei stimmen
 
 - Aufgabe `og-raten` (unten)
 
-### Drei Fragen
+### Wie schwer wiegt ein Argument?
 
-Stell an jedes Argument dieselben drei Fragen. Je öfter die Antwort „viele“, „schwer“ oder „ja“ ist, desto
-mehr wiegt es. Das bleibt eine Abwägung: Manchmal sehen zwei Menschen das Gewicht verschieden.
+Der Satz mit den parkenden Autos gewinnt, weil er **alle** Kinder betrifft und weil es um ihre **Sicherheit**
+geht, nicht um ein Zeichen oder ein paar Schritte. Wie schwer ein Argument wiegt, findest du mit drei Fragen:
 
 Drei Fragen an ein Argument:
 - Frage | wiegt leicht | wiegt schwer
@@ -58,18 +61,12 @@ Drei Fragen an ein Argument:
 - Wie schwer wiegt die Folge? | etwas Schönes fehlt | Gesundheit oder Lernen leiden
 - Ist es belegt? | nur gesagt | gezählt, befragt, von einer Fachperson
 
-Steht im Satz schon, woher man es weiß („Die Polizei hat gemessen: …“), dann sind Begründung und Beleg in
-einem Satz verbunden.
+Die Anzahl allein entscheidet nicht: Etwas Angenehmes für alle kann weniger wiegen als eine ernste Folge für
+wenige. Deshalb bleibt es eine Abwägung, und zwei Menschen können das Gewicht verschieden sehen. Steht im Satz
+schon, woher man es weiß („Die Polizei hat gemessen: …“), dann sind Begründung und Beleg in einem Satz
+verbunden.
 
-**Beispiel: Zwei Argumente für Trinkwasser**
-
-„Ich mag Wasser.“ und „Die Schulärztin sagt: Wer zu wenig trinkt, bekommt Kopfweh.“ Das zweite wiegt
-schwerer: Es geht um die Gesundheit, und eine Fachperson stützt es.
-
-**Merke: Typischer Fehler**
-
-Nicht das Lustigste oder das, was **dir** am wichtigsten ist, wiegt am schwersten. Denk an die, die
-entscheiden: Warum sollte sie das überzeugen?
+**Merke: Stell immer alle drei Fragen, nicht nur „Wie viele?“.**
 
 ### Übungen
 
@@ -83,18 +80,20 @@ entscheiden: Warum sollte sie das überzeugen?
 
 - Aufgabe `og-schwach` (unten)
 
+### Geld für nur ein Vorhaben
+
 - Aufgabe `og-urteil` (unten)
 
 ### Aufgabe og-raten
 
-- Aufgabe: Die Klasse streitet über einen Zebrastreifen. Welches Argument dafür sollte die Bürgermeisterin am meisten beeindrucken?
+- Aufgabe: Die Klasse will einen Zebrastreifen. Alle drei Sätze dafür sind wahr. Welcher sollte die Bürgermeisterin am meisten beeindrucken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Mit einem Zebrastreifen hätte unsere Straße so ein Zeichen wie die Nachbarstraße. – Ein Zeichen wie nebenan ändert nichts daran, ob jemandem etwas passiert.
-  - ✓ Ohne Zebrastreifen müssen alle Kinder zwischen parkenden Autos über die Straße. – Viele sind betroffen, und es geht um die Sicherheit.
-  - ✗ Ein Zebrastreifen würde einigen Anwohnern den Weg zum Bäcker verkürzen. – Das hilft nur wenigen. Frag: Wie viele betrifft es?
+  - ✓ Ohne Zebrastreifen müssen alle Kinder zwischen parkenden Autos über die Straße. – Alle Kinder sind betroffen, und es geht um ihre Sicherheit.
+  - ✗ Ein Zebrastreifen würde einigen Anwohnern den Weg zum Bäcker verkürzen. – Das hilft nur wenigen, und die Folge ist klein.
 - Lösung: Ohne Zebrastreifen müssen alle Kinder zwischen parkenden Autos über die Straße.
-- Erklärung: Argumente wiegen verschieden schwer. Dafür gibt es drei Fragen.
+- Erklärung: Wahr sind alle drei. Sie zählen nur verschieden viel.
 - Link: [../?via=tutor#og-raten](../?via=tutor#og-raten)
 
 ### Aufgabe og-leicht
@@ -110,9 +109,9 @@ entscheiden: Warum sollte sie das überzeugen?
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Frage: „Soll die große Pause länger werden?“ Welches Argument wiegt schwerer, und welche der drei Fragen macht den Unterschied? - „Ich könnte dann in Ruhe essen.“ - „Alle 600 Kinder könnten in Ruhe essen.“ → Lösung: „Alle 600 Kinder könnten in Ruhe essen.“: Wie viele betrifft es?
   - Nr. 2: Frage: „Soll es am Kiosk Eis geben?“ Welches Argument wiegt schwerer, und welche der drei Fragen macht den Unterschied? - „Alle Kinder auf dem Hof könnten sich an heißen Tagen mit Eis abkühlen.“ - „Mein Bruder könnte sich an heißen Tagen mit Eis abkühlen.“ → Lösung: „Alle Kinder auf dem Hof könnten sich an heißen Tagen mit Eis abkühlen.“: Wie viele betrifft es?
-  - Nr. 3: Frage: „Soll vor der Schule eine Ampel stehen?“ Welches Argument wiegt schwerer, und welche der drei Fragen macht den Unterschied? - „Ohne Ampel dauert das Warten am Straßenrand manchmal ein wenig länger.“ - „Ohne Ampel können Kinder beim Überqueren angefahren werden.“ → Lösung: „Ohne Ampel können Kinder beim Überqueren angefahren werden.“: Wie schwer wiegt die Folge?
+  - Nr. 3: Frage: „Soll vor der Schule eine Ampel stehen?“ Welches Argument wiegt schwerer, und welche der drei Fragen macht den Unterschied? - „Ohne Ampel dauert das Warten am Straßenrand für die Kinder deutlich länger.“ - „Ohne Ampel können Kinder beim Überqueren angefahren werden.“ → Lösung: „Ohne Ampel können Kinder beim Überqueren angefahren werden.“: Wie schwer wiegt die Folge?
   - Nr. 4: Frage: „Sollen auf dem Hof neue Bänke stehen?“ Welches Argument wiegt schwerer, und welche der drei Fragen macht den Unterschied? - „Die Klassensprecher haben gezählt: In der Pause finden viele Kinder keinen Sitzplatz.“ - „Ein Kind vermutet, dass viele in der Pause keinen Sitzplatz finden.“ → Lösung: „Die Klassensprecher haben gezählt: In der Pause finden viele Kinder keinen Sitzplatz.“: Ist es belegt?
-  - Nr. 5: Frage: „Soll vor der Schule eine Ampel stehen?“ Welches Argument wiegt schwerer, und welche der drei Fragen macht den Unterschied? - „Ohne Ampel können Kinder beim Überqueren angefahren werden.“ - „Ohne Ampel dauert das Warten am Straßenrand manchmal ein wenig länger.“ → Lösung: „Ohne Ampel können Kinder beim Überqueren angefahren werden.“: Wie schwer wiegt die Folge?
+  - Nr. 5: Frage: „Soll vor der Schule eine Ampel stehen?“ Welches Argument wiegt schwerer, und welche der drei Fragen macht den Unterschied? - „Ohne Ampel können Kinder beim Überqueren angefahren werden.“ - „Ohne Ampel dauert das Warten am Straßenrand für die Kinder deutlich länger.“ → Lösung: „Ohne Ampel können Kinder beim Überqueren angefahren werden.“: Wie schwer wiegt die Folge?
   - Nr. 6: Frage: „Soll es am Kiosk Eis geben?“ Welches Argument wiegt schwerer, und welche der drei Fragen macht den Unterschied? - „Mein Bruder könnte sich an heißen Tagen mit Eis abkühlen.“ - „Alle Kinder auf dem Hof könnten sich an heißen Tagen mit Eis abkühlen.“ → Lösung: „Alle Kinder auf dem Hof könnten sich an heißen Tagen mit Eis abkühlen.“: Wie viele betrifft es?
   - Nr. 7: Frage: „Soll die große Pause länger werden?“ Welches Argument wiegt schwerer, und welche der drei Fragen macht den Unterschied? - „Alle 600 Kinder könnten in Ruhe essen.“ - „Ich könnte dann in Ruhe essen.“ → Lösung: „Alle 600 Kinder könnten in Ruhe essen.“: Wie viele betrifft es?
   - Nr. 8: Frage: „Sollen auf dem Hof neue Bänke stehen?“ Welches Argument wiegt schwerer, und welche der drei Fragen macht den Unterschied? - „Ein Kind vermutet, dass viele in der Pause keinen Sitzplatz finden.“ - „Die Klassensprecher haben gezählt: In der Pause finden viele Kinder keinen Sitzplatz.“ → Lösung: „Die Klassensprecher haben gezählt: In der Pause finden viele Kinder keinen Sitzplatz.“: Ist es belegt?
@@ -161,26 +160,27 @@ entscheiden: Warum sollte sie das überzeugen?
 
 - Aufgabe: Frage: Soll die Bücherei länger öffnen? Ordne jedem Argument sein Gewicht zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Bücherei hat gezählt: Buskinder stehen nachmittags vor der Tür und warten im Kalten. – mittel; Eine Befragung zeigt: Fast alle finden die neuen Sitzsäcke dort besonders gemütlich. – leicht; Eine Umfrage zeigt: Viele haben daheim keinen ruhigen Platz und schaffen ihre Aufgaben nicht. – schwer
-- Erklärung: Alle drei sind belegt. „Fast alle“ allein macht noch kein Gewicht: Sitzsäcke sind angenehm, mehr nicht. Schwer wiegt, was viele trifft und beim Lernen schadet.
+- Lösung: Die Bücherei hat gezählt: Sechs Buskinder warten nachmittags zehn Minuten vor der Tür. – mittel; Eine Befragung zeigt: Drei Kinder finden die neuen Sitzsäcke dort besonders gemütlich. – leicht; Eine Umfrage zeigt: Viele haben daheim keinen ruhigen Platz und schaffen ihre Aufgaben nicht. – schwer
+- Erklärung: Alle drei sind belegt, also entscheiden die anderen Fragen. Bei den Sitzsäcken geht es um drei Kinder und um Gemütlichkeit. Beim Warten trifft es sechs Kinder, die Zeit verlieren. Schwer wiegt, was viele trifft und beim Lernen schadet.
 - Link: [../?via=tutor#og-drei](../?via=tutor#og-drei)
 
 ### Aufgabe og-schwach
 
 - Aufgabe: Thema: Trinkbrunnen. Jedes dieser Argumente wiegt aus einem anderen Grund wenig. Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Zählung zeigt: Tim aus der Schach-AG mag sein Wasser nur aus einem Brunnen. – Betrifft wenige; Der Flur sieht mit Brunnen anders aus, daran muss man sich beim Vorbeigehen gewöhnen. – Kleine Folge; Mit Brunnen schreibt jeder in jedem Fach bessere Noten, das weiß man einfach. – Nicht belegt
+- Lösung: Die Schulärztin bestätigt: Zwei Kinder mit Allergie vertragen das Wasser aus dem Hahn nicht. – Betrifft wenige; Eine Umfrage zeigt: Fast alle Kinder finden, dass ein Brunnen den Flur hübscher macht. – Kleine Folge; Ohne Brunnen werden viele Kinder krank, weil sie den ganzen Tag nichts trinken. – Nicht belegt
 - Erklärung: Die drei Fragen heißen: Wie viele betrifft es? Wie schwer wiegt die Folge? Ist es belegt?
 - Link: [../?via=tutor#og-schwach](../?via=tutor#og-schwach)
 
 ### Aufgabe og-urteil
 
-- Aufgabe: Thema: Fahrradständer. Argument 1: „Viele Räder liegen übereinander und werden beschädigt.“ Argument 2: „Der Hausmeister hat gezählt: In diesem Monat sind zwei Kinder über Räder am Eingang gestolpert.“ Welches wiegt schwerer? Begründe mit den drei Fragen und sag, was dir für ein sicheres Urteil fehlt.
+- Aufgabe: Die Schülervertretung hat Geld für nur **ein** Vorhaben. Zwei Anträge liegen auf dem Tisch (ausgedacht): - **A, Sitzsäcke für die Pausenhalle:** „In unserer Umfrage haben sich 400 von 600 Kindern Sitzsäcke gewünscht, weil man darauf gemütlicher sitzt als auf den Stühlen.“ - **B, eine Rampe vor der Bücherei:** „Vor der Tür sind drei Stufen, sagt der Hausmeister. Zwei Kinder, die einen Rollstuhl benutzen, kommen deshalb nicht hinein.“ Schreib der Schülervertretung, welches Vorhaben du wählst. Nutze die drei Fragen und geh auch darauf ein, was für das andere spricht.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe alle drei Fragen an beide Argumente gestellt. Quelle: [/ordnen/gewicht/#regel](../../../ordnen/gewicht/#regel)
-  - P2 (Inhalt) Ich sage, welches schwerer wiegt, und warum. Quelle: [/ordnen/gewicht/#regel](../../../ordnen/gewicht/#regel)
-  - P3 (Inhalt) Ich nenne, was noch nicht belegt ist. Quelle: [/ordnen/gewicht/#regel](../../../ordnen/gewicht/#regel)
-- Musterantwort: Argument 2 wiegt wohl schwerer: Es geht um Verletzungen und ist gezählt. Argument 1 betrifft mehr Kinder, aber nur ihre Räder, und niemand hat nachgezählt. Sicherer wäre das Urteil mit einer Zählung der Schäden.
+  - P1 (Inhalt) Ich habe verglichen, wie viele es betrifft: 400 Kinder wünschen sich Sitzsäcke, die Rampe brauchen zwei. Quelle: [/ordnen/gewicht/#regel](../../../ordnen/gewicht/#regel)
+  - P2 (Inhalt) Ich habe die Folge für die zwei bedacht: Ohne Rampe kommen sie gar nicht hinein. Ohne Sitzsäcke sitzt man nur weniger gemütlich. Quelle: [/ordnen/gewicht/#regel](../../../ordnen/gewicht/#regel)
+  - P3 (Inhalt) Ich habe entschieden und gesagt, welche Frage den Ausschlag gibt und was trotzdem für das andere Vorhaben spricht. Quelle: [/ordnen/gewicht/#regel](../../../ordnen/gewicht/#regel)
+  - P4 (Inhalt) Ich habe gesehen, dass beides belegt ist und der Beleg hier deshalb nicht entscheidet. Quelle: [/ordnen/gewicht/#regel](../../../ordnen/gewicht/#regel)
+- Musterantwort: „Ich bin für die Rampe. Für die Sitzsäcke spricht, dass viel mehr Kinder sie sich wünschen, nämlich 400. Aber dabei geht es darum, gemütlicher zu sitzen. Ohne Rampe kommen zwei Kinder überhaupt nicht in die Bücherei. Diese Folge wiegt schwerer als die große Zahl. Beides ist belegt.“ Wer die Sitzsäcke wählt, muss auch erklären, wie die zwei Kinder trotzdem in die Bücherei kommen sollen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#og-urteil](../?via=tutor#og-urteil)
